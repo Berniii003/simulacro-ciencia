@@ -146,3 +146,27 @@ RAYO = dict(
     titles_yt="¿Y si ahora mismo te cayera un rayo? ⚡ #shorts",
     text_tt="¿Y si ahora mismo te cayera un rayo? ⚡ 9 de cada 10 sobreviven… pero lo que te deja en la piel no te lo esperas. Divulgación con fuentes; no es consejo médico. #cuerpohumano #rayo #ciencia #parati",
 )
+
+POMPEYA = dict(
+    name="B1_pompeya",
+    lines=[
+        ("hook", "¿Sobrevivirías en Pompeya el día que despertó el Vesubio?"),
+        ("calle", "Año setenta y nueve. Te quedan dieciocho horas de vida… y no lo sabes."),
+        ("calle", "La montaña de detrás está llena de viñas. Nadie sabe que es un volcán."),
+        ("columna", "A la una, revienta: una columna de ceniza de treinta kilómetros."),
+        ("columna", "Plinio el Joven la vio como un pino gigante."),
+        ("lluvia", "Y empieza a llover piedra. Piedra pómez, sin parar."),
+        ("lluvia", "Quince centímetros cada hora. Es de noche… a pleno día."),
+        ("decision", "Muchos vecinos huyen."),
+        ("decision", "Tú te encierras en casa, a esperar que pase."),
+        ("tejado", "De madrugada, con dos metros de piedra encima, los tejados se hunden."),
+        ("giro", "Pero lo peor no es la piedra. Llega al amanecer."),
+        ("nube", "Una nube de gas ardiente baja por la ladera, más rápida que tú corriendo."),
+        ("nube", "Hasta trescientos grados. Se acaba en segundos."),
+        ("moldes", "Siglos después, rellenaron de yeso los huecos de más de mil cuerpos."),
+        ("final", "Los que se salvaron hicieron una sola cosa: irse en las primeras horas."),
+        ("final", "Así que, si la montaña ruge… no esperes dieciocho horas."),
+    ],
+    titles_yt="¿Sobrevivirías en Pompeya el día que despertó el Vesubio? 🌋 #shorts",
+    text_tt="¿Sobrevivirías en Pompeya el día de la erupción? 🌋 Tenías 18 horas para salvarte… #historia #pompeya #vesubio #roma #parati",
+)

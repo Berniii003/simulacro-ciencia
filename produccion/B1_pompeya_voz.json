@@ -1,0 +1,101 @@
+{
+ "duration": 62.39895833333333,
+ "cues": [
+  {
+   "scene": "hook",
+   "text": "¿Sobrevivirías en Pompeya el día que despertó el Vesubio?",
+   "start": 0.15,
+   "end": 3.748
+  },
+  {
+   "scene": "calle",
+   "text": "Año setenta y nueve. Te quedan dieciocho horas de vida… y no lo sabes.",
+   "start": 4.028,
+   "end": 8.372
+  },
+  {
+   "scene": "calle",
+   "text": "La montaña de detrás está llena de viñas. Nadie sabe que es un volcán.",
+   "start": 8.652,
+   "end": 13.188
+  },
+  {
+   "scene": "columna",
+   "text": "A la una, revienta: una columna de ceniza de treinta kilómetros.",
+   "start": 13.468,
+   "end": 17.663
+  },
+  {
+   "scene": "columna",
+   "text": "Plinio el Joven la vio como un pino gigante.",
+   "start": 17.943,
+   "end": 20.554
+  },
+  {
+   "scene": "lluvia",
+   "text": "Y empieza a llover piedra. Piedra pómez, sin parar.",
+   "start": 20.834,
+   "end": 24.155
+  },
+  {
+   "scene": "lluvia",
+   "text": "Quince centímetros cada hora. Es de noche… a pleno día.",
+   "start": 24.435,
+   "end": 28.084
+  },
+  {
+   "scene": "decision",
+   "text": "Muchos vecinos huyen.",
+   "start": 28.364,
+   "end": 30.042
+  },
+  {
+   "scene": "decision",
+   "text": "Tú te encierras en casa, a esperar que pase.",
+   "start": 30.322,
+   "end": 33.195
+  },
+  {
+   "scene": "tejado",
+   "text": "De madrugada, con dos metros de piedra encima, los tejados se hunden.",
+   "start": 33.475,
+   "end": 37.585
+  },
+  {
+   "scene": "giro",
+   "text": "Pero lo peor no es la piedra. Llega al amanecer.",
+   "start": 37.865,
+   "end": 40.743
+  },
+  {
+   "scene": "nube",
+   "text": "Una nube de gas ardiente baja por la ladera, más rápida que tú corriendo.",
+   "start": 41.023,
+   "end": 45.539
+  },
+  {
+   "scene": "nube",
+   "text": "Hasta trescientos grados. Se acaba en segundos.",
+   "start": 45.819,
+   "end": 48.648
+  },
+  {
+   "scene": "moldes",
+   "text": "Siglos después, rellenaron de yeso los huecos de más de mil cuerpos.",
+   "start": 48.928,
+   "end": 53.188
+  },
+  {
+   "scene": "final",
+   "text": "Los que se salvaron hicieron una sola cosa: irse en las primeras horas.",
+   "start": 53.468,
+   "end": 57.855
+  },
+  {
+   "scene": "final",
+   "text": "Así que, si la montaña ruge… no esperes dieciocho horas.",
+   "start": 58.135,
+   "end": 61.519
+  }
+ ]
+}
