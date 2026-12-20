@@ -1,4 +1,8 @@
-# SIMULACRO · producción automática de Shorts «¿Y si…?»
+# Estudio · producción automática (3 canales)
+
+Vídeos LARGOS horizontales y Shorts de CUERPO EN JAQUE / BILLETE SOLO IDA: lee también LARGOS.md.
+
+## Shorts «¿Y si…?» de SIMULACRO
 
 Canal: YouTube @simulacro.ciencia (UCOkjWIlBW9j4JKuea-llhUA) y TikTok @simulacro.ciencia. Todo en español de España.
 
@@ -17,5 +21,6 @@ Canal: YouTube @simulacro.ciencia (UCOkjWIlBW9j4JKuea-llhUA) y TikTok @simulacro
    `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/SIMULACRO_<NAME>.mp4`
 
 ## Reglas
+- No subas archivos de más de 95 MB a GitHub (rechaza los de más de 100 MB).
 - Nunca publicar en YouTube/TikTok sin que el dueño lo haya aprobado (en la oficina: items con state "aprobado").
 - Oficina del equipo: artifact slug 0dce5846-48de-49f2-a1bb-a58551153009 (colecciones channels, agents, items, calendar).

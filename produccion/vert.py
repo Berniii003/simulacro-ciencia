@@ -2,7 +2,10 @@
 import json, math, subprocess, functools, numpy as np, cv2, cairocffi as cairo
 from PIL import Image, ImageDraw, ImageFont
 
-W, H, FPS = 1080, 1920, 30
+import os as _os
+FORMAT = _os.environ.get("FORMAT", "9:16")  # "16:9" para vídeos largos
+W, H = (1920, 1080) if FORMAT == "16:9" else (1080, 1920)
+FPS = 30
 ARCH = "/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf"
 MONT = "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
 AMBER = (255, 176, 32); CYAN = (63, 211, 230); WHITE = (255, 255, 255)
@@ -156,7 +159,7 @@ def sfx_hit(seed=2):
     t = np.arange(int(0.5 * SR)) / SR
     return (np.sin(2 * np.pi * 70 * t) * np.exp(-t * 10) * 0.8).astype(np.float32)
 
-def mix(voice_wav, D, events, out_wav, root=55.0):
+def mix(voice_wav, D, events, out_wav, root=55.0, bed_gain=0.55):
     import soundfile as sf
     v, sr = sf.read(voice_wav, dtype="float32")
     if sr != SR: v = cv2.resize(v.reshape(1, -1), (int(len(v) * SR / sr), 1)).ravel()
@@ -169,13 +172,13 @@ def mix(voice_wav, D, events, out_wav, root=55.0):
     for t0, kind in events:
         s = {"whoosh": sfx_whoosh(), "boom": sfx_boom(), "hit": sfx_hit()}[kind]
         i = int(t0 * SR); j = min(N, i + len(s)); fx[i:j] += s[:j - i]
-    m = vo * 1.0 + bed * duck * 0.55 + fx * 0.45 * duck
+    m = vo * 1.0 + bed * duck * bed_gain + fx * 0.45 * duck
     m = m / (np.abs(m).max() + 1e-9) * 0.89
     sf.write(out_wav, m, SR)
 
-def encode(frames_iter, D, wav, out, crf=22):
+def encode(frames_iter, D, wav, out, crf=22, maxrate="7M"):
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-maxrate", "7M", "-bufsize", "14M", "-pix_fmt", "yuv420p",
+                          "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-maxrate", maxrate, "-bufsize", maxrate, "-pix_fmt", "yuv420p",
                           "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.5", "-shortest", "-movflags", "+faststart", out],
                          stdin=subprocess.PIPE)
     for fr in frames_iter: p.stdin.write(fr.tobytes())

@@ -48,5 +48,5 @@ if __name__ == "__main__":
         ev = [(s["start"], mod.SFX.get(s["scene"], "whoosh")) for s in segs[1:]]
         vert.mix(mod.VOZ.replace(".json", ".wav"), D, ev, wav, getattr(mod, "ROOT", 55.0))
         n = int(D * FPS)
-        vert.encode((frame(i / FPS) for i in range(n)), D, wav, f"{HERE}/../videos/SIMULACRO_{mod.NAME}.mp4")
+        vert.encode((frame(i / FPS) for i in range(n)), D, wav, f"{HERE}/../videos/{getattr(mod, 'PREFIX', 'SIMULACRO')}_{mod.NAME}.mp4")
         print("listo", D)

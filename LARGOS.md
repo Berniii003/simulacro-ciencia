@@ -1,0 +1,34 @@
+# Vídeos LARGOS horizontales (1920×1080) — los 3 canales
+
+Canales (marca en `produccion/canales.py`):
+- **simulacro** → SIMULACRO (@simulacro.ciencia): espacio y física, «¿Qué pasaría si…?». Largos martes y viernes 21:00.
+- **cuerpo** → CUERPO EN JAQUE (@cuerpoenjaque): cuerpo humano, «¿Qué le pasa a tu cuerpo si…?». Largos lunes y jueves 21:00. Nunca consejos médicos; la descripción lleva el aviso «Divulgación con fuentes; no es consejo médico».
+- **billete** → BILLETE SOLO IDA (@billetesoloida): historia, «¿Sobrevivirías en…?». Largos miércoles y sábado 21:00.
+
+Cada semana y canal hay dos largos:
+- **SERIE** (el primero de la semana): un solo viaje en 2ª persona, 8–10 min, ~30 bloques, gancho en los 10 primeros segundos, dos giros, cierre que presenta el siguiente episodio.
+- **5 ESCENARIOS** (el segundo): «5 escenarios que…» / «¿Y si…? 5 veces»: intro de 20 s + 5 capítulos de ~100 s, cada uno con su pregunta, su imagen brutal y su giro + cierre de 20 s. 9–10 min.
+
+## Cómo hacer un largo
+1. `bash setup.sh` y `export MODELS=$HOME/models`.
+2. Guion en `produccion/guiones.py` como dict nuevo (CLAVE en mayúsculas): `name` ("L<n>_<tema>"), `lines` [(escena, frase)…], `titles_yt` (máx. 100 caracteres, estilo «¿QUÉ pasaría si…?»), `desc_yt` (2–3 frases + fuentes + hashtags; los capítulos se añaden solos), `tags`.
+   - 1.300–1.500 palabras (8–10 min a velocidad 0.9). Cada dato verificado con fuentes fiables (búsqueda web). Números escritos como se pronuncian. Frases cortas.
+   - Nombres de escena en minúscula. Usa los mismos nombres para frases seguidas de la misma escena; cambia de escena cada 10–25 s.
+3. `cd produccion && python3 voz.py CLAVE` → comprueba la duración (8–10 min).
+4. Crea `produccion/lg_<tema>.py`: NAME, VOZ, CANAL ("simulacro"/"cuerpo"/"billete"), CAPITULOS {escena: "Título corto"} (la escena donde empieza cada capítulo; 5–8 capítulos), SFX {escena: "boom"|"hit"|"whoosh"}, ROOT (nota grave de la música, 40–60) y una función `sc_<escena>(t, lt, s)` por escena que devuelve un frame BGR 1920×1080 dibujado con cairo (`from vert import W, H, surf, to_bgr, glow, ramp, ease, lerp`; helpers en `dib.py`).
+   - Escenas propias y variadas, con movimiento continuo (cámara que se acerca, partículas, objetos que caen). Nada estático más de 4 s.
+   - Texto en pantalla corto y grande; nada importante en los 120 px de abajo (ahí van los rótulos de capítulo) ni arriba a la derecha (la marca). Sin subtítulos quemados: van en el .srt.
+   - Estilo por canal: SIMULACRO espacio oscuro con ámbar y cian; CUERPO EN JAQUE anatomía plana estilizada (rojo, blanco, fondos oscuros; nada gore); BILLETE SOLO IDA ilustración histórica tipo grabado/sepia con acentos rojos.
+5. `FORMAT=16:9 python3 largo.py lg_<tema> stills <12–20 tiempos repartidos>` → mira `/tmp/<NAME>_sheet.jpg` (textos que se pisan, escenas vacías o feas) y corrige. Repite hasta que esté bien.
+6. `FORMAT=16:9 python3 largo.py lg_<tema>` → `videos/<PREFIX>_<NAME>.mp4` (≤ 90 MB automáticamente), `produccion/<NAME>_capitulos.txt` y `produccion/<NAME>_es.srt`. Tarda ~2–4 min por minuto de vídeo.
+7. Miniatura 1280×720 con cairo en `videos/<PREFIX>_<NAME>_thumb.jpg`: imagen protagonista grande, 2–3 palabras enormes en el color de acento con trazo negro.
+8. `git add` del vídeo, miniatura, srt, capítulos y código; commit y push a `main`. URL pública:
+   `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/<PREFIX>_<NAME>.mp4`
+
+## Shorts de los canales nuevos
+Igual que en AGENTS.md, pero el módulo `sh_<tema>.py` define además `PREFIX` ("CUERPO" o "BILLETE") y usa LABEL/ENDCARD/colores de `canales.py`. Salida: `videos/<PREFIX>_<NAME>.mp4`.
+
+## Subida por canal (nunca sin el OK del dueño en la oficina)
+- simulacro: vidIQ (`vidiq_video_upload` con la URL + borrador `vidiq_social_post_draft_create`).
+- billete: Windsor `youtube_upload_video` (account "236567", privacy_status "private" + publish_at, made_for_kids false, category_id "27").
+- cuerpo: YouTube Studio desde el navegador integrado de la app (necesita el PC del dueño encendido).
