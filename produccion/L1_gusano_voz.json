@@ -1,0 +1,677 @@
+{
+ "duration": 498.526625,
+ "cues": [
+  {
+   "scene": "frio",
+   "text": "Entras en un agujero de gusano… y sales antes de haber entrado.",
+   "start": 0.15,
+   "end": 4.046
+  },
+  {
+   "scene": "frio",
+   "text": "No es un truco de película: las ecuaciones de Einstein lo permiten.",
+   "start": 4.326,
+   "end": 8.564
+  },
+  {
+   "scene": "frio",
+   "text": "Pero para conseguirlo tienes que sobrevivir a tres cosas.",
+   "start": 8.844,
+   "end": 12.238
+  },
+  {
+   "scene": "tres",
+   "text": "A una puerta que se cierra más rápido que la luz.",
+   "start": 12.518,
+   "end": 15.54
+  },
+  {
+   "scene": "tres",
+   "text": "A una materia que no debería existir.",
+   "start": 15.82,
+   "end": 18.187
+  },
+  {
+   "scene": "tres",
+   "text": "Y a algo peor: puede que el propio universo intente impedirlo.",
+   "start": 18.467,
+   "end": 22.257
+  },
+  {
+   "scene": "tres",
+   "text": "Esto es Simulacro, episodio ocho. Y hoy vas a cruzar tú.",
+   "start": 22.537,
+   "end": 26.263
+  },
+  {
+   "scene": "esfera",
+   "text": "Flotas en el espacio, cerca de Saturno.",
+   "start": 26.543,
+   "end": 29.116
+  },
+  {
+   "scene": "esfera",
+   "text": "Delante de ti hay algo que no encaja.",
+   "start": 29.396,
+   "end": 31.799
+  },
+  {
+   "scene": "esfera",
+   "text": "No es un agujero. Es una bola.",
+   "start": 32.079,
+   "end": 34.119
+  },
+  {
+   "scene": "esfera",
+   "text": "Una esfera perfecta, como una bola de cristal, y dentro se ve otro cielo.",
+   "start": 34.399,
+   "end": 38.722
+  },
+  {
+   "scene": "esfera",
+   "text": "Estrellas que no son las tuyas. Una galaxia que nadie ha visto desde la Tierra.",
+   "start": 39.002,
+   "end": 43.731
+  },
+  {
+   "scene": "esfera",
+   "text": "Si alargas la mano, casi puedes tocar ese otro cielo.",
+   "start": 44.011,
+   "end": 47.417
+  },
+  {
+   "scene": "anillo",
+   "text": "Así dibujaron los físicos el agujero de gusano de Interstellar, con las ecuaciones de Kip Thorne.",
+   "start": 47.697,
+   "end": 53.726
+  },
+  {
+   "scene": "anillo",
+   "text": "Porque la boca de un agujero de gusano no es un túnel negro: es una ventana redonda a otro sitio.",
+   "start": 54.006,
+   "end": 59.942
+  },
+  {
+   "scene": "anillo",
+   "text": "Alrededor, la luz de las estrellas se dobla y forma un anillo brillante.",
+   "start": 60.222,
+   "end": 64.587
+  },
+  {
+   "scene": "anillo",
+   "text": "Lo llaman anillo de Einstein. Y es la última frontera antes de entrar.",
+   "start": 64.867,
+   "end": 69.259
+  },
+  {
+   "scene": "historia",
+   "text": "La idea no es nueva.",
+   "start": 69.539,
+   "end": 71.039
+  },
+  {
+   "scene": "historia",
+   "text": "Y nació sin que nadie la buscara.",
+   "start": 71.319,
+   "end": 73.419
+  },
+  {
+   "scene": "historia",
+   "text": "En mil novecientos dieciséis, Ludwig Flamm encontró en las ecuaciones de Einstein un atajo entre dos regiones del espacio.",
+   "start": 73.699,
+   "end": 81.243
+  },
+  {
+   "scene": "historia",
+   "text": "En mil novecientos treinta y cinco, Einstein y Nathan Rosen lo estudiaron a fondo y lo llamaron puente.",
+   "start": 81.523,
+   "end": 87.681
+  },
+  {
+   "scene": "historia",
+   "text": "Einstein no quería viajar a ningún sitio: intentaba entender las partículas. El atajo salió solo, de las matemáticas.",
+   "start": 87.961,
+   "end": 95.463
+  },
+  {
+   "scene": "embudo",
+   "text": "Piensa en el espacio como una sábana.",
+   "start": 95.743,
+   "end": 98.077
+  },
+  {
+   "scene": "embudo",
+   "text": "Dóblala por la mitad, pincha las dos capas y une los agujeros con un tubo.",
+   "start": 98.357,
+   "end": 102.935
+  },
+  {
+   "scene": "embudo",
+   "text": "Ese tubo es el atajo. Lo que estaba a años luz… ahora queda a unos pasos.",
+   "start": 103.215,
+   "end": 107.901
+  },
+  {
+   "scene": "embudo",
+   "text": "Así que te impulsas hacia la esfera.",
+   "start": 108.181,
+   "end": 110.542
+  },
+  {
+   "scene": "embudo",
+   "text": "Y aquí viene el primer problema.",
+   "start": 110.822,
+   "end": 112.905
+  },
+  {
+   "scene": "pellizco",
+   "text": "Un puente de Einstein y Rosen no se queda abierto.",
+   "start": 113.185,
+   "end": 116.335
+  },
+  {
+   "scene": "pellizco",
+   "text": "En mil novecientos sesenta y dos, John Wheeler y Robert Fuller calcularon qué pasa si intentas cruzarlo.",
+   "start": 116.615,
+   "end": 122.959
+  },
+  {
+   "scene": "pellizco",
+   "text": "La garganta se estrangula tan deprisa que ni siquiera un rayo de luz llega al otro lado.",
+   "start": 123.239,
+   "end": 128.799
+  },
+  {
+   "scene": "pellizco",
+   "text": "Y tú vas muchísimo más despacio que la luz.",
+   "start": 129.079,
+   "end": 132.033
+  },
+  {
+   "scene": "pellizco",
+   "text": "Es como una puerta que se cierra antes de que puedas dar el primer paso.",
+   "start": 132.313,
+   "end": 136.615
+  },
+  {
+   "scene": "aplasta",
+   "text": "Si entraras en uno de esos, no saldrías a otra galaxia.",
+   "start": 136.895,
+   "end": 140.471
+  },
+  {
+   "scene": "aplasta",
+   "text": "Te quedarías atrapado en el centro, aplastado, como dentro de un agujero negro.",
+   "start": 140.751,
+   "end": 145.598
+  },
+  {
+   "scene": "aplasta",
+   "text": "Para cruzar, alguien tiene que sujetar la puerta.",
+   "start": 145.878,
+   "end": 148.855
+  },
+  {
+   "scene": "aplasta",
+   "text": "Y lo único que puede sujetarla… es algo que pesa menos que nada.",
+   "start": 149.135,
+   "end": 153.138
+  },
+  {
+   "scene": "exotica",
+   "text": "En mil novecientos ochenta y ocho, Kip Thorne y su alumno Mike Morris se hicieron una pregunta muy seria.",
+   "start": 153.418,
+   "end": 160.002
+  },
+  {
+   "scene": "exotica",
+   "text": "¿Qué haría falta para que un humano cruzara un agujero de gusano de verdad?",
+   "start": 160.282,
+   "end": 164.54
+  },
+  {
+   "scene": "exotica",
+   "text": "La respuesta fue incómoda: materia exótica.",
+   "start": 164.82,
+   "end": 167.543
+  },
+  {
+   "scene": "exotica",
+   "text": "Toda la materia que conoces atrae: un planeta, una estrella, tú mismo. La gravedad siempre tira hacia dentro.",
+   "start": 167.823,
+   "end": 174.469
+  },
+  {
+   "scene": "exotica",
+   "text": "Un agujero de gusano necesita lo contrario: algo que empuje.",
+   "start": 174.749,
+   "end": 178.531
+  },
+  {
+   "scene": "exotica",
+   "text": "Algo con energía negativa. Menos que el vacío. Menos que nada.",
+   "start": 178.811,
+   "end": 182.878
+  },
+  {
+   "scene": "exotica",
+   "text": "Esa materia empuja la garganta hacia fuera, como un muelle que impide que el tubo se cierre.",
+   "start": 183.158,
+   "end": 188.503
+  },
+  {
+   "scene": "casimir",
+   "text": "Y lo raro es que la energía negativa existe.",
+   "start": 188.783,
+   "end": 191.592
+  },
+  {
+   "scene": "casimir",
+   "text": "Pon dos placas de metal en el vacío, muchísimo más juntas que el grosor de un pelo.",
+   "start": 191.872,
+   "end": 196.933
+  },
+  {
+   "scene": "casimir",
+   "text": "Entre ellas caben menos ondas del vacío que fuera. Allí la energía baja de cero.",
+   "start": 197.213,
+   "end": 202.262
+  },
+  {
+   "scene": "casimir",
+   "text": "Y las placas se empujan una contra otra.",
+   "start": 202.542,
+   "end": 205.073
+  },
+  {
+   "scene": "casimir",
+   "text": "Hendrik Casimir lo predijo en mil novecientos cuarenta y ocho.",
+   "start": 205.353,
+   "end": 209.299
+  },
+  {
+   "scene": "casimir",
+   "text": "Y en mil novecientos noventa y siete, Steven Lamoreaux lo midió en el laboratorio: la teoría acertaba con un margen del cinco por ciento.",
+   "start": 209.579,
+   "end": 218.105
+  },
+  {
+   "scene": "banda",
+   "text": "El problema es la cantidad.",
+   "start": 218.385,
+   "end": 220.355
+  },
+  {
+   "scene": "banda",
+   "text": "Las leyes cuánticas solo dejan juntar energía negativa en franjas finísimas y durante muy poco tiempo.",
+   "start": 220.635,
+   "end": 227.39
+  },
+  {
+   "scene": "banda",
+   "text": "Por eso muchos físicos creen que un agujero de gusano grande es muy improbable.",
+   "start": 227.67,
+   "end": 232.764
+  },
+  {
+   "scene": "banda",
+   "text": "Otros, como Matt Visser, encontraron formas en las que bastaría con muy poca.",
+   "start": 233.044,
+   "end": 238.007
+  },
+  {
+   "scene": "banda",
+   "text": "Nadie sabe quién tiene razón. Pero en esta simulación, alguien lo ha conseguido.",
+   "start": 238.287,
+   "end": 243.006
+  },
+  {
+   "scene": "banda",
+   "text": "La puerta está abierta. Y tú estás entrando.",
+   "start": 243.286,
+   "end": 246.201
+  },
+  {
+   "scene": "viaje",
+   "text": "Morris y Thorne pusieron tres condiciones para que el viaje fuera humano.",
+   "start": 246.481,
+   "end": 250.776
+  },
+  {
+   "scene": "viaje",
+   "text": "Que nunca sintieras más aceleración que la gravedad de la Tierra.",
+   "start": 251.056,
+   "end": 255.009
+  },
+  {
+   "scene": "viaje",
+   "text": "Que la diferencia de tirón entre tu cabeza y tus pies tampoco pasara de eso.",
+   "start": 255.289,
+   "end": 260.031
+  },
+  {
+   "scene": "viaje",
+   "text": "Y que el viaje durara, como mucho, un año.",
+   "start": 260.311,
+   "end": 262.961
+  },
+  {
+   "scene": "viaje",
+   "text": "Un año para llegar a un sitio que la luz, por fuera, tardaría millones de años en alcanzar.",
+   "start": 263.241,
+   "end": 268.716
+  },
+  {
+   "scene": "cruce",
+   "text": "Así que no hay espaguetis, ni gritos, ni luces de colores.",
+   "start": 268.996,
+   "end": 272.53
+  },
+  {
+   "scene": "cruce",
+   "text": "Solo un silencio enorme.",
+   "start": 272.81,
+   "end": 274.484
+  },
+  {
+   "scene": "cruce",
+   "text": "Delante, la bola con el cielo nuevo crece hasta rodearte por completo.",
+   "start": 274.764,
+   "end": 279.087
+  },
+  {
+   "scene": "cruce",
+   "text": "Detrás, tu sistema solar se encoge… hasta quedar dentro de otra bola de cristal.",
+   "start": 279.367,
+   "end": 284.306
+  },
+  {
+   "scene": "cruce",
+   "text": "Saturno, el Sol, la Tierra. Todo lo que conoces, en una esfera que cabe en tu mano.",
+   "start": 284.586,
+   "end": 289.61
+  },
+  {
+   "scene": "salida",
+   "text": "Y sales.",
+   "start": 289.89,
+   "end": 290.738
+  },
+  {
+   "scene": "salida",
+   "text": "Estás al otro lado, junto a la otra boca y a una estación espacial.",
+   "start": 291.018,
+   "end": 295.107
+  },
+  {
+   "scene": "salida",
+   "text": "Miras el reloj de la estación… y algo no cuadra.",
+   "start": 295.387,
+   "end": 298.344
+  },
+  {
+   "scene": "salida",
+   "text": "La fecha es de hace un año.",
+   "start": 298.624,
+   "end": 300.686
+  },
+  {
+   "scene": "nave",
+   "text": "Aquí está el giro que nadie te contó al entrar.",
+   "start": 300.966,
+   "end": 303.924
+  },
+  {
+   "scene": "nave",
+   "text": "Esta segunda boca no siempre estuvo aquí.",
+   "start": 304.204,
+   "end": 306.819
+  },
+  {
+   "scene": "nave",
+   "text": "Hace años, la metieron en una nave y la llevaron de viaje a casi la velocidad de la luz.",
+   "start": 307.099,
+   "end": 312.382
+  },
+  {
+   "scene": "nave",
+   "text": "Y cuando algo va tan rápido, su tiempo pasa más despacio.",
+   "start": 312.662,
+   "end": 316.515
+  },
+  {
+   "scene": "nave",
+   "text": "Al noventa y nueve por ciento de la velocidad de la luz, cada año a bordo son unos siete años en casa.",
+   "start": 316.795,
+   "end": 323.145
+  },
+  {
+   "scene": "relojes",
+   "text": "Es la paradoja de los gemelos: el que viaja vuelve más joven que el que se queda.",
+   "start": 323.425,
+   "end": 328.111
+  },
+  {
+   "scene": "relojes",
+   "text": "La boca que viajó envejeció menos que la otra.",
+   "start": 328.391,
+   "end": 331.2
+  },
+  {
+   "scene": "relojes",
+   "text": "Por dentro del túnel, las dos bocas marcan la misma hora.",
+   "start": 331.48,
+   "end": 335.079
+  },
+  {
+   "scene": "relojes",
+   "text": "Pero por fuera, una va un año por detrás.",
+   "start": 335.359,
+   "end": 337.949
+  },
+  {
+   "scene": "antes",
+   "text": "Así que entras por la boca de tu presente… y sales por la de tu pasado.",
+   "start": 338.229,
+   "end": 342.488
+  },
+  {
+   "scene": "antes",
+   "text": "Lo publicaron Morris, Thorne y Ulvi Yurtsever en mil novecientos ochenta y ocho.",
+   "start": 342.768,
+   "end": 347.815
+  },
+  {
+   "scene": "antes",
+   "text": "Un agujero de gusano con una boca que ha viajado es una máquina del tiempo.",
+   "start": 348.095,
+   "end": 352.57
+  },
+  {
+   "scene": "antes",
+   "text": "Con un límite: nunca podrías volver a antes del día en que se fabricó.",
+   "start": 352.85,
+   "end": 357.156
+  },
+  {
+   "scene": "antes",
+   "text": "Por eso nadie del futuro podría visitarnos hoy: aquí todavía no hay ninguna.",
+   "start": 357.436,
+   "end": 362.101
+  },
+  {
+   "scene": "paradoja",
+   "text": "Ahora tienes un año de ventaja.",
+   "start": 362.381,
+   "end": 364.507
+  },
+  {
+   "scene": "paradoja",
+   "text": "Podrías volar a casa, a la primera boca, y esperar.",
+   "start": 364.787,
+   "end": 368.088
+  },
+  {
+   "scene": "paradoja",
+   "text": "Y un día verías llegar a alguien con tu traje y tu cara, a punto de entrar.",
+   "start": 368.368,
+   "end": 372.715
+  },
+  {
+   "scene": "paradoja",
+   "text": "Tú.",
+   "start": 372.995,
+   "end": 373.429
+  },
+  {
+   "scene": "paradoja",
+   "text": "¿Y si le cierras el paso?",
+   "start": 373.709,
+   "end": 375.344
+  },
+  {
+   "scene": "paradoja",
+   "text": "Si no entra, no sale. Y si no sale… ¿quién eres tú?",
+   "start": 375.624,
+   "end": 378.603
+  },
+  {
+   "scene": "paradoja",
+   "text": "Es la vieja paradoja del abuelo, pero contigo mismo.",
+   "start": 378.883,
+   "end": 382.155
+  },
+  {
+   "scene": "paradoja",
+   "text": "Y la respuesta de la física es más inquietante que la pregunta.",
+   "start": 382.435,
+   "end": 386.289
+  },
+  {
+   "scene": "bucle",
+   "text": "Stephen Hawking se tomó esta pregunta muy en serio.",
+   "start": 386.569,
+   "end": 389.74
+  },
+  {
+   "scene": "bucle",
+   "text": "En mil novecientos noventa y dos calculó qué pasa en el instante en que un agujero de gusano se convierte en máquina del tiempo.",
+   "start": 390.02,
+   "end": 397.841
+  },
+  {
+   "scene": "bucle",
+   "text": "El vacío nunca está quieto: está lleno de fluctuaciones diminutas.",
+   "start": 398.121,
+   "end": 402.295
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si el túnel une el futuro con el pasado, esas fluctuaciones pueden dar la vuelta, entrar otra vez… y otra… y otra.",
+   "start": 402.575,
+   "end": 409.543
+  },
+  {
+   "scene": "bucle",
+   "text": "Cada vuelta se suma a la anterior.",
+   "start": 409.823,
+   "end": 412.028
+  },
+  {
+   "scene": "bucle",
+   "text": "Según sus cálculos, la energía se dispara hacia el infinito justo en las bocas.",
+   "start": 412.308,
+   "end": 417.143
+  },
+  {
+   "scene": "bucle",
+   "text": "El agujero de gusano podría destruirse a sí mismo en el momento exacto en que intentaras usarlo así.",
+   "start": 417.423,
+   "end": 423.62
+  },
+  {
+   "scene": "hawking",
+   "text": "Hawking lo llamó conjetura de protección de la cronología.",
+   "start": 423.9,
+   "end": 427.37
+  },
+  {
+   "scene": "hawking",
+   "text": "Y tenía una prueba favorita: no nos han invadido hordas de turistas del futuro.",
+   "start": 427.65,
+   "end": 432.698
+  },
+  {
+   "scene": "hawking",
+   "text": "Según él, el universo parece hecho para que los historiadores trabajen tranquilos.",
+   "start": 432.978,
+   "end": 437.941
+  },
+  {
+   "scene": "hawking",
+   "text": "Pero no está demostrado. Sus cálculos solo valen hasta donde llega la física que conocemos.",
+   "start": 438.221,
+   "end": 443.944
+  },
+  {
+   "scene": "hawking",
+   "text": "Para saberlo de verdad habría que unir la relatividad y la cuántica. Y eso no lo ha conseguido nadie.",
+   "start": 444.224,
+   "end": 450.444
+  },
+  {
+   "scene": "erepr",
+   "text": "Y hay una última pista, la más extraña de todas.",
+   "start": 450.724,
+   "end": 453.916
+  },
+  {
+   "scene": "erepr",
+   "text": "En dos mil trece, Juan Maldacena y Leonard Susskind propusieron que dos partículas entrelazadas podrían estar unidas por un agujero de gusano diminuto.",
+   "start": 454.196,
+   "end": 463.681
+  },
+  {
+   "scene": "erepr",
+   "text": "Si tienen razón, el universo podría estar lleno de agujeros de gusano… solo que demasiado pequeños para cruzarlos.",
+   "start": 463.961,
+   "end": 471.036
+  },
+  {
+   "scene": "final",
+   "text": "Así que vuelve a la pregunta del principio: ¿puedes salir antes de haber entrado?",
+   "start": 471.316,
+   "end": 476.036
+  },
+  {
+   "scene": "final",
+   "text": "Las ecuaciones dicen que sí.",
+   "start": 476.316,
+   "end": 478.271
+  },
+  {
+   "scene": "final",
+   "text": "El universo, quizá, dice que no. Y te pararía en la misma puerta.",
+   "start": 478.551,
+   "end": 482.64
+  },
+  {
+   "scene": "final",
+   "text": "Puede que nunca lo sepamos. O puede que algún día alguien cruce de verdad… y nos lo cuente ayer.",
+   "start": 482.92,
+   "end": 488.604
+  },
+  {
+   "scene": "final",
+   "text": "En el próximo episodio de Simulacro dejamos los atajos y vamos por el camino largo.",
+   "start": 488.884,
+   "end": 494.154
+  },
+  {
+   "scene": "final",
+   "text": "¿Qué pasaría si viajaras a la velocidad de la luz?",
+   "start": 494.434,
+   "end": 497.647
+  }
+ ]
+}

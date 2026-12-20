@@ -1,0 +1,448 @@
+1
+00:00:00,150 --> 00:00:04,046
+Entras en un agujero de gusano… y sales antes de haber entrado.
+
+2
+00:00:04,326 --> 00:00:08,564
+No es un truco de película: las ecuaciones de Einstein lo permiten.
+
+3
+00:00:08,844 --> 00:00:12,238
+Pero para conseguirlo tienes que sobrevivir a tres cosas.
+
+4
+00:00:12,518 --> 00:00:15,540
+A una puerta que se cierra más rápido que la luz.
+
+5
+00:00:15,820 --> 00:00:18,187
+A una materia que no debería existir.
+
+6
+00:00:18,467 --> 00:00:22,257
+Y a algo peor: puede que el propio universo intente impedirlo.
+
+7
+00:00:22,537 --> 00:00:26,263
+Esto es Simulacro, episodio ocho. Y hoy vas a cruzar tú.
+
+8
+00:00:26,543 --> 00:00:29,116
+Flotas en el espacio, cerca de Saturno.
+
+9
+00:00:29,396 --> 00:00:31,799
+Delante de ti hay algo que no encaja.
+
+10
+00:00:32,079 --> 00:00:34,119
+No es un agujero. Es una bola.
+
+11
+00:00:34,399 --> 00:00:38,722
+Una esfera perfecta, como una bola de cristal, y dentro se ve otro cielo.
+
+12
+00:00:39,002 --> 00:00:43,731
+Estrellas que no son las tuyas. Una galaxia que nadie ha visto desde la Tierra.
+
+13
+00:00:44,011 --> 00:00:47,417
+Si alargas la mano, casi puedes tocar ese otro cielo.
+
+14
+00:00:47,697 --> 00:00:53,726
+Así dibujaron los físicos el agujero de gusano de Interstellar, con las ecuaciones de Kip Thorne.
+
+15
+00:00:54,006 --> 00:00:59,942
+Porque la boca de un agujero de gusano no es un túnel negro: es una ventana redonda a otro sitio.
+
+16
+00:01:00,222 --> 00:01:04,587
+Alrededor, la luz de las estrellas se dobla y forma un anillo brillante.
+
+17
+00:01:04,867 --> 00:01:09,259
+Lo llaman anillo de Einstein. Y es la última frontera antes de entrar.
+
+18
+00:01:09,539 --> 00:01:11,039
+La idea no es nueva.
+
+19
+00:01:11,319 --> 00:01:13,419
+Y nació sin que nadie la buscara.
+
+20
+00:01:13,699 --> 00:01:21,243
+En mil novecientos dieciséis, Ludwig Flamm encontró en las ecuaciones de Einstein un atajo entre dos regiones del espacio.
+
+21
+00:01:21,523 --> 00:01:27,681
+En mil novecientos treinta y cinco, Einstein y Nathan Rosen lo estudiaron a fondo y lo llamaron puente.
+
+22
+00:01:27,961 --> 00:01:35,463
+Einstein no quería viajar a ningún sitio: intentaba entender las partículas. El atajo salió solo, de las matemáticas.
+
+23
+00:01:35,743 --> 00:01:38,077
+Piensa en el espacio como una sábana.
+
+24
+00:01:38,357 --> 00:01:42,935
+Dóblala por la mitad, pincha las dos capas y une los agujeros con un tubo.
+
+25
+00:01:43,215 --> 00:01:47,901
+Ese tubo es el atajo. Lo que estaba a años luz… ahora queda a unos pasos.
+
+26
+00:01:48,181 --> 00:01:50,542
+Así que te impulsas hacia la esfera.
+
+27
+00:01:50,822 --> 00:01:52,905
+Y aquí viene el primer problema.
+
+28
+00:01:53,185 --> 00:01:56,335
+Un puente de Einstein y Rosen no se queda abierto.
+
+29
+00:01:56,615 --> 00:02:02,959
+En mil novecientos sesenta y dos, John Wheeler y Robert Fuller calcularon qué pasa si intentas cruzarlo.
+
+30
+00:02:03,239 --> 00:02:08,799
+La garganta se estrangula tan deprisa que ni siquiera un rayo de luz llega al otro lado.
+
+31
+00:02:09,079 --> 00:02:12,033
+Y tú vas muchísimo más despacio que la luz.
+
+32
+00:02:12,313 --> 00:02:16,615
+Es como una puerta que se cierra antes de que puedas dar el primer paso.
+
+33
+00:02:16,895 --> 00:02:20,471
+Si entraras en uno de esos, no saldrías a otra galaxia.
+
+34
+00:02:20,751 --> 00:02:25,598
+Te quedarías atrapado en el centro, aplastado, como dentro de un agujero negro.
+
+35
+00:02:25,878 --> 00:02:28,855
+Para cruzar, alguien tiene que sujetar la puerta.
+
+36
+00:02:29,135 --> 00:02:33,138
+Y lo único que puede sujetarla… es algo que pesa menos que nada.
+
+37
+00:02:33,418 --> 00:02:40,002
+En mil novecientos ochenta y ocho, Kip Thorne y su alumno Mike Morris se hicieron una pregunta muy seria.
+
+38
+00:02:40,282 --> 00:02:44,540
+¿Qué haría falta para que un humano cruzara un agujero de gusano de verdad?
+
+39
+00:02:44,820 --> 00:02:47,543
+La respuesta fue incómoda: materia exótica.
+
+40
+00:02:47,823 --> 00:02:54,469
+Toda la materia que conoces atrae: un planeta, una estrella, tú mismo. La gravedad siempre tira hacia dentro.
+
+41
+00:02:54,749 --> 00:02:58,531
+Un agujero de gusano necesita lo contrario: algo que empuje.
+
+42
+00:02:58,811 --> 00:03:02,878
+Algo con energía negativa. Menos que el vacío. Menos que nada.
+
+43
+00:03:03,158 --> 00:03:08,503
+Esa materia empuja la garganta hacia fuera, como un muelle que impide que el tubo se cierre.
+
+44
+00:03:08,783 --> 00:03:11,592
+Y lo raro es que la energía negativa existe.
+
+45
+00:03:11,872 --> 00:03:16,933
+Pon dos placas de metal en el vacío, muchísimo más juntas que el grosor de un pelo.
+
+46
+00:03:17,213 --> 00:03:22,262
+Entre ellas caben menos ondas del vacío que fuera. Allí la energía baja de cero.
+
+47
+00:03:22,542 --> 00:03:25,073
+Y las placas se empujan una contra otra.
+
+48
+00:03:25,353 --> 00:03:29,299
+Hendrik Casimir lo predijo en mil novecientos cuarenta y ocho.
+
+49
+00:03:29,579 --> 00:03:38,105
+Y en mil novecientos noventa y siete, Steven Lamoreaux lo midió en el laboratorio: la teoría acertaba con un margen del cinco por ciento.
+
+50
+00:03:38,385 --> 00:03:40,355
+El problema es la cantidad.
+
+51
+00:03:40,635 --> 00:03:47,390
+Las leyes cuánticas solo dejan juntar energía negativa en franjas finísimas y durante muy poco tiempo.
+
+52
+00:03:47,670 --> 00:03:52,764
+Por eso muchos físicos creen que un agujero de gusano grande es muy improbable.
+
+53
+00:03:53,044 --> 00:03:58,007
+Otros, como Matt Visser, encontraron formas en las que bastaría con muy poca.
+
+54
+00:03:58,287 --> 00:04:03,006
+Nadie sabe quién tiene razón. Pero en esta simulación, alguien lo ha conseguido.
+
+55
+00:04:03,286 --> 00:04:06,201
+La puerta está abierta. Y tú estás entrando.
+
+56
+00:04:06,481 --> 00:04:10,776
+Morris y Thorne pusieron tres condiciones para que el viaje fuera humano.
+
+57
+00:04:11,056 --> 00:04:15,009
+Que nunca sintieras más aceleración que la gravedad de la Tierra.
+
+58
+00:04:15,289 --> 00:04:20,031
+Que la diferencia de tirón entre tu cabeza y tus pies tampoco pasara de eso.
+
+59
+00:04:20,311 --> 00:04:22,961
+Y que el viaje durara, como mucho, un año.
+
+60
+00:04:23,241 --> 00:04:28,716
+Un año para llegar a un sitio que la luz, por fuera, tardaría millones de años en alcanzar.
+
+61
+00:04:28,996 --> 00:04:32,530
+Así que no hay espaguetis, ni gritos, ni luces de colores.
+
+62
+00:04:32,810 --> 00:04:34,484
+Solo un silencio enorme.
+
+63
+00:04:34,764 --> 00:04:39,087
+Delante, la bola con el cielo nuevo crece hasta rodearte por completo.
+
+64
+00:04:39,367 --> 00:04:44,306
+Detrás, tu sistema solar se encoge… hasta quedar dentro de otra bola de cristal.
+
+65
+00:04:44,586 --> 00:04:49,610
+Saturno, el Sol, la Tierra. Todo lo que conoces, en una esfera que cabe en tu mano.
+
+66
+00:04:49,890 --> 00:04:50,738
+Y sales.
+
+67
+00:04:51,018 --> 00:04:55,107
+Estás al otro lado, junto a la otra boca y a una estación espacial.
+
+68
+00:04:55,387 --> 00:04:58,344
+Miras el reloj de la estación… y algo no cuadra.
+
+69
+00:04:58,624 --> 00:05:00,686
+La fecha es de hace un año.
+
+70
+00:05:00,966 --> 00:05:03,924
+Aquí está el giro que nadie te contó al entrar.
+
+71
+00:05:04,204 --> 00:05:06,819
+Esta segunda boca no siempre estuvo aquí.
+
+72
+00:05:07,099 --> 00:05:12,382
+Hace años, la metieron en una nave y la llevaron de viaje a casi la velocidad de la luz.
+
+73
+00:05:12,662 --> 00:05:16,515
+Y cuando algo va tan rápido, su tiempo pasa más despacio.
+
+74
+00:05:16,795 --> 00:05:23,145
+Al noventa y nueve por ciento de la velocidad de la luz, cada año a bordo son unos siete años en casa.
+
+75
+00:05:23,425 --> 00:05:28,111
+Es la paradoja de los gemelos: el que viaja vuelve más joven que el que se queda.
+
+76
+00:05:28,391 --> 00:05:31,200
+La boca que viajó envejeció menos que la otra.
+
+77
+00:05:31,480 --> 00:05:35,079
+Por dentro del túnel, las dos bocas marcan la misma hora.
+
+78
+00:05:35,359 --> 00:05:37,949
+Pero por fuera, una va un año por detrás.
+
+79
+00:05:38,229 --> 00:05:42,488
+Así que entras por la boca de tu presente… y sales por la de tu pasado.
+
+80
+00:05:42,768 --> 00:05:47,815
+Lo publicaron Morris, Thorne y Ulvi Yurtsever en mil novecientos ochenta y ocho.
+
+81
+00:05:48,095 --> 00:05:52,570
+Un agujero de gusano con una boca que ha viajado es una máquina del tiempo.
+
+82
+00:05:52,850 --> 00:05:57,156
+Con un límite: nunca podrías volver a antes del día en que se fabricó.
+
+83
+00:05:57,436 --> 00:06:02,101
+Por eso nadie del futuro podría visitarnos hoy: aquí todavía no hay ninguna.
+
+84
+00:06:02,381 --> 00:06:04,507
+Ahora tienes un año de ventaja.
+
+85
+00:06:04,787 --> 00:06:08,088
+Podrías volar a casa, a la primera boca, y esperar.
+
+86
+00:06:08,368 --> 00:06:12,715
+Y un día verías llegar a alguien con tu traje y tu cara, a punto de entrar.
+
+87
+00:06:12,995 --> 00:06:13,429
+Tú.
+
+88
+00:06:13,709 --> 00:06:15,344
+¿Y si le cierras el paso?
+
+89
+00:06:15,624 --> 00:06:18,603
+Si no entra, no sale. Y si no sale… ¿quién eres tú?
+
+90
+00:06:18,883 --> 00:06:22,155
+Es la vieja paradoja del abuelo, pero contigo mismo.
+
+91
+00:06:22,435 --> 00:06:26,289
+Y la respuesta de la física es más inquietante que la pregunta.
+
+92
+00:06:26,569 --> 00:06:29,740
+Stephen Hawking se tomó esta pregunta muy en serio.
+
+93
+00:06:30,020 --> 00:06:37,841
+En mil novecientos noventa y dos calculó qué pasa en el instante en que un agujero de gusano se convierte en máquina del tiempo.
+
+94
+00:06:38,121 --> 00:06:42,295
+El vacío nunca está quieto: está lleno de fluctuaciones diminutas.
+
+95
+00:06:42,575 --> 00:06:49,543
+Y si el túnel une el futuro con el pasado, esas fluctuaciones pueden dar la vuelta, entrar otra vez… y otra… y otra.
+
+96
+00:06:49,823 --> 00:06:52,028
+Cada vuelta se suma a la anterior.
+
+97
+00:06:52,308 --> 00:06:57,143
+Según sus cálculos, la energía se dispara hacia el infinito justo en las bocas.
+
+98
+00:06:57,423 --> 00:07:03,620
+El agujero de gusano podría destruirse a sí mismo en el momento exacto en que intentaras usarlo así.
+
+99
+00:07:03,900 --> 00:07:07,370
+Hawking lo llamó conjetura de protección de la cronología.
+
+100
+00:07:07,650 --> 00:07:12,698
+Y tenía una prueba favorita: no nos han invadido hordas de turistas del futuro.
+
+101
+00:07:12,978 --> 00:07:17,941
+Según él, el universo parece hecho para que los historiadores trabajen tranquilos.
+
+102
+00:07:18,221 --> 00:07:23,944
+Pero no está demostrado. Sus cálculos solo valen hasta donde llega la física que conocemos.
+
+103
+00:07:24,224 --> 00:07:30,444
+Para saberlo de verdad habría que unir la relatividad y la cuántica. Y eso no lo ha conseguido nadie.
+
+104
+00:07:30,724 --> 00:07:33,916
+Y hay una última pista, la más extraña de todas.
+
+105
+00:07:34,196 --> 00:07:43,681
+En dos mil trece, Juan Maldacena y Leonard Susskind propusieron que dos partículas entrelazadas podrían estar unidas por un agujero de gusano diminuto.
+
+106
+00:07:43,961 --> 00:07:51,036
+Si tienen razón, el universo podría estar lleno de agujeros de gusano… solo que demasiado pequeños para cruzarlos.
+
+107
+00:07:51,316 --> 00:07:56,036
+Así que vuelve a la pregunta del principio: ¿puedes salir antes de haber entrado?
+
+108
+00:07:56,316 --> 00:07:58,271
+Las ecuaciones dicen que sí.
+
+109
+00:07:58,551 --> 00:08:02,640
+El universo, quizá, dice que no. Y te pararía en la misma puerta.
+
+110
+00:08:02,920 --> 00:08:08,604
+Puede que nunca lo sepamos. O puede que algún día alguien cruce de verdad… y nos lo cuente ayer.
+
+111
+00:08:08,884 --> 00:08:14,154
+En el próximo episodio de Simulacro dejamos los atajos y vamos por el camino largo.
+
+112
+00:08:14,434 --> 00:08:17,647
+¿Qué pasaría si viajaras a la velocidad de la luz?
+
