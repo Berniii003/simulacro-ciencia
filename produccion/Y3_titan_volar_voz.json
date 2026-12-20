@@ -1,0 +1,101 @@
+{
+ "duration": 59.894,
+ "cues": [
+  {
+   "scene": "vuelo",
+   "text": "¿Y si pudieras volar… con tus propios brazos?",
+   "start": 0.15,
+   "end": 2.894
+  },
+  {
+   "scene": "titan",
+   "text": "Hay un sitio donde se puede: Titán, la luna más grande de Saturno.",
+   "start": 3.174,
+   "end": 7.22
+  },
+  {
+   "scene": "peso",
+   "text": "Allí pesas solo un catorce por ciento de lo que pesas en casa.",
+   "start": 7.5,
+   "end": 11.311
+  },
+  {
+   "scene": "peso",
+   "text": "Menos que en nuestra Luna.",
+   "start": 11.591,
+   "end": 13.146
+  },
+  {
+   "scene": "aire",
+   "text": "Y el aire es cuatro veces más denso que aquí.",
+   "start": 13.426,
+   "end": 16.199
+  },
+  {
+   "scene": "aire",
+   "text": "Pesas muy poco… y el aire te sujeta mucho.",
+   "start": 16.479,
+   "end": 19.286
+  },
+  {
+   "scene": "vuelo",
+   "text": "Si te pusieras unas alas en los brazos y corrieras… despegarías.",
+   "start": 19.566,
+   "end": 23.719
+  },
+  {
+   "scene": "vuelo",
+   "text": "Sería como nadar en el aire.",
+   "start": 23.999,
+   "end": 25.946
+  },
+  {
+   "scene": "frio",
+   "text": "Ni siquiera necesitas traje de presión.",
+   "start": 26.226,
+   "end": 28.864
+  },
+  {
+   "scene": "frio",
+   "text": "Solo oxígeno… y mucha calefacción: abajo hace ciento setenta y nueve grados bajo cero.",
+   "start": 29.144,
+   "end": 34.811
+  },
+  {
+   "scene": "lluvia",
+   "text": "Y desde el aire, Titán parece la Tierra: nubes, lluvia, ríos y mares.",
+   "start": 35.091,
+   "end": 39.478
+  },
+  {
+   "scene": "kraken",
+   "text": "Pero la lluvia es metano. Y sus mares, gas natural líquido.",
+   "start": 39.758,
+   "end": 43.432
+  },
+  {
+   "scene": "kraken",
+   "text": "El mayor, Kraken Mare, cubriría los cinco Grandes Lagos juntos.",
+   "start": 43.712,
+   "end": 47.843
+  },
+  {
+   "scene": "dragonfly",
+   "text": "La NASA ya lo sabe: en dos mil veintiocho lanzará Dragonfly, un dron que volará por Titán.",
+   "start": 48.123,
+   "end": 53.812
+  },
+  {
+   "scene": "dragonfly",
+   "text": "Porque allí… volar es más fácil que andar.",
+   "start": 54.092,
+   "end": 56.634
+  },
+  {
+   "scene": "vuelo",
+   "text": "Y tú podrías volar a su lado.",
+   "start": 56.914,
+   "end": 59.014
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "duration": 62.16191666666667,
+ "cues": [
+  {
+   "scene": "cocina",
+   "text": "¿Y si una cucharada de estrella de neutrones cayera en tu cocina?",
+   "start": 0.15,
+   "end": 3.863
+  },
+  {
+   "scene": "estrella",
+   "text": "Una estrella de neutrones es lo que queda cuando una estrella gigante explota.",
+   "start": 4.143,
+   "end": 8.85
+  },
+  {
+   "scene": "estrella",
+   "text": "Más masa que el Sol… aplastada en una bola de veinte kilómetros.",
+   "start": 9.13,
+   "end": 13.197
+  },
+  {
+   "scene": "peso",
+   "text": "Así que esa cucharada pesaría unos dos mil millones de toneladas.",
+   "start": 13.477,
+   "end": 17.8
+  },
+  {
+   "scene": "humanos",
+   "text": "Más que todos los humanos de la Tierra juntos.",
+   "start": 18.08,
+   "end": 20.889
+  },
+  {
+   "scene": "humanos",
+   "text": "Ni la mesa, ni el suelo, ni ningún material del mundo podría sostenerla.",
+   "start": 21.169,
+   "end": 25.534
+  },
+  {
+   "scene": "caida",
+   "text": "Pensarías que atravesaría la encimera, el suelo… y el planeta entero.",
+   "start": 25.814,
+   "end": 29.933
+  },
+  {
+   "scene": "freeze",
+   "text": "Pero no le daría tiempo.",
+   "start": 30.213,
+   "end": 31.817
+  },
+  {
+   "scene": "estrella2",
+   "text": "Lo único que mantiene esa materia aplastada es la gravedad de su estrella.",
+   "start": 32.096,
+   "end": 36.718
+  },
+  {
+   "scene": "freeze2",
+   "text": "Aquí no la tiene.",
+   "start": 36.998,
+   "end": 38.231
+  },
+  {
+   "scene": "boom",
+   "text": "Así que en cuanto la sueltas… se expande de golpe.",
+   "start": 38.511,
+   "end": 41.448
+  },
+  {
+   "scene": "tierra",
+   "text": "Una explosión con más energía que el asteroide que acabó con los dinosaurios.",
+   "start": 41.728,
+   "end": 46.413
+  },
+  {
+   "scene": "tierra",
+   "text": "Tu cocina, tu ciudad y un buen trozo de la Tierra… vaporizados.",
+   "start": 46.693,
+   "end": 50.563
+  },
+  {
+   "scene": "cuchara",
+   "text": "Todo por una sola cucharada.",
+   "start": 50.843,
+   "end": 52.741
+  },
+  {
+   "scene": "final",
+   "text": "Por eso nadie ha tocado nunca una estrella de neutrones.",
+   "start": 53.021,
+   "end": 56.471
+  },
+  {
+   "scene": "final",
+   "text": "Nosotros caímos en una. Sígueme: cada semana caemos en un sitio nuevo.",
+   "start": 56.751,
+   "end": 61.282
+  }
+ ]
+}

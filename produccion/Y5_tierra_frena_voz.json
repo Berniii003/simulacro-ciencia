@@ -1,0 +1,95 @@
+{
+ "duration": 62.86383333333333,
+ "cues": [
+  {
+   "scene": "tierra",
+   "text": "¿Y si la Tierra dejara de girar de golpe?",
+   "start": 0.15,
+   "end": 2.623
+  },
+  {
+   "scene": "velocidad",
+   "text": "Ahora mismo, en el ecuador, te mueves a mil seiscientos setenta kilómetros por hora.",
+   "start": 2.903,
+   "end": 7.909
+  },
+  {
+   "scene": "velocidad",
+   "text": "En España, a casi mil trescientos.",
+   "start": 8.189,
+   "end": 10.571
+  },
+  {
+   "scene": "velocidad",
+   "text": "No lo notas porque todo se mueve contigo: el suelo, el aire, el mar.",
+   "start": 10.851,
+   "end": 15.183
+  },
+  {
+   "scene": "frenazo",
+   "text": "Si el planeta frenara en seco… todo lo que no esté sujeto seguiría a esa velocidad.",
+   "start": 15.463,
+   "end": 20.645
+  },
+  {
+   "scene": "frenazo",
+   "text": "Tú, los coches, los árboles… saldríais disparados hacia el este.",
+   "start": 20.925,
+   "end": 24.833
+  },
+  {
+   "scene": "viento",
+   "text": "Y el aire también: vientos más rápidos que cualquier huracán de la historia.",
+   "start": 25.113,
+   "end": 29.458
+  },
+  {
+   "scene": "viento",
+   "text": "Los océanos se lanzarían sobre los continentes.",
+   "start": 29.738,
+   "end": 32.674
+  },
+  {
+   "scene": "bulto",
+   "text": "Pero lo más raro llegaría después.",
+   "start": 32.954,
+   "end": 35.309
+  },
+  {
+   "scene": "bulto",
+   "text": "La Tierra está abultada en el ecuador justamente porque gira.",
+   "start": 35.589,
+   "end": 39.357
+  },
+  {
+   "scene": "bulto",
+   "text": "Sin giro, el agua se iría hacia los polos.",
+   "start": 39.637,
+   "end": 42.254
+  },
+  {
+   "scene": "mapa",
+   "text": "Quedaría un único continente gigante alrededor del ecuador… y dos océanos en los polos.",
+   "start": 42.534,
+   "end": 47.938
+  },
+  {
+   "scene": "dia",
+   "text": "Y un día duraría un año entero: seis meses de luz… y seis meses de noche.",
+   "start": 48.218,
+   "end": 52.989
+  },
+  {
+   "scene": "final",
+   "text": "Tranquilo: la Tierra no puede frenar de golpe.",
+   "start": 53.269,
+   "end": 56.194
+  },
+  {
+   "scene": "final",
+   "text": "Pero sí frena poco a poco. Cada siglo, el día dura un par de milésimas de segundo más.",
+   "start": 56.474,
+   "end": 61.984
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "duration": 61.641333333333336,
+ "cues": [
+  {
+   "scene": "noche",
+   "text": "¿Y si Júpiter estuviera donde está la Luna?",
+   "start": 0.15,
+   "end": 2.756
+  },
+  {
+   "scene": "crece",
+   "text": "Al salir de noche… verías esto.",
+   "start": 3.036,
+   "end": 5.225
+  },
+  {
+   "scene": "cielo",
+   "text": "Ocuparía en el cielo cuarenta veces el ancho de la Luna llena.",
+   "start": 5.505,
+   "end": 9.381
+  },
+  {
+   "scene": "punos",
+   "text": "Con el brazo estirado, necesitarías dos puños para taparlo.",
+   "start": 9.661,
+   "end": 13.528
+  },
+  {
+   "scene": "lleno",
+   "text": "Y una noche de Júpiter lleno sería miles de veces más brillante que la luna llena.",
+   "start": 13.808,
+   "end": 18.899
+  },
+  {
+   "scene": "cielo",
+   "text": "Pero lo raro no sería el cielo.",
+   "start": 19.179,
+   "end": 21.294
+  },
+  {
+   "scene": "orbita",
+   "text": "Júpiter tiene más de trescientas veces la masa de la Tierra.",
+   "start": 21.574,
+   "end": 25.321
+  },
+  {
+   "scene": "orbita",
+   "text": "Así que ya no sería Júpiter quien gira a nuestro alrededor.",
+   "start": 25.601,
+   "end": 29.218
+  },
+  {
+   "scene": "orbita2",
+   "text": "Seríamos nosotros… su luna.",
+   "start": 29.498,
+   "end": 31.474
+  },
+  {
+   "scene": "orbita2",
+   "text": "Daríamos una vuelta completa cada día y medio.",
+   "start": 31.754,
+   "end": 34.829
+  },
+  {
+   "scene": "marea",
+   "text": "Sus mareas serían unas veinticinco mil veces más fuertes que las de la Luna.",
+   "start": 35.109,
+   "end": 39.902
+  },
+  {
+   "scene": "marea",
+   "text": "Y esa fuerza no solo mueve el mar: estira la roca y la calienta.",
+   "start": 40.182,
+   "end": 44.227
+  },
+  {
+   "scene": "io",
+   "text": "Sabemos lo que pasa, porque ya existe un mundo así: Ío.",
+   "start": 44.507,
+   "end": 47.977
+  },
+  {
+   "scene": "io",
+   "text": "Gira alrededor de Júpiter casi a la misma distancia.",
+   "start": 48.257,
+   "end": 51.727
+  },
+  {
+   "scene": "io2",
+   "text": "Y es el lugar con más volcanes de todo el sistema solar.",
+   "start": 52.007,
+   "end": 55.651
+  },
+  {
+   "scene": "cielo",
+   "text": "Sería la vista más bonita de la historia.",
+   "start": 55.931,
+   "end": 58.59
+  },
+  {
+   "scene": "final",
+   "text": "Y probablemente… la última.",
+   "start": 58.87,
+   "end": 60.761
+  }
+ ]
+}

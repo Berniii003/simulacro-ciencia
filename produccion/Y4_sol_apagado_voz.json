@@ -1,0 +1,95 @@
+{
+ "duration": 63.0095,
+ "cues": [
+  {
+   "scene": "dia",
+   "text": "¿Y si el Sol se apagara ahora mismo?",
+   "start": 0.15,
+   "end": 2.337
+  },
+  {
+   "scene": "dia",
+   "text": "Lo más raro es que no te enterarías.",
+   "start": 2.617,
+   "end": 5.063
+  },
+  {
+   "scene": "luz",
+   "text": "Su luz tarda ocho minutos y veinte segundos en llegar hasta aquí.",
+   "start": 5.343,
+   "end": 9.581
+  },
+  {
+   "scene": "luz",
+   "text": "Durante ese tiempo todo seguiría igual: el cielo azul, el calor en la cara.",
+   "start": 9.861,
+   "end": 14.588
+  },
+  {
+   "scene": "apagon",
+   "text": "Y de repente… oscuridad total.",
+   "start": 14.869,
+   "end": 17.016
+  },
+  {
+   "scene": "apagon",
+   "text": "La Luna también desaparecería, porque solo brilla con la luz del Sol.",
+   "start": 17.296,
+   "end": 21.594
+  },
+  {
+   "scene": "orbita",
+   "text": "Y la Tierra saldría disparada en línea recta, como una piedra al soltar la honda.",
+   "start": 21.874,
+   "end": 26.677
+  },
+  {
+   "scene": "frio",
+   "text": "En una semana, la temperatura media bajaría de dieciocho grados bajo cero.",
+   "start": 26.957,
+   "end": 31.694
+  },
+  {
+   "scene": "frio",
+   "text": "En un año, a setenta y tres bajo cero.",
+   "start": 31.974,
+   "end": 34.611
+  },
+  {
+   "scene": "oceano",
+   "text": "Los océanos se congelarían por arriba… pero ese hielo protegería el agua de debajo.",
+   "start": 34.891,
+   "end": 39.966
+  },
+  {
+   "scene": "oceano",
+   "text": "Bajo el hielo, el mar seguiría líquido durante muchísimo tiempo.",
+   "start": 40.246,
+   "end": 44.142
+  },
+  {
+   "scene": "islandia",
+   "text": "Para sobrevivir tendrías que irte a un sitio con calor del interior de la Tierra, como Islandia.",
+   "start": 44.422,
+   "end": 50.002
+  },
+  {
+   "scene": "fuente",
+   "text": "Y en el fondo del mar, junto a las fuentes hidrotermales, hay vida que nunca ha necesitado el Sol.",
+   "start": 50.282,
+   "end": 55.932
+  },
+  {
+   "scene": "fuente",
+   "text": "Ellos ni se darían cuenta.",
+   "start": 56.212,
+   "end": 57.996
+  },
+  {
+   "scene": "final",
+   "text": "Nosotros sí. Sígueme: cada semana caemos en un sitio nuevo.",
+   "start": 58.276,
+   "end": 62.13
+  }
+ ]
+}

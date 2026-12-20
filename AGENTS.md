@@ -1,0 +1,21 @@
+# SIMULACRO · producción automática de Shorts «¿Y si…?»
+
+Canal: YouTube @simulacro.ciencia (UCOkjWIlBW9j4JKuea-llhUA) y TikTok @simulacro.ciencia. Todo en español de España.
+
+## Cómo hacer un Short nuevo
+1. `bash setup.sh` y `export MODELS=$HOME/models`.
+2. Añade el guion a `produccion/guiones.py` como un dict nuevo (CLAVE en mayúsculas) con `name` ("Y<n>_<tema>"), `lines` [(escena, frase)…], `titles_yt` y `text_tt`.
+   - 14–16 frases, ~62 s a velocidad 0.9 (TikTok paga a partir de 60 s). La primera frase ES la pregunta «¿Y si…?».
+   - Trae el espacio a tu casa o a la Tierra, en 2ª persona, con una imagen brutal y concreta; un giro a mitad («Pero no le daría tiempo»); final que enlaza con el principio.
+   - Cada dato verificado con fuentes fiables (NASA, ESA, papers). Números escritos como se pronuncian.
+3. `cd produccion && python3 voz.py CLAVE` → comprueba que dura 60–65 s; si no, ajusta frases.
+4. Crea `produccion/sh_<tema>.py` copiando la estructura de `sh_sol.py` o `sh_gira.py`: NAME, VOZ, HOOK (la pregunta en mayúsculas), ACCENT, LABEL, ENDCARD, ROOT, SFX y una función `sc_<escena>(t, lt, s)` por cada escena del guion, dibujada con cairo (helpers en `dib.py`).
+   - Zona segura 1080×1920: nada importante en el 11 % superior ni por debajo de 1700 px. Subtítulos en 1290 px; rótulos (`label_box`) entre 1500 y 1600 px.
+5. `python3 short.py sh_<tema> stills 1 6 12 …` → revisa `/tmp/<NAME>_sheet.jpg` (textos que se pisan, escenas vacías) y corrige.
+6. `python3 short.py sh_<tema>` → `videos/SIMULACRO_<NAME>.mp4` (~40 MB). Grano 3, CRF 22, maxrate 7M.
+7. `git add` del vídeo y el código, commit y push a `main`. URL pública del vídeo:
+   `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/SIMULACRO_<NAME>.mp4`
+
+## Reglas
+- Nunca publicar en YouTube/TikTok sin que el dueño lo haya aprobado (en la oficina: items con state "aprobado").
+- Oficina del equipo: artifact slug 0dce5846-48de-49f2-a1bb-a58551153009 (colecciones channels, agents, items, calendar).
