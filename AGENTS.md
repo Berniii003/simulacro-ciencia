@@ -1,5 +1,6 @@
 # Estudio · producción automática (3 canales)
 
+**ANTES DE ESCRIBIR CUALQUIER GUION lee RETENCION.md y cúmplelo (gancho, bucles, escalada, autoexamen).**
 Vídeos LARGOS horizontales y Shorts de CUERPO EN JAQUE / BILLETE SOLO IDA: lee también LARGOS.md.
 
 ## Shorts «¿Y si…?» de SIMULACRO
@@ -12,6 +13,7 @@ Canal: YouTube @simulacro.ciencia (UCOkjWIlBW9j4JKuea-llhUA) y TikTok @simulacro
    - 14–16 frases, ~62 s a velocidad 0.9 (TikTok paga a partir de 60 s). La primera frase ES la pregunta «¿Y si…?».
    - Trae el espacio a tu casa o a la Tierra, en 2ª persona, con una imagen brutal y concreta; un giro a mitad («Pero no le daría tiempo»); final que enlaza con el principio.
    - Cada dato verificado con fuentes fiables (NASA, ESA, papers). Números escritos como se pronuncian.
+   - Pasa el autoexamen de RETENCION.md (todo ≥ 4) antes de seguir.
 3. `cd produccion && python3 voz.py CLAVE` → comprueba que dura 60–65 s; si no, ajusta frases.
 4. Crea `produccion/sh_<tema>.py` copiando la estructura de `sh_sol.py` o `sh_gira.py`: NAME, VOZ, HOOK (la pregunta en mayúsculas), ACCENT, LABEL, ENDCARD, ROOT, SFX y una función `sc_<escena>(t, lt, s)` por cada escena del guion, dibujada con cairo (helpers en `dib.py`).
    - Zona segura 1080×1920: nada importante en el 11 % superior ni por debajo de 1700 px. Subtítulos en 1290 px; rótulos (`label_box`) entre 1500 y 1600 px.

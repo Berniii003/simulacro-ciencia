@@ -10,6 +10,7 @@ Cada semana y canal hay dos largos:
 - **5 ESCENARIOS** (el segundo): «5 escenarios que…» / «¿Y si…? 5 veces»: intro de 20 s + 5 capítulos de ~100 s, cada uno con su pregunta, su imagen brutal y su giro + cierre de 20 s. 9–10 min.
 
 ## Cómo hacer un largo
+0. Lee RETENCION.md (sección 6: estructura de un largo) y pasa su autoexamen antes de grabar la voz.
 1. `bash setup.sh` y `export MODELS=$HOME/models`.
 2. Guion en `produccion/guiones.py` como dict nuevo (CLAVE en mayúsculas): `name` ("L<n>_<tema>"), `lines` [(escena, frase)…], `titles_yt` (máx. 100 caracteres, estilo «¿QUÉ pasaría si…?»), `desc_yt` (2–3 frases + fuentes + hashtags; los capítulos se añaden solos), `tags`.
    - 1.300–1.500 palabras (8–10 min a velocidad 0.9). Cada dato verificado con fuentes fiables (búsqueda web). Números escritos como se pronuncian. Frases cortas.
