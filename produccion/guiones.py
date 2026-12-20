@@ -121,3 +121,28 @@ GIRA = dict(
     titles_yt="¿Y si la Tierra dejara de GIRAR de golpe? 🌍💨 #shorts",
     text_tt="¿Y si la Tierra dejara de girar de golpe? 🌍💨 Saldrías disparado a 1.300 km/h… y eso no es lo más raro. #ciencia #espacio #tierra #fisica #parati",
 )
+
+RAYO = dict(
+    name="C1_rayo",
+    hook="¿Y SI AHORA MISMO TE CAYERA UN RAYO?",
+    lines=[
+        ("tormenta", "¿Y si ahora mismo te cayera un rayo?"),
+        ("descarga", "Más de diez millones de voltios cruzan tu cuerpo en menos de un parpadeo."),
+        ("calor", "El aire a tu alrededor se pone cinco veces más caliente que la superficie del Sol."),
+        ("supervive", "Y aun así, nueve de cada diez personas sobreviven."),
+        ("supervive", "Pero tu cuerpo no sale igual. Y lo más raro llega después."),
+        ("corazon", "En ese instante, todas las células de tu corazón se disparan a la vez."),
+        ("plano", "Y se queda quieto."),
+        ("reinicio", "Lo increíble es que muchas veces vuelve a latir él solo."),
+        ("pulmon", "Pero el peligro no es el corazón."),
+        ("pulmon", "La parte de tu cerebro que te hace respirar sigue apagada."),
+        ("pulmon", "Y sin aire, el corazón se puede volver a parar."),
+        ("oido", "El trueno revienta pegado a ti: más de la mitad acaban con el tímpano roto."),
+        ("piernas", "Tus piernas pueden quedarse frías, azuladas y sin moverse durante horas."),
+        ("helecho", "Y entonces aparece en tu piel un dibujo rojo con forma de helecho."),
+        ("helecho", "Son las figuras de Lichtenberg: el camino del rayo, marcado en tus vasos sanguíneos."),
+        ("final", "No duelen. Y en un par de días desaparecen… hasta la próxima tormenta."),
+    ],
+    titles_yt="¿Y si ahora mismo te cayera un rayo? ⚡ #shorts",
+    text_tt="¿Y si ahora mismo te cayera un rayo? ⚡ 9 de cada 10 sobreviven… pero lo que te deja en la piel no te lo esperas. Divulgación con fuentes; no es consejo médico. #cuerpohumano #rayo #ciencia #parati",
+)

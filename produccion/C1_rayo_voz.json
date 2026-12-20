@@ -1,0 +1,101 @@
+{
+ "duration": 64.695375,
+ "cues": [
+  {
+   "scene": "tormenta",
+   "text": "¿Y si ahora mismo te cayera un rayo?",
+   "start": 0.15,
+   "end": 2.487
+  },
+  {
+   "scene": "descarga",
+   "text": "Más de diez millones de voltios cruzan tu cuerpo en menos de un parpadeo.",
+   "start": 2.767,
+   "end": 7.133
+  },
+  {
+   "scene": "calor",
+   "text": "El aire a tu alrededor se pone cinco veces más caliente que la superficie del Sol.",
+   "start": 7.413,
+   "end": 12.542
+  },
+  {
+   "scene": "supervive",
+   "text": "Y aun así, nueve de cada diez personas sobreviven.",
+   "start": 12.822,
+   "end": 15.822
+  },
+  {
+   "scene": "supervive",
+   "text": "Pero tu cuerpo no sale igual. Y lo más raro llega después.",
+   "start": 16.102,
+   "end": 19.841
+  },
+  {
+   "scene": "corazon",
+   "text": "En ese instante, todas las células de tu corazón se disparan a la vez.",
+   "start": 20.121,
+   "end": 24.375
+  },
+  {
+   "scene": "plano",
+   "text": "Y se queda quieto.",
+   "start": 24.655,
+   "end": 25.936
+  },
+  {
+   "scene": "reinicio",
+   "text": "Lo increíble es que muchas veces vuelve a latir él solo.",
+   "start": 26.216,
+   "end": 29.786
+  },
+  {
+   "scene": "pulmon",
+   "text": "Pero el peligro no es el corazón.",
+   "start": 30.066,
+   "end": 32.357
+  },
+  {
+   "scene": "pulmon",
+   "text": "La parte de tu cerebro que te hace respirar sigue apagada.",
+   "start": 32.637,
+   "end": 36.214
+  },
+  {
+   "scene": "pulmon",
+   "text": "Y sin aire, el corazón se puede volver a parar.",
+   "start": 36.494,
+   "end": 39.488
+  },
+  {
+   "scene": "oido",
+   "text": "El trueno revienta pegado a ti: más de la mitad acaban con el tímpano roto.",
+   "start": 39.768,
+   "end": 44.625
+  },
+  {
+   "scene": "piernas",
+   "text": "Tus piernas pueden quedarse frías, azuladas y sin moverse durante horas.",
+   "start": 44.905,
+   "end": 49.546
+  },
+  {
+   "scene": "helecho",
+   "text": "Y entonces aparece en tu piel un dibujo rojo con forma de helecho.",
+   "start": 49.826,
+   "end": 54.097
+  },
+  {
+   "scene": "helecho",
+   "text": "Son las figuras de Lichtenberg: el camino del rayo, marcado en tus vasos sanguíneos.",
+   "start": 54.377,
+   "end": 59.404
+  },
+  {
+   "scene": "final",
+   "text": "No duelen. Y en un par de días desaparecen… hasta la próxima tormenta.",
+   "start": 59.684,
+   "end": 63.815
+  }
+ ]
+}
