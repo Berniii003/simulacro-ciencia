@@ -1,0 +1,101 @@
+{
+ "duration": 64.47895833333334,
+ "cues": [
+  {
+   "scene": "hook",
+   "text": "¿Sobrevivirías a la peste negra en mil trescientos cuarenta y ocho?",
+   "start": 0.15,
+   "end": 4.237
+  },
+  {
+   "scene": "barcos",
+   "text": "Barcos genoveses llegan a Sicilia. Traen grano… y algo más.",
+   "start": 4.517,
+   "end": 8.626
+  },
+  {
+   "scene": "bultos",
+   "text": "Primero, fiebre altísima. Luego, bultos negros en axilas e ingles.",
+   "start": 8.906,
+   "end": 13.16
+  },
+  {
+   "scene": "dias",
+   "text": "En tres a cinco días puedes estar muerto.",
+   "start": 13.44,
+   "end": 16.205
+  },
+  {
+   "scene": "florencia",
+   "text": "En Florencia, casi seis de cada diez vecinos morirán.",
+   "start": 16.485,
+   "end": 19.891
+  },
+  {
+   "scene": "medicos",
+   "text": "Los médicos culpan al aire podrido. O a un cometa.",
+   "start": 20.171,
+   "end": 23.428
+  },
+  {
+   "scene": "remedios",
+   "text": "Te mandan quemar hierbas, oler flores… y rezar.",
+   "start": 23.708,
+   "end": 26.621
+  },
+  {
+   "scene": "flagelantes",
+   "text": "Por las calles, procesiones de hombres que se azotan pidiendo perdón.",
+   "start": 26.901,
+   "end": 30.945
+  },
+  {
+   "scene": "giro",
+   "text": "Pero el asesino no estaba en el aire.",
+   "start": 31.225,
+   "end": 33.544
+  },
+  {
+   "scene": "pulga",
+   "text": "Era una bacteria en las pulgas de las ratas que dormían contigo.",
+   "start": 33.824,
+   "end": 37.649
+  },
+  {
+   "scene": "pulga",
+   "text": "Y si llegaba a los pulmones, saltaba de persona a persona con una tos.",
+   "start": 37.929,
+   "end": 42.145
+  },
+  {
+   "scene": "europa",
+   "text": "Entre un tercio y la mitad de Europa murió en solo cuatro años.",
+   "start": 42.425,
+   "end": 46.343
+  },
+  {
+   "scene": "rey",
+   "text": "Ni los reyes se salvan: Alfonso once de Castilla murió de peste.",
+   "start": 46.623,
+   "end": 50.754
+  },
+  {
+   "scene": "salarios",
+   "text": "Si sobrevivías, faltaban tantos brazos que tu sueldo se disparaba.",
+   "start": 51.034,
+   "end": 55.314
+  },
+  {
+   "scene": "final",
+   "text": "Boccaccio imaginó a diez jóvenes huyendo de Florencia para salvarse.",
+   "start": 55.594,
+   "end": 59.84
+  },
+  {
+   "scene": "final",
+   "text": "Tú, ¿huirías o te quedarías? Piénsalo antes de contestar…",
+   "start": 60.12,
+   "end": 63.759
+  }
+ ]
+}
