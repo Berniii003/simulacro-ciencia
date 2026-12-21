@@ -1,0 +1,95 @@
+{
+ "duration": 64.787625,
+ "cues": [
+  {
+   "scene": "hook",
+   "text": "¿Sobrevivirías una semana en un barco pirata?",
+   "start": 0.15,
+   "end": 3.064
+  },
+  {
+   "scene": "cubierta",
+   "text": "Mil setecientos veinte. Ochenta hombres donde un mercante lleva veinte.",
+   "start": 3.344,
+   "end": 7.88
+  },
+  {
+   "scene": "cubierta",
+   "text": "Duermes hombro con hombro, entre ratas y agua podrida.",
+   "start": 8.16,
+   "end": 11.541
+  },
+  {
+   "scene": "galleta",
+   "text": "Desayuno: galleta con tantos bichos que decían que andaba sola.",
+   "start": 11.821,
+   "end": 15.952
+  },
+  {
+   "scene": "codigo",
+   "text": "Pero aquí hay reglas. Las del pirata Roberts: a las ocho, velas apagadas.",
+   "start": 16.232,
+   "end": 20.825
+  },
+  {
+   "scene": "codigo",
+   "text": "Al capitán lo elegís a votos. Y el botín, casi a partes iguales.",
+   "start": 21.105,
+   "end": 25.193
+  },
+  {
+   "scene": "brazo",
+   "text": "Si pierdes un brazo luchando, te pagan ochocientos pesos de plata.",
+   "start": 25.473,
+   "end": 29.732
+  },
+  {
+   "scene": "botin",
+   "text": "Un solo botín puede valer más que años enteros de marinero honrado.",
+   "start": 30.012,
+   "end": 34.01
+  },
+  {
+   "scene": "giro",
+   "text": "Parece el sueño de cualquiera. Pero tiene trampa.",
+   "start": 34.29,
+   "end": 37.271
+  },
+  {
+   "scene": "isla",
+   "text": "Si robas a tus compañeros, te abandonan en una isla desierta.",
+   "start": 37.551,
+   "end": 41.447
+  },
+  {
+   "scene": "isla",
+   "text": "Con un fusil, un poco de pólvora y una botella de agua. Para sobrevivir… o no.",
+   "start": 41.727,
+   "end": 46.402
+  },
+  {
+   "scene": "horca",
+   "text": "Y aunque te portes bien, la Marina te caza: casi ninguno duró más de dos años.",
+   "start": 46.682,
+   "end": 51.666
+  },
+  {
+   "scene": "horca",
+   "text": "Los gobernadores ahorcaron a cientos, a la vista del puerto.",
+   "start": 51.946,
+   "end": 55.523
+  },
+  {
+   "scene": "final",
+   "text": "Una semana, quizá la aguantas. Pero de un barco pirata nadie se baja tan pronto.",
+   "start": 55.803,
+   "end": 60.851
+  },
+  {
+   "scene": "final",
+   "text": "Así que antes de subir, pregúntate otra vez…",
+   "start": 61.131,
+   "end": 64.068
+  }
+ ]
+}

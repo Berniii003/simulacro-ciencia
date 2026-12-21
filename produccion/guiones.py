@@ -171,6 +171,29 @@ POMPEYA = dict(
     text_tt="¿Sobrevivirías en Pompeya el día de la erupción? 🌋 Tenías 18 horas para salvarte… #historia #pompeya #vesubio #roma #parati",
 )
 
+PIRATA = dict(
+    name="B2_pirata",
+    lines=[
+        ("hook", "¿Sobrevivirías una semana en un barco pirata?"),
+        ("cubierta", "Mil setecientos veinte. Ochenta hombres donde un mercante lleva veinte."),
+        ("cubierta", "Duermes hombro con hombro, entre ratas y agua podrida."),
+        ("galleta", "Desayuno: galleta con tantos bichos que decían que andaba sola."),
+        ("codigo", "Pero aquí hay reglas. Las del pirata Roberts: a las ocho, velas apagadas."),
+        ("codigo", "Al capitán lo elegís a votos. Y el botín, casi a partes iguales."),
+        ("brazo", "Si pierdes un brazo luchando, te pagan ochocientos pesos de plata."),
+        ("botin", "Un solo botín puede valer más que años enteros de marinero honrado."),
+        ("giro", "Parece el sueño de cualquiera. Pero tiene trampa."),
+        ("isla", "Si robas a tus compañeros, te abandonan en una isla desierta."),
+        ("isla", "Con un fusil, un poco de pólvora y una botella de agua. Para sobrevivir… o no."),
+        ("horca", "Y aunque te portes bien, la Marina te caza: casi ninguno duró más de dos años."),
+        ("horca", "Los gobernadores ahorcaron a cientos, a la vista del puerto."),
+        ("final", "Una semana, quizá la aguantas. Pero de un barco pirata nadie se baja tan pronto."),
+        ("final", "Así que antes de subir, pregúntate otra vez…"),
+    ],
+    titles_yt="¿Sobrevivirías una semana en un barco pirata? 🏴‍☠️ #shorts",
+    text_tt="",
+)
+
 # ---------- LARGOS (16:9) ----------
 GUSANO = dict(
     name="L1_gusano",
