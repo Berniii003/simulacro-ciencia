@@ -1,0 +1,379 @@
+"""Kit de dibujo de GOLPE MAESTRO: caricatura 2D de trazo grueso, mapas tácticos vintage y efectos de cómic.
+Todo se dibuja en un lienzo cairo de 1080×1920. Los muñecos tienen los pies en (x,y) y miden ~560 px con s=1."""
+import os, json, math, shutil, subprocess, functools
+HERE = os.path.dirname(os.path.abspath(__file__))
+_fd = os.path.expanduser("~/.fonts"); os.makedirs(_fd, exist_ok=True)
+_new = [f for f in os.listdir(HERE + "/fuentes") if not os.path.exists(f"{_fd}/{f}")]
+for _f in _new: shutil.copy(f"{HERE}/fuentes/{_f}", _fd)
+if _new: subprocess.run(["fc-cache", "-f", _fd])
+import numpy as np, cairocffi as cairo
+
+W, H, FPS = 1080, 1920, 30
+# paleta de marca
+INK = (11, 13, 18); NAVY = (31, 58, 95); GOLD = (227, 169, 59); RED = (209, 52, 63); BONE = (237, 227, 209)
+TEAL = (94, 134, 138); OLIVE = (122, 128, 84); BRICK = (160, 84, 62); SAND = (214, 188, 142); WOOD = (122, 78, 48)
+SKIN = (240, 200, 160); SKIN2 = (222, 172, 128); WHITE = (250, 246, 236); GREY = (120, 124, 130)
+
+def clamp(x, a=0.0, b=1.0): return min(max(x, a), b)
+def ease(x): x = clamp(x); return x * x * (3 - 2 * x)
+def ramp(t, a, b): return ease((t - a) / (b - a)) if b > a else float(t >= a)
+def lerp(a, b, x): return a + (b - a) * x
+def back(x):  # entrada con rebote
+    x = clamp(x); c = 1.9; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
+def col(cr, c, a=1.0): cr.set_source_rgba(c[0] / 255, c[1] / 255, c[2] / 255, a)
+def dark(c, f=.75): return tuple(int(v * f) for v in c)
+def light(c, f=.3): return tuple(int(v + (255 - v) * f) for v in c)
+
+class at:
+    """with at(cr, x, y, s, rot): … dibuja en coordenadas locales (s negativo en sx = espejo)."""
+    def __init__(self, cr, x=0, y=0, s=1.0, rot=0.0, sx=None, sy=None): self.cr = cr; self.a = (x, y, s, rot, sx, sy)
+    def __enter__(self):
+        x, y, s, r, sx, sy = self.a; self.cr.save(); self.cr.translate(x, y); self.cr.rotate(r)
+        self.cr.scale((sx if sx is not None else s) or 1e-4, (sy if sy is not None else abs(s)) or 1e-4); return self.cr
+    def __exit__(self, *e): self.cr.restore()
+
+def ink(cr, c=None, w=8, keep=False, a=1.0):
+    """Rellena el trazado actual y le pone contorno de tinta."""
+    cr.set_line_join(cairo.LINE_JOIN_ROUND); cr.set_line_cap(cairo.LINE_CAP_ROUND)
+    if c is not None: col(cr, c, a); cr.fill_preserve()
+    if w: col(cr, INK); cr.set_line_width(w); cr.stroke_preserve()
+    if not keep: cr.new_path()
+def poly(cr, pts, close=True):
+    cr.move_to(*pts[0]); [cr.line_to(*p) for p in pts[1:]]
+    if close: cr.close_path()
+def ell(cr, x, y, rx, ry, a0=0, a1=6.2832):
+    cr.save(); cr.translate(x, y); cr.scale(max(rx, .01), max(ry, .01)); cr.new_sub_path(); cr.arc(0, 0, 1, a0, a1); cr.restore()
+def rr(cr, x, y, w, h, r=16):
+    r = min(r, w / 2, h / 2); cr.new_sub_path(); cr.arc(x + w - r, y + r, r, -1.5708, 0); cr.arc(x + w - r, y + h - r, r, 0, 1.5708)
+    cr.arc(x + r, y + h - r, r, 1.5708, 3.1416); cr.arc(x + r, y + r, r, 3.1416, 4.7124); cr.close_path()
+def line(cr, pts, w=8, c=INK, dash=None, dashoff=0):
+    poly(cr, pts, False); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_line_join(cairo.LINE_JOIN_ROUND)
+    cr.set_dash(dash or [], dashoff); col(cr, c); cr.set_line_width(w); cr.stroke(); cr.set_dash([])
+
+# ---------- texto ----------
+def text(cr, s, x, y, size, font="Anton", c=WHITE, stroke=0, sc=INK, rot=0.0, scale=1.0, align=.5, maxw=None, a=1.0):
+    """Texto centrado en (x,y) (varias líneas con \\n). maxw encoge el tamaño para que quepa."""
+    cr.save(); cr.translate(x, y); cr.rotate(rot); cr.scale(scale or 1e-4, scale or 1e-4)
+    cr.select_font_face(font, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); cr.set_font_size(size)
+    ls = s.split("\n"); ws = [cr.text_extents(l)[4] for l in ls]
+    if maxw and max(ws) > maxw: k = maxw / max(ws); size *= k; ws = [w * k for w in ws]; cr.set_font_size(size)
+    lh = size * 1.12
+    cap = cr.text_extents("H")[3]
+    for i, (l, w) in enumerate(zip(ls, ws)):
+        cr.move_to(-w * align, cap / 2 + (i - (len(ls) - 1) / 2) * lh); cr.text_path(l)
+    if stroke: cr.set_line_join(cairo.LINE_JOIN_ROUND); col(cr, sc, a); cr.set_line_width(stroke * 2); cr.stroke_preserve()
+    col(cr, c, a); cr.fill(); cr.restore(); return max(ws), size
+
+def boom(cr, s, x, y, size=150, t=1.0, c=GOLD, c2=RED, rot=-.12, n=13):
+    """Onomatopeya con estallido. t = segundos desde que aparece."""
+    k = back(t / .16)
+    if t < 0: return
+    with at(cr, x, y, k * (1 + .02 * math.sin(t * 24)), rot):
+        cr.select_font_face("Bangers"); cr.set_font_size(size); w = cr.text_extents(s)[4] / 2 + size * .55; h = size * .95
+        for kk, cc in ((1.16, c2), (.95, c)):
+            pts = []
+            for i in range(n * 2):
+                an = i * math.pi / n; r = kk * (1.18 if i % 2 == 0 else .86); pts.append((math.cos(an) * w * r, math.sin(an) * h * r))
+            poly(cr, pts); ink(cr, cc, 9)
+        text(cr, s, 0, 0, size, "Bangers", WHITE, 9)
+def stamp(cr, s, x, y, size=120, t=1.0, c=RED, rot=-.16):
+    """Sello de tinta que cae de golpe."""
+    if t < 0: return
+    k = lerp(2.6, 1, ease(t / .12)); a = clamp(t / .08)
+    with at(cr, x, y, k, rot):
+        cr.select_font_face("Anton"); cr.set_font_size(size); w = cr.text_extents(s)[4]
+        rr(cr, -w / 2 - 44, -size * .72, w + 88, size * 1.44, 14); col(cr, BONE, .92 * a); cr.fill_preserve(); col(cr, c, a); cr.set_line_width(14); cr.stroke()
+        rr(cr, -w / 2 - 26, -size * .57, w + 52, size * 1.14, 8); cr.set_line_width(5); cr.stroke()
+        text(cr, s, 0, 0, size, "Anton", c, a=a)
+def plate(cr, s, x, y, size=76, t=1.0, c=BONE, tc=INK, rot=-.03):
+    """Rótulo de fecha, lugar o nombre."""
+    if t < 0: return
+    with at(cr, x, y, back(t / .2), rot):
+        cr.select_font_face("Anton"); cr.set_font_size(size); w = max(cr.text_extents(l)[4] for l in s.split("\n")); n = s.count("\n") + 1; h = size * (1.12 * n + .45)
+        cr.rectangle(-w / 2 - 34 + 10, -h / 2 + 12, w + 68, h); col(cr, INK, .55); cr.fill()
+        cr.rectangle(-w / 2 - 34, -h / 2, w + 68, h); ink(cr, c, 8)
+        cr.rectangle(-w / 2 - 34, -h / 2, 14, h); ink(cr, RED, 4); text(cr, s, 6, 0, size, "Anton", tc)
+def bubble(cr, s, x, y, size=70, t=1.0, tail=(-60, 150), think=False, c=WHITE):
+    """Bocadillo (think=True: de pensamiento). tail = punta relativa al centro."""
+    if t < 0: return
+    with at(cr, x, y, back(t / .18)):
+        cr.select_font_face("Bangers"); cr.set_font_size(size); w = max(cr.text_extents(l)[4] for l in s.split("\n")) / 2 + 55; h = size * .62 * (s.count("\n") + 1) + 42
+        if think:
+            for i in range(3): ell(cr, tail[0] * (.62 + .2 * i), tail[1] * (.62 + .2 * i), 26 - 7 * i, 22 - 6 * i); ink(cr, c, 7)
+            for p in (0, 1):
+                for i in range(12):
+                    an = i * math.pi / 6; ell(cr, math.cos(an) * w * .82, math.sin(an) * h * .74, w * .3, h * .42); ink(cr, c, 14) if p == 0 else (col(cr, c), cr.fill())
+            ell(cr, 0, 0, w * .9, h * .85); col(cr, c); cr.fill()
+        else:
+            ell(cr, 0, 0, w * 1.12, h * 1.05); ink(cr, c, 18); poly(cr, [(-30 + tail[0] * .3, h * .7 * np.sign(tail[1])), tail, (30 + tail[0] * .3, h * .7 * np.sign(tail[1]))]); ink(cr, c, 9)
+            ell(cr, 0, 0, w * 1.12, h * 1.05); col(cr, c); cr.fill()
+        text(cr, s, 0, 0, size, "Bangers", INK)
+
+# ---------- fondos ----------
+def bg(cr, c): cr.rectangle(-W, -H, 3 * W, 3 * H); col(cr, c); cr.fill()
+def rays(cr, c1, c2, t=0, x=540, y=760, n=14):
+    bg(cr, c1); col(cr, c2)
+    for i in range(n):
+        a = i * 6.2832 / n + t * .25; b = a + 3.1416 / n
+        poly(cr, [(x, y), (x + 2600 * math.cos(a), y + 2600 * math.sin(a)), (x + 2600 * math.cos(b), y + 2600 * math.sin(b))]); cr.fill()
+def dots(cr, c=INK, a=.12, y0=1000, y1=1920, step=34):
+    """Trama de puntos de cómic que crece hacia abajo."""
+    col(cr, c, a); j = 0; y = y0
+    while y < y1:
+        r = step * .48 * (y - y0) / (y1 - y0)
+        for i in range(-1, int(W / step) + 2): cr.new_sub_path(); cr.arc(i * step + (j % 2) * step / 2, y, r, 0, 6.2832)
+        y += step * .86; j += 1
+    cr.fill()
+def room(cr, wall=TEAL, floor=WOOD, y=1230, stripes=True, zoc=True):
+    """Habitación: papel pintado a rayas, zócalo y suelo de tablas. y = línea del suelo."""
+    bg(cr, wall)
+    if stripes:
+        col(cr, dark(wall, .9))
+        for i in range(-2, 12): cr.rectangle(i * 120, -H, 58, y + H)
+        cr.fill()
+    cr.rectangle(-W, y, 3 * W, 2 * H); ink(cr, floor, 8)
+    if zoc: cr.rectangle(-W, y - 46, 3 * W, 46); ink(cr, dark(wall, .62), 7)
+    for i in range(1, 7): yy = y + 26 * i * (1 + i * .28); line(cr, [(-W, yy), (2 * W, yy)], 4, dark(floor, .72))
+def speed(cr, t, c=WHITE, x=540, y=760, r0=520, n=46, a=.75):
+    """Líneas de acción radiales."""
+    rng = np.random.default_rng(int(t * 14)); col(cr, c, a)
+    for i in range(n):
+        an = rng.random() * 6.283; r = r0 * (1 + .5 * rng.random()); w = .012 + .02 * rng.random()
+        poly(cr, [(x + r * math.cos(an), y + r * 1.25 * math.sin(an)), (x + 2400 * math.cos(an - w), y + 2400 * math.sin(an - w)), (x + 2400 * math.cos(an + w), y + 2400 * math.sin(an + w))])
+    cr.fill()
+def spot(cr, x, y, rx, ry, a=.72):
+    """Foco: oscurece todo menos una elipse."""
+    cr.save(); cr.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); cr.rectangle(-W, -H, 3 * W, 3 * H); ell(cr, x, y, rx, ry); col(cr, INK, a); cr.fill(); cr.restore()
+def table(cr, x, y, w=640, h=300, c=WOOD, cloth=None):
+    """Mesa; (x,y) = centro del borde superior."""
+    for dx in (-w / 2 + 40, w / 2 - 40): cr.rectangle(x + dx - 18, y + 20, 36, h); ink(cr, dark(c, .8), 8)
+    if cloth:
+        pts = [(x - w / 2 - 12, y)] + [(x - w / 2 - 12 + (w + 24) * i / 12, y + 92 + (26 if i % 2 else 0)) for i in range(13)] + [(x + w / 2 + 12, y)]
+        poly(cr, pts); ink(cr, cloth, 8)
+    rr(cr, x - w / 2 - 20, y - 18, w + 40, 38, 10); ink(cr, cloth and light(cloth, .2) or c, 8)
+def frame(cr, x, y, w, h, c=GOLD, fill=OLIVE, wd=26, rot=0.0):
+    with at(cr, x, y, 1, rot):
+        cr.rectangle(-w / 2 - wd, -h / 2 - wd, w + 2 * wd, h + 2 * wd); ink(cr, c, 8); cr.rectangle(-w / 2, -h / 2, w, h); ink(cr, fill, 6)
+
+# ---------- la Mona Lisa ----------
+def mona(cr, x, y, s=1.0, rot=0.0, look=(0, 0), expr="sonrisa", marco=True, gafas=False, blink=False):
+    """Cuadro de 300×420 centrado en (x,y). expr: sonrisa, susto, guiño, feliz."""
+    with at(cr, x, y, s, rot):
+        if marco:
+            rr(cr, -186, -246, 372, 492, 12); ink(cr, GOLD, 9); rr(cr, -168, -228, 336, 456, 6); ink(cr, dark(GOLD, .8), 5)
+            for sx in (-1, 1):
+                for sy in (-1, 1): ell(cr, sx * 172, sy * 232, 22, 22); ink(cr, light(GOLD, .25), 6)
+        cr.save(); cr.rectangle(-150, -210, 300, 420); ink(cr, (150, 164, 120), 7, True); cr.clip()
+        cr.rectangle(-150, -210, 300, 190); col(cr, (176, 188, 160)); cr.fill()
+        for pts, c in (([(-150, -60), (-110, -130), (-70, -70), (-40, -100), (0, -40), (0, 60), (-150, 60)], (110, 134, 116)), ([(150, -50), (110, -140), (70, -80), (30, -40), (30, 60), (150, 60)], (120, 140, 118))): poly(cr, pts); col(cr, c); cr.fill()
+        line(cr, [(-150, 30), (-90, 10), (-100, 50), (-60, 70)], 12, (196, 176, 122))
+        ell(cr, 0, -70, 98, 122); ink(cr, (58, 38, 26), 6); cr.rectangle(-98, -70, 196, 130); col(cr, (58, 38, 26)); cr.fill()         # pelo
+        cr.move_to(-150, 220); cr.curve_to(-140, 60, -80, 40, 0, 40); cr.curve_to(80, 40, 140, 60, 150, 220); cr.close_path(); ink(cr, (62, 58, 40), 7)  # vestido
+        cr.move_to(-52, 44); cr.curve_to(-30, 92, 30, 92, 52, 44); cr.close_path(); ink(cr, SKIN, 5)
+        ell(cr, 0, -64, 72, 92); ink(cr, SKIN, 7)
+        if gafas:
+            for sx in (-1, 1): rr(cr, sx * 34 - 31, -98, 62, 42, 12); ink(cr, INK, 4)
+            line(cr, [(-8, -84), (8, -84)], 8); line(cr, [(-52, -90), (-40, -70)], 6, WHITE); line(cr, [(16, -90), (28, -70)], 6, WHITE)
+        else:
+            big = 1.35 if expr == "susto" else 1
+            for sx in (-1, 1):
+                if blink or (expr == "guiño" and sx == 1): line(cr, [(sx * 32 - 18, -76), (sx * 32, -68), (sx * 32 + 18, -76)], 7); continue
+                ell(cr, sx * 32, -78, 21 * big, 17 * big); ink(cr, WHITE, 5); ell(cr, sx * 32 + look[0] * 10, -78 + look[1] * 8, 8, 9); col(cr, INK); cr.fill()
+        line(cr, [(0, -64), (-8, -38), (4, -36)], 5)
+        if expr == "susto": ell(cr, 0, -6, 13, 16); ink(cr, (120, 40, 36), 5)
+        elif expr == "feliz": cr.arc(0, -18, 28, .1, 3.04); cr.close_path(); ink(cr, WHITE, 6)
+        else: cr.move_to(-24, -14); cr.curve_to(-10, -4, 12, -4, 26, -18); col(cr, INK); cr.set_line_width(6); cr.stroke()
+        for sx in (-1, 1): ell(cr, sx * 50, -36, 12, 8); col(cr, RED, .25); cr.fill()
+        ell(cr, -26, 168, 62, 24); ink(cr, SKIN, 6); ell(cr, 24, 154, 62, 24); ink(cr, SKIN, 6)
+        cr.restore()
+
+# ---------- muñecos ----------
+def limb(cr, p, q, r, w, c):
+    for ww, cc in ((w + 14, INK), (w, c)):
+        cr.move_to(*p); cr.curve_to(*q, *q, *r); cr.set_line_cap(cairo.LINE_CAP_ROUND); col(cr, cc); cr.set_line_width(ww); cr.stroke()
+def toon(cr, x, y, s=1.0, flip=False, ropa=NAVY, traje="chaqueta", pant=(52, 54, 62), skin=SKIN, pelo=(58, 38, 26), sombrero=None, sc=INK, bigote=None, barba=False,
+         mascara=False, expr="normal", look=(0, 0), hl=(-120, -130), hr=(120, -130), walk=None, t=0.0, tilt=0.0, nariz=1.0, boca=None, sudor=False, piernas=True, cabeza=1.0, corbata=RED, delante=None):
+    """Muñeco cabezón. Pies en (x,y). hl/hr = posición de las manos (relativa a los pies, y negativa = arriba).
+    expr: normal feliz susto enfado malo triste dormido · traje: chaqueta bata policia rayas peto preso vestido
+    sombrero: bombin kepi gorra chistera boina paja · bigote: fino morsa puntas · walk: fase del paso · delante(cr): dibuja algo entre el cuerpo y los brazos"""
+    bob = abs(math.sin(walk)) * 14 if walk is not None else 4 * math.sin(t * 5 + x)
+    with at(cr, x, y, sx=(-s if flip else s), sy=s):
+        if piernas:
+            ell(cr, 0, 4, 130, 20); col(cr, INK, .25); cr.fill()
+            for sx in (-1, 1):
+                ph = (walk or 0) + (0 if sx < 0 else math.pi); fx = sx * 44 + (math.sin(ph) * 62 if walk is not None else 0); fy = -max(0, math.cos(ph)) * 34 if walk is not None else 0
+                limb(cr, (sx * 34, -130 - bob), (sx * 40 + fx * .2, -70), (fx, -18 + fy), 40, pant); ell(cr, fx + 14, -12 + fy, 44, 21); ink(cr, (40, 28, 24), 7)
+        cr.translate(0, -bob)
+        cr.move_to(-62, -290); cr.curve_to(-100, -270, -104, -160, -96, -104); cr.line_to(96, -104); cr.curve_to(104, -160, 100, -270, 62, -290); cr.close_path()
+        body = {"bata": WHITE, "policia": (36, 52, 92), "rayas": WHITE, "preso": WHITE, "peto": (196, 78, 56)}.get(traje, ropa)
+        ink(cr, body, 9, True); cr.save(); cr.clip()
+        if traje in ("rayas", "preso"):
+            for i in range(8): cr.rectangle(-120, -286 + i * 26, 240, 12)
+            col(cr, NAVY if traje == "rayas" else INK); cr.fill()
+        if traje == "peto": cr.rectangle(-60, -230, 120, 140); ink(cr, (58, 88, 128), 7); line(cr, [(-52, -230), (-64, -300)], 20, (58, 88, 128)); line(cr, [(52, -230), (64, -300)], 20, (58, 88, 128)); [(ell(cr, q, -222, 8, 8), col(cr, GOLD), cr.fill()) for q in (-48, 48)]
+        if traje == "chaqueta": poly(cr, [(-34, -296), (34, -296), (0, -196)]); ink(cr, WHITE, 6); poly(cr, [(-10, -286), (10, -286), (14, -214), (0, -196), (-14, -214)]); ink(cr, corbata, 5); line(cr, [(0, -196), (0, -100)], 5); [(ell(cr, 16, q, 6, 6), col(cr, INK), cr.fill()) for q in (-170, -138)]
+        if traje in ("bata", "policia"): line(cr, [(0, -290), (0, -100)], 5); [(ell(cr, 18, q, 8, 8), ink(cr, GOLD if traje == "policia" else GREY, 3)) for q in (-240, -200, -160, -124)]
+        if traje == "policia": cr.rectangle(-120, -140, 240, 24); ink(cr, INK, 0); cr.rectangle(-20, -144, 40, 32); ink(cr, GOLD, 5)
+        cr.rectangle(48, -300, 90, 220); col(cr, INK, .16); cr.fill(); cr.restore(); cr.new_path()
+        if traje == "bata": poly(cr, [(-97, -112), (97, -112), (108, -62), (-108, -62)]); ink(cr, WHITE, 8)
+        if traje == "vestido": poly(cr, [(-92, -140), (92, -140), (150, -20), (-150, -20)]); ink(cr, ropa, 9)
+        if delante: delante(cr)
+        # cabeza
+        cr.save(); cr.translate(0, -300); cr.rotate(tilt); cr.scale(cabeza, cabeza); cr.translate(0, -112)
+        if traje == "vestido": ell(cr, 0, -6, 142, 146); ink(cr, pelo, 8); ell(cr, 0, -150, 52, 44); ink(cr, pelo, 8)
+        for sx in (-1, 1): ell(cr, sx * 120, 12, 24, 32); ink(cr, skin, 7)
+        cr.move_to(-120, -10); cr.curve_to(-124, -150, 124, -150, 120, -10); cr.curve_to(124, 90, 60, 128, 0, 128); cr.curve_to(-60, 128, -124, 90, -120, -10); cr.close_path(); ink(cr, skin, 9, True)
+        cr.save(); cr.clip(); ell(cr, 170, 40, 100, 190); col(cr, INK, .1); cr.fill()
+        if barba: cr.move_to(-130, 20); cr.curve_to(-60, 60, 60, 60, 130, 20); cr.line_to(130, 150); cr.line_to(-130, 150); cr.close_path(); ink(cr, pelo, 6)
+        if sombrero is None and traje != "vestido" and pelo: cr.move_to(-130, -20); cr.curve_to(-90, -90, 20, -60, 60, -96); cr.curve_to(90, -70, 110, -50, 130, -10); cr.line_to(130, -160); cr.line_to(-130, -160); cr.close_path(); ink(cr, pelo, 7)
+        if traje == "vestido": cr.move_to(-130, -10); cr.curve_to(-80, -90, 80, -90, 130, -10); cr.line_to(130, -160); cr.line_to(-130, -160); cr.close_path(); ink(cr, pelo, 7)
+        if mascara: cr.rectangle(-140, -52, 280, 74); ink(cr, INK, 0)
+        cr.restore(); cr.new_path()
+        if mascara: line(cr, [(118, -14), (168, -40)], 16); line(cr, [(118, -10), (164, 14)], 16)
+        lx, ly = look; big = 1.28 if expr == "susto" else 1.0
+        bl = (int(t * 30 + x) % 97) < 4
+        for sx in (-1, 1):
+            ex = sx * 44 + lx * 12; ey = -16 + ly * 4
+            if expr == "dormido" or bl: line(cr, [(ex - 28, ey), (ex, ey + 12), (ex + 28, ey)], 8); continue
+            ell(cr, ex, ey, 32 * big, 37 * big); ink(cr, WHITE, 7); ell(cr, ex + lx * 16, ey + ly * 18, 11 if expr != "susto" else 7, 13 if expr != "susto" else 8); col(cr, INK); cr.fill()
+            if expr in ("malo", "enfado"): cr.save(); ell(cr, ex, ey, 32, 37); cr.clip(); poly(cr, [(ex - 50, ey - 60), (ex + 50, ey - 60), (ex + 50, ey - (28 if sx > 0 else 4)), (ex - 50, ey - (4 if sx > 0 else 28))]); ink(cr, INK if mascara else skin, 7); cr.restore()
+        br = {"susto": (-26, 0), "enfado": (6, 16), "malo": (2, 14), "triste": (-8, -14), "feliz": (-14, 0)}.get(expr, (-4, 0))
+        if expr != "dormido" and not mascara:
+            for sx in (-1, 1): line(cr, [(sx * 78 + lx * 12, -66 + br[0]), (sx * 22 + lx * 12, -66 + br[0] + br[1])], 13, dark(pelo or INK, .8))
+        m = boca or {"feliz": "sonrisa", "susto": "o", "enfado": "mueca", "malo": "picara", "triste": "triste", "dormido": "o"}.get(expr, "recta")
+        mx = lx * 14
+        if m == "sonrisa": cr.arc(mx, 58, 40, .05, 3.09); cr.close_path(); ink(cr, (120, 36, 36), 7); cr.save(); cr.arc(mx, 58, 40, .05, 3.09); cr.clip(); cr.rectangle(mx - 50, 54, 100, 14); col(cr, WHITE); cr.fill(); cr.restore()
+        elif m == "o": ell(cr, mx, 80, 18, 24); ink(cr, (120, 36, 36), 7)
+        elif m == "habla": ell(cr, mx, 78, 30, 8 + 18 * abs(math.sin(t * 13))); ink(cr, (120, 36, 36), 7)
+        elif m == "mueca": poly(cr, [(mx - 40, 66), (mx + 40, 66), (mx + 36, 92), (mx - 36, 92)]); ink(cr, WHITE, 7); [line(cr, [(mx + q, 68), (mx + q, 90)], 4) for q in (-18, 0, 18)]
+        elif m == "picara": cr.move_to(mx - 36, 72); cr.curve_to(mx, 92, mx + 30, 82, mx + 48, 54); col(cr, INK); cr.set_line_width(9); cr.stroke()
+        elif m == "triste": cr.arc(mx, 100, 32, 3.5, 5.9); col(cr, INK); cr.set_line_width(9); cr.stroke()
+        elif m == "silbido": ell(cr, mx + 14, 76, 11, 12); ink(cr, (120, 36, 36), 6)
+        else: line(cr, [(mx - 26, 76), (mx + 26, 76)], 8)
+        if bigote == "fino": line(cr, [(mx - 44, 50), (mx, 44), (mx + 44, 50)], 11, pelo)
+        if bigote == "puntas": cr.move_to(mx, 42); cr.curve_to(mx - 40, 66, mx - 70, 58, mx - 86, 24); cr.curve_to(mx - 62, 40, mx - 30, 26, mx, 34); cr.curve_to(mx + 30, 26, mx + 62, 40, mx + 86, 24); cr.curve_to(mx + 70, 58, mx + 40, 66, mx, 42); cr.close_path(); ink(cr, pelo, 6)
+        if bigote == "morsa": cr.move_to(mx - 70, 74); cr.curve_to(mx - 60, 20, mx - 10, 26, mx, 36); cr.curve_to(mx + 10, 26, mx + 60, 20, mx + 70, 74); cr.curve_to(mx + 40, 60, mx + 20, 62, mx, 58); cr.curve_to(mx - 20, 62, mx - 40, 60, mx - 70, 74); cr.close_path(); ink(cr, pelo, 7)
+        ell(cr, lx * 24, 24, 21 * nariz, 17 * nariz); ink(cr, SKIN2 if skin == SKIN else dark(skin, .9), 7)
+        if sombrero: hat(cr, sombrero, sc)
+        if sudor:
+            for i in range(2):
+                q = (t * 1.6 + i * .5) % 1; dx = 128 + 10 * i; dy = -60 + q * 120
+                cr.move_to(dx, dy - 22); cr.curve_to(dx + 18, dy + 4, dx + 12, dy + 18, dx, dy + 18); cr.curve_to(dx - 12, dy + 18, dx - 18, dy + 4, dx, dy - 22); ink(cr, (140, 200, 226), 5)
+        cr.restore()
+        arm = {"rayas": WHITE, "preso": WHITE, "peto": body}.get(traje, body)
+        for sx, hnd in ((-1, hl), (1, hr)):
+            sh = (sx * 82, -258); hx, hy = hnd; mxx, my = (sh[0] + hx) / 2, (sh[1] + hy) / 2; d = math.hypot(hx - sh[0], hy - sh[1]); bend = max(0, 190 - d) * .8
+            limb(cr, sh, (mxx + sx * bend, my + bend * .35), (hx, hy), 34, arm); ell(cr, hx, hy, 25, 25); ink(cr, skin, 7)
+def hat(cr, k, c):
+    if k == "bombin": cr.move_to(-104, -62); cr.curve_to(-104, -196, 104, -196, 104, -62); cr.close_path(); ink(cr, c, 8); cr.rectangle(-104, -92, 208, 26); ink(cr, GOLD if c == INK else INK, 5); rr(cr, -152, -72, 304, 28, 14); ink(cr, c, 8)
+    if k == "chistera": poly(cr, [(-92, -66), (-104, -250), (104, -250), (92, -66)]); ink(cr, c, 8); cr.rectangle(-95, -104, 190, 32); ink(cr, RED, 5); rr(cr, -156, -76, 312, 28, 14); ink(cr, c, 8)
+    if k == "kepi": poly(cr, [(-108, -56), (-96, -160), (96, -160), (108, -56)]); ink(cr, (36, 52, 92), 8); cr.rectangle(-107, -86, 214, 26); ink(cr, RED, 5); ell(cr, 0, -118, 20, 20); ink(cr, GOLD, 5); cr.move_to(-104, -58); cr.curve_to(-60, -22, 60, -22, 104, -58); cr.close_path(); ink(cr, INK, 6)
+    if k == "gorra": cr.move_to(-122, -50); cr.curve_to(-150, -170, 130, -180, 122, -50); cr.close_path(); ink(cr, c, 8); cr.move_to(20, -66); cr.curve_to(90, -84, 170, -60, 176, -34); cr.curve_to(110, -44, 60, -44, 20, -50); cr.close_path(); ink(cr, dark(c, .8), 7)
+    if k == "boina": ell(cr, -14, -96, 140, 50); ink(cr, c, 8); line(cr, [(-14, -146), (-8, -166)], 12, c)
+    if k == "paja": rr(cr, -90, -140, 180, 80, 10); ink(cr, (228, 200, 128), 8); cr.rectangle(-90, -96, 180, 28); ink(cr, RED, 5); rr(cr, -158, -72, 316, 24, 12); ink(cr, (228, 200, 128), 8)
+def ladron(cr, x, y, s=1.0, **k):
+    """El Maestro: la mascota del canal (antifaz, bombín con cinta dorada)."""
+    d = dict(ropa=(48, 44, 54), sombrero="bombin", mascara=True, bigote="puntas", expr="malo", corbata=GOLD); d.update(k); toon(cr, x, y, s, **d)
+
+# ---------- objetos ----------
+def lupa(cr, x, y, s=1.0, rot=.7, dentro=None):
+    with at(cr, x, y, s, rot): rr(cr, -20, 150, 40, 210, 16); ink(cr, WOOD, 9); cr.rectangle(-16, 132, 32, 34); ink(cr, GOLD, 7)
+    with at(cr, x, y, s):
+        ell(cr, 0, 0, 160, 160); ink(cr, None, 44); cr.save(); ell(cr, 0, 0, 146, 146); col(cr, (206, 226, 226)); cr.fill_preserve(); cr.clip()
+        if dentro: dentro(cr)
+        cr.restore(); ell(cr, 0, 0, 150, 150); cr.new_sub_path(); col(cr, GOLD); cr.set_line_width(22); ell(cr, 0, 0, 150, 150); cr.stroke()
+        cr.arc(0, 0, 118, 3.5, 4.3); col(cr, WHITE, .8); cr.set_line_width(12); cr.stroke()
+def huella(cr, x, y, s=1.0, c=INK, a=1.0, rot=0.0):
+    with at(cr, x, y, s, rot):
+        cr.set_line_cap(cairo.LINE_CAP_ROUND)
+        for i in range(8):
+            r = 14 + i * 14; g = .25 + .1 * (i % 3); cr.save(); cr.scale(.76, 1); cr.new_path()
+            cr.arc(0, 0, r, 3.1416 - g * 2.2 - .3, 6.2832 + g); col(cr, c, a); cr.set_line_width(7); cr.stroke()
+            if i > 2: cr.arc(0, 6, r, .5 + g, 2.3 - g * .6); cr.stroke()
+            cr.restore()
+def ganchos(cr, x, y, w=300, h=380):
+    """Hueco vacío en la pared con cuatro ganchos."""
+    cr.rectangle(x - w / 2, y - h / 2, w, h); col(cr, WHITE, .28); cr.fill(); cr.rectangle(x - w / 2, y - h / 2, w, h); cr.set_dash([22, 18]); col(cr, INK, .7); cr.set_line_width(6); cr.stroke(); cr.set_dash([])
+    for sx in (-1, 1):
+        for sy in (-1, 1): a, b = x + sx * w * .34, y + sy * h * .36; line(cr, [(a, b - 22), (a, b + 6), (a + 14, b + 16), (a + 22, b + 2)], 11, INK)
+def reloj(cr, x, y, r=130, h=0.0):
+    ell(cr, x, y, r, r); ink(cr, BONE, 16)
+    for i in range(12): a = i * .5236; line(cr, [(x + r * .78 * math.sin(a), y - r * .78 * math.cos(a)), (x + r * .88 * math.sin(a), y - r * .88 * math.cos(a))], 7)
+    line(cr, [(x, y), (x + r * .48 * math.sin(h * .5236), y - r * .48 * math.cos(h * .5236))], 14); line(cr, [(x, y), (x + r * .7 * math.sin(h * 6.2832), y - r * .7 * math.cos(h * 6.2832))], 9, RED)
+def papel(cr, x, y, w, h, rot=0.0, lineas=0, c=BONE):
+    with at(cr, x, y, 1, rot):
+        cr.rectangle(-w / 2 + 10, -h / 2 + 12, w, h); col(cr, INK, .35); cr.fill(); cr.rectangle(-w / 2, -h / 2, w, h); ink(cr, c, 8)
+        for i in range(lineas): yy = -h * .2 + i * h * .62 / max(1, lineas); line(cr, [(-w * .38, yy), (w * (.38 - .16 * (i % 3 == 2)), yy)], 6, (150, 140, 124))
+def rejas(cr, x0=0, x1=1080, y0=0, y1=1920, n=7, w=30):
+    for i in range(n): x = x0 + (x1 - x0) * (i + .5) / n; cr.rectangle(x - w / 2, y0, w, y1 - y0); ink(cr, (92, 96, 104), 8); cr.rectangle(x - w / 2 + 6, y0, 6, y1 - y0); col(cr, WHITE, .35); cr.fill()
+def coche(cr, x, y, s=1.0, c=RED, t=0):
+    with at(cr, x, y + 3 * math.sin(t * 30), sx=s, sy=abs(s)):
+        poly(cr, [(-150, -40), (-150, -100), (-40, -110), (-30, -180), (90, -180), (100, -40)]); ink(cr, c, 8); cr.rectangle(-10, -164, 80, 50); ink(cr, (200, 220, 220), 6); cr.rectangle(-190, -84, 60, 44); ink(cr, GOLD, 7)
+        for q in (-100, 60): ell(cr, q, -30, 40, 40); ink(cr, INK, 6); ell(cr, q, -30, 18, 18); ink(cr, BONE, 4)
+def barco(cr, x, y, s=1.0, t=0):
+    with at(cr, x, y + 6 * math.sin(t * 4), sx=s, sy=abs(s), rot=.03 * math.sin(t * 3)):
+        for i, q in enumerate((-70, 0, 70)): cr.rectangle(q - 18, -170, 36, 80); ink(cr, RED, 7); ell(cr, q - 20 - 10 * math.sin(t * 3), -200 - 12 * i % 20, 34, 22); col(cr, WHITE, .8); cr.fill()
+        cr.rectangle(-120, -100, 240, 46); ink(cr, WHITE, 7); poly(cr, [(-190, -56), (200, -56), (150, 20), (-150, 20)]); ink(cr, INK, 7); cr.rectangle(-150, -40, 300, 12); col(cr, GOLD); cr.fill()
+def tren(cr, x, y, s=1.0, t=0):
+    with at(cr, x, y + 2 * math.sin(t * 40), sx=s, sy=abs(s)):
+        rr(cr, -140, -120, 180, 80, 30); ink(cr, NAVY, 8); cr.rectangle(30, -170, 100, 130); ink(cr, RED, 8); cr.rectangle(50, -150, 56, 46); ink(cr, BONE, 6); cr.rectangle(-110, -170, 34, 54); ink(cr, INK, 6)
+        for i in range(3): q = (t * 1.4 + i / 3) % 1; ell(cr, -94 + q * 120, -190 - q * 90, 20 + 30 * q, 18 + 24 * q); col(cr, WHITE, .85 * (1 - q)); cr.fill()
+        for q in (-100, -40, 30, 90): ell(cr, q, -28, 28, 28); ink(cr, GOLD, 7)
+def torre(cr, x, y, s=1.0, c=(120, 96, 76)):
+    with at(cr, x, y, s):
+        cr.move_to(-150, 0); cr.curve_to(-60, -160, -30, -330, -10, -600); cr.line_to(10, -600); cr.curve_to(30, -330, 60, -160, 150, 0); cr.line_to(90, 0); cr.curve_to(60, -90, -60, -90, -90, 0); cr.close_path(); ink(cr, c, 8)
+        for yy, w in ((-130, 82), (-270, 50)): cr.rectangle(-w, yy - 14, 2 * w, 28); ink(cr, dark(c, .8), 6)
+        for a, b, yy, y2 in ((-70, 46, -140, -256), (70, -46, -140, -256), (-40, 22, -290, -420), (40, -22, -290, -420)): line(cr, [(a, yy), (b, y2)], 5)
+        line(cr, [(0, -600), (0, -650)], 8)
+def louvre(cr, x, y, s=1.0, c=SAND):
+    with at(cr, x, y, s):
+        cr.rectangle(-520, -300, 1040, 300); ink(cr, c, 8)
+        for px, w in ((-430, 190), (430, 190), (0, 260)):
+            cr.rectangle(px - w / 2, -350, w, 350); ink(cr, light(c, .15), 8); poly(cr, [(px - w / 2 - 12, -350), (px - w / 2 + 34, -470), (px + w / 2 - 34, -470), (px + w / 2 + 12, -350)]); ink(cr, (86, 102, 116), 8)
+        for i in range(12):
+            qx = -480 + i * 87
+            if abs(qx) < 90: continue
+            for yy in (-280, -140): rr(cr, qx - 20, yy, 40, 84, 20); ink(cr, (70, 86, 100), 5)
+        rr(cr, -52, -170, 104, 170, 50); ink(cr, (92, 54, 36), 8); line(cr, [(0, -165), (0, 0)], 6); line(cr, [(0, -470), (0, -590)], 8)
+        for i, cc in enumerate((NAVY, WHITE, RED)): cr.rectangle(4 + i * 30, -588, 30, 58); ink(cr, cc, 4)
+
+# ---------- mapas ----------
+@functools.lru_cache(None)
+def _mundo(): return json.load(open(HERE + "/mapa_mundo.json"))
+def proj(lon, lat, v):
+    """v = (lon, lat, zoom) del centro; zoom = píxeles por grado."""
+    m = lambda f: math.degrees(math.log(math.tan(math.pi / 4 + math.radians(clamp(f, -80, 80)) / 2)))
+    return W / 2 + (lon - v[0]) * v[2], 760 - (m(lat) - m(v[1])) * v[2]
+def mapa(cr, v, destacar=(), tierra=SAND, mar=(104, 140, 146), c=RED):
+    """Mapa vintage real centrado en v. destacar = países (nombre en inglés de Natural Earth)."""
+    bg(cr, mar); col(cr, light(mar, .25), .6); cr.set_line_width(3)
+    for i in range(-4, 24): cr.move_to(0, i * 96 + 30); cr.line_to(W, i * 96 + 30)
+    cr.stroke()
+    for pas in (0, 1):
+        for n, rs in _mundo().items():
+            hi = n in destacar
+            if hi != bool(pas): continue
+            for r in rs:
+                xs = [p[0] for p in r]; x0, x1 = (min(xs) - v[0]) * v[2] + 540, (max(xs) - v[0]) * v[2] + 540
+                if x1 < -50 or x0 > W + 50: continue
+                pts = [proj(a, b, v) for a, b in r]
+                if min(p[1] for p in pts) > H or max(p[1] for p in pts) < 0: continue
+                poly(cr, pts); ink(cr, c if hi else tierra, 6)
+    cr.rectangle(24, 24, W - 48, H - 48); col(cr, INK, .8); cr.set_line_width(10); cr.stroke()
+def pin(cr, x, y, t=1.0, s=1.0, c=RED):
+    if t < 0: return
+    y -= 260 * (1 - back(t / .25)) ; ell(cr, x, y, 30 * s, 10 * s); col(cr, INK, .3); cr.fill()
+    with at(cr, x, y, s): cr.move_to(0, 0); cr.curve_to(-20, -50, -58, -80, -58, -120); cr.curve_to(-58, -200, 58, -200, 58, -120); cr.curve_to(58, -80, 20, -50, 0, 0); cr.close_path(); ink(cr, c, 9); ell(cr, 0, -122, 22, 22); ink(cr, WHITE, 7)
+def flecha(cr, p, q, k=1.0, c=RED, w=30, comba=.2):
+    """Flecha táctica curva de p a q dibujada hasta k (0..1)."""
+    if k <= .02: return None
+    mx, my = (p[0] + q[0]) / 2 - (q[1] - p[1]) * comba, (p[1] + q[1]) / 2 + (q[0] - p[0]) * comba
+    f = lambda u: ((1 - u) ** 2 * p[0] + 2 * u * (1 - u) * mx + u * u * q[0], (1 - u) ** 2 * p[1] + 2 * u * (1 - u) * my + u * u * q[1])
+    pts = [f(k * i / 24) for i in range(25)]; e = pts[-1]; an = math.atan2(e[1] - pts[-3][1], e[0] - pts[-3][0])
+    for ww, cc in ((w + 14, INK), (w, c)): line(cr, pts, ww, cc)
+    with at(cr, e[0], e[1], 1, an): poly(cr, [(w * 1.7, 0), (-w * .5, -w * 1.3), (-w * .5, w * 1.3)]); ink(cr, c, 8)
+    return e
+def equis(cr, x, y, t=1.0, s=1.0, c=RED):
+    if t < 0: return
+    with at(cr, x, y, s * lerp(2.2, 1, ease(t / .12)), .1):
+        for ww, cc in ((52, INK), (34, c)): line(cr, [(-52, -52), (52, 52)], ww, cc); line(cr, [(52, -52), (-52, 52)], ww, cc)

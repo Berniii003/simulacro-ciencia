@@ -1,0 +1,107 @@
+{
+ "duration": 64.28145124716553,
+ "cues": [
+  {
+   "scene": "mesa0",
+   "text": "¿Por qué la policía no encontró la Mona Lisa, si la tenía delante?",
+   "start": 0.12,
+   "end": 3.495
+  },
+  {
+   "scene": "louvre",
+   "text": "París, mil novecientos once. Es lunes, y el Louvre está cerrado.",
+   "start": 3.845,
+   "end": 7.546
+  },
+  {
+   "scene": "bata",
+   "text": "Un hombre con bata blanca descuelga el cuadro… y se lo lleva.",
+   "start": 7.746,
+   "end": 11.339
+  },
+  {
+   "scene": "puerta",
+   "text": "La salida está cerrada con llave. ¿Y quién le abre? ¡Un fontanero!",
+   "start": 11.739,
+   "end": 15.211
+  },
+  {
+   "scene": "hueco",
+   "text": "El museo tarda más de un día en darse cuenta.",
+   "start": 15.661,
+   "end": 18.104
+  },
+  {
+   "scene": "mapa",
+   "text": "Registran coches, barcos y viajeros. Nada.",
+   "start": 18.304,
+   "end": 20.752
+  },
+  {
+   "scene": "poeta",
+   "text": "Detienen a un poeta. E interrogan… ¡a Pablo Picasso!",
+   "start": 21.302,
+   "end": 24.568
+  },
+  {
+   "scene": "cola",
+   "text": "Miles de personas hacen cola para ver… una pared vacía.",
+   "start": 24.868,
+   "end": 28.341
+  },
+  {
+   "scene": "huella",
+   "text": "Pero el ladrón había dejado su huella en el cristal.",
+   "start": 28.691,
+   "end": 31.401
+  },
+  {
+   "scene": "ficha",
+   "text": "Y la policía ya la tenía, porque lo habían detenido antes.",
+   "start": 31.601,
+   "end": 34.436
+  },
+  {
+   "scene": "lista",
+   "text": "Compararon las huellas de los empleados. La suya… se les olvidó.",
+   "start": 34.636,
+   "end": 38.859
+  },
+  {
+   "scene": "cristal",
+   "text": "¿Quién era? Vincenzo Peruggia. ¡Había ayudado a montar el cristal del cuadro!",
+   "start": 39.209,
+   "end": 43.608
+  },
+  {
+   "scene": "mesa",
+   "text": "Un detective fue a su casa. Y se cuenta que escribió el informe… sobre la mesa que tapaba el cuadro.",
+   "start": 43.808,
+   "end": 49.591
+  },
+  {
+   "scene": "florencia",
+   "text": "Cayó dos años después, él solito, al ofrecérselo a un anticuario de Florencia.",
+   "start": 49.941,
+   "end": 54.718
+  },
+  {
+   "scene": "carcel",
+   "text": "¿Su castigo? Unos siete meses de cárcel.",
+   "start": 54.918,
+   "end": 57.094
+  },
+  {
+   "scene": "fama",
+   "text": "¿La ironía? Aquel robo convirtió a la Mona Lisa en el cuadro más famoso del mundo.",
+   "start": 57.294,
+   "end": 61.765
+  },
+  {
+   "scene": "bucle",
+   "text": "Y todavía hoy, la pregunta es la misma…",
+   "start": 62.065,
+   "end": 64.182
+  }
+ ]
+}

@@ -424,3 +424,28 @@ PESTE = dict(
     titles_yt="¿Sobrevivirías a la peste negra en 1348? 🐀 #shorts",
     text_tt="",
 )
+
+MONALISA = dict(   # GOLPE MAESTRO · voz con voz_golpe.py (tercer valor = pausa en segundos)
+    name="G1_monalisa",
+    lines=[
+        ("mesa0", "¿Por qué la policía no encontró la Mona Lisa, si la tenía delante?", 0.35),
+        ("louvre", "París, mil novecientos once. Es lunes, y el Louvre está cerrado."),
+        ("bata", "Un hombre con bata blanca descuelga el cuadro… y se lo lleva.", 0.4),
+        ("puerta", "La salida está cerrada con llave. ¿Y quién le abre? ¡Un fontanero!", 0.45),
+        ("hueco", "El museo tarda más de un día en darse cuenta."),
+        ("mapa", "Registran coches, barcos y viajeros. Nada.", 0.55),
+        ("poeta", "Detienen a un poeta. E interrogan… ¡a Pablo Picasso!", 0.3),
+        ("cola", "Miles de personas hacen cola para ver… una pared vacía.", 0.35),
+        ("huella", "Pero el ladrón había dejado su huella en el cristal."),
+        ("ficha", "Y la policía ya la tenía, porque lo habían detenido antes."),
+        ("lista", "Compararon las huellas de los empleados. La suya… se les olvidó.", 0.35),
+        ("cristal", "¿Quién era? Vincenzo Peruggia. ¡Había ayudado a montar el cristal del cuadro!"),
+        ("mesa", "Un detective fue a su casa. Y se cuenta que escribió el informe… sobre la mesa que tapaba el cuadro.", 0.35),
+        ("florencia", "Cayó dos años después, él solito, al ofrecérselo a un anticuario de Florencia."),
+        ("carcel", "¿Su castigo? Unos siete meses de cárcel."),
+        ("fama", "¿La ironía? Aquel robo convirtió a la Mona Lisa en el cuadro más famoso del mundo.", 0.3),
+        ("bucle", "Y todavía hoy, la pregunta es la misma…", 0.1),
+    ],
+    titles_yt="¿Por qué la policía no encontró la Mona Lisa si la tenía delante? #shorts",
+    text_tt="",
+)
