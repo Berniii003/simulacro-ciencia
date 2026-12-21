@@ -1,0 +1,719 @@
+{
+ "duration": 542.0424166666667,
+ "cues": [
+  {
+   "scene": "frio",
+   "text": "Tu billete de tercera acaba de decidir si vives o mueres.",
+   "start": 0.15,
+   "end": 3.806
+  },
+  {
+   "scene": "frio",
+   "text": "Estás en el Titanic. Es la noche del catorce de abril de mil novecientos doce.",
+   "start": 4.086,
+   "end": 9.091
+  },
+  {
+   "scene": "frio",
+   "text": "El barco más grande del mundo se está hundiendo, y tú estás en el peor sitio posible.",
+   "start": 9.371,
+   "end": 14.668
+  },
+  {
+   "scene": "frio",
+   "text": "Abajo del todo. En un extremo del barco. Lejos, muy lejos de los botes.",
+   "start": 14.948,
+   "end": 19.485
+  },
+  {
+   "scene": "frio",
+   "text": "Esta noche van a morir casi mil quinientas personas.",
+   "start": 19.765,
+   "end": 23.085
+  },
+  {
+   "scene": "frio",
+   "text": "Al final sabrás cuántas posibilidades tenías tú… y la razón de verdad, la que casi nadie cuenta.",
+   "start": 23.365,
+   "end": 29.309
+  },
+  {
+   "scene": "frio",
+   "text": "Esto es Billete Solo Ida, episodio uno. Y el barco zarpa ya.",
+   "start": 29.589,
+   "end": 33.55
+  },
+  {
+   "scene": "muelle",
+   "text": "Diez de abril. Puerto de Southampton, Inglaterra. Mediodía.",
+   "start": 33.83,
+   "end": 37.342
+  },
+  {
+   "scene": "muelle",
+   "text": "Llevas una maleta de cartón con todo lo que tienes.",
+   "start": 37.622,
+   "end": 40.75
+  },
+  {
+   "scene": "muelle",
+   "text": "Vas a América a empezar de cero, como cientos de familias que suben contigo.",
+   "start": 41.03,
+   "end": 45.8
+  },
+  {
+   "scene": "muelle",
+   "text": "Esa noche el barco para en Cherburgo, en Francia, y al día siguiente en Queenstown, en Irlanda.",
+   "start": 46.08,
+   "end": 51.555
+  },
+  {
+   "scene": "muelle",
+   "text": "Luego, mar abierto rumbo a Nueva York.",
+   "start": 51.835,
+   "end": 54.302
+  },
+  {
+   "scene": "billete",
+   "text": "En tu billete pone tercera clase. Parece solo un precio.",
+   "start": 54.582,
+   "end": 58.286
+  },
+  {
+   "scene": "billete",
+   "text": "Pero ese papel ya ha decidido dónde dormirás, por qué escaleras puedes subir… y a qué distancia estarás de un bote.",
+   "start": 58.566,
+   "end": 65.403
+  },
+  {
+   "scene": "billete",
+   "text": "A bordo hay unas dos mil doscientas personas. Tú eres una de las setecientas de tercera.",
+   "start": 65.683,
+   "end": 71.414
+  },
+  {
+   "scene": "tercera",
+   "text": "Tu camarote está en las cubiertas bajas, en un extremo del barco.",
+   "start": 71.694,
+   "end": 75.609
+  },
+  {
+   "scene": "tercera",
+   "text": "Literas de hierro, paredes blancas y el zumbido de las máquinas, día y noche.",
+   "start": 75.889,
+   "end": 80.461
+  },
+  {
+   "scene": "tercera",
+   "text": "Para la época, la tercera del Titanic es de las mejores del Atlántico. Hay comedor, manteles y agua corriente.",
+   "start": 80.741,
+   "end": 87.623
+  },
+  {
+   "scene": "tercera",
+   "text": "Durante cuatro días, todo va bien.",
+   "start": 87.903,
+   "end": 90.22
+  },
+  {
+   "scene": "avisos",
+   "text": "Catorce de abril. Domingo. Hace un frío que corta la cara.",
+   "start": 90.5,
+   "end": 94.198
+  },
+  {
+   "scene": "avisos",
+   "text": "Esa tarde, otros barcos avisan por radio: hay hielo en la ruta.",
+   "start": 94.478,
+   "end": 98.435
+  },
+  {
+   "scene": "avisos",
+   "text": "Antes de las siete y media, el Titanic ya ha recibido cinco avisos.",
+   "start": 98.715,
+   "end": 102.931
+  },
+  {
+   "scene": "avisos",
+   "text": "Pero el mar está liso como un espejo. No hay luna. Y el barco no frena.",
+   "start": 103.211,
+   "end": 107.505
+  },
+  {
+   "scene": "avisos",
+   "text": "Tú te vas a dormir. No sabes nada de esos avisos.",
+   "start": 107.785,
+   "end": 111.179
+  },
+  {
+   "scene": "vigia",
+   "text": "Arriba, en la cofa del mástil, dos vigías miran la oscuridad.",
+   "start": 111.459,
+   "end": 115.249
+  },
+  {
+   "scene": "vigia",
+   "text": "Poco antes de las doce menos veinte, uno de ellos, Frederick Fleet, ve una sombra delante.",
+   "start": 115.529,
+   "end": 121.045
+  },
+  {
+   "scene": "vigia",
+   "text": "Toca la campana tres veces. Coge el teléfono.",
+   "start": 121.325,
+   "end": 124.241
+  },
+  {
+   "scene": "vigia",
+   "text": "Iceberg, justo delante.",
+   "start": 124.521,
+   "end": 126.177
+  },
+  {
+   "scene": "choque",
+   "text": "El barco gira. Durante unos segundos eternos parece que lo va a esquivar.",
+   "start": 126.457,
+   "end": 130.93
+  },
+  {
+   "scene": "choque",
+   "text": "No lo esquiva. Lo roza por el costado derecho.",
+   "start": 131.21,
+   "end": 134.082
+  },
+  {
+   "scene": "choque",
+   "text": "Y aquí viene lo extraño: tú, abajo, casi no notas nada.",
+   "start": 134.362,
+   "end": 137.917
+  },
+  {
+   "scene": "choque",
+   "text": "Un temblor. Un chirrido largo, como una cadena arrastrada por debajo del suelo.",
+   "start": 138.197,
+   "end": 143.084
+  },
+  {
+   "scene": "hielo",
+   "text": "Algunos pasajeros suben a mirar. En la cubierta de proa han caído trozos de hielo.",
+   "start": 143.364,
+   "end": 148.476
+  },
+  {
+   "scene": "hielo",
+   "text": "Hay quien los coge y juega con ellos, como si fuera nieve.",
+   "start": 148.756,
+   "end": 152.054
+  },
+  {
+   "scene": "hielo",
+   "text": "Nadie grita. Nadie corre. El barco es insumergible, ¿no?",
+   "start": 152.334,
+   "end": 155.881
+  },
+  {
+   "scene": "hielo",
+   "text": "Pero unos metros por debajo de tus pies, el mar ya está entrando.",
+   "start": 156.161,
+   "end": 160.137
+  },
+  {
+   "scene": "compart",
+   "text": "El casco está dividido en compartimentos estancos.",
+   "start": 160.417,
+   "end": 163.78
+  },
+  {
+   "scene": "compart",
+   "text": "El Titanic puede flotar con cuatro inundados.",
+   "start": 164.06,
+   "end": 166.762
+  },
+  {
+   "scene": "compart",
+   "text": "El iceberg ha abierto cinco.",
+   "start": 167.042,
+   "end": 168.997
+  },
+  {
+   "scene": "compart",
+   "text": "Es como una cubitera inclinada: el agua llena uno, rebosa al siguiente, y al siguiente.",
+   "start": 169.277,
+   "end": 174.648
+  },
+  {
+   "scene": "andrews",
+   "text": "El hombre que diseñó el barco, Thomas Andrews, baja a ver los daños.",
+   "start": 174.928,
+   "end": 178.824
+  },
+  {
+   "scene": "andrews",
+   "text": "Hace sus cálculos. Al Titanic le quedan una o dos horas.",
+   "start": 179.104,
+   "end": 182.873
+  },
+  {
+   "scene": "andrews",
+   "text": "Una o dos horas. Para más de dos mil personas, en mitad del Atlántico Norte.",
+   "start": 183.153,
+   "end": 187.902
+  },
+  {
+   "scene": "andrews",
+   "text": "Y entonces llega la pregunta que lo cambia todo: ¿cuántos botes hay?",
+   "start": 188.182,
+   "end": 192.354
+  },
+  {
+   "scene": "botes",
+   "text": "Hay veinte botes salvavidas.",
+   "start": 192.634,
+   "end": 194.675
+  },
+  {
+   "scene": "botes",
+   "text": "Si los llenas hasta el último asiento, caben mil ciento setenta y ocho personas.",
+   "start": 194.955,
+   "end": 199.939
+  },
+  {
+   "scene": "botes",
+   "text": "A bordo hay dos mil doscientas.",
+   "start": 200.219,
+   "end": 202.302
+  },
+  {
+   "scene": "botes",
+   "text": "Haz la cuenta. Aunque todo saliera perfecto, casi la mitad no tendría sitio.",
+   "start": 202.582,
+   "end": 207.417
+  },
+  {
+   "scene": "reglas",
+   "text": "Y lo peor es que era legal.",
+   "start": 207.697,
+   "end": 209.402
+  },
+  {
+   "scene": "reglas",
+   "text": "Las normas británicas pedían dieciséis botes para un barco así, con sitio para unas novecientas sesenta personas.",
+   "start": 209.682,
+   "end": 217.013
+  },
+  {
+   "scene": "reglas",
+   "text": "El Titanic llevaba cuatro más de los obligatorios. Cumplía la ley. El problema era la ley.",
+   "start": 217.293,
+   "end": 222.736
+  },
+  {
+   "scene": "mapa",
+   "text": "Mientras tanto, tú sigues abajo.",
+   "start": 223.016,
+   "end": 225.099
+  },
+  {
+   "scene": "mapa",
+   "text": "Los botes están en la cubierta más alta, junto a las chimeneas.",
+   "start": 225.379,
+   "end": 229.062
+  },
+  {
+   "scene": "mapa",
+   "text": "Para llegar tienes que subir varias cubiertas por pasillos que nunca has recorrido.",
+   "start": 229.342,
+   "end": 234.263
+  },
+  {
+   "scene": "mapa",
+   "text": "Escaleras que acaban en puertas. Pasillos que dan la vuelta. Carteles en inglés que muchos de tus vecinos no saben leer.",
+   "start": 234.543,
+   "end": 241.896
+  },
+  {
+   "scene": "mapa",
+   "text": "Y nadie te ha enseñado el camino, porque en todo el viaje no se ha hecho ni un solo simulacro con los botes.",
+   "start": 242.176,
+   "end": 248.418
+  },
+  {
+   "scene": "siete",
+   "text": "A las doce y veinte se ordena preparar los botes.",
+   "start": 248.698,
+   "end": 251.848
+  },
+  {
+   "scene": "siete",
+   "text": "A las doce y cuarenta y cinco baja el primero, el número siete.",
+   "start": 252.128,
+   "end": 255.949
+  },
+  {
+   "scene": "siete",
+   "text": "Tiene sitio para sesenta y cinco personas.",
+   "start": 256.229,
+   "end": 258.993
+  },
+  {
+   "scene": "siete",
+   "text": "Baja con veintisiete.",
+   "start": 259.272,
+   "end": 260.905
+  },
+  {
+   "scene": "siete",
+   "text": "Mucha gente no quiere subir. El barco está iluminado y caliente. El bote es una cáscara colgando sobre el mar negro.",
+   "start": 261.185,
+   "end": 268.452
+  },
+  {
+   "scene": "cohetes",
+   "text": "A esa misma hora sube el primer cohete de socorro. Estalla en blanco sobre el barco.",
+   "start": 268.732,
+   "end": 273.759
+  },
+  {
+   "scene": "cohetes",
+   "text": "En el horizonte se ven las luces de otro barco, el Californian.",
+   "start": 274.039,
+   "end": 277.743
+  },
+  {
+   "scene": "cohetes",
+   "text": "Su único radiotelegrafista se acaba de ir a dormir. Desde allí ven luces en el cielo. Y no vienen.",
+   "start": 278.023,
+   "end": 284.156
+  },
+  {
+   "scene": "cohetes",
+   "text": "El barco que sí viene, el Carpathia, está a noventa y tres kilómetros. Necesita casi cuatro horas.",
+   "start": 284.436,
+   "end": 290.529
+  },
+  {
+   "scene": "cohetes",
+   "text": "Al Titanic le quedan menos de dos.",
+   "start": 290.809,
+   "end": 293.106
+  },
+  {
+   "scene": "escalera",
+   "text": "Pasa la una de la madrugada. La proa se hunde y el suelo se inclina.",
+   "start": 293.386,
+   "end": 297.501
+  },
+  {
+   "scene": "escalera",
+   "text": "Tú por fin has encontrado una escalera que sube.",
+   "start": 297.781,
+   "end": 300.81
+  },
+  {
+   "scene": "escalera",
+   "text": "Hay gente cargando maletas. Familias que no quieren separarse. Alguien que vuelve a por lo que se ha dejado.",
+   "start": 301.09,
+   "end": 307.564
+  },
+  {
+   "scene": "escalera",
+   "text": "Cada minuto que pierdes aquí abajo es un bote que se va sin ti.",
+   "start": 307.844,
+   "end": 311.731
+  },
+  {
+   "scene": "giro",
+   "text": "Seguro que has visto la película. Las rejas cerradas. La tercera clase encerrada abajo.",
+   "start": 312.011,
+   "end": 317.528
+  },
+  {
+   "scene": "giro",
+   "text": "Pues aquí viene lo incómodo.",
+   "start": 317.808,
+   "end": 319.635
+  },
+  {
+   "scene": "giro",
+   "text": "La investigación británica de mil novecientos doce estudió esa acusación. Y concluyó que no hubo ningún intento de retener a la tercera clase.",
+   "start": 319.915,
+   "end": 329.081
+  },
+  {
+   "scene": "giro",
+   "text": "Lo que te mata no es un candado. Es el mapa.",
+   "start": 329.361,
+   "end": 332.233
+  },
+  {
+   "scene": "giro",
+   "text": "Tu camarote está en un extremo. Los botes, arriba. Y tú vas tarde, cargado, sin saber el camino ni el idioma.",
+   "start": 332.513,
+   "end": 339.285
+  },
+  {
+   "scene": "giro",
+   "text": "Algunos historiadores creen que aquella conclusión fue demasiado amable. Pero aunque no hubiera ni una reja, la distancia ya juega contra ti.",
+   "start": 339.565,
+   "end": 348.012
+  },
+  {
+   "scene": "segunda",
+   "text": "Y hay un dato que casi nadie cuenta.",
+   "start": 348.292,
+   "end": 350.674
+  },
+  {
+   "scene": "segunda",
+   "text": "Los hombres de segunda clase, con los camarotes más cerca de los botes, sobrevivieron menos que los de tercera.",
+   "start": 350.954,
+   "end": 357.453
+  },
+  {
+   "scene": "segunda",
+   "text": "Solo uno de cada doce.",
+   "start": 357.733,
+   "end": 359.381
+  },
+  {
+   "scene": "segunda",
+   "text": "Porque esa noche había una regla más fuerte que el billete: mujeres y niños primero. Y muchos la cumplieron hasta el final.",
+   "start": 359.661,
+   "end": 367.183
+  },
+  {
+   "scene": "inclina",
+   "text": "Las dos de la madrugada. Los botes casi se han acabado.",
+   "start": 367.463,
+   "end": 370.996
+  },
+  {
+   "scene": "inclina",
+   "text": "El agua sube por las escaleras que tú acabas de subir.",
+   "start": 371.276,
+   "end": 374.724
+  },
+  {
+   "scene": "inclina",
+   "text": "La gente se va hacia la popa, la parte que todavía sigue fuera del agua.",
+   "start": 375.004,
+   "end": 379.432
+  },
+  {
+   "scene": "plegable",
+   "text": "A las dos y cinco baja el último bote que consigue salir: un plegable de lona.",
+   "start": 379.712,
+   "end": 384.547
+  },
+  {
+   "scene": "plegable",
+   "text": "Quedan unas mil quinientas personas a bordo.",
+   "start": 384.827,
+   "end": 387.62
+  },
+  {
+   "scene": "plegable",
+   "text": "Y ya no hay más botes.",
+   "start": 387.9,
+   "end": 389.556
+  },
+  {
+   "scene": "rotura",
+   "text": "Hacia las dos y cuarto, la popa se levanta en el aire. Las luces parpadean y se apagan.",
+   "start": 389.836,
+   "end": 395.354
+  },
+  {
+   "scene": "rotura",
+   "text": "Se oye un estruendo como un trueno. El barco se parte en dos.",
+   "start": 395.634,
+   "end": 399.402
+  },
+  {
+   "scene": "rotura",
+   "text": "La popa se queda un momento de pie, como un edificio negro… y se hunde.",
+   "start": 399.682,
+   "end": 403.813
+  },
+  {
+   "scene": "agua",
+   "text": "Dos y veinte de la madrugada. El Titanic desaparece.",
+   "start": 404.093,
+   "end": 407.541
+  },
+  {
+   "scene": "agua",
+   "text": "Si estás en el agua, lo primero no es el miedo. Es el golpe.",
+   "start": 407.821,
+   "end": 411.526
+  },
+  {
+   "scene": "agua",
+   "text": "El mar está a dos grados bajo cero. No se congela solo porque es agua salada.",
+   "start": 411.806,
+   "end": 416.769
+  },
+  {
+   "scene": "agua",
+   "text": "Tu cuerpo da una bocanada sin querer. El corazón se dispara. No controlas la respiración.",
+   "start": 417.049,
+   "end": 422.842
+  },
+  {
+   "scene": "helada",
+   "text": "En pocos minutos tus brazos ya no obedecen. Dejas de poder nadar.",
+   "start": 423.122,
+   "end": 427.487
+  },
+  {
+   "scene": "helada",
+   "text": "La mayoría no aguanta más de quince o treinta minutos.",
+   "start": 427.767,
+   "end": 431.28
+  },
+  {
+   "scene": "helada",
+   "text": "Alrededor, cientos de personas piden ayuda a gritos. Los botes están ahí, a unos cientos de metros, medio vacíos.",
+   "start": 431.56,
+   "end": 438.678
+  },
+  {
+   "scene": "helada",
+   "text": "Casi ninguno vuelve. Tienen miedo de que la gente desesperada los vuelque.",
+   "start": 438.958,
+   "end": 443.415
+  },
+  {
+   "scene": "catorce",
+   "text": "Solo uno da la vuelta. El bote catorce, del oficial Harold Lowe.",
+   "start": 443.695,
+   "end": 447.805
+  },
+  {
+   "scene": "catorce",
+   "text": "Lowe espera a que los gritos se apaguen. Llega hacia las tres.",
+   "start": 448.085,
+   "end": 451.576
+  },
+  {
+   "scene": "catorce",
+   "text": "Saca a cuatro hombres del agua. Uno muere poco después.",
+   "start": 451.856,
+   "end": 455.176
+  },
+  {
+   "scene": "catorce",
+   "text": "Cuatro. De cientos.",
+   "start": 455.456,
+   "end": 456.75
+  },
+  {
+   "scene": "carpathia",
+   "text": "En los botes, las horas no pasan. Nadie habla. Solo se oye el agua.",
+   "start": 457.03,
+   "end": 461.155
+  },
+  {
+   "scene": "carpathia",
+   "text": "Hacia las cuatro de la madrugada aparecen unas luces en el horizonte. Es el Carpathia.",
+   "start": 461.435,
+   "end": 466.889
+  },
+  {
+   "scene": "carpathia",
+   "text": "Recoge a unas setecientas personas. Casi todas, de los botes.",
+   "start": 467.169,
+   "end": 471.172
+  },
+  {
+   "scene": "cuentas",
+   "text": "Ahora sí. Vamos con la pregunta del principio.",
+   "start": 471.452,
+   "end": 474.239
+  },
+  {
+   "scene": "cuentas",
+   "text": "En primera clase se salvaron seis de cada diez pasajeros.",
+   "start": 474.519,
+   "end": 478.223
+  },
+  {
+   "scene": "cuentas",
+   "text": "En segunda, cuatro de cada diez.",
+   "start": 478.503,
+   "end": 480.544
+  },
+  {
+   "scene": "cuentas",
+   "text": "En tercera, tu clase, uno de cada cuatro.",
+   "start": 480.824,
+   "end": 483.525
+  },
+  {
+   "scene": "cuentas",
+   "text": "Pero el billete no es lo único que cuenta. Si eres mujer en primera, te salvas casi seguro: ciento cuarenta de ciento cuarenta y cuatro.",
+   "start": 483.805,
+   "end": 492.361
+  },
+  {
+   "scene": "cuentas",
+   "text": "Si eres mujer en tercera, es lanzar una moneda. Menos de la mitad.",
+   "start": 492.641,
+   "end": 496.848
+  },
+  {
+   "scene": "cuentas",
+   "text": "Y si eres un hombre en tercera… uno de cada seis.",
+   "start": 497.128,
+   "end": 500.064
+  },
+  {
+   "scene": "cuentas",
+   "text": "Así que la respuesta honesta es esta: probablemente, no sobrevivirías.",
+   "start": 500.344,
+   "end": 504.625
+  },
+  {
+   "scene": "millvina",
+   "text": "Pero esa noche, en tercera clase, viajaba un bebé de nueve semanas. Se llamaba Millvina Dean.",
+   "start": 504.905,
+   "end": 510.755
+  },
+  {
+   "scene": "millvina",
+   "text": "Su padre no sobrevivió. Ella sí.",
+   "start": 511.035,
+   "end": 513.133
+  },
+  {
+   "scene": "millvina",
+   "text": "Millvina vivió noventa y siete años. Murió en dos mil nueve, y fue la última superviviente del Titanic.",
+   "start": 513.413,
+   "end": 519.869
+  },
+  {
+   "scene": "millvina",
+   "text": "La última persona viva de aquel barco… venía de tercera clase.",
+   "start": 520.149,
+   "end": 524.095
+  },
+  {
+   "scene": "final",
+   "text": "El próximo billete es todavía peor.",
+   "start": 524.375,
+   "end": 526.927
+  },
+  {
+   "scene": "final",
+   "text": "Francia, mil ochocientos dieciséis. Tu fragata encalla, no hay botes para todos, y a ti te toca una balsa de madera con ciento cuarenta y seis personas más.",
+   "start": 527.207,
+   "end": 536.97
+  },
+  {
+   "scene": "final",
+   "text": "Trece días después, solo quedan quince. ¿Serías uno de ellos?",
+   "start": 537.25,
+   "end": 541.162
+  }
+ ]
+}
