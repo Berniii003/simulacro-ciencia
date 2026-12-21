@@ -376,3 +376,51 @@ INSOMNIO = dict(
     titles_yt="¿Qué le pasa a tu cuerpo si no duermes en 11 días? 😵 #shorts",
     text_tt="¿Qué le pasa a tu cuerpo si no duermes en 11 días? Divulgación con fuentes; no es consejo médico. #cuerpohumano #sueño #ciencia",
 )
+
+EVEREST = dict(
+    name="C3_everest",
+    hook="¿QUÉ LE PASA A TU CUERPO A 8.000 METROS SIN OXÍGENO?",
+    lines=[
+        ("cumbre", "¿Qué le pasa a tu cuerpo a ocho mil metros sin oxígeno?"),
+        ("golpe", "Si te soltaran allí de golpe, en tres minutos no pensarías con claridad."),
+        ("aire", "El aire sigue teniendo oxígeno. Pero cada bocanada trae solo un tercio."),
+        ("jadeo", "Jadeas como si corrieras. Y tu sangre no se llena."),
+        ("corazon", "Tu corazón se acelera para repartir lo poco que llega."),
+        ("sangre", "Unos médicos sacaron sangre a escaladores a ocho mil cuatrocientos metros."),
+        ("sangre", "Ese oxígeno, abajo, solo se ve en pacientes a punto de morir."),
+        ("giro", "Pero estaban despiertos. Hablando. Caminando."),
+        ("globulos", "Porque en semanas, tu cuerpo fabrica más glóbulos rojos y la sangre se espesa."),
+        ("messner", "Así subieron Messner y Habeler en mil novecientos setenta y ocho, sin botellas de oxígeno."),
+        ("cerebro", "Pero allí arriba tu cerebro te engaña: decides peor… y no te das cuenta."),
+        ("edema", "Y tus vasos pierden líquido: en los pulmones o en el cerebro."),
+        ("zona", "Por eso la llaman zona de la muerte: allí tu cuerpo no se recupera. Solo se gasta."),
+        ("reloj", "Cada hora cuenta: todos quieren bajar."),
+        ("final", "Y ahora que lo sabes, vuelve a preguntártelo…"),
+    ],
+    titles_yt="¿Qué le pasa a tu cuerpo a 8.000 metros sin oxígeno? 🏔️ #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo a 8.000 metros sin oxígeno? Divulgación con fuentes; no es consejo médico. #cuerpohumano #everest #ciencia",
+)
+
+PESTE = dict(
+    name="B3_peste",
+    lines=[
+        ("hook", "¿Sobrevivirías a la peste negra en mil trescientos cuarenta y ocho?"),
+        ("barcos", "Barcos genoveses llegan a Sicilia. Traen grano… y algo más."),
+        ("bultos", "Primero, fiebre altísima. Luego, bultos negros en axilas e ingles."),
+        ("dias", "En tres a cinco días puedes estar muerto."),
+        ("florencia", "En Florencia, casi seis de cada diez vecinos morirán."),
+        ("medicos", "Los médicos culpan al aire podrido. O a un cometa."),
+        ("remedios", "Te mandan quemar hierbas, oler flores… y rezar."),
+        ("flagelantes", "Por las calles, procesiones de hombres que se azotan pidiendo perdón."),
+        ("giro", "Pero el asesino no estaba en el aire."),
+        ("pulga", "Era una bacteria en las pulgas de las ratas que dormían contigo."),
+        ("pulga", "Y si llegaba a los pulmones, saltaba de persona a persona con una tos."),
+        ("europa", "Entre un tercio y la mitad de Europa murió en solo cuatro años."),
+        ("rey", "Ni los reyes se salvan: Alfonso once de Castilla murió de peste."),
+        ("salarios", "Si sobrevivías, faltaban tantos brazos que tu sueldo se disparaba."),
+        ("final", "Boccaccio imaginó a diez jóvenes huyendo de Florencia para salvarse."),
+        ("final", "Tú, ¿huirías o te quedarías? Piénsalo antes de contestar…"),
+    ],
+    titles_yt="¿Sobrevivirías a la peste negra en 1348? 🐀 #shorts",
+    text_tt="",
+)

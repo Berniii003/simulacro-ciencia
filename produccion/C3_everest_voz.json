@@ -1,0 +1,95 @@
+{
+ "duration": 64.18529166666667,
+ "cues": [
+  {
+   "scene": "cumbre",
+   "text": "¿Qué le pasa a tu cuerpo a ocho mil metros sin oxígeno?",
+   "start": 0.15,
+   "end": 3.424
+  },
+  {
+   "scene": "golpe",
+   "text": "Si te soltaran allí de golpe, en tres minutos no pensarías con claridad.",
+   "start": 3.704,
+   "end": 8.24
+  },
+  {
+   "scene": "aire",
+   "text": "El aire sigue teniendo oxígeno. Pero cada bocanada trae solo un tercio.",
+   "start": 8.52,
+   "end": 13.142
+  },
+  {
+   "scene": "jadeo",
+   "text": "Jadeas como si corrieras. Y tu sangre no se llena.",
+   "start": 13.422,
+   "end": 16.55
+  },
+  {
+   "scene": "corazon",
+   "text": "Tu corazón se acelera para repartir lo poco que llega.",
+   "start": 16.83,
+   "end": 20.316
+  },
+  {
+   "scene": "sangre",
+   "text": "Unos médicos sacaron sangre a escaladores a ocho mil cuatrocientos metros.",
+   "start": 20.596,
+   "end": 25.45
+  },
+  {
+   "scene": "sangre",
+   "text": "Ese oxígeno, abajo, solo se ve en pacientes a punto de morir.",
+   "start": 25.73,
+   "end": 29.636
+  },
+  {
+   "scene": "giro",
+   "text": "Pero estaban despiertos. Hablando. Caminando.",
+   "start": 29.916,
+   "end": 32.72
+  },
+  {
+   "scene": "globulos",
+   "text": "Porque en semanas, tu cuerpo fabrica más glóbulos rojos y la sangre se espesa.",
+   "start": 33.0,
+   "end": 37.677
+  },
+  {
+   "scene": "messner",
+   "text": "Así subieron Messner y Habeler en mil novecientos setenta y ocho, sin botellas de oxígeno.",
+   "start": 37.957,
+   "end": 43.453
+  },
+  {
+   "scene": "cerebro",
+   "text": "Pero allí arriba tu cerebro te engaña: decides peor… y no te das cuenta.",
+   "start": 43.733,
+   "end": 48.347
+  },
+  {
+   "scene": "edema",
+   "text": "Y tus vasos pierden líquido: en los pulmones o en el cerebro.",
+   "start": 48.627,
+   "end": 52.374
+  },
+  {
+   "scene": "zona",
+   "text": "Por eso la llaman zona de la muerte: allí tu cuerpo no se recupera. Solo se gasta.",
+   "start": 52.654,
+   "end": 57.701
+  },
+  {
+   "scene": "reloj",
+   "text": "Cada hora cuenta: todos quieren bajar.",
+   "start": 57.981,
+   "end": 60.484
+  },
+  {
+   "scene": "final",
+   "text": "Y ahora que lo sabes, vuelve a preguntártelo…",
+   "start": 60.764,
+   "end": 63.465
+  }
+ ]
+}
