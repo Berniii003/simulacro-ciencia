@@ -1,0 +1,101 @@
+{
+ "duration": 64.74979166666667,
+ "cues": [
+  {
+   "scene": "reloj",
+   "text": "¿Qué le pasa a tu cuerpo si no duermes en once días?",
+   "start": 0.15,
+   "end": 3.391
+  },
+  {
+   "scene": "record",
+   "text": "Un chico de diecisiete años lo hizo en el sesenta y cuatro. El final, nadie lo vio venir.",
+   "start": 3.671,
+   "end": 9.352
+  },
+  {
+   "scene": "dia3",
+   "text": "Al tercer día llegan las náuseas. Y tu memoria empieza a fallar.",
+   "start": 9.632,
+   "end": 13.627
+  },
+  {
+   "scene": "humor",
+   "text": "Cada hora despierto te vuelve más irritable: explotas por nada.",
+   "start": 13.907,
+   "end": 17.945
+  },
+  {
+   "scene": "alucina",
+   "text": "Después, la paranoia. Y las alucinaciones: ves cosas que no están.",
+   "start": 18.225,
+   "end": 22.612
+  },
+  {
+   "scene": "giro",
+   "text": "Pero lo más raro es lo que no pasa.",
+   "start": 22.892,
+   "end": 25.247
+  },
+  {
+   "scene": "pinball",
+   "text": "Por fuera pareces casi normal: el día diez ganaba al pinball a su médico.",
+   "start": 25.527,
+   "end": 30.099
+  },
+  {
+   "scene": "neuronas",
+   "text": "El truco está dentro de tu cabeza.",
+   "start": 30.379,
+   "end": 32.718
+  },
+  {
+   "scene": "neuronas",
+   "text": "En ratas agotadas, grupos de neuronas se apagan unos instantes… con los ojos abiertos.",
+   "start": 32.998,
+   "end": 38.281
+  },
+  {
+   "scene": "lentas",
+   "text": "En personas, una noche en vela vuelve tus neuronas lentas y débiles.",
+   "start": 38.561,
+   "end": 42.714
+  },
+  {
+   "scene": "lentas",
+   "text": "Como si hubieras bebido de más.",
+   "start": 42.994,
+   "end": 44.984
+  },
+  {
+   "scene": "trozos",
+   "text": "Tu cerebro se queda dormido a trozos, sin avisarte.",
+   "start": 45.264,
+   "end": 48.393
+  },
+  {
+   "scene": "resta",
+   "text": "El día once le piden restar de siete en siete desde cien.",
+   "start": 48.673,
+   "end": 52.322
+  },
+  {
+   "scene": "resta",
+   "text": "Llega a sesenta y cinco… y olvida qué hacía.",
+   "start": 52.602,
+   "end": 55.41
+  },
+  {
+   "scene": "guinness",
+   "text": "Hoy Guinness ni acepta este récord: es peligroso.",
+   "start": 55.69,
+   "end": 58.819
+  },
+  {
+   "scene": "final",
+   "text": "Décadas después, aquel chico que no quería dormir… empezó a sufrir insomnio.",
+   "start": 59.099,
+   "end": 63.87
+  }
+ ]
+}

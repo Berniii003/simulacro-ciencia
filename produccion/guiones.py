@@ -328,3 +328,28 @@ AGUJERO = dict(
     titles_yt="¿Y si un agujero negro cruzara el sistema solar? 🕳️ No lo verías venir #shorts",
     text_tt="¿Y si un agujero negro cruzara el sistema solar? 🕳️ No lo verías venir… y no se tragaría nada. El peligro es otro. #ciencia #espacio #agujeronegro #universo #parati",
 )
+
+INSOMNIO = dict(
+    name="C2_insomnio",
+    hook="¿QUÉ LE PASA A TU CUERPO SI NO DUERMES EN 11 DÍAS?",
+    lines=[
+        ("reloj", "¿Qué le pasa a tu cuerpo si no duermes en once días?"),
+        ("record", "Un chico de diecisiete años lo hizo en el sesenta y cuatro. El final, nadie lo vio venir."),
+        ("dia3", "Al tercer día llegan las náuseas. Y tu memoria empieza a fallar."),
+        ("humor", "Cada hora despierto te vuelve más irritable: explotas por nada."),
+        ("alucina", "Después, la paranoia. Y las alucinaciones: ves cosas que no están."),
+        ("giro", "Pero lo más raro es lo que no pasa."),
+        ("pinball", "Por fuera pareces casi normal: el día diez ganaba al pinball a su médico."),
+        ("neuronas", "El truco está dentro de tu cabeza."),
+        ("neuronas", "En ratas agotadas, grupos de neuronas se apagan unos instantes… con los ojos abiertos."),
+        ("lentas", "En personas, una noche en vela vuelve tus neuronas lentas y débiles."),
+        ("lentas", "Como si hubieras bebido de más."),
+        ("trozos", "Tu cerebro se queda dormido a trozos, sin avisarte."),
+        ("resta", "El día once le piden restar de siete en siete desde cien."),
+        ("resta", "Llega a sesenta y cinco… y olvida qué hacía."),
+        ("guinness", "Hoy Guinness ni acepta este récord: es peligroso."),
+        ("final", "Décadas después, aquel chico que no quería dormir… empezó a sufrir insomnio."),
+    ],
+    titles_yt="¿Qué le pasa a tu cuerpo si no duermes en 11 días? 😵 #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si no duermes en 11 días? Divulgación con fuentes; no es consejo médico. #cuerpohumano #sueño #ciencia",
+)
