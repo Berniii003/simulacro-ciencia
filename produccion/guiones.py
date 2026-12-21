@@ -304,3 +304,27 @@ GUSANO = dict(
           "Kip Thorne", "Interstellar", "Hawking", "materia exótica", "efecto Casimir", "relatividad", "física",
           "espacio", "ciencia", "qué pasaría si", "simulacro", "divulgación científica"],
 )
+
+AGUJERO = dict(
+    name="Y6_agujero_negro",
+    lines=[
+        ("cielo", "¿Y si un agujero negro cruzara el sistema solar?"),
+        ("cielo", "No lo verías venir. No brilla, no refleja nada."),
+        ("lente", "Solo verías estrellas deformadas… como a través de un vaso."),
+        ("galaxia", "Y en nuestra galaxia vagan unos cien millones."),
+        ("hubble", "En dos mil veintidós, el Hubble pilló a uno solitario."),
+        ("hubble", "Siete soles… comprimidos en una bola de cuarenta kilómetros."),
+        ("velocidad", "Y viaja a unos ciento ochenta mil kilómetros por hora."),
+        ("aspira", "Pensarías que se tragaría el Sol, los planetas… y a ti."),
+        ("freeze", "Pero no funciona así."),
+        ("orbita", "No aspira nada: de lejos atrae igual que una estrella de su masa."),
+        ("orbita", "Si el Sol fuera uno, la Tierra seguiría girando igual."),
+        ("tiron", "El peligro es que pase cerca: desordenaría las órbitas."),
+        ("tiron", "Podría alargar nuestro año, congelar la Tierra… o lanzarla fuera, a la oscuridad."),
+        ("espagueti", "Y si te acercaras, te estiraría como un espagueti."),
+        ("gaia", "Tranquilo: el más cercano conocido está a mil quinientos sesenta años luz."),
+        ("final", "Pero quedan millones sin descubrir… y nadie vería llegar uno que cruzara el sistema solar."),
+    ],
+    titles_yt="¿Y si un agujero negro cruzara el sistema solar? 🕳️ No lo verías venir #shorts",
+    text_tt="¿Y si un agujero negro cruzara el sistema solar? 🕳️ No lo verías venir… y no se tragaría nada. El peligro es otro. #ciencia #espacio #agujeronegro #universo #parati",
+)

@@ -1,0 +1,101 @@
+{
+ "duration": 62.003,
+ "cues": [
+  {
+   "scene": "cielo",
+   "text": "¿Y si un agujero negro cruzara el sistema solar?",
+   "start": 0.15,
+   "end": 3.097
+  },
+  {
+   "scene": "cielo",
+   "text": "No lo verías venir. No brilla, no refleja nada.",
+   "start": 3.377,
+   "end": 6.569
+  },
+  {
+   "scene": "lente",
+   "text": "Solo verías estrellas deformadas… como a través de un vaso.",
+   "start": 6.849,
+   "end": 10.426
+  },
+  {
+   "scene": "galaxia",
+   "text": "Y en nuestra galaxia vagan unos cien millones.",
+   "start": 10.706,
+   "end": 13.599
+  },
+  {
+   "scene": "hubble",
+   "text": "En dos mil veintidós, el Hubble pilló a uno solitario.",
+   "start": 13.879,
+   "end": 17.299
+  },
+  {
+   "scene": "hubble",
+   "text": "Siete soles… comprimidos en una bola de cuarenta kilómetros.",
+   "start": 17.579,
+   "end": 21.411
+  },
+  {
+   "scene": "velocidad",
+   "text": "Y viaja a unos ciento ochenta mil kilómetros por hora.",
+   "start": 21.691,
+   "end": 24.863
+  },
+  {
+   "scene": "aspira",
+   "text": "Pensarías que se tragaría el Sol, los planetas… y a ti.",
+   "start": 25.143,
+   "end": 28.55
+  },
+  {
+   "scene": "freeze",
+   "text": "Pero no funciona así.",
+   "start": 28.83,
+   "end": 30.442
+  },
+  {
+   "scene": "orbita",
+   "text": "No aspira nada: de lejos atrae igual que una estrella de su masa.",
+   "start": 30.722,
+   "end": 34.853
+  },
+  {
+   "scene": "orbita",
+   "text": "Si el Sol fuera uno, la Tierra seguiría girando igual.",
+   "start": 35.133,
+   "end": 38.579
+  },
+  {
+   "scene": "tiron",
+   "text": "El peligro es que pase cerca: desordenaría las órbitas.",
+   "start": 38.859,
+   "end": 42.265
+  },
+  {
+   "scene": "tiron",
+   "text": "Podría alargar nuestro año, congelar la Tierra… o lanzarla fuera, a la oscuridad.",
+   "start": 42.545,
+   "end": 47.359
+  },
+  {
+   "scene": "espagueti",
+   "text": "Y si te acercaras, te estiraría como un espagueti.",
+   "start": 47.639,
+   "end": 50.682
+  },
+  {
+   "scene": "gaia",
+   "text": "Tranquilo: el más cercano conocido está a mil quinientos sesenta años luz.",
+   "start": 50.962,
+   "end": 55.646
+  },
+  {
+   "scene": "final",
+   "text": "Pero quedan millones sin descubrir… y nadie vería llegar uno que cruzara el sistema solar.",
+   "start": 55.926,
+   "end": 61.123
+  }
+ ]
+}
