@@ -579,7 +579,6 @@ TITANIC = dict(
              "y las cifras reales de quién se salvó en cada clase. Billete Solo Ida, episodio 1: historia en segunda persona con fuentes.\n\n"
              "Fuentes:\n"
              "· British Wreck Commissioner's Inquiry (1912): pasajeros salvados por clase, botes y horarios, conclusiones sobre la tercera clase — titanicinquiry.org\n"
-             "· United States Senate Inquiry (1912) — titanicinquiry.org\n"
              "· National Geographic: «Despite the warning 'Iceberg, right ahead!' the Titanic was doomed»\n"
              "· History Hit: cronología del viaje inaugural del Titanic\n"
              "· Lifeboats of the Titanic y Titanic Lifeboat No. 14 (Wikipedia, con las investigaciones de 1912 como fuente)\n"
