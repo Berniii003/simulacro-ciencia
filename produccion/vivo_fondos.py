@@ -130,3 +130,62 @@ def noche_ciudad(cr, y=None, c0=(30, 16, 100), c1=(96, 40, 170), c2=(230, 90, 16
                     if (a * 7 + b * 3 + int(x)) % 4: caja(cr, x + 20 * u + a * 46 * u, yy + 30 * u + b * 70 * u, 26 * u, 36 * u, 4); plano(cr, (255, 226, 130) if (a + b + j) % 3 else (120, 200, 255), 4)
             x += w
     halo(cr, W / 2, y + 40, W * .7, (255, 150, 190), .25)
+
+# ---------- CUERPO EN JAQUE (C4 en adelante) ----------
+def carretera(cr, y=None):
+    """Campo de día visto de lado: cielo, colinas, praderas. La carretera y lo que pasa se dibuja en la escena (se mueve)."""
+    y = y or H * .64; grad(cr, 0, y, (40, 130, 245), (110, 205, 255), (220, 245, 255)); halo(cr, W * .8, y * .28, 300, (255, 246, 190), .9); elipse(cr, W * .8, y * .28, 80, 80); plano(cr, (255, 244, 190))
+    [nube(cr, W * a, y * b, e) for a, b, e in ((.18, .22, 1.1), (.55, .12, .8), (.9, .48, 1.3), (.35, .5, .7))]
+    g = np.random.default_rng(8)
+    for k, (c, h) in enumerate((((120, 200, 120), 330), ((70, 180, 90), 190))):
+        suave(cr, [(-W, 2 * H)] + [(-.3 * W + i * W * 1.6 / 8, y - h + 90 * g.random() + 60 * (i % 2)) for i in range(9)] + [(2 * W, 2 * H)]); vol(cr, c, 9, d=.03, som=.25)
+    for i in range(9): x = g.uniform(-.1, 1.1) * W; s = g.uniform(.5, .9); linea(cr, [(x, y - 40), (x, y - 40 - 70 * s)], 16 * s, (120, 70, 40)); elipse(cr, x, y - 60 - 110 * s, 60 * s, 74 * s); vol(cr, (40, 150, 70), 7)
+    cr.rectangle(-W, y - 40, 3 * W, 2 * H); vol(cr, (110, 200, 80), 9, som=0, brillo=False)
+def salon(cr, y=None, pared=(120, 30, 70)):
+    """Salón de banquete de un castillo: tapices, ventanas en arco y candelabros."""
+    y = y or H * .62; grad(cr, 0, y, osc(pared, .55), pared, cla(pared, .15)); u = min(W, H) / 1080
+    for i in range(-1, int(W / 120) + 2): caja(cr, i * 120, -H, 112, y + H, 4); plano(cr, cla(pared, .08), 0, .25)
+    for i, x in enumerate((W * .2, W * .8)):
+        vy = y - 760 * u; cr.move_to(x - 110 * u, vy + 420 * u); cr.line_to(x - 110 * u, vy + 110 * u); cr.curve_to(x - 110 * u, vy - 40 * u, x + 110 * u, vy - 40 * u, x + 110 * u, vy + 110 * u); cr.line_to(x + 110 * u, vy + 420 * u); cr.close_path(); vol(cr, (30, 30, 110), 12, brillo=False)
+        halo(cr, x + 30, vy + 120 * u, 140 * u, (255, 240, 180), .7); elipse(cr, x + 30, vy + 120 * u, 34 * u, 34 * u); plano(cr, (255, 244, 200)); linea(cr, [(x, vy + 20 * u), (x, vy + 420 * u)], 14, (210, 160, 60))
+    with en(cr, W * .5, y - 640 * u, u):
+        caja(cr, -150, -260, 300, 380, 10); vol(cr, (40, 120, 90), 10); caja(cr, -120, -230, 240, 320, 8); vol(cr, (230, 180, 60), 7); corazon(cr, 0, -80, 1.1, "feliz"); [linea(cr, [(q, 120), (q, 170)], 12, (230, 180, 60)) for q in range(-130, 150, 40)]
+    for x in (W * .35, W * .65):
+        with en(cr, x, y - 300 * u, u): caja(cr, -14, -40, 28, 140, 6); vol(cr, (230, 180, 60), 6); [(caja(cr, q - 9, -110, 18, 70, 6), vol(cr, BLANCO, 5), halo(cr, q, -130, 60, (255, 210, 120), .8), elipse(cr, q, -126, 9, 16), plano(cr, NARANJA)) for q in (-50, 0, 50)]; linea(cr, [(-50, -40), (50, -40)], 12, (230, 180, 60))
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (150, 90, 60), 9, som=0, brillo=False); [linea(cr, [(-W, y + 60 + i * i * 22), (2 * W, y + 60 + i * i * 22)], 5, osc((150, 90, 60), .4), .7) for i in range(1, 9)]
+def laboratorio(cr, y=None, pared=(40, 180, 190)):
+    """Laboratorio: azulejos turquesa, estanterías con frascos de colores y una pizarra."""
+    y = y or H * .64; grad(cr, 0, y, osc(pared, .3), pared, cla(pared, .2)); u = min(W, H) / 1080
+    for i in range(-1, int(W / 90) + 2):
+        for j in range(int(y / 90) + 1): caja(cr, i * 90 + 4, j * 90 + 4, 82, 82, 8); plano(cr, cla(pared, .15), 0, .35)
+    for k, sy in enumerate((y - 760 * u, y - 520 * u)):
+        caja(cr, -40, sy, W + 80, 26, 6); vol(cr, MADERA, 7)
+        for i in range(9):
+            x = 60 + i * W / 8.5 + 30 * k; c = ((255, 90, 120), (255, 200, 40), (120, 220, 90), (150, 110, 255))[(i + k) % 4]; h = 70 + 30 * ((i * 7 + k) % 3)
+            if i % 2: elipse(cr, x, sy - 40, 38, 40); vol(cr, cla(c, .3), 7); caja(cr, x - 12, sy - 96, 24, 30, 5); vol(cr, BLANCO, 5)
+            else: caja(cr, x - 24, sy - h, 48, h, 10); vol(cr, cla(c, .3), 7); caja(cr, x - 24, sy - h * .55, 48, h * .55, 10); plano(cr, c, 0, .8)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (230, 232, 250), 9, som=0, brillo=False); damas(cr, y, (236, 238, 252), (180, 200, 236))
+def bano(cr, y=None, pared=(90, 200, 230)):
+    """Cuarto de baño: azulejos, espejo redondo y la puerta con el muñequito."""
+    y = y or H * .64; grad(cr, 0, y, osc(pared, .25), pared, cla(pared, .25)); u = min(W, H) / 1080
+    for i in range(-1, int(W / 110) + 2):
+        for j in range(int(y / 110) + 1): caja(cr, i * 110 + 5, j * 110 + 5, 100, 100, 10); plano(cr, BLANCO, 0, .22)
+    dx = W * .72
+    caja(cr, dx - 190 * u, y - 760 * u, 380 * u, 770 * u, 16); vol(cr, (200, 120, 70), 12); caja(cr, dx - 150 * u, y - 720 * u, 300 * u, 330 * u, 10); vol(cr, (220, 140, 86), 7); caja(cr, dx - 150 * u, y - 350 * u, 300 * u, 300 * u, 10); vol(cr, (220, 140, 86), 7)
+    elipse(cr, dx + 120 * u, y - 380 * u, 22 * u, 22 * u); vol(cr, AMARILLO, 6)
+    with en(cr, dx, y - 560 * u, u): elipse(cr, 0, 0, 90, 90); vol(cr, BLANCO, 9); texto(cr, "WC", 0, 0, 74, "cuerpo", AZUL, fondo=.05)
+    elipse(cr, W * .22, y - 560 * u, 130 * u, 160 * u); vol(cr, (255, 200, 40), 10); elipse(cr, W * .22, y - 560 * u, 104 * u, 134 * u); vol(cr, (200, 240, 255), 7, som=.15)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, BLANCO, 9, som=0, brillo=False); damas(cr, y, (250, 250, 255), (120, 200, 230))
+def cocina(cr, y=None, pared=(255, 170, 60)):
+    """Cocina de colores: azulejos naranja, nevera turquesa, ventana de día y encimera."""
+    y = y or H * .64; grad(cr, 0, y, osc(pared, .2), pared, cla(pared, .3)); u = min(W, H) / 1080
+    for i in range(-1, int(W / 80) + 2):
+        for j in range(int(y / 80) + 1): caja(cr, i * 80 + 4, j * 80 + 4, 72, 72, 8); plano(cr, BLANCO, 0, .16 if (i + j) % 2 else .06)
+    vx, vy = W * .3, y - 700 * u; caja(cr, vx - 190 * u, vy, 380 * u, 300 * u, 12); vol(cr, BLANCO, 10); caja(cr, vx - 160 * u, vy + 30 * u, 320 * u, 240 * u, 8); vol(cr, CIELO, 7, brillo=False)
+    cr.save(); caja(cr, vx - 160 * u, vy + 30 * u, 320 * u, 240 * u, 8); cr.clip(); nube(cr, vx - 40, vy + 110 * u, .6 * u); elipse(cr, vx + 100 * u, vy + 80 * u, 36 * u, 36 * u); plano(cr, (255, 240, 150)); suave(cr, [(vx - 200, vy + 300 * u), (vx - 60, vy + 200 * u), (vx + 80, vy + 240 * u), (vx + 220, vy + 190 * u), (vx + 260, vy + 320 * u)]); plano(cr, VERDE); cr.restore()
+    linea(cr, [(vx, vy + 30 * u), (vx, vy + 270 * u)], 14, BLANCO)
+    fx = W * .82; caja(cr, fx - 150 * u, y - 900 * u, 300 * u, 900 * u, 30); vol(cr, (60, 200, 200), 11); linea(cr, [(fx - 150 * u, y - 560 * u), (fx + 150 * u, y - 560 * u)], 9); [caja(cr, fx - 120 * u, yy, 22 * u, 110 * u, 10) for yy in (y - 780 * u, y - 480 * u)]; plano(cr, BLANCO, 6)
+    with en(cr, fx + 20 * u, y - 720 * u, u * .9, .1): caja(cr, -60, -40, 120, 80, 10); vol(cr, AMARILLO, 6); corazon(cr, 0, 0, .45, "feliz")
+    caja(cr, -W, y - 240 * u, W * 1.62, 240 * u, 10); vol(cr, (240, 90, 80), 10); caja(cr, -W, y - 270 * u, W * 1.64, 40 * u, 10); vol(cr, (250, 240, 220), 8)
+    for i in range(4): caja(cr, 40 + i * 150 * u, y - 200 * u, 120 * u, 160 * u, 12); vol(cr, (250, 120, 100), 6); elipse(cr, 100 + i * 150 * u, y - 170 * u, 14, 8); plano(cr, BLANCO, 4)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (240, 200, 150), 9, som=0, brillo=False); damas(cr, y, (250, 230, 190), (230, 150, 110))

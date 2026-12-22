@@ -869,3 +869,56 @@ BETELGEUSE = dict(
     titles_yt="¿Y si Betelgeuse explotara esta noche? 🌟 Lo verías de día #shorts",
     text_tt="¿Y si Betelgeuse explotara esta noche? 🌟 Una segunda media Luna en Orión… y la explosión ocurrió hace 500 años. #ciencia #espacio #betelgeuse #supernova #parati",
 )
+
+PIS = dict(   # CUERPO EN JAQUE · Short C4 · arranque: escena en marcha (los 3 anteriores abrían con la pregunta)
+    name="C4_pis",
+    speed=1.03,   # voz de respaldo (sin la natural en esta sesión): 0,9 daba 69 s
+    hook="¿QUÉ LE PASA A TU CUERPO SI TE AGUANTAS EL PIS?",
+    lines=[
+        ("coche", "Llevas tres horas en el coche y la próxima gasolinera está a cuarenta kilómetros."),
+        ("coche", "Tu vejiga ya te ha avisado. Hace rato."),
+        ("vejiga", "El primer aviso llega con unos doscientos mililitros: menos que un vaso."),
+        ("vejiga", "Pero se estira hasta unos seiscientos: casi dos latas de refresco."),
+        ("vejiga", "Cuanto más se llena, más fuerte grita."),
+        ("tycho", "En mil seiscientos uno, el astrónomo Tycho Brahe no quiso dejar un banquete. Por educación."),
+        ("tycho", "Murió días después. Y nació la leyenda de la vejiga que revienta."),
+        ("giro", "Quienes estudiaron sus restos apuntan a la vejiga. Pero nadie puede probarlo."),
+        ("rotura", "Lo que sí se sabe: una vejiga sana casi nunca revienta sola, sin un golpe."),
+        ("cerebro", "El peligro de verdad es más silencioso. Está en tu cabeza."),
+        ("cerebro", "Si ignoras los avisos a menudo, tu cerebro aprende a no escucharlos."),
+        ("cerebro", "El aviso de los doscientos empieza a llegar a los cuatrocientos."),
+        ("estira", "Y un músculo estirado una y otra vez se cansa: luego no se vacía del todo."),
+        ("bacterias", "El pis que se queda dentro es una piscina para bacterias."),
+        ("porsiacaso", "Ir siempre por si acaso tampoco ayuda: también la confunde."),
+        ("final", "Cuarenta kilómetros. Y tu vejiga acaba de mandar otro aviso."),
+    ],
+    titles_yt="¿Qué le pasa a tu cuerpo si te aguantas el pis? 🚽 #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si te aguantas el pis? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+)
+
+CHICLE = dict(   # CUERPO EN JAQUE · Short C5 · arranque: mito (dato imposible) · estructura: viaje paso a paso + mito desmontado
+    name="C5_chicle",
+    speed=1.0,   # voz de respaldo: 0,9 daba 68,5 s
+    hook="¿QUÉ LE PASA A TU CUERPO SI TE TRAGAS UN CHICLE?",
+    lines=[
+        ("mito", "Siete años: eso dicen que se queda un chicle en tu estómago."),
+        ("mito", "Vamos a seguirlo, a ver si es verdad."),
+        ("traga", "Tragas. En unos segundos baja por el esófago."),
+        ("estomago", "Cae al estómago: un saco de ácido."),
+        ("estomago", "El azúcar y el sabor se disuelven. La goma, no."),
+        ("goma", "Puede llevar caucho butilo, el mismo de las cámaras de las bicis."),
+        ("goma", "Y tu cuerpo no tiene ninguna herramienta para romperlo."),
+        ("giro", "¿Entonces se queda ahí pegado siete años? Pues no."),
+        ("empuje", "Tu estómago no lo digiere: lo empuja, como a las pieles del maíz."),
+        ("tiempo", "En una o dos horas se vacía, y el chicle sigue el viaje."),
+        ("tiempo", "Unos dos días después, sale. Casi intacto."),
+        ("medico", "Una especialista de la Universidad Duke nunca ha visto en sus endoscopias un chicle olvidado."),
+        ("ninos", "Pero en mil novecientos noventa y ocho, unos médicos describieron a tres niños con atascos de chicle."),
+        ("ninos", "Dos se tragaban siempre los chicles que les daban como premio."),
+        ("bola", "Se juntaron en una bola pegajosa que hubo que sacar."),
+        ("monedas", "Y a una niña de año y medio, un chicle le había pegado cuatro monedas en el esófago."),
+        ("final", "El problema nunca fue uno: era tragarlos todos los días. ¿Siete años? Ni siete días."),
+    ],
+    titles_yt="¿Qué le pasa a tu cuerpo si te tragas un chicle? #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si te tragas un chicle? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+)
