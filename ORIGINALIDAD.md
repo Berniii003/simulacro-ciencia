@@ -13,7 +13,7 @@ Antes de escribir, lee los 5 últimos guiones del mismo canal en `produccion/gui
 
 Comprueba el guion con `python3 produccion/originalidad.py CLAVE`. Si dice REVISAR, reescribe esas frases antes de grabar la voz.
 
-**Voz:** cada canal tiene la suya, fija y distinta (la eligió el dueño): `voz.py` la toma de `VOICE` en `produccion/canales.py` y Golpe Maestro usa `voz_golpe.py`. No las cambies ni las compartas entre canales.
+**Voz:** cada canal tiene la suya, fija y distinta (la eligió el dueño): SIMULACRO, CUERPO EN JAQUE y BILLETE SOLO IDA hablan con la voz natural de `voz_humana.py` (timbres en `produccion/voces_ref/`), que `voz.py` usa sola, Golpe Maestro usa `voz_golpe.py`. No las cambies ni las compartas entre canales.
 
 ## 2. Que se note un criterio propio
 Cada guion lleva al menos dos de estas aportaciones, y no solo datos enlazados:

@@ -13,7 +13,7 @@ El dueño quiere que todos los vídeos lleven, como mínimo, inglés y español 
    - Tarda unos 10 minutos en un largo y 1 o 2 en un Short: lánzalo en segundo plano.
 3. Commit y push de `doblajes/<NAME>*` (dos `.m4a`, dos `.srt`, `_meta.json` y el `.py`).
 
-La voz latina de cada canal es la misma que la española. No la cambies: está en `VOCES`, dentro de `doblaje.py`. Si cambia la de `canales.py`, cambia también esta.
+Las voces de los doblajes están en `VOCES`, dentro de `doblaje.py`: no las cambies. Desde el 22/12/2026 el español de SIMULACRO, CUERPO EN JAQUE y BILLETE SOLO IDA usa la voz natural (`voz_humana.py`); los doblajes siguen con las de antes hasta que el dueño decida.
 El texto que ya está dibujado dentro del vídeo se queda en español: YouTube cambia el audio, no la imagen.
 
 ## Vídeos antiguos sin mezcla por separado

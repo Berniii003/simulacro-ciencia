@@ -1,5 +1,5 @@
 """Marca de cada canal: úsala en los módulos de escenas (from canales import CANALES; C = CANALES["simulacro"]).
-VOICE: voz fija de cada canal, distinta en todos (la usa voz.py). GOLPE MAESTRO usa «supertonic:5» desde voz_golpe.py."""
+VOICE: voz de RESPALDO de cada canal, distinta en todos. La normal es la natural de voz_humana.py (voces_ref/<canal>.flac); voz.py decide. GOLPE MAESTRO usa «supertonic:5» desde voz_golpe.py."""
 CANALES = {
     "simulacro": dict(PREFIX="SIMULACRO", LABEL="SIMULACRO", ACCENT=(255, 176, 32), SUB=(63, 211, 230),
                       ENDCARD="SUSCRÍBETE: CADA SEMANA CAEMOS EN UN SITIO NUEVO", VOICE="em_santa",

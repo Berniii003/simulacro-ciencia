@@ -22,6 +22,9 @@ Canal: YouTube @simulacro.ciencia (UCOkjWIlBW9j4JKuea-llhUA) y TikTok @simulacro
    - Cada dato verificado con fuentes fiables (NASA, ESA, papers). Números escritos como se pronuncian.
    - Pasa el autoexamen de RETENCION.md (todo ≥ 4) antes de seguir.
 3. `cd produccion && python3 voz.py CLAVE` → comprueba que dura 60–65 s; si no, ajusta frases.
+   - **Voz natural:** `voz.py` habla con la voz que eligió el dueño para cada canal. Tarda unos 6–8 min por Short: lánzalo en segundo plano con salida a un log. Guarda los trozos hechos, así que al retocar un guion solo regraba lo cambiado, y si se corta puedes repetir el comando.
+   - Cada trozo se escucha con Whisper y se repite si se dice mal. Si queda un «⚠ escúchala», cambia esa frase por otra más fácil de pronunciar.
+   - Si dice «AVISO … RESPALDO», ejecuta `bash setup_voz.sh` y repite `voz.py` una vez. Si vuelve a pasar, sigue con la de respaldo (el vídeo no se queda sin hacer) y cuéntalo en el informe y en el `detail` del item.
    - La voz sale ya con sonido de estudio (`estudio.py`: volumen igualado, ecualización por canal, compresión y brillo) y la mezcla va a 44,1 kHz. No añadas más filtros a la voz.
 4. Crea `produccion/sh_<tema>.py` con el estilo VIVO (plantilla en ESTILO.md, ejemplos en `vivo_demo.py`): NAME, VOZ, HOOK (la pregunta en mayúsculas), ACCENT, LABEL, ENDCARD, ROOT, SFX y una función `sc_<escena>(t, lt, s)` por cada escena del guion, dibujada con `vivo.py` y `vivo_fondos.py`.
    - Zona segura 1080×1920: nada importante en el 11 % superior ni por debajo de 1700 px. Con `VIVO = True` los subtítulos van en 1530 px y los rótulos (`rotulo`) entre 200 y 400 px.

@@ -14,4 +14,5 @@ if [ ! -f "$MODELS/$ST/voice.bin" ]; then
   curl -sfL -o "$MODELS/st.tbz" "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$ST.tar.bz2"
   tar xjf "$MODELS/st.tbz" -C "$MODELS" --no-same-owner && rm "$MODELS/st.tbz"
 fi
+bash "$(dirname "$0")/setup_voz.sh" || echo "AVISO: sin voz natural en esta sesión; voz.py usará la de respaldo"
 echo "listo: MODELS=$MODELS"

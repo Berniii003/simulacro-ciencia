@@ -7,8 +7,9 @@ SR = 44100
 EQ = {"simulacro": ((60, 0), (120, 1), (250, 1.5), (500, 0), (1000, 0), (1800, -1.5), (2800, -3), (5000, -2), (6500, -4), (9000, -1), (16000, 1)),
       "cuerpo": ((60, 0), (120, 0), (220, 1.5), (500, 0), (1000, -1), (1800, -3), (2800, -2.5), (4500, -2.5), (7000, -2), (9000, -2), (16000, 0)),
       "billete": ((60, 0), (120, 0), (250, 2), (500, -.5), (1000, 0), (1800, -1), (2800, 0), (4500, 0), (6500, -2), (9000, 2), (16000, 2)),
+      "natural": ((60, 0), (16000, 0)),       # voz_humana.py ya sale a 48 kHz y equilibrada
       "golpe": ((60, 0), (120, 0), (250, 1), (500, 0), (1000, 0), (1800, -1), (2800, -1.5), (4500, 0), (7000, 1), (9000, 2), (16000, 2))}
-AIRE = {"simulacro": 0.8, "cuerpo": 0.8, "billete": 0.5, "golpe": 0}     # brillo añadido por encima de 9,5 kHz
+AIRE = {"simulacro": 0.8, "cuerpo": 0.8, "billete": 0.5, "golpe": 0, "natural": 0}     # brillo añadido por encima de 9,5 kHz
 
 def ff(a, sr, filtros, sr2=None):
     r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", filtros,
