@@ -164,7 +164,7 @@ def vignette(fr, s=0.45):
     return (fr * _VIG).astype(np.uint8)
 
 # ---------- audio ----------
-SR = 24000
+SR = 44100; Q = SR / 24000      # Q: los desenfoques se ajustaron a 24 kHz; así suenan igual a 44,1
 def music_bed(D, root=55.0, seed=1, pulse=True):
     """Pad grave + pulso suave, generado aquí."""
     t = np.arange(int(D * SR)) / SR; rng = np.random.default_rng(seed)
@@ -177,20 +177,20 @@ def music_bed(D, root=55.0, seed=1, pulse=True):
         kick = np.sin(2 * np.pi * 50 * beat * (ph + 2 / 30 * (1 - np.exp(-ph * 30)))) * np.exp(-ph * 9) * 0.25
         pad += kick
     n = rng.standard_normal(len(t)).astype(np.float32)
-    air = cv2.GaussianBlur(n.reshape(1, -1), (0, 0), 6).ravel() * 0.05
+    air = cv2.GaussianBlur(n.reshape(1, -1), (0, 0), 6 * Q).ravel() * 0.05 * Q ** .5
     fade = np.minimum(1, t / 1.5) * np.minimum(1, (D - t) / 1.5)
     return ((pad + air) * fade).astype(np.float32)
 
 def sfx_whoosh(d=0.6, seed=0):
     n = np.random.default_rng(seed).standard_normal(int(d * SR)).astype(np.float32)
     env = np.sin(np.linspace(0, np.pi, len(n))) ** 2
-    n = cv2.GaussianBlur(n.reshape(1, -1), (0, 0), 3).ravel()
+    n = cv2.GaussianBlur(n.reshape(1, -1), (0, 0), 3 * Q).ravel() * Q ** .5
     return n * env * 0.5
 
 def sfx_boom(d=2.5, seed=1):
     t = np.arange(int(d * SR)) / SR
     n = np.random.default_rng(seed).standard_normal(len(t)).astype(np.float32)
-    low = cv2.GaussianBlur(n.reshape(1, -1), (0, 0), 25).ravel() * 6
+    low = cv2.GaussianBlur(n.reshape(1, -1), (0, 0), 25 * Q).ravel() * 6 * Q ** .5
     s = (np.sin(2 * np.pi * 40 * t * (1 + 1.5 * np.exp(-t * 4))) * 0.9 + low) * np.exp(-t * 1.8)
     return s.astype(np.float32)
 
@@ -205,7 +205,7 @@ def sfx_pop(seed=3):
 def mix(voice_wav, D, events, out_wav, root=55.0, bed_gain=0.55):
     import soundfile as sf
     v, sr = sf.read(voice_wav, dtype="float32")
-    if sr != SR: v = cv2.resize(v.reshape(1, -1), (int(len(v) * SR / sr), 1)).ravel()
+    if sr != SR: import estudio; v = estudio.remuestrea(v, sr, SR)
     N = int(D * SR); vo = np.zeros(N, np.float32); vo[:min(N, len(v))] = v[:N]
     bed = music_bed(D, root)[:N]
     # ducking: envolvente de la voz

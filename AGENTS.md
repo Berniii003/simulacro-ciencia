@@ -22,6 +22,7 @@ Canal: YouTube @simulacro.ciencia (UCOkjWIlBW9j4JKuea-llhUA) y TikTok @simulacro
    - Cada dato verificado con fuentes fiables (NASA, ESA, papers). Números escritos como se pronuncian.
    - Pasa el autoexamen de RETENCION.md (todo ≥ 4) antes de seguir.
 3. `cd produccion && python3 voz.py CLAVE` → comprueba que dura 60–65 s; si no, ajusta frases.
+   - La voz sale ya con sonido de estudio (`estudio.py`: volumen igualado, ecualización por canal, compresión y brillo) y la mezcla va a 44,1 kHz. No añadas más filtros a la voz.
 4. Crea `produccion/sh_<tema>.py` con el estilo VIVO (plantilla en ESTILO.md, ejemplos en `vivo_demo.py`): NAME, VOZ, HOOK (la pregunta en mayúsculas), ACCENT, LABEL, ENDCARD, ROOT, SFX y una función `sc_<escena>(t, lt, s)` por cada escena del guion, dibujada con `vivo.py` y `vivo_fondos.py`.
    - Zona segura 1080×1920: nada importante en el 11 % superior ni por debajo de 1700 px. Con `VIVO = True` los subtítulos van en 1530 px y los rótulos (`rotulo`) entre 200 y 400 px.
 5. `python3 short.py sh_<tema> stills 1 6 12 …` → revisa `/tmp/<NAME>_sheet.jpg` (textos que se pisan, escenas vacías) y corrige.

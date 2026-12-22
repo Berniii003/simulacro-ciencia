@@ -5,6 +5,7 @@ que cambian en Latinoamérica, TITULO {en, la} y DESC {en[, la]}.
 Salida: doblajes/<NAME>_en.m4a, _la.m4a, _en.srt, _la.srt y _meta.json (título y descripción de cada idioma). La voz de cada canal es la misma en los tres idiomas."""
 import os, sys, re, json, importlib, subprocess, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, HERE + "/doblajes")
+import estudio
 MODULO = sys.argv[1]; GOLPE = MODULO.startswith(("g_", "gl_")); LARGO = MODULO.startswith(("lg_", "gl_"))
 if LARGO: os.environ["FORMAT"] = "16:9"
 VMAX = 1.28          # aceleración máxima para que una frase quepa en su hueco
@@ -37,9 +38,7 @@ def locutor(canal, idioma, sr):
     def f(t, v):
         a, r = decir(t, v)
         if r != sr:
-            a = np.interp(np.arange(int(len(a) * sr / r)) * r / sr, np.arange(len(a)), a).astype(np.float32) if r < sr else \
-                np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(r), "-ac", "1", "-i", "-", "-ar", str(sr), "-f", "f32le", "-"],
-                                             input=a.tobytes(), capture_output=True, check=True).stdout, np.float32)
+            a = estudio.remuestrea(a, r, sr)
         return a
     return f
 
@@ -54,7 +53,7 @@ def pista(canal, idioma, textos, cues, dur, sr, ref):
             v = min(VMAX, max(v * 1.04, v * len(a) / sr / hueco)); a = decir(dicho, v)
         if len(a) / sr > hueco + 0.25: avisos.append((i, round(len(a) / sr - hueco, 2), t))
         s = int(ini * sr); a = a[:len(out) - s]; out[s:s + len(a)] += a; fin = ini + len(a) / sr; tiempos.append((ini, fin))
-    act = np.abs(out) > 0.02
+    out = estudio.master(out, sr, canal, tiempos); act = np.abs(out) > 0.02      # mismo sonido de estudio que en español
     if act.any(): out *= ref / np.sqrt(np.mean(out[act] ** 2))       # mismo volumen que la voz original
     for x in avisos: print("  ⚠ no cabe (acórtala):", *x)
     return np.clip(out, -1, 1), tiempos
@@ -80,7 +79,7 @@ def main():
         cues, D, sr = sg.cues, sg.D, sg.SR; mez = sg.mezcla; voz = sg.AUD; canal = "golpe"
         if LARGO: import largo_golpe; mez, D = largo_golpe.mezcla, largo_golpe.D     # música y cierre de los largos (gl_)
     else:
-        import vert; mod = importlib.import_module(MODULO); j = json.load(open(mod.VOZ)); cues = j["cues"]; sr = 24000
+        import vert; mod = importlib.import_module(MODULO); j = json.load(open(mod.VOZ)); cues = j["cues"]; sr = vert.SR
         D = j["duration"] + (6.0 if LARGO else 1.6)
         canal = getattr(mod, "CANAL", None) or {"Y": "simulacro", "C": "cuerpo", "B": "billete"}[mod.NAME[0]]
     d = importlib.import_module(mod.NAME); base = f"{HERE}/doblajes/{mod.NAME}"

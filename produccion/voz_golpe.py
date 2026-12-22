@@ -2,7 +2,7 @@
 uso: python3 voz_golpe.py CLAVE  → <name>_voz.wav (44,1 kHz) + <name>_voz.json (mismo formato que voz.py)"""
 import os, sys, json, hashlib, subprocess, numpy as np, soundfile as sf, sherpa_onnx as so
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import guiones
+import guiones, estudio
 SR = 44100
 SID, SPEED, STEPS = 5, 1.12, 14   # 5 = M1; 0-4 son voces femeninas, 6-9 las otras masculinas
 
@@ -35,7 +35,7 @@ def run(key):
         a = say_c(T, txt, g.get("speed", SPEED)); d = len(a) / SR; gap = r[0] if r else 0.20
         cues.append(dict(scene=sc, text=txt, start=round(t, 3), end=round(t + d, 3)))
         parts += [a, np.zeros(int(gap * SR), np.float32)]; t += d + gap
-    au = np.concatenate(parts); out = f"{HERE}/{g['name']}_voz"; sf.write(out + ".wav", au, SR)
+    au = estudio.master(np.concatenate(parts), SR, "golpe", [(c["start"], c["end"]) for c in cues], pico=0.9); out = f"{HERE}/{g['name']}_voz"; sf.write(out + ".wav", au, SR)
     json.dump(dict(duration=len(au) / SR, cues=cues), open(out + ".json", "w"), ensure_ascii=False, indent=1)
     print(key, round(len(au) / SR, 1)); [print(c["start"], c["end"], c["scene"], c["text"]) for c in cues]
 
