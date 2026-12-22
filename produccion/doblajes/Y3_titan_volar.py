@@ -21,6 +21,6 @@ Just oxygen… and a lot of heating: it's a hundred and seventy-nine below zero,
 And from the air, Titan looks like Earth: clouds, rain, rivers and seas.
 But the rain is methane. And its seas are liquid natural gas.
 The biggest, Kraken Mare, would cover all five Great Lakes.
-NASA already knows: in twenty twenty-eight it will launch Dragonfly, a drone that will fly across Titan.
+NASA already knows: in twenty twenty-eight, it will launch Dragonfly, a drone to fly over Titan.
 Because there… flying is easier than walking.
 And you could fly right beside it."""

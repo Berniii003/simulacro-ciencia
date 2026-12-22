@@ -23,11 +23,11 @@ In twenty twenty-two, Hubble caught a lonely one.
 Seven suns… squeezed into a ball forty kilometers wide.
 
 7
-00:00:21,691 --> 00:00:25,714
-And it's traveling at about a hundred and eighty thousand kilometers an hour.
+00:00:21,691 --> 00:00:24,739
+And it travels fifty kilometers every second.
 
 8
-00:00:25,774 --> 00:00:28,626
+00:00:25,143 --> 00:00:28,686
 You'd think it would swallow the Sun, the planets… and you.
 
 9
@@ -35,11 +35,11 @@ You'd think it would swallow the Sun, the planets… and you.
 But that's not how it works.
 
 10
-00:00:30,722 --> 00:00:35,324
-It doesn't suck things in: from afar, it pulls just like a star of the same mass.
+00:00:30,722 --> 00:00:35,048
+It doesn't suck things in: from afar, it pulls like any star of its mass.
 
 11
-00:00:35,384 --> 00:00:38,726
+00:00:35,133 --> 00:00:38,731
 If the Sun were one, Earth would keep orbiting just the same.
 
 12
