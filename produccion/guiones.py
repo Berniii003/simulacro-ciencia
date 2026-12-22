@@ -974,3 +974,117 @@ MELAZA = dict(   # BILLETE SOLO IDA · Boston, 15 de enero de 1919
     titles_yt="¿Sobrevivirías a la ola de melaza de Boston? 🌊 #shorts",
     text_tt="",
 )
+
+EXTREMOS = dict(   # CUERPO EN JAQUE · largo L1 · 5 ESCENARIOS · arranque: lista de lugares + bucle grande (Mihavecz) · cada capítulo con un caso real
+    name="L1_extremos", canal="cuerpo",
+    speed=0.86,   # voz de respaldo (sin la natural en esta sesión): 0,9 daba 7:51
+    lines=[
+        ("cinco", "Te van a soltar en cinco sitios donde tu cuerpo no debería estar."),
+        ("cinco", "Cuarenta bajo cero. Cincuenta grados. Cien metros bajo el mar. La cima del Everest. Y tres días sin una gota de agua."),
+        ("plan", "En cada uno, tu cuerpo tiene un plan secreto para aguantar. Y un punto exacto en el que se rinde."),
+        ("plan", "Y al final te contaré quién aguantó uno de ellos seis veces más de lo que dicen los libros."),
+        # 1 · frío
+        ("puerta", "Primer sitio: cuarenta bajo cero. Sales en pijama a por el periódico… y la puerta se cierra detrás de ti."),
+        ("puerta", "En segundos se te pone la piel de gallina. Es tu cuerpo intentando erizar un pelo que ya no tienes, como un gato asustado."),
+        ("venas", "Entonces cierra el grifo. Las venas de manos y pies se estrechan para guardar el calor en el pecho."),
+        ("venas", "Tus dedos se quedan blancos. Tu corazón, caliente. Sacrifica lo de fuera para salvar lo de dentro."),
+        ("tiritar", "Y empiezas a tiritar: músculos que se contraen sin parar, quemando energía solo para dar calor."),
+        ("tiritar", "Mientras por dentro estés por encima de treinta y dos grados, tiritas y piensas."),
+        ("torpe", "Por debajo pasa algo muy raro: dejas de tiritar."),
+        ("torpe", "Y no es buena señal. Te mueves torpe, piensas borroso, y decides mal sin darte cuenta."),
+        ("torpe", "Por debajo de veintiocho grados, tu corazón late lento y débil, y un simple golpe puede descontrolarlo."),
+        ("hilliard", "Pero mira lo que pasó en Minnesota, en diciembre de mil novecientos ochenta."),
+        ("hilliard", "Jean Hilliard, diecinueve años, se salió con el coche de noche, a casi treinta bajo cero, y caminó unos tres kilómetros hasta casa de un amigo."),
+        ("hilliard", "Se desplomó en la puerta. Pasó allí horas, tirada en la nieve."),
+        ("tabla", "Por la mañana, su amigo la encontró dura como una tabla. Pero le salían burbujitas por la nariz."),
+        ("tabla", "Los médicos llegaron a pensar en amputarle las piernas. A mediodía, ella estaba hablando."),
+        ("tabla", "Se fue a casa con los dedos de los pies llenos de ampollas. Nada más."),
+        ("hiberna", "El frío casi la mata… y a la vez la frenó por dentro, como una hibernación."),
+        ("hiberna", "Por eso, en urgencias, hay una frase famosa: nadie está muerto hasta que está caliente y muerto."),
+        ("hiberna", "Pero el segundo sitio no te enfría. Te cocina."),
+        # 2 · calor
+        ("horno", "Segundo sitio: cincuenta grados. Como el aire que te da en la cara al abrir el horno."),
+        ("horno", "Tu cuerpo tiene un truco para eso: sudar. Cada gota que se evapora se lleva calor de tu piel."),
+        ("vapor", "Por eso la humedad lo cambia todo. Si el aire ya está empapado, el sudor no se seca. Chorrea… y no enfría nada."),
+        ("blagden", "En mil setecientos setenta y cinco, en Londres, un médico llamado Charles Blagden se metió en una habitación calentada a ciento veintisiete grados."),
+        ("blagden", "Más caliente que el agua hirviendo."),
+        ("filete", "Se llevó huevos y filetes para comprobar el termómetro. Los huevos salieron duros en unos veinte minutos."),
+        ("filete", "Un filete quedó hecho y casi seco. Blagden salió de allí vivo."),
+        ("filete", "El aire era seco, su sudor se evaporaba, y fue de los primeros en entender que sudar sirve para enfriarnos."),
+        ("camara", "Ahora el giro. En dos mil veintidós, en Pensilvania, metieron a veinticuatro jóvenes sanos en una cámara."),
+        ("camara", "Cada uno se tragó una cápsula con un sensor que medía su temperatura por dentro."),
+        ("camara", "Y fueron subiendo el calor y la humedad, poco a poco."),
+        ("treinta", "Con el aire saturado de agua, sus cuerpos dejaron de controlar el calor a solo treinta y un grados."),
+        ("treinta", "Treinta y uno. Un bochorno de verano, pero con el aire tan húmedo que el sudor no tiene adónde ir."),
+        ("golpe", "Si tu temperatura interior se dispara por encima de los cuarenta, llega el golpe de calor: te mareas, te confundes, y el cuerpo pierde el control."),
+        ("golpe", "Así que lo que te pone en peligro no es solo el número del termómetro. Es el agua que hay en el aire."),
+        ("golpe", "Y en el tercer sitio, el problema también es el agua… pero toda encima de ti."),
+        # 3 · mar
+        ("bajada", "Tercer sitio: cien metros bajo el mar. Sin botella. Con una sola bocanada de aire."),
+        ("bajada", "Cada diez metros, el agua añade el peso de toda la atmósfera. A cien, soportas once veces la presión de la playa."),
+        ("coche", "Haz la cuenta sobre la palma de tu mano: es como tener encima un coche pequeño, de más de mil kilos."),
+        ("pulmon", "Tus pulmones son globos de aire, así que se aplastan."),
+        ("pulmon", "El aire que en la playa llenaba seis litros, allí abajo cabe en poco más de medio litro: una botellita de agua."),
+        ("reflejo", "Y aquí tu cuerpo saca un plan que viene de serie: el reflejo de buceo."),
+        ("reflejo", "Al meter la cara en el agua, tu corazón frena. En buceadores de élite se ha visto bajar a veinte o treinta latidos por minuto."),
+        ("bazo", "El bazo se exprime como una esponja y suelta más glóbulos rojos."),
+        ("bazo", "Y la sangre se mueve hacia el pecho, para rellenar el hueco que dejan los pulmones."),
+        ("record", "Así, en mil novecientos setenta y seis, Jacques Mayol bajó a cien metros a pulmón."),
+        ("record", "Y en dos mil siete, Herbert Nitsch llegó a doscientos catorce."),
+        ("subida", "Pero el peligro no está abajo. Está casi arriba."),
+        ("subida", "Al subir, los pulmones se hinchan de nuevo, el poco oxígeno que queda se diluye… y en los últimos diez metros mucha gente se desmaya."),
+        ("subida", "Por eso, en las competiciones, hay buceadores de seguridad esperando justo ahí."),
+        ("subida", "El cuarto sitio es justo al revés: no te sobra presión. Te falta."),
+        # 4 · altura
+        ("cumbre", "Cuarto sitio: la cima del Everest, casi ocho mil ochocientos cincuenta metros. Pero sin subir andando: te dejan allí de golpe."),
+        ("cumbre", "El aire tiene tan poca presión que cada bocanada te da alrededor de un tercio del oxígeno de tu casa."),
+        ("globo", "Esto ya le pasó a alguien. En mil ochocientos setenta y cinco, tres franceses subieron en un globo llamado Zénith."),
+        ("globo", "Querían batir el récord de altura. Llevaban tres bolsitas de oxígeno, para una hora como mucho."),
+        ("globo", "A ocho mil metros ya se encontraban mal. Y siguieron subiendo."),
+        ("traicion", "Lo más traicionero de la falta de oxígeno es que no duele. Te vuelves lento, torpe, y todo te da un poco igual."),
+        ("traicion", "Los tres se desmayaron."),
+        ("tissandier", "Solo Gaston Tissandier despertó a tiempo de hacer bajar el globo."),
+        ("tissandier", "Sus dos compañeros, Sivel y Crocé-Spinelli, habían muerto. Él se quedó medio sordo."),
+        ("aclimata", "Y aquí viene el giro: si subes poco a poco, durante semanas, tu cuerpo se adapta."),
+        ("aclimata", "Respiras más hondo, tu sangre fabrica más glóbulos rojos, y así hay quien ha llegado a la cima sin botellas de oxígeno."),
+        ("aclimata", "La montaña es la misma. Lo que mata es la prisa."),
+        ("aclimata", "Y el último sitio no tiene nada de extremo. Es una habitación normal. Sin agua."),
+        # 5 · sin agua
+        ("celda", "Quinto sitio: tres días sin beber. Dicen que es lo máximo que aguanta una persona. Vamos a comprobarlo."),
+        ("sed", "Con perder solo un dos por ciento de tu peso en agua, aparece la sed. Tus riñones empiezan a ahorrar y el pis se oscurece."),
+        ("sed", "Tu sangre se vuelve más espesa, y el corazón late más rápido para moverla."),
+        ("sed", "Hacia el cinco por ciento, te cuesta pensar. Más allá del siete, las sales de tu cuerpo se descontrolan y los riñones empiezan a sufrir."),
+        ("reloj", "Y el reloj depende del calor: al sol y sudando, el agua se te escapa muchísimo más rápido que tumbado a la sombra."),
+        ("reloj", "Por eso la famosa regla de los tres días no es una ley. Es una media."),
+        ("andreas", "Y ahora, lo que te prometí al principio."),
+        ("andreas", "Austria, uno de abril de mil novecientos setenta y nueve. Andreas Mihavecz, dieciocho años, va de pasajero en un coche que tiene un accidente."),
+        ("andreas", "La policía lo encierra en una celda del sótano. Y cada uno de los tres agentes cree que otro lo ha soltado."),
+        ("olvido", "Nadie oye sus gritos. Nadie vuelve."),
+        ("olvido", "Lo encuentran dieciocho días después, casi muerto. Ha perdido veinticuatro kilos."),
+        ("gotas", "¿Cómo sobrevivió? Con el agua que se condensaba en las paredes de la celda."),
+        ("gotas", "El libro Guinness lo apunta como el récord de supervivencia sin comida ni agua: seis veces la regla de los tres días."),
+        ("gotas", "Aunque esas gotas de la pared fueron, justamente, lo que le salvó. Tardó semanas en recuperarse."),
+        # cierre
+        ("cierre", "Fíjate en lo que tienen en común los cinco sitios. Lo que te salva casi nunca es la fuerza: es el tiempo, y una salida para el calor, el aire o el agua."),
+        ("cierre", "El lunes, otro viaje: naufragas en mitad del océano, rodeado de agua por todas partes… y no puedes beber ni una gota."),
+    ],
+    titles_yt="5 situaciones extremas: ¿cuánto aguantaría tu cuerpo?",
+    desc_yt=("Cuarenta bajo cero, cincuenta grados, cien metros bajo el mar, la cima del Everest y tres días sin agua: qué hace tu cuerpo para aguantar "
+             "en cada uno y dónde se rinde, con casos reales: Jean Hilliard (Minnesota, 1980), Charles Blagden (Londres, 1775), el globo Zénith (1875) "
+             "y Andreas Mihavecz (Austria, 1979).\n\n"
+             "Cálculo propio: a 100 m hay 11 atmósferas, unos 11 kg por centímetro cuadrado; sobre una palma de unos 100 cm², más de una tonelada. "
+             "El volumen de aire de los pulmones se reduce a 1/11 (6 litros → poco más de medio litro).\n\n"
+             "Fuentes:\n"
+             "· MPR News (2018): Frozen. Thawed. Not dead: Jean Hilliard's amazing Minnesota story\n"
+             "· Manual MSD: Hipotermia (umbrales de temperatura y síntomas)\n"
+             "· Blagden, C. (1775). Experiments and observations in an heated room. Philosophical Transactions; The Public Domain Review\n"
+             "· Vecellio et al. (2022), Journal of Applied Physiology; nota de Penn State: humans can't endure temperatures and humidities as high as previously thought\n"
+             "· Patrician et al. (2021). Breath-hold diving: the physiology of diving deep and returning. Frontiers in Physiology\n"
+             "· Globo Zénith (15 de abril de 1875) y relato de Gaston Tissandier en La Nature\n"
+             "· Sports Health (2012): Dehydration and clinical effects on performance\n"
+             "· Guinness World Records: longest survival without food and water (Andreas Mihavecz)\n\n"
+             "#cuerpohumano #ciencia #supervivencia #cuerpoenjaque"),
+    tags=["cuerpo humano", "qué le pasa a tu cuerpo", "situaciones extremas", "cuánto aguanta el cuerpo humano", "hipotermia", "golpe de calor",
+          "apnea", "reflejo de buceo", "Everest sin oxígeno", "deshidratación", "Jean Hilliard", "Charles Blagden", "globo Zénith",
+          "Andreas Mihavecz", "límites del cuerpo humano", "divulgación científica", "cuerpo en jaque"],
+)

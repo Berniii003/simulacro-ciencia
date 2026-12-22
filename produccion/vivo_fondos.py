@@ -237,3 +237,73 @@ def calle_boston(cr, y=None, semilla=9):
     for j in range(8):
         f = (j / 7) ** 1.5; yy = y + 20 + f * (H * 1.12 - y); r = (16 + 56 * f) * u
         for k in range(-2, int(W / (2.3 * r)) + 3): caja(cr, k * 2.3 * r + (j % 2) * r - r, yy - r * .35, 2 * r, r * .7, r * .2); plano(cr, mez((170, 160, 160), (120, 112, 120), (k * 5 + j) % 3 / 2), 3)
+
+# ---------- CUERPO EN JAQUE: largo L1_extremos ----------
+def nieve(cr, y=None, semilla=11):
+    """Noche de invierno en un pueblo nevado: cielo morado con aurora, casas de colores con luz y suelo de nieve azulada."""
+    y = y or H * .72; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (20, 16, 90), (70, 50, 170), (150, 110, 230))
+    for k in range(3): suave(cr, [(-W * .1, y * (.3 + .1 * k)), (W * .3, y * (.12 + .1 * k)), (W * .7, y * (.34 + .08 * k)), (W * 1.1, y * (.18 + .1 * k)), (W * 1.1, y * (.26 + .1 * k)), (W * .7, y * (.42 + .08 * k)), (W * .3, y * (.2 + .1 * k)), (-W * .1, y * (.38 + .1 * k))]); plano(cr, ((80, 255, 190), (60, 220, 255), (190, 120, 255))[k], 0, .22)
+    for i in range(120): r = 1.5 + 3 * g.random() ** 3; elipse(cr, g.random() * W, g.random() * y * .8, r, r); plano(cr, (255, 250, 230), 0, .8)
+    for k in range(2): suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 8, y - (180 - 80 * k) * u - 90 * g.random() * u) for i in range(9)] + [(2 * W, 2 * H)]); vol(cr, ((120, 140, 230), (170, 190, 250))[k], 9, d=.03, som=.25)
+    x = -60 * u; i = 0
+    while x < W + 60:
+        w = (200 + 90 * g.random()) * u; h = (220 + 120 * g.random()) * u; c = ((40, 170, 190), (240, 90, 110), (255, 170, 50), (90, 120, 230))[i % 4]; i += 1
+        caja(cr, x, y - h, w, h + 10, 6); vol(cr, c, 8, d=.04); poli(cr, [(x - 24 * u, y - h + 6), (x + w / 2, y - h - 110 * u), (x + w + 24 * u, y - h + 6)]); vol(cr, (250, 252, 255), 8)
+        for q in range(2): caja(cr, x + w * (q + .5) / 2 - 26 * u, y - h * .7, 52 * u, 62 * u, 8); plano(cr, (255, 220, 120), 5); halo(cr, x + w * (q + .5) / 2, y - h * .7 + 30 * u, 80 * u, (255, 210, 120), .35)
+        x += w + 120 * u * g.random() + 40 * u
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (226, 236, 255), 9, som=0, brillo=False)
+    for i in range(18): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 30 + f * (H - y), 60 + 120 * f, 12 + 20 * f); plano(cr, (190, 205, 250), 0, .6)
+def desierto(cr, y=None, semilla=12):
+    """Desierto a mediodía: cielo blanco de calor, sol enorme, dunas naranjas, cactus y aire que ondula."""
+    y = y or H * .7; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (255, 150, 60), (255, 200, 110), (255, 240, 190)); s = W * .74; rayos(cr, s, y * .3, BLANCO, .14, 20); halo(cr, s, y * .3, 520 * u, (255, 250, 200), 1); elipse(cr, s, y * .3, 120 * u, 120 * u); plano(cr, (255, 252, 214))
+    for k, c in enumerate(((240, 140, 70), (250, 170, 80))): suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 7, y - (160 - 70 * k) * u - 90 * g.random() * u) for i in range(8)] + [(2 * W, 2 * H)]); vol(cr, c, 9, d=.03, som=.3)
+    for x, e in ((W * .12, 1.0), (W * .9, .8), (W * .38, .55)):
+        with en(cr, x, y - 10, e * u):
+            caja(cr, -34, -330, 68, 340, 34); vol(cr, (60, 170, 80), 9); caja(cr, -110, -230, 50, 120, 25); vol(cr, (60, 170, 80), 8); caja(cr, -110, -130, 90, 40, 20); vol(cr, (60, 170, 80), 7)
+            caja(cr, 60, -280, 50, 140, 25); vol(cr, (60, 170, 80), 8); caja(cr, 20, -160, 90, 40, 20); vol(cr, (60, 170, 80), 7); elipse(cr, 0, -340, 22, 18); vol(cr, (255, 90, 140), 5)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (255, 196, 110), 9, som=0, brillo=False)
+    for i in range(30): f = g.random(); x = g.uniform(-.05, 1.05) * W; yy = y + 20 + f * (H - y); linea(cr, [(x, yy), (x + 40 + 120 * f, yy - 6), (x + 80 + 220 * f, yy)], 4 + 5 * f, (235, 160, 80), .6, curva=True)
+def fondo_marino(cr, prof=0.5, semilla=13):
+    """Agua azul que se oscurece con la profundidad (prof 0–1), rayos de luz desde arriba, burbujas y fondo con algas y corales."""
+    g = np.random.default_rng(semilla); a = mez((40, 200, 240), (20, 40, 150), prof); b = mez((20, 120, 220), (16, 14, 90), prof)
+    grad(cr, 0, H, cla(a, .25), a, b)
+    for i in range(7): x = g.uniform(0, W); cr.move_to(x - 40, -50); cr.line_to(x + 40, -50); cr.line_to(x + 260 + 200 * g.random(), H); cr.line_to(x + 60, H); cr.close_path(); plano(cr, BLANCO, 0, .07 * (1 - prof * .7))
+    for i in range(60): r = 3 + 9 * g.random() ** 2; elipse(cr, g.random() * W, g.random() * H, r, r); col(cr, BLANCO, .35); cr.set_line_width(3); cr.stroke()
+    y = H * .86; suave(cr, [(-W, 2 * H), (-.1 * W, y), (W * .3, y - 40), (W * .7, y + 10), (W * 1.1, y - 30), (2 * W, 2 * H)]); vol(cr, mez((240, 200, 140), (70, 60, 130), prof), 9, d=.03, som=.3)
+    for i in range(9):
+        x = g.uniform(0, W); h = 120 + 200 * g.random(); c = ((255, 90, 140), (255, 170, 60), (110, 230, 120))[i % 3]
+        if i % 2: linea(cr, [(x, y + 20), (x + 30, y - h * .5), (x - 20, y - h)], 22, osc(c, .1), curva=True); linea(cr, [(x, y + 20), (x + 30, y - h * .5), (x - 20, y - h)], 10, c, curva=True)
+        else: [(elipse(cr, x + 40 * math.cos(q), y - 30 - 40 * math.sin(q) - h * .2, 30, 30), vol(cr, mez(c, (40, 30, 110), prof * .6), 7)) for q in (.4, 1.3, 2.2, 2.9)]
+def cumbre(cr, y=None, semilla=14):
+    """Cima nevada por encima de las nubes: cielo azul oscuro casi espacial, cordillera, mar de nubes y la arista de roca y nieve."""
+    y = y or H * .76; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (10, 20, 90), (40, 90, 210), (140, 200, 255))
+    for i in range(50): r = 1 + 2.5 * g.random() ** 3; elipse(cr, g.random() * W, g.random() * y * .35, r, r); plano(cr, BLANCO, 0, .7)
+    halo(cr, W * .15, y * .22, 260 * u, (255, 250, 210), .9); elipse(cr, W * .15, y * .22, 60 * u, 60 * u); plano(cr, (255, 252, 230))
+    for k, c in enumerate(((150, 160, 230), (190, 200, 245))):
+        pts = [(-W, 2 * H)]; x = -W * .2
+        while x < W * 1.3: pts += [(x, y - (300 - 120 * k) * u + 60 * g.random() * u), (x + 120 * u, y - (420 - 140 * k) * u - 120 * g.random() * u)]; x += 260 * u
+        poli(cr, pts + [(2 * W, 2 * H)]); vol(cr, c, 8, d=.03, som=.3)
+    for i in range(14): nube(cr, g.uniform(-.1, 1.1) * W, y - 120 * u + 60 * g.random() * u, (1.2 + g.random()) * u, (245, 248, 255))
+    poli(cr, [(-W, 2 * H), (-W * .1, y + 10), (W * .25, y - 40 * u), (W * .5, y - 90 * u), (W * .72, y - 30 * u), (W * 1.1, y + 30), (2 * W, 2 * H)]); vol(cr, (120, 110, 150), 10, som=.3)
+    poli(cr, [(-W, 2 * H), (-W * .1, y + 40), (W * .25, y - 10 * u), (W * .5, y - 60 * u), (W * .72, y), (W * 1.1, y + 60), (2 * W, 2 * H)]); vol(cr, (245, 248, 255), 9, d=.03, som=.2)
+def celda(cr, y=None, semilla=15):
+    """Celda de un sótano de los años 70: bloques de cemento verdes, ventanuco alto con rejas, catre y paredes húmedas (sin miseria ni sangre)."""
+    y = y or H * .74; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (40, 90, 110), (70, 150, 150), (120, 190, 170))
+    for j in range(int(y / (70 * u)) + 1):
+        for i in range(-1, int(W / (160 * u)) + 2): caja(cr, i * 160 * u + (j % 2) * 80 * u + 4, j * 70 * u + 4, 152 * u, 62 * u, 8); plano(cr, BLANCO, 0, .08 + .05 * ((i + j) % 2))
+    vx, vy = W * .5, y - 640 * u; caja(cr, vx - 160 * u, vy, 320 * u, 150 * u, 10); vol(cr, (110, 120, 140), 9); caja(cr, vx - 140 * u, vy + 16 * u, 280 * u, 118 * u, 6); plano(cr, (150, 210, 255)); halo(cr, vx, vy + 70 * u, 260 * u, (210, 240, 255), .6)
+    for q in range(5): linea(cr, [(vx - 112 * u + q * 56 * u, vy + 10 * u), (vx - 112 * u + q * 56 * u, vy + 140 * u)], 14 * u, (70, 70, 90))
+    cr.move_to(vx - 140 * u, vy + 134 * u); cr.line_to(vx + 140 * u, vy + 134 * u); cr.line_to(vx + 320 * u, y + 200); cr.line_to(vx - 320 * u, y + 200); cr.close_path(); plano(cr, (220, 240, 255), 0, .12)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (110, 120, 130), 9, som=0, brillo=False); [linea(cr, [(-W, y + 40 + i * i * 18), (2 * W, y + 40 + i * i * 18)], 4, (90, 100, 110), .6) for i in range(1, 9)]
+def hospital(cr, y=None):
+    """Urgencias de colores: pared turquesa, cruz roja, monitor, cortina rosa y suelo de damero."""
+    y = y or H * .72; u = min(W, H) / 1080
+    grad(cr, 0, y, (30, 150, 170), (60, 200, 200), (170, 240, 230)); [(caja(cr, i * 120 * u, -H, 60 * u, y + H, 0), plano(cr, BLANCO, 0, .06)) for i in range(-1, int(W / (120 * u)) + 2)]
+    with en(cr, W * .2, y - 620 * u, u): caja(cr, -120, -120, 240, 240, 20); vol(cr, BLANCO, 9); caja(cr, -30, -90, 60, 180, 8); vol(cr, ROJO, 6); caja(cr, -90, -30, 180, 60, 8); vol(cr, ROJO, 6)
+    for sg in (-1, 1): cr.move_to(W * .78 + sg * 20, y - 760 * u); [cr.line_to(W * .78 + sg * (40 + 40 * (i % 2)) + sg * i * 30, y - 760 * u + i * 90 * u) for i in range(9)]; cr.line_to(W * .78, y); cr.close_path(); vol(cr, (255, 120, 170), 9)
+    linea(cr, [(W * .6, y - 770 * u), (W * .96, y - 770 * u)], 16, METAL)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, BLANCO, 9, som=0, brillo=False); damas(cr, y, (245, 250, 255), (150, 220, 220))

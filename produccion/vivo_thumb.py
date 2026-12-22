@@ -113,5 +113,28 @@ def golpe_bancorio(cr):
     cr.save(); cr.translate(1650, 100); cr.rotate(math.pi); cr.scale(-1, 1); persona(cr, 0, 420, .95, "duda", (.9, .5), gorro="policia", ropa=(40, 100, 220), cg=(30, 70, 190), bigote=True, sombra_=False, mi=(-160, -300), md=(160, -300)); cr.restore()
     flecha(cr, 1560, 700, 1235, 660, .32, 54); return "GOLPE_L1_bancorio_thumb_vivo"
 
-TODAS = [simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+def cuerpo_extremos(cr):
+    """CUERPO L1_extremos: un termómetro gigante congelado abajo y ardiendo arriba; el rey entre el hielo y el sudor."""
+    capa(cr, nieve, 800); cr.save(); cr.rectangle(W * .5, -H, W, 3 * H); cr.clip(); capa(cr, desierto, 800); cr.restore()
+    linea(cr, [(W * .5, -20), (W * .5, H + 20)], 14, BLANCO, .7)
+    X = 1060
+    halo(cr, X, 200, 360, (255, 140, 40), .8)
+    for i in range(7): a = -TAU / 4 + (i - 3) * .28; linea(cr, [(X + math.cos(a) * 60, 170 + math.sin(a) * 40), (X + math.cos(a) * 230 + 20 * math.sin(i), 120 + math.sin(a) * 200)], 46, (255, 120 + 18 * i, 30), .95, curva=True)
+    with en(cr, X, 880, 1.6): caja(cr, -46, -420, 92, 420, 46); vol(cr, BLANCO, 10); caja(cr, -20, -390, 40, 380, 20); plano(cr, (230, 236, 250)); caja(cr, -20, -390, 40, 300, 20); plano(cr, ROJO); [linea(cr, [(24, -60 - i * 50), (40, -60 - i * 50)], 6) for i in range(7)]
+    grietas(cr, X + 10, 330, 90, 7, 4)
+    with en(cr, X, 900, 1): caja(cr, -210, -170, 420, 300, 50); vol(cr, (180, 230, 255), 12); elipse(cr, 0, -30, 110, 110); vol(cr, ROJO, 9); ojos(cr, 0, -50, 30, "panico", (0, 0), 0, ROJO); boca(cr, 0, 6, 26, "panico", 0); caja(cr, -170, -140, 120, 50, 20); plano(cr, BLANCO, 0, .6)
+    rotulo(cr, "−40° Y 50°", X, 110, 120, "cuerpo", -.04)
+    rey(cr, 430, 985, 1.05, "panico", (.8, -.4), 0, organo="panico", mi=(-200, -560), md=(210, -520), incl=-.06)
+    for i, (a, b) in enumerate(((-150, -770), (120, -800), (0, -840))): cubo_hielo_t(cr, 430 + a * 1.05, 985 + b * 1.05 + 40, .5, (.3, -.2, .1)[i])
+    gota_t(cr, 1660, 760, 1.5, "picaro"); mano(cr, 1560, 760, TAU / 2 + .4, "señala", (90, 200, 255), 1.4, -1)
+    flecha(cr, 1560, 420, 1200, 300, -.35, 54, AMARILLO)
+    return "CUERPO_L1_extremos_thumb"
+def cubo_hielo_t(cr, x, y, e, g=0.0):
+    with en(cr, x, y, e, g): caja(cr, -70, -70, 140, 140, 26); vol(cr, (190, 235, 255), 9); caja(cr, -50, -54, 40, 30, 12); plano(cr, BLANCO, 0, .7)
+def gota_t(cr, x, y, e, expr="picaro"):
+    with en(cr, x, y, e):
+        c = (90, 200, 255); cr.move_to(0, -90); cr.curve_to(30, -40, 64, 0, 64, 30); cr.curve_to(64, 70, 34, 92, 0, 92); cr.curve_to(-34, 92, -64, 70, -64, 30); cr.curve_to(-64, 0, -30, -40, 0, -90); cr.close_path(); vol(cr, c, 8)
+        ojos(cr, 0, 26, 18, expr, (-.6, -.4), 0, c); boca(cr, 0, 58, 15, expr, 0)
+
+TODAS = [cuerpo_extremos, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]
