@@ -1,64 +1,64 @@
 1
-00:00:00,150 --> 00:00:03,753
+00:00:00,150 --> 00:00:03,750
 ¿Sobrevivirías a la peste negra en mil trescientos cuarenta y ocho?
 
 2
-00:00:04,517 --> 00:00:08,448
+00:00:04,517 --> 00:00:08,644
 Barcos genoveses llegan a Sicilia. Traen grano… y algo más.
 
 3
-00:00:08,906 --> 00:00:12,897
+00:00:08,906 --> 00:00:13,135
 Primero, fiebre altísima. Luego, bultos negros en axilas e ingles.
 
 4
-00:00:13,440 --> 00:00:15,546
+00:00:13,440 --> 00:00:15,580
 En tres a cinco días puedes estar muerto.
 
 5
-00:00:16,485 --> 00:00:19,641
+00:00:16,485 --> 00:00:19,865
 En Florencia, casi seis de cada diez vecinos morirán.
 
 6
-00:00:20,171 --> 00:00:23,614
+00:00:20,171 --> 00:00:23,527
 Los médicos culpan al aire podrido. O a un cometa.
 
 7
-00:00:23,708 --> 00:00:26,656
+00:00:23,708 --> 00:00:26,560
 Te mandan quemar hierbas, oler flores… y rezar.
 
 8
-00:00:26,901 --> 00:00:30,937
+00:00:26,901 --> 00:00:30,814
 Por las calles, procesiones de hombres que se azotan pidiendo perdón.
 
 9
-00:00:31,225 --> 00:00:32,975
+00:00:31,225 --> 00:00:33,005
 Pero el asesino no estaba en el aire.
 
 10
-00:00:33,824 --> 00:00:37,633
+00:00:33,824 --> 00:00:37,428
 Era una bacteria en las pulgas de las ratas que dormían contigo.
 
 11
-00:00:37,929 --> 00:00:42,274
+00:00:37,929 --> 00:00:42,093
 Y si llegaba a los pulmones, saltaba de persona a persona con una tos.
 
 12
-00:00:42,425 --> 00:00:46,324
+00:00:42,425 --> 00:00:46,056
 Entre un tercio y la mitad de Europa murió en solo cuatro años.
 
 13
-00:00:46,623 --> 00:00:50,774
+00:00:46,623 --> 00:00:50,681
 Ni los reyes se salvan: Alfonso once de Castilla murió de peste.
 
 14
-00:00:51,034 --> 00:00:55,222
+00:00:51,034 --> 00:00:55,165
 Si sobrevivías, faltaban tantos brazos que tu sueldo se disparaba.
 
 15
-00:00:55,594 --> 00:00:59,764
+00:00:55,594 --> 00:00:59,725
 Boccaccio imaginó a diez jóvenes huyendo de Florencia para salvarse.
 
 16
-00:01:00,120 --> 00:01:03,928
+00:01:00,120 --> 00:01:04,008
 Tú, ¿huirías o te quedarías? Piénsalo antes de contestar…
 
