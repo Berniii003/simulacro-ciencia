@@ -14,7 +14,7 @@ Cada semana y canal hay dos largos:
 ## Cómo hacer un largo
 0. Lee RETENCION.md (sección 6: estructura de un largo) y pasa su autoexamen antes de grabar la voz.
 1. `bash setup.sh` y `export MODELS=$HOME/models`.
-2. Guion en `produccion/guiones.py` como dict nuevo (CLAVE en mayúsculas): `name` ("L<n>_<tema>"), `lines` [(escena, frase)…], `titles_yt` (máx. 100 caracteres, estilo «¿QUÉ pasaría si…?»), `desc_yt` (2–3 frases + fuentes + hashtags; los capítulos se añaden solos), `tags`.
+2. Guion en `produccion/guiones.py` como dict nuevo (CLAVE en mayúsculas): `name` ("L<n>_<tema>"), `canal` ("simulacro"/"cuerpo"/"billete": decide la voz), `lines` [(escena, frase)…], `titles_yt` (máx. 100 caracteres, estilo «¿QUÉ pasaría si…?»), `desc_yt` (2–3 frases + fuentes + hashtags; los capítulos se añaden solos), `tags`.
    - 1.300–1.500 palabras (8–10 min a velocidad 0.9). Cada dato verificado con fuentes fiables (búsqueda web). Números escritos como se pronuncian. Frases cortas.
    - Nombres de escena en minúscula. Usa los mismos nombres para frases seguidas de la misma escena; cambia de escena cada 10–25 s.
 3. `cd produccion && python3 voz.py CLAVE` → comprueba la duración (8–10 min).

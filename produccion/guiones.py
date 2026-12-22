@@ -196,7 +196,7 @@ PIRATA = dict(
 
 # ---------- LARGOS (16:9) ----------
 GUSANO = dict(
-    name="L1_gusano",
+    name="L1_gusano", canal="simulacro",
     lines=[
         ("frio", "Entras en un agujero de gusano… y sales antes de haber entrado."),
         ("frio", "No es un truco de película: las ecuaciones de Einstein lo permiten."),
@@ -475,7 +475,7 @@ CODICE = dict(   # GOLPE MAESTRO · Santiago de Compostela, 2011-2012
 )
 
 TITANIC = dict(
-    name="L2_titanic",
+    name="L2_titanic", canal="billete",
     lines=[
         ("frio", "Tu billete de tercera acaba de decidir si vives o mueres."),
         ("frio", "Estás en el Titanic. Es la noche del catorce de abril de mil novecientos doce."),
