@@ -1,0 +1,132 @@
+// Pega este archivo en la página https://studio.youtube.com/video/<ID>/translations y llama a go().
+//   go(['la','en'], 'Y4_sol_apagado', null, '<commit>')   audio + subtítulos + título y descripción
+//   resto('en', 'Y4_sol_apagado', '<commit>')             solo los subtítulos que falten
+//   solotexto(['la','en'], 'C1_rayo', '<commit>')         canales sin «Funciones avanzadas»: sin audio
+// El tercer argumento de go: null = <base>_meta.json, 'keep' = no tocar, o {title, desc}.
+// Estado en S (S.fin=1 al acabar, S.e si falla) y filas en tabla(). Ver DOBLAJE.md.
+window.zz = ms => new Promise(r => setTimeout(r, ms));
+window.vis = x => x && x.getClientRects().length;
+window.btn = t => [...document.querySelectorAll('ytcp-button')].filter(x => x.innerText.trim() == t && vis(x)).pop();
+window.on = t => { const b = btn(t); return b && !b.hasAttribute('disabled') && b; };
+window.has = async (f, n = 160) => { for (let i = 0; i < n; i++) { const v = f(); if (v) return v; await zz(500); } throw Error('espera agotada: ' + f); };
+window.S = {}; window.log = []; window.NF = null;
+if (!window.OC) {
+  window.OC = HTMLInputElement.prototype.click;
+  HTMLInputElement.prototype.click = function () {
+    if (this.type != 'file') return OC.call(this);
+    log.push((NF && NF.name) || 'nada');
+    if (NF) { const d = new DataTransfer(); d.items.add(NF); NF = null; this.files = d.files; this.dispatchEvent(new Event('change', { bubbles: true })); }
+  };
+}
+window.B = 'https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/';
+window.IDI = { la: 'Español (Latinoamérica)', en: 'Inglés' };
+window.filas = () => [...document.querySelectorAll('ytgn-video-translation-row')];
+window.fila = l => filas().find(x => x.innerText.trim().startsWith(IDI[l]));
+window.tabla = () => filas().map(x => x.innerText.replace(/\s+/g, ' '));
+window.item = t => [...document.querySelectorAll('tp-yt-paper-item')].find(x => vis(x) && x.innerText.trim() == t);
+window.baja = async (base, l, e, sha) => {
+  const r = await fetch(B + sha + '/produccion/doblajes/' + base + '_' + l + e);
+  if (!r.ok) throw Error(base + l + e + ' ' + r.status);
+  return new File([await r.blob()], base + '_' + l + e, { type: e == '.m4a' ? 'audio/mp4' : '' });
+};
+// Los Shorts no traen descripción latina: se usa la original, guardada antes desde /video/<ID>/edit
+// en sessionStorage['meta_<ID>'] = {"title","desc"}.
+window.textos = async (l, base, m, sha) => {
+  if (m == 'keep') return m;
+  if (!m) m = (await fetch(B + sha + '/produccion/doblajes/' + base + '_meta.json').then(r => r.json()))[l];
+  if (l == 'la' && !m.desc) {
+    const o = sessionStorage['meta_' + location.pathname.split('/')[2]];
+    if (!o) throw Error('sin descripción original');
+    m = { title: m.title, desc: JSON.parse(o).desc };
+  }
+  return m;
+};
+window.escribe = m => {
+  const [a, b] = [...document.querySelectorAll('#textbox')].slice(-2);
+  // YouTube rechaza < y > en la descripción sin avisar.
+  for (const [e, t] of [[a, m.title], [b, m.desc.replace(/>/g, '→').replace(/</g, '←')]]) {
+    e.focus(); e.innerText = t;
+    e.dispatchEvent(new InputEvent('input', { bubbles: true, composed: true }));
+    e.dispatchEvent(new Event('change', { bubbles: true })); e.blur();
+  }
+};
+window.anade = async l => {
+  btn('Añadir idioma').click();
+  (await has(() => [...document.querySelectorAll('yt-formatted-string.item-text')].find(x => x.textContent.trim() == IDI[l]))).closest('tp-yt-paper-item').click();
+};
+window.subir = async f => {
+  let n = 0;
+  await has(() => {
+    const g = btn('Guardar cambios'); if (g) { g.click(); return 0; }
+    const c = document.querySelector('#choose-upload-file'); if (vis(c)) { c.click(); return 1; }
+    const i = item('Subir archivo'); if (i) { i.click(); return 1; }
+    // YouTube a veces abre el editor con una traducción automática: el archivo se sube desde el menú de tres puntos.
+    if (btn('Editar tiempos') && ++n % 4 == 0) { const m = [...document.querySelectorAll('#more-actions-menu')].filter(vis).pop(); if (m) m.click(); }
+    return 0;
+  });
+  await zz(1000); NF = f; (await has(() => btn('Continuar'))).click(); await zz(4000);
+  (await has(() => on('Publicar'))).click(); await cierra();
+};
+// Si se publica antes de que carguen, avisa de «subtítulos vacíos»: se cancela y se repite.
+window.cierra = () => has(() => {
+  const c = btn('Cancelar');
+  if (c && /vacíos/.test(document.body.innerText)) { S.vacios = (S.vacios || 0) + 1; c.click(); setTimeout(() => { const p = on('Publicar'); if (p) p.click(); }, 2500); return 0; }
+  return !btn('Publicar');
+}, 300);
+window.lang = async (l, base, m, sha) => {
+  S[l] = 'descarga'; const au = await baja(base, l, '.m4a', sha), su = await baja(base, l, '.srt', sha); m = await textos(l, base, m, sha);
+  S[l] = 'abrir'; await has(() => btn('Añadir idioma'));
+  if (!vis(document.querySelector('#textbox'))) { const f = fila(l); if (f) f.querySelector('button').click(); else await anade(l); }
+  await has(() => vis(document.querySelector('#textbox'))); await zz(2000);
+  S[l] = 'texto'; if (m != 'keep') escribe(m); await zz(800);
+  S[l] = 'audio'; NF = au; document.querySelector('#language-details-text-button-audio').click();
+  (await has(() => btn('Seleccionar archivo'))).click(); (await has(() => on('Publicar'), 300)).click();
+  S[l] = 'subiendo'; await has(() => !btn('Seleccionar archivo'), 900); await zz(1500);
+  S[l] = 'subs'; document.querySelector('#language-details-text-button-subtitles').click(); await subir(su);
+  await zz(3000); S[l] = 'hecho';
+};
+window.todo = async (ls, base, m, sha) => { for (const l of ls) await lang(l, base, m, sha); S.fin = 1; };
+// Sin idioma del vídeo no deja añadir ninguno. No toca el valor por defecto del canal.
+window.espanol = async () => {
+  await has(() => btn('Añadir idioma') || vis(document.querySelector('#confirm-button')));
+  if (btn('Añadir idioma')) return;
+  S.idioma = 'poniendo'; const m = document.querySelector('main');
+  const op = () => [...document.querySelectorAll('yt-formatted-string.item-text')].find(x => x.textContent.trim() == 'Español (España)');
+  if (!op()) m.querySelector('ytcp-dropdown-trigger').click();
+  (await has(op)).closest('tp-yt-paper-item').click(); await zz(1000);
+  const c = m.querySelector('ytcp-checkbox-lit'); if (c.hasAttribute('checked')) (c.querySelector('#checkbox') || c).click(); await zz(700);
+  if (c.hasAttribute('checked')) throw Error('casilla del canal marcada');
+  document.querySelector('#confirm-button').click(); await has(() => btn('Añadir idioma')); await zz(1500); S.idioma = 'ok';
+};
+window.lanza = p => { p.catch(e => S.e = String(e)); return 'en marcha'; };
+window.go = (...a) => lanza(espanol().then(() => todo(...a)));
+window.resto = (l, base, sha) => lanza((async () => {
+  S[l] = 'resto'; const f = await baja(base, l, '.srt', sha); (await has(() => fila(l))).querySelector('button').click();
+  await has(() => vis(document.querySelector('#textbox'))); await zz(2500);
+  document.querySelector('#language-details-text-button-subtitles').click(); await subir(f); await zz(3000); S[l] = 'hecho'; S.fin = 1;
+})());
+// Pantalla antigua («Subtítulos del vídeo»): los botones de cada celda solo existen con el ratón encima.
+window.celda = async (l, tipo) => {
+  const h = fila(l).querySelector('ytgn-video-translation-cell-' + tipo + ' ytgn-video-translation-hover-cell');
+  for (const e of [h, h.querySelector('#cell-container')]) for (const t of ['mouseenter', 'mouseover']) e.dispatchEvent(new MouseEvent(t, { bubbles: true, composed: true }));
+  (await has(() => h.querySelector('ytcp-icon-button'))).click();
+};
+window.pon = (e, t) => { e.focus(); e.value = t; e.dispatchEvent(new InputEvent('input', { bubbles: true, composed: true })); e.dispatchEvent(new Event('change', { bubbles: true })); e.blur(); };
+// tit = {la:'…', en:'…'} opcional, si el título del vídeo ha cambiado respecto al _meta.json.
+window.solotexto = (ls, base, sha, tit = {}) => lanza((async () => {
+  await espanol();
+  for (const l of ls) {
+    S[l] = 'descarga'; const su = await baja(base, l, '.srt', sha), m = await textos(l, base, null, sha);
+    if (!fila(l)) { S[l] = 'idioma'; await anade(l); await has(() => fila(l)); await zz(1000); }
+    const celdas = () => fila(l).querySelectorAll('td'), hecho = i => /Publicados/.test(celdas()[i].innerText);
+    if (!hecho(2)) {
+      S[l] = 'texto'; await celda(l, 'metadata');
+      const ta = await has(() => { const x = [...document.querySelectorAll('textarea')].filter(vis); return x.length >= 4 && x; });
+      await zz(800); pon(ta[1], tit[l] || m.title); pon(ta[3], m.desc.replace(/>/g, '→').replace(/</g, '←')); await zz(1200);
+      (await has(() => on('Publicar'))).click(); await has(() => !btn('Publicar')); await has(() => hecho(2)); await zz(1500);
+    }
+    if (!hecho(1)) { S[l] = 'subs'; await celda(l, 'captions'); await subir(su); await zz(3000); }
+    S[l] = 'hecho';
+  }
+  S.fin = 1;
+})());
