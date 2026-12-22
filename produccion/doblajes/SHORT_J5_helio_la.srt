@@ -1,0 +1,52 @@
+1
+00:00:00,060 --> 00:00:01,820
+Algo cae a tu alrededor.
+
+2
+00:00:02,010 --> 00:00:03,880
+Gotas pesadas, brillantes.
+
+3
+00:00:04,079 --> 00:00:04,973
+Es lluvia.
+
+4
+00:00:06,173 --> 00:00:07,278
+Lluvia de helio.
+
+5
+00:00:07,478 --> 00:00:13,849
+Aquí abajo, el helio deja de mezclarse con el hidrógeno, forma gotas y llueve hacia el centro del planeta.
+
+6
+00:00:14,028 --> 00:00:16,410
+Y se lleva consigo el neón disuelto.
+
+7
+00:00:17,160 --> 00:00:18,840
+Treinta mil kilómetros.
+
+8
+00:00:19,039 --> 00:00:20,100
+Cuarenta mil.
+
+9
+00:00:21,300 --> 00:00:23,085
+Ya ni intentas moverte.
+
+10
+00:00:23,285 --> 00:00:28,045
+Cada centímetro cuadrado de tu traje soporta el peso de miles de toneladas.
+
+11
+00:00:28,199 --> 00:00:32,723
+La temperatura supera los diez mil grados: más que la superficie del Sol.
+
+12
+00:00:32,914 --> 00:00:34,795
+Y aún no has llegado al fondo.
+
+13
+00:00:35,995 --> 00:00:39,550
+Simulación guardada. Suscríbete para la siguiente caída.
+

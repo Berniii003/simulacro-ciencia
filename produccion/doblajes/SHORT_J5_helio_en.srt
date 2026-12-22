@@ -1,0 +1,52 @@
+1
+00:00:00,060 --> 00:00:01,915
+Something is falling around you.
+
+2
+00:00:02,010 --> 00:00:03,708
+Heavy, shiny drops.
+
+3
+00:00:04,079 --> 00:00:04,944
+It's rain.
+
+4
+00:00:06,173 --> 00:00:07,208
+Helium rain.
+
+5
+00:00:07,478 --> 00:00:13,919
+Down here, helium stops mixing with hydrogen, forms drops, and rains toward the planet's center.
+
+6
+00:00:14,028 --> 00:00:16,447
+And it takes the dissolved neon with it.
+
+7
+00:00:17,160 --> 00:00:18,901
+Thirty thousand kilometers.
+
+8
+00:00:19,039 --> 00:00:20,301
+Forty thousand.
+
+9
+00:00:21,300 --> 00:00:23,203
+You don't even try to move anymore.
+
+10
+00:00:23,285 --> 00:00:27,990
+Every square centimeter of your suit bears the weight of thousands of tons.
+
+11
+00:00:28,199 --> 00:00:32,181
+It's over ten thousand degrees: hotter than the Sun's surface.
+
+12
+00:00:32,914 --> 00:00:34,871
+And you still haven't hit bottom.
+
+13
+00:00:35,995 --> 00:00:39,593
+Simulation saved. Subscribe for the next fall.
+

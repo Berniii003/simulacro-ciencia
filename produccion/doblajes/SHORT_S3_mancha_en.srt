@@ -1,0 +1,32 @@
+1
+00:00:00,060 --> 00:00:02,620
+Suddenly, the light goes out on your left.
+
+2
+00:00:02,852 --> 00:00:04,007
+It's a sunspot.
+
+3
+00:00:04,623 --> 00:00:12,310
+A cooler region, about four thousand degrees, where the magnetic field is so intense it holds back the rising heat.
+
+4
+00:00:12,440 --> 00:00:14,630
+This spot is bigger than the Earth.
+
+5
+00:00:15,700 --> 00:00:17,423
+Your instruments go crazy.
+
+6
+00:00:18,718 --> 00:00:23,573
+You're inside magnetic fields thousands of times stronger than Earth's.
+
+7
+00:00:23,839 --> 00:00:29,590
+When they twist and snap, they release in minutes the energy of billions of atomic bombs.
+
+8
+00:00:30,536 --> 00:00:31,920
+That's a solar flare.
+

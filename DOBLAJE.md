@@ -19,6 +19,8 @@ El texto que ya está dibujado dentro del vídeo se queda en español: YouTube c
 ## Vídeos antiguos sin mezcla por separado
 `python3 doblaje_viejo.py VIDEO GUION.json CANAL SALIDA` quita la voz del original y pone la latina. No lances más de dos a la vez (memoria). Hechos así: `SIM01_jupiter`, `SIM02_sol`, `SIM03_neutrones` y `T1_temporada` (`_la`). `SIM06_venus_la` ya existía.
 
+**Shorts antiguos de SIMULACRO (cortes de los largos, sin escenas).** No hay que transcribirlos: el texto y los tiempos salen del `.srt` del largo. Crea `doblajes/guiones_viejos/<NOMBRE>.json` con `[inicio, fin, latino, inglés]` por frase, restando el segundo del largo en que empieza el corte, y lanza el mismo `doblaje_viejo.py`: hace los dos idiomas. Si lleva la voz de sistema del final («Simulación guardada…»), añádela como última frase. Hechos: `doblajes/SHORT_J3_granizo`, `J4_metal`, `J5_helio`, `S2_coche` y `S3_mancha`. Los demás necesitan el vídeo del Short (están en el PC del dueño) y el inglés de su largo (se descarga de Studio, subtítulos «Inglés»).
+
 ## Subir las pistas a YouTube Studio
 Hace falta el PC del dueño encendido y su permiso: la carga de archivos se hace con un script en la página, y sin su visto bueno no se hace.
 1. Abre `https://studio.youtube.com/video/<ID>/translations` en el canal correcto. El idioma del vídeo debe ser «Español (España)».
