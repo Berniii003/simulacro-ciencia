@@ -53,3 +53,30 @@ Compara cada vídeo con **la mediana de los últimos 10 del mismo canal y format
 ## 6. Orden de las ideas aprobadas
 Entre las ideas aprobadas del canal, elige primero la de `prioridad` más baja (1 antes que 2). Las que no tienen el campo van después, de la más antigua a la más nueva. Nunca produzcas una idea sin aprobar.
 El equipo de ideas pone `prioridad` a cada propuesta nueva según las cuatro pruebas del punto 1, y añade en `detail`: «Fórmula: <lo cotidiano> · <personaje> · <primer fotograma> · <giro> · <razón para volver>».
+
+## 7. Largos: primera meta, uno de más de 1.000 visitas
+Un largo no recibe una tanda de prueba como un Short: vive de que lo busquen, de que lo recomienden junto a otro y de que hagan clic. Titán tuvo 30 visitas en 4 días, con un 1,4 % de clics: se enseñó poco y casi nadie entró.
+
+**Lo que hemos visto el 22/12/2026 (muestra pequeña, no garantía):**
+- **El caso pesa más que el tamaño del canal.** Sobre el Banco Río, un canal de 13 suscriptores hizo 2.500 visitas en 2 semanas y otro de 328 hizo 2.300 en 13 días. Sus demás vídeos se quedan casi todos por debajo de 500. Aun así, otros vídeos del mismo caso no pasan de 100.
+- **La pregunta calcada no funciona.** De 20 vídeos del último mes sobre sobrevivir al Titanic, uno pasó de 1.000 visitas y la mayoría no llegó a 100. Con caer en un agujero negro, ninguno de los 20 llegó a 1.000.
+
+**Cómo se elige un largo:**
+1. **Caso con nombre propio que la gente ya busca** (robo, desastre, persona). Busca ese nombre en YouTube con el filtro del último mes: tiene que haber al menos dos canales de menos de 1.000 suscriptores con más de 1.000 visitas. Si no los hay, es tema para un Short.
+2. **Ángulo que no tengan los demás:** el dato del guion que contradice lo que todos cuentan. Eso va al título, no la pregunta genérica.
+3. A igualdad, primero GOLPE MAESTRO y los casos reales de BILLETE. SIMULACRO y CUERPO, solo con un caso o una persona real dentro.
+
+**Empaquetado:**
+- **Título:** el nombre que se busca en las primeras palabras y después la contradicción, en menos de 70 caracteres. Sin nombre del canal ni número de episodio: eso va en la lista de reproducción. Escribe 5 antes de elegir y busca el elegido: si ya existe casi igual, otro.
+- **Miniatura:** una escena que salga en el vídeo y de 2 a 4 palabras o una cifra que no repitan el título (ESTILO.md). Tiene que leerse a 320×180. Un largo no se programa sin miniatura propia.
+- **Descripción:** la primera línea lleva el nombre del caso, el lugar y el año.
+
+**Primer minuto:** en la primera frase, la escena que promete el título. Antes del segundo 20, la pregunta que no se responde hasta el final. Nada de presentar el canal ni el episodio antes del segundo 45.
+
+**Del Short al largo:**
+- Un Short del mismo caso, con otro momento de la historia y sin contar el final, el día **después** del largo: así puede enlazarlo como vídeo relacionado, que solo admite vídeos públicos u ocultos y pide acceso a funciones avanzadas (https://support.google.com/youtube/answer/14075157).
+- Los Shorts anteriores del mismo tema se enlazan también cuando el largo sale. Cambiar un vídeo ya publicado necesita el visto bueno del dueño.
+- Pocos espectadores saltan de un Short a un largo: es una ayuda, no el plan.
+
+**A los 3 días:** si hay menos de un 3 % de clics (referencia nuestra), propón otra miniatura; si no mejora en 3 días más, otro título. Una cosa cada vez. Si hay clics pero se van en el primer minuto, el fallo es el arranque: se corrige en el siguiente.
+Si un largo pasa de 1.000 visitas, el siguiente de ese canal sale de la misma veta.
