@@ -38,5 +38,5 @@ Igual que en AGENTS.md, pero el módulo `sh_<tema>.py` define además `PREFIX` (
 
 ## Subida por canal (nunca sin el OK del dueño en la oficina)
 - simulacro: vidIQ (`vidiq_video_upload` con la URL + borrador `vidiq_social_post_draft_create`).
-- billete: Windsor `youtube_upload_video` (account "236567", privacy_status "private" + publish_at, made_for_kids false, category_id "27").
+- billete: los Shorts por Windsor `youtube_upload_video` (account "236567", privacy_status "private" + publish_at, made_for_kids false, category_id "27"; máximo 1 al día en el plan gratis) y los largos por YouTube Studio, como cuerpo.
 - cuerpo: YouTube Studio desde el navegador integrado de la app (necesita el PC del dueño encendido).

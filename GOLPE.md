@@ -6,7 +6,7 @@
 
 Canal de robos reales. Tres productos:
 - **Serie en Blender** (documental neo-noir): la hace el dueño en su PC. Las tareas automáticas NO la tocan, y sus casos (Gardner 1990, México 1985) quedan reservados para ella.
-- **Largos en caricatura** (sección «Largos» de este documento): 1 a la semana, domingo 21:00, 8–10 min, horizontal, mismo estilo y misma voz que los Shorts.
+- **Largos en caricatura** (sección «Largos» de este documento): 2 a la semana, miércoles y domingo 21:00, 8–10 min, horizontal, mismo estilo y misma voz que los Shorts.
 - **Shorts**: 1 al día, 60–68 s, caricatura 2D. Empujan hacia los largos.
 
 Reglas del dueño: todo gratuito (nada de voces ni vídeo de pago) y voz distinta de la de los otros canales (`voz_golpe.py`; nunca `voz.py`).
@@ -40,7 +40,7 @@ Referencia: Shorts tipo «Comandante Porqué». Copiamos el formato, nunca sus d
 7. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md y súbelo en el mismo commit.
 8. Commit y push a `main`. URL: `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/GOLPE_<NAME>.mp4`
 
-## Largos (domingo 21:00, 1920×1080, 8–10 min)
+## Largos (miércoles y domingo 21:00, 1920×1080, 8–10 min)
 Ejemplo completo: `BANCORIO` en `guiones.py` + `gl_bancorio.py`. Cumple RETENCION.md (sección 6) y ORIGINALIDAD.md (dos aportaciones propias).
 1. **Guion** en `guiones.py`: `name` "L<n>_<tema>", `speed` 1.08, `lines` con una escena distinta por frase (letra de capítulo + número: f1, a1, b3…), `titles_yt`, `desc_yt` y `tags`. 88–100 frases, unas 1.300 palabras.
    - Arranque en frío de 35 s con la pregunta que no se responde hasta el final. 8–9 capítulos con título corto. Giro grande hacia el 60 %. Suscripción a mitad, después de un clímax. Un capítulo que se pone serio (víctimas). Cómo cayeron, dónde están hoy, conclusión propia y anzuelo al caso siguiente.
