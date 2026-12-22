@@ -49,7 +49,8 @@ Ejemplo completo: `BANCORIO` en `guiones.py` + `gl_bancorio.py`. Cumple RETENCIO
    - Personajes con un color de ropa fijo para reconocerlos. Poco texto en pantalla (el vídeo se dobla a otros idiomas). Libre abajo (120 px, rótulo de capítulo) y arriba a la derecha (marca).
 4. `export FORMAT=16:9`; `python3 largo_golpe.py gl_<tema> cortes` (ninguno < 0,7 s ni > 10 s) → `… stills` (hojas en `/tmp/<NAME>_sheetNN.jpg`: míralas TODAS y corrige) → `… audio` (0 frases con la voz a menos de 8 dB del fondo) → `… video` (en segundo plano: tarda unos 10 min).
 5. Miniatura `videos/GOLPE_<NAME>_thumb.jpg` con los mismos dibujos (ejemplo: `thumb_golpe_L1.py`): el momento más absurdo del robo y 1–2 palabras enormes.
-6. Commit y push de vídeo, miniatura, `<NAME>_voz.json`, srt, capítulos y código. Item en la oficina con `formato:"largo"`, `thumbUrl` y `srtUrl`.
+6. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md con `gl_<tema>` (ejemplo: `doblajes/L1_bancorio.py`).
+7. Commit y push de vídeo, miniatura, `<NAME>_voz.json`, srt, capítulos y código. Item en la oficina con `formato:"largo"`, `thumbUrl` y `srtUrl`.
 
 Descripción del vídeo: gancho + qué está documentado y qué es leyenda + fuentes con enlace + #historia #robos #shorts.
 Subida: YouTube Studio en el PC del dueño (como CUERPO EN JAQUE), siempre con su OK en la oficina (channel "canal4").

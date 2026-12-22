@@ -8,7 +8,7 @@ El dueño quiere que todos los vídeos lleven, como mínimo, inglés y español 
    - `DESC = dict(en=…)`: descripción traducida, con las mismas fuentes y capítulos. `la` es opcional: si falta, se usa la original.
    - `EN`: una línea por frase del guion, en el mismo orden y con el mismo número de líneas. Inglés natural y hablado, no literal, y tan corto como el original. Números y años escritos como se dicen («nineteen twelve»).
    - `LA = {nº de frase: texto}`: solo las frases que cambian en Latinoamérica (vosotros → ustedes, coger → tomar, coche → auto, billete → boleto…). El seseo se aplica solo en la voz: escribe con ortografía normal.
-2. `cd produccion && python3 doblaje.py <módulo de escenas>` (`lg_…`, `sh_…` o `g_…`). Necesita `<NAME>_voz.json`; en Golpe Maestro, también el `.wav` de `voz_golpe.py` de esa misma sesión.
+2. `cd produccion && python3 doblaje.py <módulo de escenas>` (`lg_…`, `sh_…`, `g_…` o `gl_…`). Necesita `<NAME>_voz.json`; en Golpe Maestro, también el `.wav` de `voz_golpe.py` de esa misma sesión.
    - Si avisa «no cabe (acórtala)», acorta esa frase y repite.
    - Tarda unos 10 minutos en un largo y 1 o 2 en un Short: lánzalo en segundo plano.
 3. Commit y push de `doblajes/<NAME>*` (dos `.m4a`, dos `.srt`, `_meta.json` y el `.py`).
