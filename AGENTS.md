@@ -22,7 +22,8 @@ Canal: YouTube @simulacro.ciencia (UCOkjWIlBW9j4JKuea-llhUA) y TikTok @simulacro
    - Zona segura 1080×1920: nada importante en el 11 % superior ni por debajo de 1700 px. Subtítulos en 1290 px; rótulos (`label_box`) entre 1500 y 1600 px.
 5. `python3 short.py sh_<tema> stills 1 6 12 …` → revisa `/tmp/<NAME>_sheet.jpg` (textos que se pisan, escenas vacías) y corrige.
 6. `python3 short.py sh_<tema>` → `videos/SIMULACRO_<NAME>.mp4` (~40 MB). Grano 3, CRF 22, maxrate 7M.
-7. `git add` del vídeo y el código, commit y push a `main`. URL pública del vídeo:
+7. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md y súbelo en el mismo commit.
+8. `git add` del vídeo y el código, commit y push a `main`. URL pública del vídeo:
    `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/SIMULACRO_<NAME>.mp4`
 
 ## Reglas

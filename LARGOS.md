@@ -25,7 +25,8 @@ Cada semana y canal hay dos largos:
 5. `FORMAT=16:9 python3 largo.py lg_<tema> stills <12–20 tiempos repartidos>` → mira `/tmp/<NAME>_sheet.jpg` (textos que se pisan, escenas vacías o feas) y corrige. Repite hasta que esté bien.
 6. `FORMAT=16:9 python3 largo.py lg_<tema>` → `videos/<PREFIX>_<NAME>.mp4` (≤ 90 MB automáticamente), `produccion/<NAME>_capitulos.txt` y `produccion/<NAME>_es.srt`. Tarda ~2–4 min por minuto de vídeo.
 7. Miniatura 1280×720 con cairo en `videos/<PREFIX>_<NAME>_thumb.jpg`: imagen protagonista grande, 2–3 palabras enormes en el color de acento con trazo negro.
-8. `git add` del vídeo, miniatura, srt, capítulos y código; commit y push a `main`. URL pública:
+8. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md y súbelo en el mismo commit.
+9. `git add` del vídeo, miniatura, srt, capítulos y código; commit y push a `main`. URL pública:
    `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/<PREFIX>_<NAME>.mp4`
 
 ## Shorts de los canales nuevos
