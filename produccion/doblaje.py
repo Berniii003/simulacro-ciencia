@@ -2,7 +2,7 @@
 uso: python3 doblaje.py MODULO_ESCENAS [en] [la]     (p. ej. lg_gusano, sh_rayo, g_codice)
 Lee doblajes/<NAME>.py: EN (una línea por frase del guion, en el mismo orden), LA {nº de frase: texto} solo para las frases
 que cambian en Latinoamérica, TITULO {en, la} y DESC {en[, la]}.
-Salida: doblajes/<NAME>_en.m4a, _la.m4a, _en.srt y _la.srt. La voz de cada canal es la misma en los tres idiomas."""
+Salida: doblajes/<NAME>_en.m4a, _la.m4a, _en.srt, _la.srt y _meta.json (título y descripción de cada idioma). La voz de cada canal es la misma en los tres idiomas."""
 import os, sys, re, json, importlib, subprocess, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, HERE + "/doblajes")
 MODULO = sys.argv[1]; GOLPE = MODULO.startswith("g_"); LARGO = MODULO.startswith("lg_")
@@ -63,6 +63,15 @@ def srt(p, tiempos, textos):
     f = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{t % 60:06.3f}".replace(".", ",")
     open(p, "w").write("".join(f"{i}\n{f(a)} --> {f(b)}\n{t}\n\n" for i, ((a, b), t) in enumerate(zip(tiempos, textos), 1)))
 
+def meta(nombre, d, base):
+    """Si el módulo no trae título o descripción latinos, usa los originales (con sus capítulos)."""
+    import guiones
+    g = next(v for v in vars(guiones).values() if isinstance(v, dict) and v.get("name") == nombre)
+    cap = f"{HERE}/{nombre}_capitulos.txt"
+    la = d.DESC.get("la") or g.get("desc_yt", "") + ("\n\nCapítulos:\n" + open(cap).read().strip() if os.path.exists(cap) else "")
+    json.dump(dict(en=dict(title=d.TITULO["en"], desc=d.DESC["en"]), la=dict(title=d.TITULO.get("la") or g["titles_yt"], desc=la)),
+              open(base + "_meta.json", "w"), ensure_ascii=False, indent=1)
+
 def main():
     idiomas = sys.argv[2:] or ["en", "la"]
     if GOLPE:
@@ -77,6 +86,7 @@ def main():
     es = [c["text"] for c in cues]; en = d.EN.strip().split("\n")
     assert len(en) == len(es), f"EN tiene {len(en)} líneas y el guion {len(es)}"
     textos = dict(en=en, la=[d.LA.get(i, t) for i, t in enumerate(es)])
+    meta(mod.NAME, d, base)
     for L in idiomas:
         out, tiempos = pista(canal, L, textos[L], cues, D, sr, 0.16 if GOLPE else 0.10)
         tmp = f"/tmp/{mod.NAME}_{L}"; sf.write(tmp + "_voz.wav", out, sr)
