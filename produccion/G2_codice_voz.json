@@ -1,0 +1,101 @@
+{
+ "duration": 64.39492063492064,
+ "cues": [
+  {
+   "scene": "garaje0",
+   "text": "¿Por qué un electricista guardaba un tesoro del siglo doce en su garaje?",
+   "start": 0.12,
+   "end": 3.656
+  },
+  {
+   "scene": "santiago",
+   "text": "Santiago de Compostela, dos mil once. La catedral esconde un libro único.",
+   "start": 4.006,
+   "end": 8.303
+  },
+  {
+   "scene": "libro",
+   "text": "El Códice Calixtino. Tiene más de ocho siglos… y muchos lo llaman la primera guía turística.",
+   "start": 8.503,
+   "end": 14.334
+  },
+  {
+   "scene": "vacia",
+   "text": "Un día de julio, abren la caja fuerte. ¡Y el libro no está!",
+   "start": 14.634,
+   "end": 17.765
+  },
+  {
+   "scene": "teorias",
+   "text": "¿Un coleccionista? ¿Una mafia? La policía toma casi cincuenta declaraciones.",
+   "start": 18.265,
+   "end": 22.587
+  },
+  {
+   "scene": "nada",
+   "text": "Pasa un año. Ni rastro.",
+   "start": 22.787,
+   "end": 24.107
+  },
+  {
+   "scene": "giro",
+   "text": "Pero el sospechoso no había huido. ¡Iba a la catedral todos los días!",
+   "start": 24.657,
+   "end": 28.681
+  },
+  {
+   "scene": "quien",
+   "text": "Era su electricista. Veinticinco años trabajando allí… hasta que lo despidieron.",
+   "start": 29.031,
+   "end": 34.165
+  },
+  {
+   "scene": "reclama",
+   "text": "Reclamó cuarenta mil euros. Le dijeron que no.",
+   "start": 34.365,
+   "end": 37.033
+  },
+  {
+   "scene": "camara",
+   "text": "Y una cámara lo había grabado, metiéndose billetes en los bolsillos.",
+   "start": 37.433,
+   "end": 41.008
+  },
+  {
+   "scene": "registro",
+   "text": "La policía registra sus casas. ¡Y encuentra más de un millón de euros!",
+   "start": 41.208,
+   "end": 45.211
+  },
+  {
+   "scene": "garaje",
+   "text": "¿Y el libro? En un garaje, entre bolsas de plástico y periódicos.",
+   "start": 45.561,
+   "end": 49.089
+  },
+  {
+   "scene": "motivo",
+   "text": "No consta que intentara venderlo. Los investigadores hablaron de venganza.",
+   "start": 49.389,
+   "end": 53.525
+  },
+  {
+   "scene": "carcel",
+   "text": "¿Su castigo? Algo más de ocho años de cárcel. Y devolver el dinero.",
+   "start": 53.825,
+   "end": 57.47
+  },
+  {
+   "scene": "ironia",
+   "text": "¿La ironía? El propio libro ya avisaba a los peregrinos… de los timadores.",
+   "start": 57.67,
+   "end": 62.039
+  },
+  {
+   "scene": "bucle",
+   "text": "Y la pregunta todavía suena a chiste…",
+   "start": 62.339,
+   "end": 64.295
+  }
+ ]
+}

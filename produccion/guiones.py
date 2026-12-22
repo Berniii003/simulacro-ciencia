@@ -450,6 +450,30 @@ MONALISA = dict(   # GOLPE MAESTRO · voz con voz_golpe.py (tercer valor = pausa
     text_tt="",
 )
 
+CODICE = dict(   # GOLPE MAESTRO · Santiago de Compostela, 2011-2012
+    name="G2_codice",
+    lines=[
+        ("garaje0", "¿Por qué un electricista guardaba un tesoro del siglo doce en su garaje?", 0.35),
+        ("santiago", "Santiago de Compostela, dos mil once. La catedral esconde un libro único."),
+        ("libro", "El Códice Calixtino. Tiene más de ocho siglos… y muchos lo llaman la primera guía turística.", 0.3),
+        ("vacia", "Un día de julio, abren la caja fuerte. ¡Y el libro no está!", 0.5),
+        ("teorias", "¿Un coleccionista? ¿Una mafia? La policía toma casi cincuenta declaraciones."),
+        ("nada", "Pasa un año. Ni rastro.", 0.55),
+        ("giro", "Pero el sospechoso no había huido. ¡Iba a la catedral todos los días!", 0.35),
+        ("quien", "Era su electricista. Veinticinco años trabajando allí… hasta que lo despidieron."),
+        ("reclama", "Reclamó cuarenta mil euros. Le dijeron que no.", 0.4),
+        ("camara", "Y una cámara lo había grabado, metiéndose billetes en los bolsillos."),
+        ("registro", "La policía registra sus casas. ¡Y encuentra más de un millón de euros!", 0.35),
+        ("garaje", "¿Y el libro? En un garaje, entre bolsas de plástico y periódicos.", 0.3),
+        ("motivo", "No consta que intentara venderlo. Los investigadores hablaron de venganza.", 0.3),
+        ("carcel", "¿Su castigo? Algo más de ocho años de cárcel. Y devolver el dinero."),
+        ("ironia", "¿La ironía? El propio libro ya avisaba a los peregrinos… de los timadores.", 0.3),
+        ("bucle", "Y la pregunta todavía suena a chiste…", 0.1),
+    ],
+    titles_yt="¿Por qué un electricista guardaba un tesoro del siglo XII en su garaje? #shorts",
+    text_tt="",
+)
+
 TITANIC = dict(
     name="L2_titanic",
     lines=[

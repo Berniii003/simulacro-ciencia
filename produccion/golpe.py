@@ -271,6 +271,8 @@ def hat(cr, k, c):
     if k == "gorra": cr.move_to(-122, -50); cr.curve_to(-150, -170, 130, -180, 122, -50); cr.close_path(); ink(cr, c, 8); cr.move_to(20, -66); cr.curve_to(90, -84, 170, -60, 176, -34); cr.curve_to(110, -44, 60, -44, 20, -50); cr.close_path(); ink(cr, dark(c, .8), 7)
     if k == "boina": ell(cr, -14, -96, 140, 50); ink(cr, c, 8); line(cr, [(-14, -146), (-8, -166)], 12, c)
     if k == "paja": rr(cr, -90, -140, 180, 80, 10); ink(cr, (228, 200, 128), 8); cr.rectangle(-90, -96, 180, 28); ink(cr, RED, 5); rr(cr, -158, -72, 316, 24, 12); ink(cr, (228, 200, 128), 8)
+    if k == "casco": cr.move_to(-128, -50); cr.curve_to(-132, -186, 132, -186, 128, -50); cr.close_path(); ink(cr, c, 8); [line(cr, [(q, -146 + abs(q) * .25), (q * 1.1, -62)], 7, dark(c, .78)) for q in (-52, 0, 52)]; rr(cr, -150, -66, 300, 26, 13); ink(cr, c, 8)
+    if k == "plato": cr.move_to(-100, -56); cr.line_to(-146, -128); cr.curve_to(-90, -186, 90, -186, 146, -128); cr.line_to(100, -56); cr.close_path(); ink(cr, (36, 52, 92), 8); cr.rectangle(-102, -86, 204, 26); ink(cr, WHITE, 5); ell(cr, 0, -122, 20, 20); ink(cr, GOLD, 5); cr.move_to(-100, -60); cr.curve_to(-60, -24, 60, -24, 100, -60); cr.close_path(); ink(cr, INK, 6)
 def ladron(cr, x, y, s=1.0, **k):
     """El Maestro: la mascota del canal (antifaz, bombín con cinta dorada)."""
     d = dict(ropa=(48, 44, 54), sombrero="bombin", mascara=True, bigote="puntas", expr="malo", corbata=GOLD); d.update(k); toon(cr, x, y, s, **d)
@@ -336,6 +338,75 @@ def louvre(cr, x, y, s=1.0, c=SAND):
             for yy in (-280, -140): rr(cr, qx - 20, yy, 40, 84, 20); ink(cr, (70, 86, 100), 5)
         rr(cr, -52, -170, 104, 170, 50); ink(cr, (92, 54, 36), 8); line(cr, [(0, -165), (0, 0)], 6); line(cr, [(0, -470), (0, -590)], 8)
         for i, cc in enumerate((NAVY, WHITE, RED)): cr.rectangle(4 + i * 30, -588, 30, 58); ink(cr, cc, 4)
+
+def concha(cr, x, y, s=1.0, c=GOLD, rot=0.0):
+    """Vieira del Camino de Santiago."""
+    with at(cr, x, y, s, rot):
+        cr.move_to(-14, 46); [cr.line_to(62 * math.cos(math.pi + i * math.pi / 8), 6 + (-56 + (7 if i % 2 else 0)) * math.sin(i * math.pi / 8)) for i in range(9)]; cr.line_to(14, 46); cr.close_path(); ink(cr, c, 7)
+        [line(cr, [(0, 40), (q, -34 + abs(q) * .5)], 5, dark(c, .6)) for q in (-42, -21, 0, 21, 42)]; rr(cr, -24, 38, 48, 18, 6); ink(cr, c, 6)
+def libro(cr, x, y, s=1.0, rot=0.0, look=(0, 0), expr="sonrisa", c=(132, 58, 44), blink=False):
+    """Códice medieval con cara, 320×430 centrado en (x,y). expr: sonrisa, susto, guiño, feliz, triste."""
+    with at(cr, x, y, s, rot):
+        rr(cr, -140, -196, 316, 424, 14); ink(cr, dark(c, .7), 9); cr.rectangle(-130, -200, 292, 414); ink(cr, (240, 226, 186), 6); [line(cr, [(152 + q, -192), (152 + q, 206)], 2, (190, 170, 120)) for q in (-3, 4)]; [line(cr, [(-120, 208 - q), (156, 208 - q)], 2, (190, 170, 120)) for q in (0, 6)]
+        rr(cr, -160, -215, 304, 418, 14); ink(cr, c, 9); cr.rectangle(-160, -200, 36, 388); col(cr, dark(c, .72)); cr.fill(); rr(cr, -112, -192, 236, 372, 8); col(cr, GOLD); cr.set_line_width(7); cr.stroke()
+        for sx, sy in ((-1, -1), (1, -1), (-1, 1), (1, 1)): ell(cr, 6 + sx * 112, -6 + sy * 178, 17, 17); ink(cr, GOLD, 6)
+        for yy in (-90, 70): cr.rectangle(118, yy - 15, 58, 30); ink(cr, GOLD, 6)
+        concha(cr, 6, -118, .85)
+        big = 1.3 if expr == "susto" else 1
+        for sx in (-1, 1):
+            ex = 6 + sx * 44
+            if blink or (expr == "guiño" and sx == 1): line(cr, [(ex - 24, -6), (ex, 6), (ex + 24, -6)], 8); continue
+            ell(cr, ex, -8, 28 * big, 31 * big); ink(cr, WHITE, 6); ell(cr, ex + look[0] * 13, -8 + look[1] * 14, 10, 12); col(cr, INK); cr.fill()
+            if expr == "triste": line(cr, [(ex - sx * 26, -58), (ex + sx * 26, -42)], 10)
+        if expr in ("susto",): ell(cr, 6, 78, 19, 26); ink(cr, (60, 20, 20), 6)
+        elif expr == "feliz": cr.arc(6, 56, 40, .05, 3.09); cr.close_path(); ink(cr, WHITE, 7)
+        elif expr == "triste": cr.arc(6, 104, 34, 3.6, 5.8); col(cr, INK); cr.set_line_width(9); cr.stroke()
+        else: cr.arc(6, 52, 36, .3, 2.84); col(cr, INK); cr.set_line_width(9); cr.stroke()
+def bolsa(cr, x, y, s=1.0, c=(48, 52, 58), rot=0.0):
+    """Bolsa de basura atada; (x,y) = base."""
+    with at(cr, x, y, s, rot):
+        cr.move_to(-20, -200); cr.curve_to(-60, -170, -140, -130, -128, -30); cr.curve_to(-120, 10, 120, 10, 128, -30); cr.curve_to(140, -130, 60, -170, 20, -200); cr.close_path(); ink(cr, c, 9)
+        poly(cr, [(-14, -196), (-54, -256), (-10, -238), (10, -264), (20, -236), (58, -250), (14, -196)]); ink(cr, c, 8); line(cr, [(-22, -198), (22, -198)], 13, RED)
+        line(cr, [(-78, -110), (-92, -50)], 9, light(c, .4)); line(cr, [(-20, -150), (-30, -90)], 6, dark(c, .6)); line(cr, [(40, -140), (62, -70)], 6, dark(c, .6))
+def periodico(cr, x, y, s=1.0, rot=0.0, titular="NOTICIAS"):
+    with at(cr, x, y, s, rot):
+        cr.rectangle(-150, -100, 300, 200); ink(cr, (222, 216, 200), 8); text(cr, titular, 0, -66, 46, "Anton", INK, maxw=270); line(cr, [(-134, -34), (134, -34)], 5); cr.rectangle(-134, -18, 110, 96); ink(cr, GREY, 5); [line(cr, [(0, q), (130, q)], 5, GREY) for q in (-8, 16, 40, 64)]
+def billete(cr, x, y, s=1.0, rot=0.0, c=(128, 164, 118)):
+    with at(cr, x, y, s, rot): cr.rectangle(-90, -46, 180, 92); ink(cr, c, 7); cr.rectangle(-74, -31, 148, 62); col(cr, dark(c, .7)); cr.set_line_width(4); cr.stroke(); ell(cr, 0, 0, 25, 25); ink(cr, light(c, .45), 4); text(cr, "€", 0, 0, 36, "Anton", dark(c, .45))
+def catedral(cr, x, y, s=1.0, c=(196, 180, 146)):
+    """Fachada barroca de dos torres (Santiago). ~700 de ancho y ~860 de alto; (x,y) = centro de la base."""
+    with at(cr, x, y, s):
+        cr.rectangle(-350, -380, 700, 380); ink(cr, dark(c, .92), 8)
+        for sx in (-1, 1):
+            q = sx * 235; cr.rectangle(q - 85, -560, 170, 560); ink(cr, c, 8); cr.rectangle(q - 66, -690, 132, 130); ink(cr, light(c, .12), 8); rr(cr, q - 26, -665, 52, 90, 26); ink(cr, (60, 56, 60), 6)
+            cr.move_to(q - 60, -690); cr.curve_to(q - 58, -770, q - 24, -770, q - 18, -810); cr.line_to(q + 18, -810); cr.curve_to(q + 24, -770, q + 58, -770, q + 60, -690); cr.close_path(); ink(cr, c, 8); line(cr, [(q, -810), (q, -862)], 8); line(cr, [(q - 15, -845), (q + 15, -845)], 7)
+            for a in (-76, 76): poly(cr, [(q + a - 13, -560), (q + a, -630), (q + a + 13, -560)]); ink(cr, c, 6)
+            for yy in (-500, -350, -190): rr(cr, q - 26, yy, 52, 86, 10); ink(cr, (70, 70, 80), 6)
+            for yy in (-400, -240): cr.rectangle(q - 94, yy, 188, 18); ink(cr, light(c, .2), 5)
+        cr.rectangle(-120, -540, 240, 540); ink(cr, light(c, .1), 8); cr.move_to(-126, -540); cr.curve_to(-110, -640, -50, -620, -44, -700); cr.line_to(44, -700); cr.curve_to(50, -620, 110, -640, 126, -540); cr.close_path(); ink(cr, c, 8); line(cr, [(0, -700), (0, -770)], 9); line(cr, [(-20, -745), (20, -745)], 8)
+        rr(cr, -80, -500, 160, 210, 80); ink(cr, (70, 84, 104), 7); line(cr, [(0, -498), (0, -292)], 5); line(cr, [(-78, -400), (78, -400)], 5); concha(cr, 0, -586, .7); cr.rectangle(-130, -262, 260, 20); ink(cr, light(c, .2), 5)
+        for q in (-58, 58): rr(cr, q - 44, -190, 88, 190, 44); ink(cr, (92, 54, 36), 7)
+def caja_fuerte(cr, x, y, s=1.0, ab=0.0, t=0.0, dentro=None):
+    """Caja fuerte 560×560 centrada en (x,y). ab = 0 cerrada … 1 abierta (la puerta gira a la izquierda)."""
+    m = (108, 120, 130)
+    with at(cr, x, y, s):
+        for q in (-190, 190): cr.rectangle(q - 40, 270, 80, 50); ink(cr, dark(m, .6), 8)
+        rr(cr, -290, -290, 580, 580, 26); ink(cr, m, 11); cr.rectangle(-226, -226, 452, 452); ink(cr, (28, 28, 34), 8)
+        if dentro: dentro(cr)
+        w = 460 * math.cos(ab * 2.3); x1 = -230 + w; k = 46 * math.sin(ab * 2.3); poly(cr, [(-230, -230), (x1, -230 - k), (x1, 230 + k), (-230, 230)]); ink(cr, light(m, .22) if w > 0 else dark(m, .8), 10)
+        if w > 120:
+            u = w / 460
+            with at(cr, -230 + w / 2, 0, sx=u, sy=1): ell(cr, 0, 0, 96, 96); ink(cr, dark(m, .75), 9); [line(cr, [(0, 0), (112 * math.cos(t * 4 + i * 1.257), 112 * math.sin(t * 4 + i * 1.257))], 18, GOLD) for i in range(5)]; ell(cr, 0, 0, 30, 30); ink(cr, GOLD, 7)
+def persiana(cr, x, y, w, h, ab=0.0, c=(136, 148, 152)):
+    """Persiana de garaje; (x,y) = centro de la base. ab = 0 cerrada … 1 subida."""
+    y0 = y - h; hh = max(30, h * (1 - ab)); cr.rectangle(x - w / 2, y0, w, hh); ink(cr, c, 9)
+    q = y0 + hh - 44
+    while q > y0: line(cr, [(x - w / 2 + 6, q), (x + w / 2 - 6, q)], 6, dark(c, .7)); q -= 44
+    rr(cr, x - 60, y0 + hh - 30, 120, 18, 8); ink(cr, INK, 0)
+def cura(cr, x, y, s=1.0, **k):
+    """Canónigo con sotana y alzacuellos."""
+    def sotana(c): poly(c, [(-64, -292), (64, -292), (104, -150), (128, -14), (-128, -14), (-104, -150)]); ink(c, (38, 36, 44), 9); c.rectangle(-26, -300, 52, 24); ink(c, WHITE, 5); [(ell(c, 0, q, 6, 6), col(c, RED), c.fill()) for q in range(-250, -30, 32)]
+    d = dict(ropa=(38, 36, 44), pant=(38, 36, 44), pelo=(196, 194, 190), delante=sotana, nariz=1.2); d.update(k); toon(cr, x, y, s, **d)
 
 # ---------- mapas ----------
 @functools.lru_cache(None)
