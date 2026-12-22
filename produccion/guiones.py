@@ -842,3 +842,30 @@ PALMA = dict(
     titles_yt="¿Y si la TIERRA entera cupiera en tu mano? 🌍🤏 #shorts",
     text_tt="¿Y si la Tierra entera cupiera en la palma de tu mano? 🌍🤏 A ti te iría fatal. A la Luna, no. #ciencia #espacio #agujeronegro #tierra #parati",
 )
+
+BETELGEUSE = dict(
+    name="Y11_betelgeuse", speed=1.0,
+    lines=[
+        ("orion", "¿Y si Betelgeuse explotara esta noche?"),
+        ("hombro", "Es esa estrella roja, en el hombro de Orión."),
+        ("aviso", "El primer aviso te llegaría horas antes. Y no lo verías."),
+        ("lluvia", "Una lluvia de neutrinos te atravesaría sin que notaras nada."),
+        ("detector", "Bajo tierra, los detectores se volverían locos medio día antes que la luz."),
+        ("balcon", "Luego sales al balcón… y en Orión brilla una segunda media Luna."),
+        ("sombra", "Tanto que tu perro haría sombra a medianoche."),
+        ("dia", "Y durante casi un año, la verías también de día."),
+        ("corre", "¿Corres a esconderte? No hace falta."),
+        ("lejos", "Para hacernos daño tendría que estar a menos de ciento sesenta años luz."),
+        ("lejos", "Está a más de quinientos."),
+        ("raro", "Lo raro es otra cosa: no habría explotado esta noche."),
+        ("colon", "Su luz tarda unos quinientos treinta años en llegar."),
+        ("colon2", "Explotó más o menos cuando Colón llegó a América."),
+        ("polvo", "¿Y el apagón de dos mil diecinueve, cuando parecía que iba a estallar?"),
+        ("nube", "Era una nube de polvo que la propia estrella escupió."),
+        ("cuando", "Le pueden quedar cien mil años… o su luz ya viene de camino."),
+        ("proximo", "Sígueme: el próximo, un magnetar donde está la Luna."),
+        ("final", "Y esta noche, mira el hombro de Orión."),
+    ],
+    titles_yt="¿Y si Betelgeuse explotara esta noche? 🌟 Lo verías de día #shorts",
+    text_tt="¿Y si Betelgeuse explotara esta noche? 🌟 Una segunda media Luna en Orión… y la explosión ocurrió hace 500 años. #ciencia #espacio #betelgeuse #supernova #parati",
+)

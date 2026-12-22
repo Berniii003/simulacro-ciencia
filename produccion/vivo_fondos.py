@@ -112,3 +112,21 @@ def tunel(cr, y=None, c=(70, 120, 170)):
         for i in range(n): a = TAU * (i + (j % 2) * .5) / n; linea(cr, [(X + math.cos(a) * r, Y + math.sin(a) * r * .86), (X + math.cos(a) * r * .8, Y + math.sin(a) * r * .69)], 6, osc(c, .55), .8)
     halo(cr, X, Y, R * .5, (255, 240, 170), 1); elipse(cr, X, Y, R * .16, R * .14); plano(cr, (255, 248, 214))
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (40, 170, 130), 9, som=0, brillo=False); g = np.random.default_rng(3); [linea(cr, [(x, yy), (x + 40 + 90 * f, yy)], 4 + 5 * f, (170, 250, 200), .6) for f, x in ((g.random(), g.uniform(-.1, 1) * W) for _ in range(40)) for yy in (y + 14 + f * (H * 1.1 - y),)]
+
+def noche_ciudad(cr, y=None, c0=(30, 16, 100), c1=(96, 40, 170), c2=(230, 90, 160), semilla=7):
+    """SIMULACRO: cielo violeta de noche sobre tejados de colores con ventanas encendidas (sin luna: la pones tú). y = línea de los tejados cercanos."""
+    y = y or H * .62; grad(cr, 0, y + 80, c0, c1, c2); g = np.random.default_rng(semilla)
+    for i in range(9): halo(cr, g.random() * W, g.random() * y * .9, 180 + 300 * g.random(), ((90, 70, 255), (255, 80, 190), (60, 200, 255))[i % 3], .22)
+    for i in range(200): r = 1.4 + 4 * g.random() ** 4; elipse(cr, g.random() * W, g.random() * y * .95, r, r); plano(cr, (255, 250, 220), 0, .45 + .55 * g.random())
+    u = min(W, H) / 1080
+    for j, (cc, h0, w0) in enumerate((((90, 60, 170), 330, 150), ((140, 70, 190), 210, 190))):
+        x = -80 * j - 40
+        while x < W + 40:
+            w = (w0 + (int(x) * 37 + j * 11) % 70) * u; h = (h0 + (int(x) * 53 + j * 29) % 160) * u; yy = y - h + 60 * j * u
+            caja(cr, x, yy, w - 10, H, 8); vol(cr, mez(cc, ((255, 120, 170), (80, 160, 255), (255, 190, 90))[int(x) % 3], .18), 8, d=.06, brillo=False)
+            if j == 0 and (int(x) // 7) % 3 == 0: linea(cr, [(x + w * .5, yy), (x + w * .5, yy - 70 * u)], 7); elipse(cr, x + w * .5, yy - 74 * u, 9, 9); plano(cr, ROJO, 4)
+            for a in range(max(1, int((w - 40) / (46 * u)))):
+                for b in range(int(h / (70 * u))):
+                    if (a * 7 + b * 3 + int(x)) % 4: caja(cr, x + 20 * u + a * 46 * u, yy + 30 * u + b * 70 * u, 26 * u, 36 * u, 4); plano(cr, (255, 226, 130) if (a + b + j) % 3 else (120, 200, 255), 4)
+            x += w
+    halo(cr, W / 2, y + 40, W * .7, (255, 150, 190), .25)
