@@ -1,0 +1,55 @@
+# La fórmula: qué vídeo hacer y cómo empaquetarlo (OBLIGATORIO en los 4 canales)
+
+Este documento decide **el tema, el ángulo, el título, la imagen de entrada y la razón para suscribirse**. El guion sigue en RETENCION.md, el dibujo en ESTILO.md y el doblaje en DOBLAJE.md. Si algo choca, mandan ORIGINALIDAD.md y ESTILO.md.
+Datos del 22/12/2026. Son una muestra de vídeos y canales, no una ley: revísalo con los datos nuevos de cada canal.
+
+## La fórmula en una línea
+**Algo que el espectador ya ha vivido o conoce + le pasa a un personaje + una consecuencia que se ve en el primer fotograma + un giro que contradice lo que creía + una razón concreta para volver.**
+
+Si a la idea le falta una de las cinco piezas, cambia el ángulo antes de escribir.
+
+## Por qué (lo que hemos visto)
+- Ninguno de los 44 Shorts de SIMULACRO pasó de unas 1.400 visitas. Reciben una primera tanda de unas 1.000 y no salen de ahí. El problema no es la cantidad: es que esa tanda no responde lo bastante.
+- Los temas repetidos se ahogan. En el último mes, la mediana de lo que sale al buscar nuestros temas fue de 108 visitas en espacio, 93 en cuerpo y 303 en robos, con decenas de canales nuevos usando el mismo título.
+- Lo que despega en canales pequeños o jóvenes es cotidiano o tiene personaje: «te sacan sangre» (407.000 en 3 días), «te tuerces el tobillo» (686.000), «te tragas un chicle» (426.000), «la gravedad se apaga 5 segundos» con dos vecinos opuestos (32.000 en un canal de 160 suscriptores), «tu vida si nacieras en…» (de 100.000 a 1,9 millones).
+- Más visitas no son más suscriptores: un canal con 384.000 visitas en sus largos tenía 480. SIMULACRO gana 1 por cada 473 visitas. La razón para volver hay que darla dentro del vídeo.
+
+## 1. Filtro de la idea (antes de escribir)
+1. **Prueba del «a mí me ha pasado»:** ¿lo ha vivido, lo ha temido o lo tiene en casa? Si no, mételo en su casa, en su calle o en una persona concreta.
+2. **Prueba de saturación:** busca el título en YouTube. Si hay muchos vídeos recientes casi iguales de canales pequeños con menos de 200 visitas, **cambia el ángulo**, no solo las palabras. «¿Y si la Tierra dejara de girar?» está quemado; «tu vecino se ató a un poste y tú no» es otro vídeo.
+3. **Prueba del dibujo:** describe el primer fotograma en una frase sin explicar nada. Si no se entiende sin sonido, no vale.
+4. **Prueba del repetido:** que no esté ya hecho en el canal, ni con otro título.
+
+## 2. Carril de cada canal
+| Canal | Prioriza | Deja para después |
+|---|---|---|
+| SIMULACRO | El espacio aplicado a una persona, su casa o su ciudad, con dos personajes que reaccionan distinto. Transformaciones: «si crecieras con 100 veces más gravedad» | Datos sueltos de planetas, agujeros negros sin nadie dentro |
+| CUERPO EN JAQUE | Lo que pasa cualquier martes: pis, hipo, chicle, estornudo, calambre, dormirse una pierna, análisis de sangre | Everest, vacío, lago helado: solo uno de cada cuatro |
+| BILLETE SOLO IDA | Una vida concreta: «tu vida si nacieras en… (época y lugar), de bebé a la muerte». Historia absurda y real: el baile de 1518, la ola de melaza | Batallas y asedios genéricos |
+| GOLPE MAESTRO | El detalle ridículo que lo delata todo: juguetes, un bocadillo, una nota | «El robo de X» sin gancho propio |
+
+No cuentes un caso, una enfermedad o una tragedia de forma alarmista, y en CUERPO nunca des consejos médicos.
+
+## 3. Empaquetado
+- **Título:** de 5 a 9 palabras, una sola idea, palabras de la calle. Nada de «SIM 06», «TEMPORADA COMPLETA» ni varias palabras en mayúsculas. Un emoji como mucho.
+- **Primer fotograma de un Short:** la consecuencia ya está pasando. Ni cielo vacío, ni logo, ni texto solo.
+- **Miniatura de un largo:** un sujeto y de 2 a 4 palabras que añadan algo que el título no dice («JÚPITER NO TIENE SUELO»). La receta de ESTILO.md, con menos cosas si a 320×180 no se lee.
+- El título, la miniatura y la primera frase prometen lo mismo, y el vídeo lo cumple.
+
+## 4. Razón para suscribirse
+- Una sola vez y ligada a **algo concreto que viene**: «El próximo: qué pasa si aguantas un estornudo». Solo si ese vídeo está aprobado o programado. «Sígueme para más» no da ninguna razón.
+- En Shorts, en la última frase o dentro del giro, sin tarjeta que corte el bucle. En largos, después del mejor momento.
+- Cada Short enlaza con un largo del mismo canal como vídeo relacionado cuando exista uno del mismo tema.
+- Nunca pedir suscripción por suscripción, comprar ni regalar nada a cambio.
+
+## 5. Insistir en lo que funciona
+Compara cada vídeo con **la mediana de los últimos 10 del mismo canal y formato**, a las 48 horas:
+- **3 veces la mediana o más:** la siguiente idea sale de esa veta. Haz 2 o 3 vídeos hermanos con otro personaje u otra consecuencia (nunca el mismo guion: ORIGINALIDAD.md).
+- **Normal:** cambia una sola cosa en el siguiente (tema, arranque o personaje) para saber qué lo movió.
+- **Menos de la mitad, tres veces seguidas en el mismo tipo de tema:** descansa ese tema un mes.
+- Referencia nuestra, no oficial de YouTube: en Shorts, que se queden a verlo 65 de cada 100 o más. SIMULACRO está cerca de 50.
+- No borres ni resubas un Short flojo.
+
+## 6. Orden de las ideas aprobadas
+Entre las ideas aprobadas del canal, elige primero la de `prioridad` más baja (1 antes que 2). Las que no tienen el campo van después, de la más antigua a la más nueva. Nunca produzcas una idea sin aprobar.
+El equipo de ideas pone `prioridad` a cada propuesta nueva según las cuatro pruebas del punto 1, y añade en `detail`: «Fórmula: <lo cotidiano> · <personaje> · <primer fotograma> · <giro> · <razón para volver>».

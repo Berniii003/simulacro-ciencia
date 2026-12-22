@@ -4,6 +4,8 @@
 
 **Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
 
+**Antes de elegir idea y escribir el título lee FORMULA.md y cúmplelo: decide el tema, el ángulo, el orden de las ideas, el título, la imagen de entrada y la razón para suscribirse.**
+
 Canal de robos reales. Tres productos:
 - **Serie en Blender** (documental neo-noir): la hace el dueño en su PC. Las tareas automáticas NO la tocan, y sus casos (Gardner 1990, México 1985) quedan reservados para ella.
 - **Largos en caricatura** (sección «Largos» de este documento): 2 a la semana, miércoles y domingo 21:00, 8–10 min, horizontal, mismo estilo y misma voz que los Shorts.

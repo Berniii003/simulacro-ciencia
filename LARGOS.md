@@ -4,6 +4,8 @@
 
 **Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
 
+**Antes de elegir idea y escribir el título lee FORMULA.md y cúmplelo: decide el tema, el ángulo, el orden de las ideas, el título, la imagen de entrada y la razón para suscribirse.**
+
 Canales (marca en `produccion/canales.py`):
 - **simulacro** → SIMULACRO (@simulacro.ciencia): espacio y física, «¿Qué pasaría si…?». Largos martes y viernes 21:00.
 - **cuerpo** → CUERPO EN JAQUE (@cuerpoenjaque): cuerpo humano, «¿Qué le pasa a tu cuerpo si…?». Largos lunes y jueves 21:00. Nunca consejos médicos; la descripción lleva el aviso «Divulgación con fuentes; no es consejo médico».

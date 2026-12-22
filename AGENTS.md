@@ -4,6 +4,8 @@
 
 **Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
 
+**Antes de elegir idea y escribir el título lee FORMULA.md y cúmplelo: decide el tema, el ángulo, el orden de las ideas, el título, la imagen de entrada y la razón para suscribirse.**
+
 **ANTES DE ESCRIBIR CUALQUIER GUION lee RETENCION.md y cúmplelo (gancho, bucles, escalada, autoexamen).**
 Vídeos LARGOS horizontales y Shorts de CUERPO EN JAQUE / BILLETE SOLO IDA: lee también LARGOS.md.
 **GOLPE MAESTRO (robos reales) usa otro motor, otra voz y otro estilo: sigue GOLPE.md, no los pasos de abajo.**
