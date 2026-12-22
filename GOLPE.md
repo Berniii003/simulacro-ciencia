@@ -1,5 +1,7 @@
 # GOLPE MAESTRO (@golpemaestrotv): Shorts de robos reales
 
+**Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
+
 Canal de robos reales. Dos productos:
 - **Largos** (serie documental neo-noir en Blender): los hace el dueño en su PC. Las tareas automáticas NO los tocan.
 - **Shorts** (este documento): 1 al día, 60–68 s, caricatura 2D. Empujan hacia los largos.

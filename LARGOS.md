@@ -1,5 +1,7 @@
 # Vídeos LARGOS horizontales (1920×1080) — los 3 canales
 
+**Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
+
 Canales (marca en `produccion/canales.py`):
 - **simulacro** → SIMULACRO (@simulacro.ciencia): espacio y física, «¿Qué pasaría si…?». Largos martes y viernes 21:00.
 - **cuerpo** → CUERPO EN JAQUE (@cuerpoenjaque): cuerpo humano, «¿Qué le pasa a tu cuerpo si…?». Largos lunes y jueves 21:00. Nunca consejos médicos; la descripción lleva el aviso «Divulgación con fuentes; no es consejo médico».

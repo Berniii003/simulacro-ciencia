@@ -1,5 +1,7 @@
 # Estudio · producción automática (4 canales)
 
+**Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
+
 **ANTES DE ESCRIBIR CUALQUIER GUION lee RETENCION.md y cúmplelo (gancho, bucles, escalada, autoexamen).**
 Vídeos LARGOS horizontales y Shorts de CUERPO EN JAQUE / BILLETE SOLO IDA: lee también LARGOS.md.
 **GOLPE MAESTRO (robos reales) usa otro motor, otra voz y otro estilo: sigue GOLPE.md, no los pasos de abajo.**
