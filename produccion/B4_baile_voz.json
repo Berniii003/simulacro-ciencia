@@ -1,0 +1,113 @@
+{
+ "duration": 63.91408163265306,
+ "cues": [
+  {
+   "scene": "calle",
+   "text": "Estrasburgo, julio de mil quinientos dieciocho. Tu vecina sale a la calle a bailar.",
+   "start": 0.15,
+   "end": 4.938
+  },
+  {
+   "scene": "calle",
+   "text": "No suena música. Ella no sonríe. Y no puede parar.",
+   "start": 5.218,
+   "end": 8.172
+  },
+  {
+   "scene": "pies",
+   "text": "Al día siguiente sigue, con los pies hinchados y sangrando.",
+   "start": 8.452,
+   "end": 11.57
+  },
+  {
+   "scene": "contagio",
+   "text": "En una semana ya son más de treinta bailando.",
+   "start": 11.85,
+   "end": 14.024
+  },
+  {
+   "scene": "cuatrocientos",
+   "text": "Una crónica habla de cuatrocientos en un mes.",
+   "start": 14.304,
+   "end": 16.513
+  },
+  {
+   "scene": "medicos",
+   "text": "¿Y los médicos? Dicen que es sangre demasiado caliente.",
+   "start": 16.793,
+   "end": 19.577
+  },
+  {
+   "scene": "medicos",
+   "text": "Su remedio: que bailen más, hasta sudarla.",
+   "start": 19.857,
+   "end": 21.993
+  },
+  {
+   "scene": "tarima",
+   "text": "La ciudad monta tarimas en el mercado de los caballos.",
+   "start": 22.273,
+   "end": 25.147
+  },
+  {
+   "scene": "musicos",
+   "text": "Y paga a músicos con tambores y flautas para que nadie se pare.",
+   "start": 25.427,
+   "end": 28.723
+  },
+  {
+   "scene": "peor",
+   "text": "Pero el remedio empeora la plaga.",
+   "start": 29.003,
+   "end": 30.477
+  },
+  {
+   "scene": "quince",
+   "text": "Hoy se repite que morían quince al día. Ninguna fuente de la época lo confirma.",
+   "start": 30.757,
+   "end": 35.386
+  },
+  {
+   "scene": "pan",
+   "text": "Tampoco fue pan envenenado: ese hongo corta la sangre de las piernas. Así no bailas días.",
+   "start": 35.666,
+   "end": 41.092
+  },
+  {
+   "scene": "miedo",
+   "text": "Venían de tres años de hambre, y creían en una maldición: la de San Vito.",
+   "start": 41.372,
+   "end": 45.974
+  },
+  {
+   "scene": "miedo",
+   "text": "Lo que les hacía bailar no era una droga. Era el miedo.",
+   "start": 46.254,
+   "end": 49.205
+  },
+  {
+   "scene": "prohibe",
+   "text": "Al final, la ciudad prohíbe la música.",
+   "start": 49.485,
+   "end": 51.542
+  },
+  {
+   "scene": "santuario",
+   "text": "Y los lleva a un santuario de San Vito, con zapatos rojos y una cruz en la mano.",
+   "start": 51.822,
+   "end": 56.371
+  },
+  {
+   "scene": "final",
+   "text": "En septiembre, la plaga se apaga.",
+   "start": 56.651,
+   "end": 58.256
+  },
+  {
+   "scene": "bucle",
+   "text": "Así que, si tu vecina sale a bailar sin música… no le pongas una orquesta.",
+   "start": 58.536,
+   "end": 63.034
+  }
+ ]
+}

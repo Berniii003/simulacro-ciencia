@@ -189,3 +189,51 @@ def cocina(cr, y=None, pared=(255, 170, 60)):
     caja(cr, -W, y - 240 * u, W * 1.62, 240 * u, 10); vol(cr, (240, 90, 80), 10); caja(cr, -W, y - 270 * u, W * 1.64, 40 * u, 10); vol(cr, (250, 240, 220), 8)
     for i in range(4): caja(cr, 40 + i * 150 * u, y - 200 * u, 120 * u, 160 * u, 12); vol(cr, (250, 120, 100), 6); elipse(cr, 100 + i * 150 * u, y - 170 * u, 14, 8); plano(cr, BLANCO, 4)
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (240, 200, 150), 9, som=0, brillo=False); damas(cr, y, (250, 230, 190), (230, 150, 110))
+
+# ---------- BILLETE SOLO IDA: Europa de 1518 y Boston de 1919 ----------
+def calle_medieval(cr, y=None, cielo="dia", semilla=7):
+    """Calle de una ciudad del siglo XVI (Estrasburgo): casas de entramado, aguja de catedral rosa al fondo y adoquines."""
+    y = y or H * .68; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    C = {"dia": ((40, 120, 240), (120, 200, 255), (255, 230, 170)), "ocaso": ((80, 60, 190), (255, 120, 110), (255, 214, 120)), "tormenta": ((40, 30, 80), (90, 70, 130), (170, 120, 150))}[cielo]
+    grad(cr, 0, y, *C)
+    if cielo != "tormenta": halo(cr, W * .82, y * .22, 380 * u, (255, 246, 190), .9); elipse(cr, W * .82, y * .22, 80 * u, 80 * u); plano(cr, (255, 250, 214)); [nube(cr, W * q, y * r, e * u, cla(C[1], .6)) for q, r, e in ((.1, .18, 1.1), (.55, .1, .8))]
+    cx = W * .66; cb = (232, 132, 116)                                   # catedral de arenisca rosa
+    caja(cr, cx - 110 * u, y - 1000 * u, 220 * u, 1000 * u, 6); vol(cr, cb, 8, d=.05); [(caja(cr, cx - 70 * u + i * 52 * u, y - 900 * u, 32 * u, 150 * u, 14 * u), plano(cr, osc(cb, .45))) for i in range(3)]
+    elipse(cr, cx, y - 640 * u, 62 * u, 62 * u); vol(cr, (110, 60, 150), 7); poli(cr, [(cx - 80 * u, y - 1000 * u), (cx, y - 1420 * u), (cx + 80 * u, y - 1000 * u)]); vol(cr, cb, 8, d=.05); elipse(cr, cx, y - 1430 * u, 14 * u, 14 * u); vol(cr, AMARILLO, 4)
+    M2 = (90, 50, 36); pared = [(255, 236, 196), (255, 214, 150), (250, 196, 190), (196, 226, 214), (255, 246, 226)]; techo = [(200, 60, 50), (170, 80, 50), (214, 96, 60)]
+    x = -60 * u; i = 0
+    while x < W + 60:
+        w = (230 + 60 * g.random()) * u; h = (420 + 260 * g.random()) * u; c = pared[i % 5]; i += 1
+        caja(cr, x, y - h, w, h + 20, 4); vol(cr, c, 8, d=.04)
+        for q in (.0, .33, .66, 1.0): linea(cr, [(x + w * q, y - h), (x + w * q, y)], 13 * u, M2)
+        for q in (.36, .7): linea(cr, [(x, y - h * q), (x + w, y - h * q)], 13 * u, M2)
+        for k in range(3): linea(cr, [(x + w * k / 3, y - h * .36), (x + w * (k + 1) / 3, y - h * .7)], 9 * u, M2)
+        for k in range(3):
+            for r in (.18, .53, .86):
+                if r > .8 and k != 1: continue
+                wx, wy = x + w * (k + .5) / 3, y - h * r
+                caja(cr, wx - 26 * u, wy - 34 * u, 52 * u, 66 * u, 6); plano(cr, (60, 110, 170) if (k + i) % 3 else (255, 230, 140), 5); [(caja(cr, wx + sg * 32 * u - 12 * u, wy - 34 * u, 24 * u, 66 * u, 4), plano(cr, (40, 130, 90) if i % 2 else (190, 60, 60), 4)) for sg in (-1, 1)]
+        poli(cr, [(x - 24 * u, y - h + 6), (x + w / 2, y - h - w * .78), (x + w + 24 * u, y - h + 6)]); vol(cr, techo[i % 3], 9, d=.06)
+        x += w - 4
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (176, 150, 130), 9, som=0, brillo=False)
+    for j in range(9):
+        f = (j / 8) ** 1.5; yy = y + 20 + f * (H * 1.12 - y); r = (18 + 60 * f) * u
+        for k in range(-2, int(W / (2.2 * r)) + 3): elipse(cr, k * 2.2 * r + (j % 2) * r, yy, r, r * .42); plano(cr, mez((200, 176, 150), (150, 120, 104), (k * 7 + j) % 3 / 2), 3)
+def calle_boston(cr, y=None, semilla=9):
+    """Muelle de Boston en 1919: almacenes de ladrillo, el tren elevado sobre pilares y adoquines. El depósito se dibuja aparte."""
+    y = y or H * .68; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (60, 120, 220), (150, 200, 250), (240, 236, 220)); [nube(cr, W * q, y * r, e * u) for q, r, e in ((.18, .16, 1.0), (.78, .26, 1.3))]
+    for k in range(3): poli(cr, [(W * (.1 + .3 * k), y - 520 * u), (W * (.1 + .3 * k) + 20 * u, y - 760 * u), (W * (.1 + .3 * k) + 40 * u, y - 520 * u)]); plano(cr, (150, 170, 210))   # mástiles del puerto
+    x = -40 * u; i = 0
+    while x < W + 40:
+        w = (250 + 80 * g.random()) * u; h = (380 + 300 * g.random()) * u; c = ((190, 80, 60), (170, 70, 56), (210, 110, 70))[i % 3]; i += 1
+        caja(cr, x, y - h, w, h + 20, 4); vol(cr, c, 8, d=.04); cr.rectangle(x - 10 * u, y - h - 26 * u, w + 20 * u, 30 * u); vol(cr, osc(c, .3), 6, som=0)
+        for k in range(int(h / (110 * u))):
+            for q in range(3): caja(cr, x + w * (q + .5) / 3 - 22 * u, y - h + 40 * u + k * 110 * u, 44 * u, 60 * u, 18 * u); plano(cr, (70, 110, 160) if (k + q + i) % 4 else (255, 226, 150), 4)
+        x += w + 6
+    yt = y - 330 * u; cr.rectangle(-W, yt - 50 * u, 3 * W, 70 * u); vol(cr, (70, 80, 110), 8, som=.2)   # tren elevado
+    for k in range(-1, int(W / (220 * u)) + 2): cr.rectangle(k * 220 * u, yt + 20 * u, 26 * u, 330 * u); vol(cr, (80, 90, 120), 6, som=0); poli(cr, [(k * 220 * u - 30 * u, yt + 20 * u), (k * 220 * u + 56 * u, yt + 20 * u), (k * 220 * u + 13 * u, yt + 90 * u)]); plano(cr, (70, 80, 110), 5)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (150, 140, 140), 9, som=0, brillo=False)
+    for j in range(8):
+        f = (j / 7) ** 1.5; yy = y + 20 + f * (H * 1.12 - y); r = (16 + 56 * f) * u
+        for k in range(-2, int(W / (2.3 * r)) + 3): caja(cr, k * 2.3 * r + (j % 2) * r - r, yy - r * .35, 2 * r, r * .7, r * .2); plano(cr, mez((170, 160, 160), (120, 112, 120), (k * 5 + j) % 3 / 2), 3)

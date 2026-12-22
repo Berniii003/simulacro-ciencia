@@ -1,0 +1,113 @@
+{
+ "duration": 64.6172335600907,
+ "cues": [
+  {
+   "scene": "deposito",
+   "text": "Boston, enero de mil novecientos diecinueve. Al lado de tu calle revienta un depósito.",
+   "start": 0.15,
+   "end": 5.394
+  },
+  {
+   "scene": "ola",
+   "text": "Una ola marrón más alta que una casa. Es melaza.",
+   "start": 5.674,
+   "end": 8.482
+  },
+  {
+   "scene": "banera",
+   "text": "Casi nueve millones de litros: cincuenta y ocho mil bañeras.",
+   "start": 8.762,
+   "end": 12.264
+  },
+  {
+   "scene": "velocidad",
+   "text": "Baja a cincuenta y cinco kilómetros por hora. Más rápido que Usain Bolt.",
+   "start": 12.544,
+   "end": 16.533
+  },
+  {
+   "scene": "tren",
+   "text": "Dobla las vías del tren y arranca un cuartel de bomberos.",
+   "start": 16.813,
+   "end": 19.888
+  },
+  {
+   "scene": "altura",
+   "text": "¿Cómo de alta? Unos dicen siete metros y medio; otros, cuatro y medio.",
+   "start": 20.168,
+   "end": 23.952
+  },
+  {
+   "scene": "almibar",
+   "text": "Pero piensas: es almíbar. Se puede nadar.",
+   "start": 24.232,
+   "end": 26.645
+  },
+  {
+   "scene": "giro",
+   "text": "Ese es el error.",
+   "start": 26.925,
+   "end": 27.664
+  },
+  {
+   "scene": "frio",
+   "text": "Hace cinco grados, y con el frío se vuelve cuatro veces más espesa.",
+   "start": 27.944,
+   "end": 31.829
+  },
+  {
+   "scene": "atrapado",
+   "text": "Cada vez que sacas una pierna, la otra se hunde más.",
+   "start": 32.109,
+   "end": 34.647
+  },
+  {
+   "scene": "caballos",
+   "text": "Un periódico escribió que los caballos morían como moscas en papel matamoscas.",
+   "start": 34.927,
+   "end": 39.343
+  },
+  {
+   "scene": "bombero",
+   "text": "Un bombero aguanta horas con la cabeza fuera… hasta que no puede más.",
+   "start": 39.623,
+   "end": 43.731
+  },
+  {
+   "scene": "balance",
+   "text": "Mueren veintiuna personas y ciento cincuenta acaban heridas.",
+   "start": 44.011,
+   "end": 47.306
+  },
+  {
+   "scene": "pintura",
+   "text": "Y el depósito ya goteaba: lo habían pintado de marrón para disimularlo.",
+   "start": 47.586,
+   "end": 51.848
+  },
+  {
+   "scene": "sabotaje",
+   "text": "Culpó a un sabotaje. Los investigadores, a la empresa.",
+   "start": 52.128,
+   "end": 55.399
+  },
+  {
+   "scene": "mar",
+   "text": "Las calles se limpian con agua del mar.",
+   "start": 55.679,
+   "end": 57.5
+  },
+  {
+   "scene": "final",
+   "text": "¿Sobrevivirías? Solo si corres antes de que se enfríe.",
+   "start": 57.78,
+   "end": 60.724
+  },
+  {
+   "scene": "bucle",
+   "text": "Y oye… ¿eso que cruje es el depósito de tu calle?",
+   "start": 61.004,
+   "end": 63.637
+  }
+ ]
+}
