@@ -612,3 +612,118 @@ TITANIC = dict(
           "botes salvavidas", "Millvina Dean", "Carpathia", "historia", "historia en segunda persona", "sobrevivirías",
           "billete solo ida", "documental titanic", "divulgación histórica"],
 )
+
+BANCORIO = dict(   # GOLPE MAESTRO · largo L1 · Acassuso (Argentina), 13 de enero de 2006
+    name="L1_bancorio", speed=1.08,
+    lines=[
+        ("f1", "Doscientos policías rodean este banco. Dentro, una banda retiene a veintitrés rehenes.", 0.3),
+        ("f2", "El jefe de los ladrones acaba de pedir pizzas. Y después… silencio.", 0.6),
+        ("f3", "Pasa una hora. Pasan dos. Casi tres.", 0.4),
+        ("f4", "Cuando por fin entran las fuerzas especiales, encuentran a los rehenes sanos y salvos, unas pistolas de juguete… y ni un solo ladrón.", 0.5),
+        ("f5", "Tampoco estaban los millones de dólares del sótano.", 0.4),
+        ("f6", "Las puertas estaban vigiladas. Las ventanas, también. Había francotiradores en los tejados.", 0.3),
+        ("f7", "¿Por dónde salieron? La respuesta es brillante. Pero lo que les hizo caer… es mucho más ridículo.", 0.7),
+        # 1 · la idea
+        ("a1", "Argentina, dos años antes.", 0.3),
+        ("a2", "Fernando Araujo no parece un atracador. Pinta cuadros y da clases de artes marciales.", 0.25),
+        ("a3", "Pero se le ha metido una idea en la cabeza: robar un banco haciendo el menor daño posible.", 0.35),
+        ("a4", "Normalmente hay dos maneras. Entras de noche, como un topo… y saltan las alarmas.", 0.25),
+        ("a5", "O entras de día, a cara de perro… y te rodea la policía.", 0.4),
+        ("a6", "Su truco fue juntar las dos. Un atraco de mentira arriba, para tapar un robo de verdad abajo.", 0.4),
+        ("a7", "Piénsalo un segundo. El plan no era evitar que llegara la policía. El plan necesitaba que llegara.", 0.7),
+        # 2 · el sótano
+        ("b1", "El objetivo está en Acassuso, un barrio rico al norte de Buenos Aires. Una sucursal del Banco Río.", 0.3),
+        ("b2", "¿Y por qué iba a haber tanto dinero en un sótano? Para entenderlo hay que volver a dos mil uno.", 0.3),
+        ("b3", "Ese año, la economía argentina se hunde y el gobierno bloquea las cuentas. La gente corre al banco a por sus ahorros… y no puede sacarlos.", 0.25),
+        ("b4", "Lo llamaron el corralito.", 0.4),
+        ("b5", "Y mucha gente aprendió la lección: el dinero, en billetes. Y los billetes, en una caja de seguridad.", 0.3),
+        ("b6", "Son cajas privadas. Lo que hay dentro solo lo sabe el dueño.", 0.25),
+        ("b7", "Para un ladrón, ese sótano era una hucha gigante.", 0.7),
+        # 3 · la banda
+        ("c1", "Araujo empieza a fichar.", 0.2),
+        ("c2", "Sebastián García Bolster, compañero del instituto, un manitas de los motores. Será el Ingeniero.", 0.25),
+        ("c3", "Alberto de la Torre, Beto. Un veterano de los asaltos.", 0.25),
+        ("c4", "Julián Zalloechevarría, al volante.", 0.25),
+        ("c5", "Y Mario Vitette, un ladrón uruguayo con mucha labia. Se cuenta que hasta tomó clases de teatro para el papel.", 0.45),
+        ("c6", "¿Y la entrada secreta? La tenían bajo los pies. Por debajo del barrio pasa un desagüe enorme, que lleva la lluvia hasta el Río de la Plata.", 0.3),
+        ("c6b", "Se cuenta que llegaron a recorrerlo en moto de agua. Y a dos los echaron del banco por hacer fotos… catorce meses antes del golpe.", 0.4),
+        ("c7", "Desde ahí excavan un túnel hacia el banco. Meses de trabajo. Dieciocho metros, según la mayoría de las crónicas.", 0.35),
+        ("c8", "Pero había un problema. El botín iba a pesar muchísimo, y por aquel desagüe apenas corría agua.", 0.3),
+        ("c9", "¿La solución? Construir un dique bajo la ciudad, subir el nivel… y escapar en barca.", 0.45),
+        ("c10", "Sí. En barca. Por una alcantarilla.", 0.5),
+        ("c11", "Si a ti también te parece una locura, suscríbete: cada semana destripamos un golpe imposible. Y este todavía no ha empezado.", 0.7),
+        # 4 · el teatro
+        ("d1", "Viernes trece de enero de dos mil seis. Pasadas las doce y media.", 0.3),
+        ("d2", "Varios hombres disfrazados entran en la sucursal. Uno lleva peluca y ropa de médico. Otro, un traje gris.", 0.3),
+        ("d3", "¡Gritos! ¡Manos arriba! Alguien consigue dar el aviso, y la calle se llena de patrullas.", 0.3),
+        ("d4", "Desde fuera parece un atraco que ha salido fatal. Justo lo que ellos querían.", 0.5),
+        ("d5", "El del traje gris es Vitette. Se queda con la radio de un vigilante y empieza a negociar. Dice que se llama Walter.", 0.3),
+        ("d6", "Al otro lado está Miguel Sileo, negociador del Grupo Halcón.", 0.25),
+        ("d7", "Sileo pide calma. Walter dice que se lo pensará. Suelta a un rehén. Luego, a otro.", 0.3),
+        ("d8", "Hasta le cantan el cumpleaños feliz a una empleada. ¡En mitad de un atraco!", 0.5),
+        ("d9", "¿Y por qué no entra la policía? Por una palabra: Ramallo.", 0.45),
+        ("d10", "En mil novecientos noventa y nueve, otro atraco con rehenes acabó a tiros, en directo por televisión. Murieron tres personas.", 0.5),
+        ("d11", "Nadie quiere repetirlo. Walter lo sabe… y se lo recuerda al negociador.", 0.35),
+        ("d12", "La herramienta más valiosa de la banda no era un taladro. Era la paciencia de la policía.", 0.7),
+        # 5 · abajo
+        ("e1", "Y mientras todo el país mira la puerta… nadie mira el suelo.", 0.4),
+        ("e2", "En el sótano, el resto de la banda revienta cajas con una máquina hidráulica casera. La llaman la Poderosa.", 0.35),
+        ("e3", "Hagamos la cuenta. Unas ciento cuarenta y cinco cajas, en unas tres horas y media. Sale a una caja cada minuto y medio.", 0.4),
+        ("e4", "Dólares. Euros. Oro. Joyas de tres generaciones. Todo a las bolsas.", 0.3),
+        ("e5", "Se habló de diecinueve millones de dólares. Si todo fueran billetes de cien, pesarían ciento noventa kilos. Ahora se entiende lo de la barca.", 0.45),
+        ("e6", "A media tarde, Walter hace su último pedido: pizzas de mozzarella y refrescos.", 0.3),
+        ("e7", "Fuera, respiran. Tiene lógica: quien pide la cena no piensa marcharse.", 0.5),
+        ("e8", "Pero las pizzas no eran para cenar. Eran para ganar tiempo.", 0.7),
+        # 6 · la fuga
+        ("g1", "Detrás de un mueble del sótano hay un agujero. Mide unos cincuenta centímetros.", 0.3),
+        ("g2", "Pasa el dinero. Pasan las joyas. Pasan ellos.", 0.35),
+        ("g2b", "Antes de irse dejan una trampa que parece una bomba. Otro rato más de ventaja.", 0.35),
+        ("g3", "Abajo esperan dos barcas hinchables. Y el dique ha hecho su trabajo: hay agua.", 0.3),
+        ("g4", "Avanzan a oscuras. Por debajo de las calles. Por debajo de las patrullas. Por debajo de todo el mundo.", 0.4),
+        ("g5", "A unas catorce manzanas, una furgoneta espera aparcada justo encima de una alcantarilla. Y tiene un agujero en el suelo.", 0.35),
+        ("g6", "Cargan el botín sin pisar la calle. Arrancan. Y desaparecen en el tráfico.", 0.5),
+        ("g7", "En el banco, la radio de Walter ya no contesta.", 0.6),
+        ("g8", "Pasadas las siete, el Grupo Halcón recibe la orden. Entran. Esperan disparos…", 0.8),
+        ("g9", "Nada. Los rehenes están vivos. Hay armas de juguete. Y una nota.", 0.4),
+        ("g10", "En barrio de ricachones, sin armas ni rencores, es solo plata y no amores.", 0.5),
+        ("g11", "Un poema. Les habían dejado un poema.", 0.8),
+        # 7 · lo que no tiene gracia
+        ("h1", "Medio país los llama genios. Pero esta historia tiene una parte que no hace ninguna gracia.", 0.4),
+        ("h2", "En esas cajas había ahorros de toda una vida. Un hombre guardaba allí el dinero para tratarse un cáncer.", 0.45),
+        ("h3", "El banco acabó pagando a sus clientes. Pero nadie te devuelve el anillo de tu madre.", 0.5),
+        ("h4", "Y sobre las armas hay dos versiones. Las que aparecieron eran de juguete. Pero un policía y dos vigilantes declararon que las que ellos vieron eran de verdad.", 0.35),
+        ("h5", "Nosotros nos quedamos con la duda. Y con un detalle: a un rehén, una pistola falsa le da exactamente el mismo miedo.", 0.8),
+        # 8 · la caída
+        ("i1", "¿Y cómo los cazaron? No fue por una huella. Ni por el túnel.", 0.35),
+        ("i2", "Beto volvió a casa con una bolsa de billetes empapados. Su mujer contó que los puso a secar… en el horno.", 0.4),
+        ("i3", "Cientos de miles de dólares, a fuego lento.", 0.5),
+        ("i4", "Poco después, según la prensa, ella descubre que Beto piensa largarse del país. Con el dinero… y con otra.", 0.4),
+        ("i5", "Y se lo cuenta todo a la fiscalía.", 0.4),
+        ("i6", "Los investigadores, además, llevaban semanas cruzando unas trescientas mil líneas de móvil. Con nombres por un lado y llamadas por el otro, la banda cae en cadena.", 0.45),
+        ("i7", "El plan aguantó a doscientos policías. No aguantó un matrimonio.", 0.8),
+        # 9 · el final
+        ("j1", "Las condenas llegaron en dos mil diez. Tras los recursos, cuatro de ellos se quedaron entre siete y doce años y medio. A Vitette le cayeron más de veintiuno, y acabó expulsado a Uruguay.", 0.4),
+        ("j2", "Hoy están todos en la calle. ¿Y los diecinueve millones? Se recuperó alrededor de uno y medio. El resto… no se sabe dónde está.", 0.5),
+        ("j2b", "Y falta alguien. Vitette sostiene que en la banda había dos más. Nunca los han identificado.", 0.5),
+        ("j3", "¿Y a qué se dedican ahora? Agárrate. El conductor se hizo abogado.", 0.35),
+        ("j4", "Araujo, el del plan, ayudó a escribir la película sobre su propio robo.", 0.35),
+        ("j5", "Y Vitette, el del traje gris… tiene una joyería.", 0.8),
+        ("j6", "Lo llaman el robo perfecto. Nosotros creemos que no. El robo perfecto es el que nadie te puede contar.", 0.6),
+        ("j7", "Y si crees que perderlo todo por un matrimonio es mala suerte… espera a ver a los que perdieron cien millones en diamantes por un bocadillo.", 0.2),
+    ],
+    titles_yt="200 policías rodeaban el banco. Los ladrones ya no estaban | El robo del siglo",
+    desc_yt=("Viernes 13 de enero de 2006. Doscientos policías rodean una sucursal del Banco Río en Acassuso (Buenos Aires). Dentro hay veintitrés rehenes. Cuando entran, los ladrones ya no están. "
+             "Esta es la historia real del «robo del siglo»: el plan, el túnel, la barca, las pizzas… y el matrimonio que lo echó todo a perder.\n\n"
+             "QUÉ ESTÁ DOCUMENTADO: la fecha, los rehenes, la negociación, la nota, el agujero y la huida por el desagüe, la indemnización del banco y las condenas.\n"
+             "QUÉ ES VERSIÓN DE PARTE: que recorrieran el desagüe en moto de agua, las clases de teatro, el horno (lo contó la exmujer de De la Torre) y que hubiera dos miembros más (lo sostiene Vitette).\n"
+             "EN QUÉ NO COINCIDEN LAS FUENTES: el túnel (de 10 a 18 metros), las cajas abiertas (de 143 a 147), los policías (de 200 a 300) y el botín (de 8 a 25 millones de dólares; la cifra más repetida es 19).\n"
+             "NUESTRAS CUENTAS: 145 cajas en unas tres horas y media son unos 90 segundos por caja. Y 19 millones en billetes de 100 son 190.000 billetes de un gramo: 190 kilos.\n\n"
+             "FUENTES\n"
+             "La Nación: https://www.lanacion.com.ar/seguridad/a-14-anos-del-robo-del-siglo-nid2323410 y https://www.lanacion.com.ar/seguridad/adn-del-crimen-el-robo-del-siglo-solo-dejo-un-camino-de-victimas-inocentes-nid09072022/\n"
+             "Buenos Aires Times: https://batimes.com.ar/news/argentina/argentina-remembers-the-heist-of-the-century-20-years-on.phtml\n"
+             "Buenos Aires Herald: https://buenosairesherald.com/society/toy-guns-a-tunnel-and-a-poetic-message-why-argentinas-heist-of-the-century-still-fascinates-20-years-on\n"
+             "Página/12 (sentencia de 2010): https://www.pagina12.com.ar/diario/sociedad/3-145253-2010-05-07.html\n"
+             "Cadena 3: https://www.cadena3.com/noticia/sociedad/a-20-anos-del-robo-del-siglo-un-boquete-rehenes-y-un-caso-latente_508318\n\n"
+             "Dibujos, guion y música hechos para este vídeo. Los personajes son caricaturas, no retratos.\n#historia #robos #argentina"),
+    tags=["robo del siglo", "banco río", "robo al banco río", "acassuso", "vitette sellanes", "fernando araujo", "robos famosos", "robos reales", "atracos perfectos", "historia de argentina", "true crime español", "golpe maestro"],
+)

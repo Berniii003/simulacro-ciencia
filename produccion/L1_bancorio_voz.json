@@ -1,0 +1,515 @@
+{
+ "duration": 483.35693877551023,
+ "cues": [
+  {
+   "scene": "f1",
+   "text": "Doscientos policías rodean este banco. Dentro, una banda retiene a veintitrés rehenes.",
+   "start": 0.12,
+   "end": 5.41
+  },
+  {
+   "scene": "f2",
+   "text": "El jefe de los ladrones acaba de pedir pizzas. Y después… silencio.",
+   "start": 5.71,
+   "end": 10.158
+  },
+  {
+   "scene": "f3",
+   "text": "Pasa una hora. Pasan dos. Casi tres.",
+   "start": 10.758,
+   "end": 12.948
+  },
+  {
+   "scene": "f4",
+   "text": "Cuando por fin entran las fuerzas especiales, encuentran a los rehenes sanos y salvos, unas pistolas de juguete… y ni un solo ladrón.",
+   "start": 13.348,
+   "end": 21.709
+  },
+  {
+   "scene": "f5",
+   "text": "Tampoco estaban los millones de dólares del sótano.",
+   "start": 22.209,
+   "end": 24.823
+  },
+  {
+   "scene": "f6",
+   "text": "Las puertas estaban vigiladas. Las ventanas, también. Había francotiradores en los tejados.",
+   "start": 25.223,
+   "end": 31.081
+  },
+  {
+   "scene": "f7",
+   "text": "¿Por dónde salieron? La respuesta es brillante. Pero lo que les hizo caer… es mucho más ridículo.",
+   "start": 31.381,
+   "end": 37.541
+  },
+  {
+   "scene": "a1",
+   "text": "Argentina, dos años antes.",
+   "start": 38.241,
+   "end": 39.726
+  },
+  {
+   "scene": "a2",
+   "text": "Fernando Araujo no parece un atracador. Pinta cuadros y da clases de artes marciales.",
+   "start": 40.026,
+   "end": 45.11
+  },
+  {
+   "scene": "a3",
+   "text": "Pero se le ha metido una idea en la cabeza: robar un banco haciendo el menor daño posible.",
+   "start": 45.36,
+   "end": 50.706
+  },
+  {
+   "scene": "a4",
+   "text": "Normalmente hay dos maneras. Entras de noche, como un topo… y saltan las alarmas.",
+   "start": 51.056,
+   "end": 56.37
+  },
+  {
+   "scene": "a5",
+   "text": "O entras de día, a cara de perro… y te rodea la policía.",
+   "start": 56.62,
+   "end": 60.529
+  },
+  {
+   "scene": "a6",
+   "text": "Su truco fue juntar las dos. Un atraco de mentira arriba, para tapar un robo de verdad abajo.",
+   "start": 60.929,
+   "end": 66.677
+  },
+  {
+   "scene": "a7",
+   "text": "Piénsalo un segundo. El plan no era evitar que llegara la policía. El plan necesitaba que llegara.",
+   "start": 67.077,
+   "end": 73.199
+  },
+  {
+   "scene": "b1",
+   "text": "El objetivo está en Acassuso, un barrio rico al norte de Buenos Aires. Una sucursal del Banco Río.",
+   "start": 73.899,
+   "end": 80.098
+  },
+  {
+   "scene": "b2",
+   "text": "¿Y por qué iba a haber tanto dinero en un sótano? Para entenderlo hay que volver a dos mil uno.",
+   "start": 80.398,
+   "end": 85.366
+  },
+  {
+   "scene": "b3",
+   "text": "Ese año, la economía argentina se hunde y el gobierno bloquea las cuentas. La gente corre al banco a por sus ahorros… y no puede sacarlos.",
+   "start": 85.666,
+   "end": 94.462
+  },
+  {
+   "scene": "b4",
+   "text": "Lo llamaron el corralito.",
+   "start": 94.712,
+   "end": 95.957
+  },
+  {
+   "scene": "b5",
+   "text": "Y mucha gente aprendió la lección: el dinero, en billetes. Y los billetes, en una caja de seguridad.",
+   "start": 96.357,
+   "end": 102.662
+  },
+  {
+   "scene": "b6",
+   "text": "Son cajas privadas. Lo que hay dentro solo lo sabe el dueño.",
+   "start": 102.962,
+   "end": 106.518
+  },
+  {
+   "scene": "b7",
+   "text": "Para un ladrón, ese sótano era una hucha gigante.",
+   "start": 106.768,
+   "end": 109.408
+  },
+  {
+   "scene": "c1",
+   "text": "Araujo empieza a fichar.",
+   "start": 110.108,
+   "end": 111.454
+  },
+  {
+   "scene": "c2",
+   "text": "Sebastián García Bolster, compañero del instituto, un manitas de los motores. Será el Ingeniero.",
+   "start": 111.654,
+   "end": 118.223
+  },
+  {
+   "scene": "c3",
+   "text": "Alberto de la Torre, Beto. Un veterano de los asaltos.",
+   "start": 118.473,
+   "end": 121.63
+  },
+  {
+   "scene": "c4",
+   "text": "Julián Zalloechevarría, al volante.",
+   "start": 121.88,
+   "end": 123.807
+  },
+  {
+   "scene": "c5",
+   "text": "Y Mario Vitette, un ladrón uruguayo con mucha labia. Se cuenta que hasta tomó clases de teatro para el papel.",
+   "start": 124.057,
+   "end": 130.488
+  },
+  {
+   "scene": "c6",
+   "text": "¿Y la entrada secreta? La tenían bajo los pies. Por debajo del barrio pasa un desagüe enorme, que lleva la lluvia hasta el Río de la Plata.",
+   "start": 130.938,
+   "end": 139.238
+  },
+  {
+   "scene": "c6b",
+   "text": "Se cuenta que llegaron a recorrerlo en moto de agua. Y a dos los echaron del banco por hacer fotos… catorce meses antes del golpe.",
+   "start": 139.538,
+   "end": 147.773
+  },
+  {
+   "scene": "c7",
+   "text": "Desde ahí excavan un túnel hacia el banco. Meses de trabajo. Dieciocho metros, según la mayoría de las crónicas.",
+   "start": 148.173,
+   "end": 155.315
+  },
+  {
+   "scene": "c8",
+   "text": "Pero había un problema. El botín iba a pesar muchísimo, y por aquel desagüe apenas corría agua.",
+   "start": 155.665,
+   "end": 161.624
+  },
+  {
+   "scene": "c9",
+   "text": "¿La solución? Construir un dique bajo la ciudad, subir el nivel… y escapar en barca.",
+   "start": 161.924,
+   "end": 167.262
+  },
+  {
+   "scene": "c10",
+   "text": "Sí. En barca. Por una alcantarilla.",
+   "start": 167.712,
+   "end": 169.884
+  },
+  {
+   "scene": "c11",
+   "text": "Si a ti también te parece una locura, suscríbete: cada semana destripamos un golpe imposible. Y este todavía no ha empezado.",
+   "start": 170.384,
+   "end": 178.968
+  },
+  {
+   "scene": "d1",
+   "text": "Viernes trece de enero de dos mil seis. Pasadas las doce y media.",
+   "start": 179.668,
+   "end": 183.531
+  },
+  {
+   "scene": "d2",
+   "text": "Varios hombres disfrazados entran en la sucursal. Uno lleva peluca y ropa de médico. Otro, un traje gris.",
+   "start": 183.831,
+   "end": 190.259
+  },
+  {
+   "scene": "d3",
+   "text": "¡Gritos! ¡Manos arriba! Alguien consigue dar el aviso, y la calle se llena de patrullas.",
+   "start": 190.559,
+   "end": 196.784
+  },
+  {
+   "scene": "d4",
+   "text": "Desde fuera parece un atraco que ha salido fatal. Justo lo que ellos querían.",
+   "start": 197.084,
+   "end": 201.193
+  },
+  {
+   "scene": "d5",
+   "text": "El del traje gris es Vitette. Se queda con la radio de un vigilante y empieza a negociar. Dice que se llama Walter.",
+   "start": 201.693,
+   "end": 208.506
+  },
+  {
+   "scene": "d6",
+   "text": "Al otro lado está Miguel Sileo, negociador del Grupo Halcón.",
+   "start": 208.806,
+   "end": 212.339
+  },
+  {
+   "scene": "d7",
+   "text": "Sileo pide calma. Walter dice que se lo pensará. Suelta a un rehén. Luego, a otro.",
+   "start": 212.589,
+   "end": 217.826
+  },
+  {
+   "scene": "d8",
+   "text": "Hasta le cantan el cumpleaños feliz a una empleada. ¡En mitad de un atraco!",
+   "start": 218.126,
+   "end": 222.521
+  },
+  {
+   "scene": "d9",
+   "text": "¿Y por qué no entra la policía? Por una palabra: Ramallo.",
+   "start": 223.021,
+   "end": 226.29
+  },
+  {
+   "scene": "d10",
+   "text": "En mil novecientos noventa y nueve, otro atraco con rehenes acabó a tiros, en directo por televisión. Murieron tres personas.",
+   "start": 226.74,
+   "end": 234.618
+  },
+  {
+   "scene": "d11",
+   "text": "Nadie quiere repetirlo. Walter lo sabe… y se lo recuerda al negociador.",
+   "start": 235.118,
+   "end": 239.653
+  },
+  {
+   "scene": "d12",
+   "text": "La herramienta más valiosa de la banda no era un taladro. Era la paciencia de la policía.",
+   "start": 240.003,
+   "end": 245.78
+  },
+  {
+   "scene": "e1",
+   "text": "Y mientras todo el país mira la puerta… nadie mira el suelo.",
+   "start": 246.48,
+   "end": 250.078
+  },
+  {
+   "scene": "e2",
+   "text": "En el sótano, el resto de la banda revienta cajas con una máquina hidráulica casera. La llaman la Poderosa.",
+   "start": 250.478,
+   "end": 257.08
+  },
+  {
+   "scene": "e3",
+   "text": "Hagamos la cuenta. Unas ciento cuarenta y cinco cajas, en unas tres horas y media. Sale a una caja cada minuto y medio.",
+   "start": 257.43,
+   "end": 264.79
+  },
+  {
+   "scene": "e4",
+   "text": "Dólares. Euros. Oro. Joyas de tres generaciones. Todo a las bolsas.",
+   "start": 265.19,
+   "end": 270.016
+  },
+  {
+   "scene": "e5",
+   "text": "Se habló de diecinueve millones de dólares. Si todo fueran billetes de cien, pesarían ciento noventa kilos. Ahora se entiende lo de la barca.",
+   "start": 270.316,
+   "end": 279.218
+  },
+  {
+   "scene": "e6",
+   "text": "A media tarde, Walter hace su último pedido: pizzas de mozzarella y refrescos.",
+   "start": 279.668,
+   "end": 284.656
+  },
+  {
+   "scene": "e7",
+   "text": "Fuera, respiran. Tiene lógica: quien pide la cena no piensa marcharse.",
+   "start": 284.956,
+   "end": 289.163
+  },
+  {
+   "scene": "e8",
+   "text": "Pero las pizzas no eran para cenar. Eran para ganar tiempo.",
+   "start": 289.663,
+   "end": 293.185
+  },
+  {
+   "scene": "g1",
+   "text": "Detrás de un mueble del sótano hay un agujero. Mide unos cincuenta centímetros.",
+   "start": 293.885,
+   "end": 298.55
+  },
+  {
+   "scene": "g2",
+   "text": "Pasa el dinero. Pasan las joyas. Pasan ellos.",
+   "start": 298.85,
+   "end": 301.853
+  },
+  {
+   "scene": "g2b",
+   "text": "Antes de irse dejan una trampa que parece una bomba. Otro rato más de ventaja.",
+   "start": 302.203,
+   "end": 306.715
+  },
+  {
+   "scene": "g3",
+   "text": "Abajo esperan dos barcas hinchables. Y el dique ha hecho su trabajo: hay agua.",
+   "start": 307.065,
+   "end": 311.74
+  },
+  {
+   "scene": "g4",
+   "text": "Avanzan a oscuras. Por debajo de las calles. Por debajo de las patrullas. Por debajo de todo el mundo.",
+   "start": 312.04,
+   "end": 318.695
+  },
+  {
+   "scene": "g5",
+   "text": "A unas catorce manzanas, una furgoneta espera aparcada justo encima de una alcantarilla. Y tiene un agujero en el suelo.",
+   "start": 319.095,
+   "end": 326.612
+  },
+  {
+   "scene": "g6",
+   "text": "Cargan el botín sin pisar la calle. Arrancan. Y desaparecen en el tráfico.",
+   "start": 326.962,
+   "end": 331.597
+  },
+  {
+   "scene": "g7",
+   "text": "En el banco, la radio de Walter ya no contesta.",
+   "start": 332.097,
+   "end": 334.488
+  },
+  {
+   "scene": "g8",
+   "text": "Pasadas las siete, el Grupo Halcón recibe la orden. Entran. Esperan disparos…",
+   "start": 335.088,
+   "end": 340.477
+  },
+  {
+   "scene": "g9",
+   "text": "Nada. Los rehenes están vivos. Hay armas de juguete. Y una nota.",
+   "start": 341.277,
+   "end": 345.348
+  },
+  {
+   "scene": "g10",
+   "text": "En barrio de ricachones, sin armas ni rencores, es solo plata y no amores.",
+   "start": 345.748,
+   "end": 350.064
+  },
+  {
+   "scene": "g11",
+   "text": "Un poema. Les habían dejado un poema.",
+   "start": 350.564,
+   "end": 352.917
+  },
+  {
+   "scene": "h1",
+   "text": "Medio país los llama genios. Pero esta historia tiene una parte que no hace ninguna gracia.",
+   "start": 353.717,
+   "end": 358.866
+  },
+  {
+   "scene": "h2",
+   "text": "En esas cajas había ahorros de toda una vida. Un hombre guardaba allí el dinero para tratarse un cáncer.",
+   "start": 359.266,
+   "end": 365.772
+  },
+  {
+   "scene": "h3",
+   "text": "El banco acabó pagando a sus clientes. Pero nadie te devuelve el anillo de tu madre.",
+   "start": 366.222,
+   "end": 371.251
+  },
+  {
+   "scene": "h4",
+   "text": "Y sobre las armas hay dos versiones. Las que aparecieron eran de juguete. Pero un policía y dos vigilantes declararon que las que ellos vieron eran de verdad.",
+   "start": 371.751,
+   "end": 381.25
+  },
+  {
+   "scene": "h5",
+   "text": "Nosotros nos quedamos con la duda. Y con un detalle: a un rehén, una pistola falsa le da exactamente el mismo miedo.",
+   "start": 381.6,
+   "end": 388.965
+  },
+  {
+   "scene": "i1",
+   "text": "¿Y cómo los cazaron? No fue por una huella. Ni por el túnel.",
+   "start": 389.765,
+   "end": 393.317
+  },
+  {
+   "scene": "i2",
+   "text": "Beto volvió a casa con una bolsa de billetes empapados. Su mujer contó que los puso a secar… en el horno.",
+   "start": 393.667,
+   "end": 400.373
+  },
+  {
+   "scene": "i3",
+   "text": "Cientos de miles de dólares, a fuego lento.",
+   "start": 400.773,
+   "end": 403.007
+  },
+  {
+   "scene": "i4",
+   "text": "Poco después, según la prensa, ella descubre que Beto piensa largarse del país. Con el dinero… y con otra.",
+   "start": 403.507,
+   "end": 410.371
+  },
+  {
+   "scene": "i5",
+   "text": "Y se lo cuenta todo a la fiscalía.",
+   "start": 410.771,
+   "end": 412.311
+  },
+  {
+   "scene": "i6",
+   "text": "Los investigadores, además, llevaban semanas cruzando unas trescientas mil líneas de móvil. Con nombres por un lado y llamadas por el otro, la banda cae en cadena.",
+   "start": 412.711,
+   "end": 422.852
+  },
+  {
+   "scene": "i7",
+   "text": "El plan aguantó a doscientos policías. No aguantó un matrimonio.",
+   "start": 423.302,
+   "end": 427.436
+  },
+  {
+   "scene": "j1",
+   "text": "Las condenas llegaron en dos mil diez. Tras los recursos, cuatro de ellos se quedaron entre siete y doce años y medio. A Vitette le cayeron más de veintiuno, y acabó expulsado a Uruguay.",
+   "start": 428.236,
+   "end": 439.917
+  },
+  {
+   "scene": "j2",
+   "text": "Hoy están todos en la calle. ¿Y los diecinueve millones? Se recuperó alrededor de uno y medio. El resto… no se sabe dónde está.",
+   "start": 440.317,
+   "end": 448.805
+  },
+  {
+   "scene": "j2b",
+   "text": "Y falta alguien. Vitette sostiene que en la banda había dos más. Nunca los han identificado.",
+   "start": 449.305,
+   "end": 454.85
+  },
+  {
+   "scene": "j3",
+   "text": "¿Y a qué se dedican ahora? Agárrate. El conductor se hizo abogado.",
+   "start": 455.35,
+   "end": 459.286
+  },
+  {
+   "scene": "j4",
+   "text": "Araujo, el del plan, ayudó a escribir la película sobre su propio robo.",
+   "start": 459.636,
+   "end": 464.15
+  },
+  {
+   "scene": "j5",
+   "text": "Y Vitette, el del traje gris… tiene una joyería.",
+   "start": 464.5,
+   "end": 467.423
+  },
+  {
+   "scene": "j6",
+   "text": "Lo llaman el robo perfecto. Nosotros creemos que no. El robo perfecto es el que nadie te puede contar.",
+   "start": 468.223,
+   "end": 474.111
+  },
+  {
+   "scene": "j7",
+   "text": "Y si crees que perderlo todo por un matrimonio es mala suerte… espera a ver a los que perdieron cien millones en diamantes por un bocadillo.",
+   "start": 474.711,
+   "end": 483.157
+  }
+ ]
+}

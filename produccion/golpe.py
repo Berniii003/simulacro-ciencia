@@ -1,5 +1,5 @@
 """Kit de dibujo de GOLPE MAESTRO: caricatura 2D de trazo grueso, mapas tácticos vintage y efectos de cómic.
-Todo se dibuja en un lienzo cairo de 1080×1920. Los muñecos tienen los pies en (x,y) y miden ~560 px con s=1."""
+Todo se dibuja en un lienzo cairo de 1080×1920 (1920×1080 con FORMAT=16:9). Los muñecos tienen los pies en (x,y) y miden ~560 px con s=1."""
 import os, json, math, shutil, subprocess, functools
 HERE = os.path.dirname(os.path.abspath(__file__))
 _fd = os.path.expanduser("~/.fonts"); os.makedirs(_fd, exist_ok=True)
@@ -8,7 +8,9 @@ for _f in _new: shutil.copy(f"{HERE}/fuentes/{_f}", _fd)
 if _new: subprocess.run(["fc-cache", "-f", _fd])
 import numpy as np, cairocffi as cairo
 
-W, H, FPS = 1080, 1920, 30
+# FORMAT=16:9 → lienzo horizontal de 1920×1080 para los vídeos largos (largo_golpe.py)
+W, H, FPS = (1920, 1080, 30) if os.environ.get("FORMAT") == "16:9" else (1080, 1920, 30)
+CX, CY = W / 2, (540 if W > H else 760)   # centro visual del plano
 # paleta de marca
 INK = (11, 13, 18); NAVY = (31, 58, 95); GOLD = (227, 169, 59); RED = (209, 52, 63); BONE = (237, 227, 209)
 TEAL = (94, 134, 138); OLIVE = (122, 128, 84); BRICK = (160, 84, 62); SAND = (214, 188, 142); WOOD = (122, 78, 48)
@@ -111,7 +113,7 @@ def bubble(cr, s, x, y, size=70, t=1.0, tail=(-60, 150), think=False, c=WHITE):
 
 # ---------- fondos ----------
 def bg(cr, c): cr.rectangle(-W, -H, 3 * W, 3 * H); col(cr, c); cr.fill()
-def rays(cr, c1, c2, t=0, x=540, y=760, n=14):
+def rays(cr, c1, c2, t=0, x=CX, y=CY, n=14):
     bg(cr, c1); col(cr, c2)
     for i in range(n):
         a = i * 6.2832 / n + t * .25; b = a + 3.1416 / n
@@ -129,12 +131,12 @@ def room(cr, wall=TEAL, floor=WOOD, y=1230, stripes=True, zoc=True):
     bg(cr, wall)
     if stripes:
         col(cr, dark(wall, .9))
-        for i in range(-2, 12): cr.rectangle(i * 120, -H, 58, y + H)
+        for i in range(-2, int(W / 120) + 3): cr.rectangle(i * 120, -H, 58, y + H)
         cr.fill()
     cr.rectangle(-W, y, 3 * W, 2 * H); ink(cr, floor, 8)
     if zoc: cr.rectangle(-W, y - 46, 3 * W, 46); ink(cr, dark(wall, .62), 7)
     for i in range(1, 7): yy = y + 26 * i * (1 + i * .28); line(cr, [(-W, yy), (2 * W, yy)], 4, dark(floor, .72))
-def speed(cr, t, c=WHITE, x=540, y=760, r0=520, n=46, a=.75):
+def speed(cr, t, c=WHITE, x=CX, y=CY, r0=520, n=46, a=.75):
     """Líneas de acción radiales."""
     rng = np.random.default_rng(int(t * 14)); col(cr, c, a)
     for i in range(n):
@@ -371,8 +373,8 @@ def bolsa(cr, x, y, s=1.0, c=(48, 52, 58), rot=0.0):
 def periodico(cr, x, y, s=1.0, rot=0.0, titular="NOTICIAS"):
     with at(cr, x, y, s, rot):
         cr.rectangle(-150, -100, 300, 200); ink(cr, (222, 216, 200), 8); text(cr, titular, 0, -66, 46, "Anton", INK, maxw=270); line(cr, [(-134, -34), (134, -34)], 5); cr.rectangle(-134, -18, 110, 96); ink(cr, GREY, 5); [line(cr, [(0, q), (130, q)], 5, GREY) for q in (-8, 16, 40, 64)]
-def billete(cr, x, y, s=1.0, rot=0.0, c=(128, 164, 118)):
-    with at(cr, x, y, s, rot): cr.rectangle(-90, -46, 180, 92); ink(cr, c, 7); cr.rectangle(-74, -31, 148, 62); col(cr, dark(c, .7)); cr.set_line_width(4); cr.stroke(); ell(cr, 0, 0, 25, 25); ink(cr, light(c, .45), 4); text(cr, "€", 0, 0, 36, "Anton", dark(c, .45))
+def billete(cr, x, y, s=1.0, rot=0.0, c=(128, 164, 118), sim="€"):
+    with at(cr, x, y, s, rot): cr.rectangle(-90, -46, 180, 92); ink(cr, c, 7); cr.rectangle(-74, -31, 148, 62); col(cr, dark(c, .7)); cr.set_line_width(4); cr.stroke(); ell(cr, 0, 0, 25, 25); ink(cr, light(c, .45), 4); text(cr, sim, 0, 0, 36, "Anton", dark(c, .45))
 def catedral(cr, x, y, s=1.0, c=(196, 180, 146)):
     """Fachada barroca de dos torres (Santiago). ~700 de ancho y ~860 de alto; (x,y) = centro de la base."""
     with at(cr, x, y, s):
@@ -414,7 +416,7 @@ def _mundo(): return json.load(open(HERE + "/mapa_mundo.json"))
 def proj(lon, lat, v):
     """v = (lon, lat, zoom) del centro; zoom = píxeles por grado."""
     m = lambda f: math.degrees(math.log(math.tan(math.pi / 4 + math.radians(clamp(f, -80, 80)) / 2)))
-    return W / 2 + (lon - v[0]) * v[2], 760 - (m(lat) - m(v[1])) * v[2]
+    return CX + (lon - v[0]) * v[2], CY - (m(lat) - m(v[1])) * v[2]
 def mapa(cr, v, destacar=(), tierra=SAND, mar=(104, 140, 146), c=RED):
     """Mapa vintage real centrado en v. destacar = países (nombre en inglés de Natural Earth)."""
     bg(cr, mar); col(cr, light(mar, .25), .6); cr.set_line_width(3)
@@ -425,7 +427,7 @@ def mapa(cr, v, destacar=(), tierra=SAND, mar=(104, 140, 146), c=RED):
             hi = n in destacar
             if hi != bool(pas): continue
             for r in rs:
-                xs = [p[0] for p in r]; x0, x1 = (min(xs) - v[0]) * v[2] + 540, (max(xs) - v[0]) * v[2] + 540
+                xs = [p[0] for p in r]; x0, x1 = (min(xs) - v[0]) * v[2] + CX, (max(xs) - v[0]) * v[2] + CX
                 if x1 < -50 or x0 > W + 50: continue
                 pts = [proj(a, b, v) for a, b in r]
                 if min(p[1] for p in pts) > H or max(p[1] for p in pts) < 0: continue

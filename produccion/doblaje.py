@@ -1,11 +1,11 @@
 """Pistas de audio en inglés y español latino de un vídeo ya montado (mismos tiempos, música y efectos; cambia solo la voz).
-uso: python3 doblaje.py MODULO_ESCENAS [en] [la]     (p. ej. lg_gusano, sh_rayo, g_codice)
+uso: python3 doblaje.py MODULO_ESCENAS [en] [la]     (p. ej. lg_gusano, sh_rayo, g_codice, gl_bancorio)
 Lee doblajes/<NAME>.py: EN (una línea por frase del guion, en el mismo orden), LA {nº de frase: texto} solo para las frases
 que cambian en Latinoamérica, TITULO {en, la} y DESC {en[, la]}.
 Salida: doblajes/<NAME>_en.m4a, _la.m4a, _en.srt, _la.srt y _meta.json (título y descripción de cada idioma). La voz de cada canal es la misma en los tres idiomas."""
 import os, sys, re, json, importlib, subprocess, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, HERE + "/doblajes")
-MODULO = sys.argv[1]; GOLPE = MODULO.startswith("g_"); LARGO = MODULO.startswith("lg_")
+MODULO = sys.argv[1]; GOLPE = MODULO.startswith(("g_", "gl_")); LARGO = MODULO.startswith(("lg_", "gl_"))
 if LARGO: os.environ["FORMAT"] = "16:9"
 VMAX = 1.28          # aceleración máxima para que una frase quepa en su hueco
 
@@ -77,7 +77,8 @@ def main():
     if GOLPE:
         import voz_golpe  # noqa: antes de short_golpe, que lee sys.argv
         sys.argv = ["short_golpe.py", MODULO]; sg = importlib.import_module("short_golpe"); mod = sg.mod
-        cues, D, sr = sg.cues, sg.D, sg.SR; voz = sg.AUD; canal = "golpe"
+        cues, D, sr = sg.cues, sg.D, sg.SR; mez = sg.mezcla; voz = sg.AUD; canal = "golpe"
+        if LARGO: import largo_golpe; mez, D = largo_golpe.mezcla, largo_golpe.D     # música y cierre de los largos (gl_)
     else:
         import vert; mod = importlib.import_module(MODULO); j = json.load(open(mod.VOZ)); cues = j["cues"]; sr = 24000
         D = j["duration"] + (6.0 if LARGO else 1.6)
@@ -90,7 +91,7 @@ def main():
     for L in idiomas:
         out, tiempos = pista(canal, L, textos[L], cues, D, sr, 0.16 if GOLPE else 0.10)
         tmp = f"/tmp/{mod.NAME}_{L}"; sf.write(tmp + "_voz.wav", out, sr)
-        if GOLPE: sg.AUD = out; sg.R = np.random.default_rng(7); sg.mezcla(tmp + ".wav")
+        if GOLPE: sg.AUD = out; sg.R = np.random.default_rng(7); mez(tmp + ".wav")
         else:
             segs = [c for i, c in enumerate(cues) if i == 0 or c["scene"] != cues[i - 1]["scene"]]; cap = getattr(mod, "CAPITULOS", {})
             ev = [(c["start"] - 0.15, mod.SFX.get(c["scene"], "whoosh")) for c in segs[1:] if not LARGO or c["scene"] in cap or c["scene"] in mod.SFX]

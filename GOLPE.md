@@ -1,10 +1,11 @@
-# GOLPE MAESTRO (@golpemaestrotv): Shorts de robos reales
+# GOLPE MAESTRO (@golpemaestrotv): Shorts y largos de robos reales
 
 **Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
 
-Canal de robos reales. Dos productos:
-- **Largos** (serie documental neo-noir en Blender): los hace el dueño en su PC. Las tareas automáticas NO los tocan.
-- **Shorts** (este documento): 1 al día, 60–68 s, caricatura 2D. Empujan hacia los largos.
+Canal de robos reales. Tres productos:
+- **Serie en Blender** (documental neo-noir): la hace el dueño en su PC. Las tareas automáticas NO la tocan, y sus casos (Gardner 1990, México 1985) quedan reservados para ella.
+- **Largos en caricatura** (sección «Largos» de este documento): 1 a la semana, domingo 21:00, 8–10 min, horizontal, mismo estilo y misma voz que los Shorts.
+- **Shorts**: 1 al día, 60–68 s, caricatura 2D. Empujan hacia los largos.
 
 Reglas del dueño: todo gratuito (nada de voces ni vídeo de pago) y voz distinta de la de los otros canales (`voz_golpe.py`; nunca `voz.py`).
 
@@ -24,7 +25,7 @@ Referencia: Shorts tipo «Comandante Porqué». Copiamos el formato, nunca sus d
 5. **Bucle:** la última frase empalma con la primera, y el último plano repite el primero. Sin tarjeta final.
 - 15–17 frases. Narrador en tercera persona. Cada dato con dos fuentes fiables; lo que sea leyenda o versión de parte se dice («se cuenta que…»).
 - Nada de violencia gráfica, ni instrucciones útiles para robar, ni burla de víctimas. A personas vivas no condenadas no se las nombra como culpables. Las personas reales son caricaturas genéricas, no retratos.
-- Los casos de los largos (Gardner 1990, México 1985) solo como Short-gancho que invite al largo.
+- Los casos de la serie en Blender (Gardner 1990, México 1985) solo como Short-gancho que invite al largo.
 
 ## Pasos
 1. `bash setup.sh; export MODELS=$HOME/models`
@@ -36,6 +37,19 @@ Referencia: Shorts tipo «Comandante Porqué». Copiamos el formato, nunca sus d
 6. `python3 short_golpe.py g_<tema>` → `videos/GOLPE_<NAME>.mp4` (~1 min de render).
 7. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md y súbelo en el mismo commit.
 8. Commit y push a `main`. URL: `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/GOLPE_<NAME>.mp4`
+
+## Largos (domingo 21:00, 1920×1080, 8–10 min)
+Ejemplo completo: `BANCORIO` en `guiones.py` + `gl_bancorio.py`. Cumple RETENCION.md (sección 6) y ORIGINALIDAD.md (dos aportaciones propias).
+1. **Guion** en `guiones.py`: `name` "L<n>_<tema>", `speed` 1.08, `lines` con una escena distinta por frase (letra de capítulo + número: f1, a1, b3…), `titles_yt`, `desc_yt` y `tags`. 88–100 frases, unas 1.300 palabras.
+   - Arranque en frío de 35 s con la pregunta que no se responde hasta el final. 8–9 capítulos con título corto. Giro grande hacia el 60 %. Suscripción a mitad, después de un clímax. Un capítulo que se pone serio (víctimas). Cómo cayeron, dónde están hoy, conclusión propia y anzuelo al caso siguiente.
+   - Lo que sea versión de parte se dice en el vídeo. En `desc_yt`: qué está documentado, qué es versión de parte, en qué no coinciden las fuentes, nuestras cuentas y las fuentes con enlace.
+2. `python3 originalidad.py CLAVE` → OK. Después `python3 voz_golpe.py CLAVE` (guarda cada frase: al retocar solo regraba lo cambiado). Voz + 9 s de cierre tienen que pasar de 8:00.
+3. `gl_<tema>.py`: NAME, GIRO, CLAVE = {}, CAPITULOS, MUSICA {escena: misterio|tension|fuga|triste|silencio} y PLANOS (130–150 planos, uno cada 3 s de media, clavados a palabras del guion).
+   - Inventa un **hilo visual** para cada caso, como el corte transversal del banco en L1. Los objetos y personajes de `gl_bancorio.py` (patrulla, furgo, radio, muro_cajas, tubo, gomon, tv, joya…) se pueden importar, pero no las escenas enteras.
+   - Personajes con un color de ropa fijo para reconocerlos. Poco texto en pantalla (el vídeo se dobla a otros idiomas). Libre abajo (120 px, rótulo de capítulo) y arriba a la derecha (marca).
+4. `export FORMAT=16:9`; `python3 largo_golpe.py gl_<tema> cortes` (ninguno < 0,7 s ni > 10 s) → `… stills` (hojas en `/tmp/<NAME>_sheetNN.jpg`: míralas TODAS y corrige) → `… audio` (0 frases con la voz a menos de 8 dB del fondo) → `… video` (en segundo plano: tarda unos 10 min).
+5. Miniatura `videos/GOLPE_<NAME>_thumb.jpg` con los mismos dibujos (ejemplo: `thumb_golpe_L1.py`): el momento más absurdo del robo y 1–2 palabras enormes.
+6. Commit y push de vídeo, miniatura, `<NAME>_voz.json`, srt, capítulos y código. Item en la oficina con `formato:"largo"`, `thumbUrl` y `srtUrl`.
 
 Descripción del vídeo: gancho + qué está documentado y qué es leyenda + fuentes con enlace + #historia #robos #shorts.
 Subida: YouTube Studio en el PC del dueño (como CUERPO EN JAQUE), siempre con su OK en la oficina (channel "canal4").

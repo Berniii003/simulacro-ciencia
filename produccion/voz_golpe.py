@@ -1,6 +1,6 @@
 """Voz de GOLPE MAESTRO (narrador enérgico, distinta de la de los otros canales): Supertonic 3, voz masculina M1.
 uso: python3 voz_golpe.py CLAVE  → <name>_voz.wav (44,1 kHz) + <name>_voz.json (mismo formato que voz.py)"""
-import os, sys, json, subprocess, numpy as np, soundfile as sf, sherpa_onnx as so
+import os, sys, json, hashlib, subprocess, numpy as np, soundfile as sf, sherpa_onnx as so
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import guiones
 SR = 44100
@@ -22,10 +22,17 @@ def say(T, txt, speed):
     a = a[max(0, i[0] - int(.02 * SR)):i[-1] + int(.06 * SR)]
     return a / (np.abs(a).max() + 1e-9) * 0.9
 
+def say_c(T, txt, speed):
+    """Guarda cada frase en caché: al retocar un guion largo solo se vuelven a grabar las frases cambiadas."""
+    d = os.path.expanduser("~/.cache/voz_golpe"); os.makedirs(d, exist_ok=True)
+    f = f"{d}/{hashlib.sha1(repr((SID, STEPS, speed, txt)).encode()).hexdigest()}.npy"
+    if not os.path.exists(f): np.save(f, say(T, txt, speed))
+    return np.load(f)
+
 def run(key):
     g = getattr(guiones, key); T = tts(); t = 0.12; parts = [np.zeros(int(t * SR), np.float32)]; cues = []
     for sc, txt, *r in g["lines"]:          # r[0] (opcional) = pausa en segundos después de la frase
-        a = say(T, txt, g.get("speed", SPEED)); d = len(a) / SR; gap = r[0] if r else 0.20
+        a = say_c(T, txt, g.get("speed", SPEED)); d = len(a) / SR; gap = r[0] if r else 0.20
         cues.append(dict(scene=sc, text=txt, start=round(t, 3), end=round(t + d, 3)))
         parts += [a, np.zeros(int(gap * SR), np.float32)]; t += d + gap
     au = np.concatenate(parts); out = f"{HERE}/{g['name']}_voz"; sf.write(out + ".wav", au, SR)
