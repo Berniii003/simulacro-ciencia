@@ -1,0 +1,528 @@
+1
+00:00:00,533 --> 00:00:02,296
+El Sol no está ardiendo.
+
+2
+00:00:03,496 --> 00:00:06,582
+Lo que ocurre dentro es mucho peor que el fuego.
+
+3
+00:00:06,782 --> 00:00:08,993
+Y tú vas a caer hasta su centro.
+
+4
+00:00:09,214 --> 00:00:14,049
+Estás a seis millones de kilómetros de su superficie, y ya no ves nada más.
+
+5
+00:00:14,820 --> 00:00:16,874
+Aquí estuvo una máquina humana.
+
+6
+00:00:17,074 --> 00:00:24,576
+La sonda Parker pasó por este punto en la Nochebuena de dos mil veinticuatro, a seiscientos noventa mil kilómetros por hora.
+
+7
+00:00:25,297 --> 00:00:28,170
+Es lo más rápido que hemos construido jamás.
+
+8
+00:00:28,370 --> 00:00:30,472
+Tú vas a ir mucho más rápido.
+
+9
+00:00:31,222 --> 00:00:33,369
+El visor se oscurece al máximo.
+
+10
+00:00:33,612 --> 00:00:37,743
+Sin ese filtro, la luz te dejaría ciego en una fracción de segundo.
+
+11
+00:00:38,961 --> 00:00:42,409
+Y aun así, lo que tienes delante no es una superficie.
+
+12
+00:00:42,609 --> 00:00:45,780
+Es una tormenta del tamaño de un millón de Tierras.
+
+13
+00:00:46,531 --> 00:00:47,953
+Entras en la corona.
+
+14
+00:00:48,152 --> 00:00:51,536
+El gas que te rodea está a más de un millón de grados.
+
+15
+00:00:52,737 --> 00:00:54,138
+Pero no te quemas.
+
+16
+00:00:54,338 --> 00:00:57,296
+Es tan tenue que casi no hay nada que te toque.
+
+17
+00:00:57,495 --> 00:00:59,903
+Como meter la mano en un horno vacío.
+
+18
+00:01:00,729 --> 00:01:03,216
+Y aquí está el primer misterio del Sol.
+
+19
+00:01:04,416 --> 00:01:09,313
+La corona es cientos de veces más caliente que la superficie que tienes debajo.
+
+20
+00:01:09,430 --> 00:01:12,845
+Es como si al alejarte de una hoguera hiciera más calor.
+
+21
+00:01:13,478 --> 00:01:15,860
+Todavía no sabemos del todo por qué.
+
+22
+00:01:16,610 --> 00:01:18,757
+Algo se levanta delante de ti.
+
+23
+00:01:18,957 --> 00:01:22,384
+Un arco de fuego más alto que diez Tierras apiladas.
+
+24
+00:01:22,648 --> 00:01:28,806
+Es una protuberancia: plasma atrapado en el campo magnético del Sol, flotando sobre la superficie…
+
+25
+00:01:29,484 --> 00:01:31,222
+como una serpiente de luz.
+
+26
+00:01:31,995 --> 00:01:35,059
+La gravedad te arrastra cada vez más deprisa.
+
+27
+00:01:36,196 --> 00:01:42,244
+Si cayeras desde muy lejos, tocarías la superficie a más de seiscientos kilómetros por segundo.
+
+28
+00:01:42,361 --> 00:01:44,568
+Y no hay paracaídas que sirva aquí.
+
+29
+00:01:44,768 --> 00:01:46,282
+No hay aire que frenar.
+
+30
+00:01:47,032 --> 00:01:48,923
+Atraviesas la cromosfera.
+
+31
+00:01:49,123 --> 00:01:52,193
+Bosques de chorros de plasma suben a tu alrededor.
+
+32
+00:01:52,392 --> 00:01:53,860
+Se llaman espículas.
+
+33
+00:01:54,060 --> 00:01:56,384
+Cada uno mide miles de kilómetros…
+
+34
+00:01:57,085 --> 00:01:59,979
+y en todo el Sol hay cientos de miles a la vez.
+
+35
+00:02:00,711 --> 00:02:03,050
+Debajo de ti, la temperatura baja.
+
+36
+00:02:04,250 --> 00:02:07,570
+Un millón de grados… diez mil… cinco mil quinientos.
+
+37
+00:02:07,771 --> 00:02:11,305
+Es la fotosfera, la superficie que vemos desde la Tierra.
+
+38
+00:02:12,004 --> 00:02:14,691
+Y entonces llega el primer engaño del Sol.
+
+39
+00:02:15,491 --> 00:02:17,446
+Atraviesas la superficie…
+
+40
+00:02:18,646 --> 00:02:20,027
+y no sientes nada.
+
+41
+00:02:20,227 --> 00:02:24,294
+La fotosfera es menos densa que el aire que respiras en la Tierra.
+
+42
+00:02:24,494 --> 00:02:25,702
+No es un suelo.
+
+43
+00:02:25,902 --> 00:02:29,348
+Es solo el lugar donde el gas deja de ser transparente.
+
+44
+00:02:29,547 --> 00:02:31,502
+El Sol tampoco tiene suelo.
+
+45
+00:02:32,252 --> 00:02:33,632
+Ahora todo es luz.
+
+46
+00:02:34,355 --> 00:02:38,891
+Ya no hay arriba ni abajo, solo un resplandor naranja en todas direcciones.
+
+47
+00:02:39,155 --> 00:02:42,049
+Tu traje marca cinco mil quinientos grados.
+
+48
+00:02:42,228 --> 00:02:45,968
+Ningún material humano aguantaría esto más de un instante.
+
+49
+00:02:46,169 --> 00:02:48,847
+El tuyo aguanta porque es una simulación.
+
+50
+00:02:49,597 --> 00:02:50,489
+Y pesas.
+
+51
+00:02:50,689 --> 00:02:52,012
+Pesas muchísimo.
+
+52
+00:02:52,211 --> 00:02:55,830
+La gravedad aquí es casi veintiocho veces la de la Tierra.
+
+53
+00:02:55,988 --> 00:02:59,265
+Tu cuerpo de setenta y cinco kilos pesa lo que un auto.
+
+54
+00:02:59,613 --> 00:03:01,843
+Tu sangre ya no sube a la cabeza.
+
+55
+00:03:02,551 --> 00:03:04,698
+Bajo tus pies, el plasma hierve.
+
+56
+00:03:05,898 --> 00:03:10,285
+Celdas brillantes suben, se enfrían y se hunden por los bordes oscuros.
+
+57
+00:03:10,464 --> 00:03:11,951
+Se llaman gránulos.
+
+58
+00:03:12,151 --> 00:03:15,181
+Cada uno es del tamaño de la península ibérica…
+
+59
+00:03:15,881 --> 00:03:17,879
+y dura apenas unos minutos.
+
+60
+00:03:18,629 --> 00:03:23,843
+Debajo de esas celdas, el calor sube desde doscientos mil kilómetros de profundidad.
+
+61
+00:03:25,018 --> 00:03:30,379
+Como el agua hirviendo en una olla… pero la olla es más grande que todos los planetas juntos.
+
+62
+00:03:31,129 --> 00:03:33,703
+De repente, la luz se apaga a tu izquierda.
+
+63
+00:03:34,031 --> 00:03:35,602
+Es una mancha solar.
+
+64
+00:03:35,802 --> 00:03:42,920
+Una región más fría, a unos cuatro mil grados, donde el campo magnético es tan intenso que frena el calor que sube.
+
+65
+00:03:43,619 --> 00:03:46,129
+Esta mancha es más grande que la Tierra.
+
+66
+00:03:46,879 --> 00:03:49,197
+Tus instrumentos se vuelven locos.
+
+67
+00:03:49,897 --> 00:03:54,753
+Estás dentro de campos magnéticos miles de veces más fuertes que el de la Tierra.
+
+68
+00:03:55,018 --> 00:04:01,579
+Cuando se retuercen y se rompen, liberan en minutos la energía de miles de millones de bombas atómicas.
+
+69
+00:04:01,715 --> 00:04:03,286
+Eso es una llamarada.
+
+70
+00:04:05,036 --> 00:04:07,245
+Te hundes en la zona de convección.
+
+71
+00:04:07,423 --> 00:04:09,762
+Ya no ves luz: estás dentro de ella.
+
+72
+00:04:10,005 --> 00:04:15,459
+El plasma te arrastra hacia abajo en una corriente fría… fría para el Sol: cien mil grados.
+
+73
+00:04:16,102 --> 00:04:19,420
+Cuanto más bajas, más denso y más caliente es todo.
+
+74
+00:04:20,120 --> 00:04:25,745
+A doscientos mil kilómetros de profundidad, la temperatura llega a dos millones de grados.
+
+75
+00:04:27,009 --> 00:04:28,646
+Y la corriente se detiene.
+
+76
+00:04:29,396 --> 00:04:31,543
+Aquí hay una frontera invisible.
+
+77
+00:04:31,743 --> 00:04:38,575
+Por encima, el Sol gira en capas: el ecuador da una vuelta en veinticinco días y los polos en treinta y cinco.
+
+78
+00:04:39,775 --> 00:04:44,195
+En esta franja, las capas se rozan… y fabrican el magnetismo del Sol.
+
+79
+00:04:44,946 --> 00:04:47,349
+Debajo empieza la zona radiativa.
+
+80
+00:04:47,515 --> 00:04:49,876
+Aquí el calor ya no sube en burbujas.
+
+81
+00:04:50,076 --> 00:04:51,309
+Viaja como luz.
+
+82
+00:04:52,509 --> 00:04:56,504
+Pero el plasma es tan denso que la luz no avanza en línea recta.
+
+83
+00:04:56,619 --> 00:04:57,323
+Choca.
+
+84
+00:04:57,523 --> 00:04:58,351
+Rebota.
+
+85
+00:04:58,551 --> 00:04:59,635
+Vuelve atrás.
+
+86
+00:05:00,385 --> 00:05:05,558
+Un rayo de luz que nace en el centro tarda miles de años en llegar a la superficie.
+
+87
+00:05:06,884 --> 00:05:10,674
+Según la NASA, puede tardar unos ciento setenta mil años.
+
+88
+00:05:10,852 --> 00:05:16,242
+La luz que te calienta hoy empezó a salir del núcleo antes de que existieran las ciudades.
+
+89
+00:05:17,120 --> 00:05:18,311
+Sigues bajando.
+
+90
+00:05:19,011 --> 00:05:22,054
+La temperatura sube a cinco millones de grados.
+
+91
+00:05:22,275 --> 00:05:22,888
+Diez.
+
+92
+00:05:23,051 --> 00:05:25,388
+La densidad ya supera la del plomo.
+
+93
+00:05:25,588 --> 00:05:29,797
+Cada centímetro de tu traje soporta el peso de montañas enteras.
+
+94
+00:05:30,547 --> 00:05:31,969
+Y entonces llegas.
+
+95
+00:05:33,211 --> 00:05:34,527
+El núcleo del Sol.
+
+96
+00:05:34,727 --> 00:05:36,475
+Quince millones de grados.
+
+97
+00:05:36,653 --> 00:05:40,144
+Una densidad de unas ciento cincuenta veces la del agua.
+
+98
+00:05:40,776 --> 00:05:44,748
+Aquí ocurre lo que hace brillar a todas las estrellas del universo.
+
+99
+00:05:45,498 --> 00:05:46,769
+Fusión nuclear.
+
+100
+00:05:47,469 --> 00:05:52,214
+Núcleos de hidrógeno chocan con tanta fuerza que se funden y forman helio.
+
+101
+00:05:52,389 --> 00:05:57,139
+Cada segundo, el Sol transforma seiscientos millones de toneladas de hidrógeno.
+
+102
+00:05:58,255 --> 00:06:01,213
+Y cuatro millones de toneladas desaparecen.
+
+103
+00:06:01,434 --> 00:06:03,520
+Se convierten en pura energía.
+
+104
+00:06:04,269 --> 00:06:06,651
+Y aquí está el segundo engaño del Sol.
+
+105
+00:06:07,852 --> 00:06:09,423
+Esperas un infierno.
+
+106
+00:06:09,623 --> 00:06:15,631
+Pero un protón cualquiera de este núcleo puede esperar miles de millones de años antes de fusionarse.
+
+107
+00:06:16,330 --> 00:06:18,008
+La fusión es rarísima.
+
+108
+00:06:18,208 --> 00:06:18,928
+Lenta.
+
+109
+00:06:19,128 --> 00:06:20,408
+Casi perezosa.
+
+110
+00:06:21,180 --> 00:06:25,930
+Un metro cúbico del núcleo del Sol produce menos calor que tu propio cuerpo.
+
+111
+00:06:27,108 --> 00:06:30,182
+El Sol no brilla porque cada trozo sea potente.
+
+112
+00:06:30,479 --> 00:06:32,200
+Brilla porque es inmenso.
+
+113
+00:06:32,400 --> 00:06:36,975
+Hay tanto núcleo… que esa chispa perezosa se suma hasta encender el cielo.
+
+114
+00:06:37,771 --> 00:06:40,003
+Y algo más atraviesa tu cuerpo.
+
+115
+00:06:40,704 --> 00:06:41,638
+Neutrinos.
+
+116
+00:06:41,838 --> 00:06:46,438
+Nacen en cada fusión y salen del Sol en dos segundos, sin chocar con nada.
+
+117
+00:06:47,532 --> 00:06:53,498
+Ahora mismo, en la Tierra, decenas de miles de millones pasan cada segundo por la uña de tu pulgar.
+
+118
+00:06:54,226 --> 00:06:59,238
+Este fuego que no es fuego lleva cuatro mil seiscientos millones de años encendido.
+
+119
+00:06:59,464 --> 00:07:02,080
+Y le quedan unos cinco mil millones más.
+
+120
+00:07:03,302 --> 00:07:09,008
+Después se hinchará, se tragará a Mercurio y a Venus… y quedará una brasa del tamaño de la Tierra.
+
+121
+00:07:09,758 --> 00:07:12,561
+Pero hay estrellas mucho más grandes que esta.
+
+122
+00:07:13,761 --> 00:07:16,675
+Cuando una de ellas muere, no se apaga despacio.
+
+123
+00:07:16,924 --> 00:07:19,647
+Su núcleo colapsa en menos de un segundo…
+
+124
+00:07:20,347 --> 00:07:23,603
+y explota con el brillo de miles de millones de soles.
+
+125
+00:07:24,353 --> 00:07:26,934
+Y lo que queda en el centro… cabe en una ciudad.
+
+126
+00:07:27,186 --> 00:07:28,547
+Veinte kilómetros.
+
+127
+00:07:28,747 --> 00:07:30,660
+Más masa que el Sol entero.
+
+128
+00:07:31,860 --> 00:07:35,116
+Una cucharadita pesaría mil millones de toneladas.
+
+129
+00:07:36,316 --> 00:07:38,071
+Ahí es adonde vas ahora.
+
+130
+00:07:38,821 --> 00:07:41,053
+Simulacro cero dos… finalizado.
+
+131
+00:07:42,212 --> 00:07:44,281
+Cargando simulacro cero tres.
+
+132
+00:07:45,239 --> 00:07:47,338
+La simulación continúa… aquí.
+

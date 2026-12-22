@@ -3,7 +3,7 @@ TITULO = dict(
  la="¿QUÉ pasaría si cayeras en un agujero de gusano? Sales ANTES de entrar | SIMULACRO 08")
 DESC = dict(en="""You enter a wormhole… and come out a year before you went in. Einstein's equations allow it, but first you have to survive a door that shuts faster than light, exotic matter, and Hawking's "chronology protection". Simulacro, episode 8: a second-person journey with real physics.
 
-Audio available in English, Latin American Spanish and Spanish (Settings > Audio track).
+Audio available in English, Latin American Spanish and Spanish (Settings → Audio track).
 
 Sources:
 · Morris & Thorne (1988), Am. J. Phys. 56, 395 — traversable wormholes

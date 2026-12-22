@@ -15,3 +15,13 @@ El dueño quiere que todos los vídeos lleven, como mínimo, inglés y español 
 
 La voz latina de cada canal es la misma que la española. No la cambies: está en `VOCES`, dentro de `doblaje.py`. Si cambia la de `canales.py`, cambia también esta.
 El texto que ya está dibujado dentro del vídeo se queda en español: YouTube cambia el audio, no la imagen.
+
+## Vídeos antiguos sin mezcla por separado
+`python3 doblaje_viejo.py VIDEO GUION.json CANAL SALIDA` quita la voz del original y pone la latina. No lances más de dos a la vez (memoria). Hechos así: `SIM01_jupiter`, `SIM02_sol`, `SIM03_neutrones` y `T1_temporada` (`_la`). `SIM06_venus_la` ya existía.
+
+## Subir las pistas a YouTube Studio
+Hace falta el PC del dueño encendido y su permiso: la carga de archivos se hace con un script en la página, y sin su visto bueno no se hace.
+1. Abre `https://studio.youtube.com/video/<ID>/translations` en el canal correcto. El idioma del vídeo debe ser «Español (España)».
+2. «Añadir idioma» → «Español (Latinoamérica)» o «Inglés». Rellena título y descripción con `_meta.json`, después «Audio» (`.m4a`) y «Publicar», y «Subtítulos manuales» → «Subir archivo» → «Con tiempos» (`.srt`) y «Publicar». Si pregunta, «Guardar cambios».
+3. Recarga y comprueba que la fila dice «Publicados» en título y descripción, «1 publicado» en subtítulos y que el audio pasa de «Procesando…» a publicado.
+- La descripción no puede llevar `<` ni `>`: Studio no la guarda y no avisa.

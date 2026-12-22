@@ -3,7 +3,7 @@ TITULO = dict(
  la="¿SOBREVIVIRÍAS al Titanic? Tu boleto de tercera decide | BILLETE SOLO IDA 01")
 DESC = dict(en="""April 14, 1912. You're traveling in third class, right at the bottom and at one end of the ship, when the Titanic grazes an iceberg. Live the night minute by minute: the lifeboats that weren't enough, the first one lowered almost empty, the sea two degrees below zero, and the real numbers of who was saved in each class. One-Way Ticket, episode 1: second-person history, with sources.
 
-Audio available in English, Latin American Spanish and Spanish (Settings > Audio track).
+Audio available in English, Latin American Spanish and Spanish (Settings → Audio track).
 
 Sources:
 · British Wreck Commissioner's Inquiry (1912): passengers saved by class, boats and times, findings on third class — titanicinquiry.org

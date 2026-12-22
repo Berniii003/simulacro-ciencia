@@ -3,7 +3,7 @@ TITULO = dict(
  la="200 policías rodeaban el banco. Los ladrones ya no estaban | El robo del siglo")
 DESC = dict(en="""Friday, January 13, 2006. Two hundred police officers surround a Banco Río branch in Acassuso (Buenos Aires). Inside, twenty-three hostages. When they storm in, the robbers are gone. This is the true story of Argentina's "heist of the century": the plan, the tunnel, the boat, the pizzas… and the marriage that ruined it all.
 
-Audio available in English, Latin American Spanish and Spanish (Settings > Audio track).
+Audio available in English, Latin American Spanish and Spanish (Settings → Audio track).
 
 DOCUMENTED: the date, the hostages, the negotiation, the note, the hole and the escape through the storm drain, the bank's compensation and the sentences.
 ONE SIDE'S VERSION: riding the drain on a jet ski, the acting lessons, the oven (told by De la Torre's ex-wife) and two more gang members (claimed by Vitette).
