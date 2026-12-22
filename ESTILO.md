@@ -30,8 +30,8 @@ Copiamos el lenguaje, nunca los personajes ni las escenas de otros canales (nada
 **SIMULACRO, CUERPO y BILLETE** (Short `sh_<tema>.py`, largo `lg_<tema>.py`): igual que siempre, con estas líneas:
 ```python
 from vivo_fondos import *          # trae también vivo
-import vert; vert.AMBER = C["ACCENT"]
-VIVO = True                        # quita grano y viñeta, sube el color y aparta los textos de la escena
+import vert; vert.AMBER = SUBT["cuerpo"]   # color de la palabra activa del subtítulo (simulacro, cuerpo, billete)
+VIVO = True                        # acabado del estilo: subtítulos, entrada de plano, luz y textos fuera de la escena
 e_ = esc(globals())
 @e_
 def reloj(cr, t, lt, d):           # crea sc_reloj. t = tiempo total, lt = dentro del plano, d = duración
@@ -43,6 +43,11 @@ def reloj(cr, t, lt, d):           # crea sc_reloj. t = tiempo total, lt = dentr
 **GOLPE MAESTRO** (`g_<tema>.py`, `gl_<tema>.py`): `VIVO = True`, `from vivo_fondos import *` y las mismas funciones `(cr, t, d)` en PLANOS. No uses `toon`, `ladron`, `room` ni `rays` de `golpe.py`. De ahí solo se aprovechan los mapas, y repintados con colores vivos.
 
 Medidas en vertical (1080×1920): suelo en y≈1230, pies en 1330–1410, protagonista a escala 1.1–1.4 (unos 640 px × escala; `rey` con corona, 830), rótulos en y 200–400, subtítulos automáticos en 1530 (GOLPE: 1500). En horizontal (1920×1080): suelo en 760–800, pies en 900–985, escala 1.1–1.3; libre abajo (120 px) y arriba a la derecha.
+
+## Lo que ya hace el motor con `VIVO = True` (no lo repitas en las escenas)
+- Subtítulos de 1–3 palabras cortados con sentido, sincronizados con la voz y con la palabra activa en el color del canal. En GOLPE los colores siguen saliendo de `CLAVE`.
+- Entrada de cada plano con un acercamiento corto que se asienta. Sin destellos blancos.
+- Caída de luz en el tercio inferior en vertical, sin barra de progreso y con el nombre del canal pequeño arriba.
 
 ## Reglas de animación
 1. **Nada quieto.** Cada plano tiene a la vez: cámara (`camara`), al personaje moviéndose (respira, tiembla, anda con `paso`, gesticula) y algo del escenario (objeto que vibra, vuela, sale, crece).

@@ -76,16 +76,50 @@ def chunks(cues, n=3):
             out.append((t, t + dd, s.strip(",.").upper())); t += dd
     return out
 
+@functools.lru_cache(256)
+def sub_rgba(ws, k, color, size=92, maxw=930):
+    """Subtítulo VIVO: hasta dos líneas, sombra propia y la palabra que se está diciendo (k) en el color del canal."""
+    f = pfont(MONT, size, 900); d0 = ImageDraw.Draw(Image.new("L", (8, 8))); an = [d0.textlength(w, font=f) for w in ws]; sp = d0.textlength(" ", font=f)
+    lin, x = [[]], 0
+    for i, a in enumerate(an):
+        if lin[-1] and x + a > maxw: lin.append([]); x = 0
+        lin[-1].append(i); x += a + sp
+    lh = int(size * 1.08); w, h = max(maxw, int(max(an))) + 60, lh * len(lin) + 70; im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for paso in (0, 1, 2):                                  # sombra, contorno y letra: así ningún contorno pisa a la palabra vecina
+        for n, l in enumerate(lin):
+            x = (w - sum(an[i] for i in l) - sp * (len(l) - 1)) / 2; y = 14 + n * lh
+            for i in l:
+                if paso < 2: d.text((x, y + (9 if paso == 0 else 0)), ws[i], font=f, fill=(24, 10, 32, 255), stroke_width=13, stroke_fill=(24, 10, 32, 255))
+                else: d.text((x, y), ws[i], font=f, fill=(color if i == k else WHITE) + (255,))
+                x += an[i] + sp
+    return np.array(im)
+def golpe_zoom(fr, lt, k=.07, d=.18):
+    """Entrada de plano: empieza un poco acercado y se asienta."""
+    if lt >= d: return fr
+    z = 1 + k * (1 - ease(lt / d)); return cv2.warpAffine(fr, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR)
+
 class Overlay:
     def __init__(self, voz, hook, accent, label):
         self.cues = voz["cues"]; self.D = voz["duration"]; self.ch = chunks(self.cues)
         self.hook = hook; self.accent = accent; self.label = label; self.suby = 1290; self.vivo = False   # vivo: el gancho solo sale al principio y no tapa la escena
+    def prepara(self, aud, sr):
+        """Modo VIVO: subtítulos cortados con sentido y sincronizados palabra a palabra con la voz."""
+        from tiempos import palabras, grupos
+        self.vivo = True; self.sub = [g for c in self.cues for g in grupos(palabras(c, aud, sr))]
+    def draw_vivo(self, fr, t):
+        if t < 2.4: r = text_rgba(self.hook, 74, ARCH, WHITE, 9, 980, tuple(self.accent)); blit(fr, r[0], W / 2, 340, 1 - ramp(t, 2.1, 2.4), 0.82)
+        lab = text_rgba(self.label, 28, MONT, WHITE, 4, 500, None, 1.0, 800); blit(fr, lab[0], W / 2, 92, 0.75)
+        for i, g in enumerate(self.sub):
+            fin = self.sub[i + 1][0][1] if i + 1 < len(self.sub) and self.sub[i + 1][0][1] - g[-1][2] < .3 else g[-1][2] + .12
+            if g[0][1] <= t < fin:
+                k = max(j for j, p in enumerate(g) if p[1] <= t + 1e-6); a = g[0][1]
+                blit(fr, sub_rgba(tuple(p[0].strip(",.…:;").upper() for p in g), k, AMBER), W / 2, self.suby, 1.0, 0.86 + 0.14 * ramp(t, a, a + 0.08)); break
     def draw(self, fr, t, D):
+        if self.vivo: return self.draw_vivo(fr, t)
         # gancho arriba: grande los 2.5 primeros segundos, luego encogido y fijo
         k = ramp(t, 2.6, 3.2)
         rg = text_rgba(self.hook, 74, ARCH, WHITE, 9, 980, tuple(self.accent))
-        if not self.vivo: blit(fr, rg[0], W / 2, lerp(580, 375, k), 1.0, lerp(1.0, 0.70, k))
-        elif t < 2.4: blit(fr, rg[0], W / 2, 340, 1 - ramp(t, 2.1, 2.4), 0.82)
+        blit(fr, rg[0], W / 2, lerp(580, 375, k), 1.0, lerp(1.0, 0.70, k))
         # etiqueta SIM
         lab = text_rgba(self.label, 30, MONT, CYAN, 4, 400, None, 1.0, 700)
         blit(fr, lab[0], W / 2, 150, 0.9)

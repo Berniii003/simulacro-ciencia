@@ -9,36 +9,8 @@ from golpe import W, H, FPS, cairo
 HERE = G.HERE; SR = 44100
 mod = importlib.import_module(sys.argv[1]); voz = json.load(open(f"{HERE}/{mod.NAME}_voz.json")); cues = voz["cues"]; D = voz["duration"]
 AUD, _ = sf.read(f"{HERE}/{mod.NAME}_voz.wav", dtype="float32")
-norm = lambda w: "".join(c for c in unicodedata.normalize("NFD", w.upper()) if c.isalnum() and not unicodedata.combining(c))
-
-def palabras(c):
-    """Reparte las palabras en el tiempo usando las pausas reales de la voz en cada signo de puntuación."""
-    ws = c["text"].split(); a = AUD[int(c["start"] * SR):int(c["end"] * SR)]; n = 441
-    e = np.array([np.sqrt((a[i:i + n] ** 2).mean()) for i in range(0, len(a) - n, n)]); q = e < .035; sil = []; i = 0
-    while i < len(q):
-        j = i
-        while j < len(q) and q[j]: j += 1
-        if j - i >= 9 and i > 5 and j < len(q) - 3: sil.append((i * .01, j * .01))
-        i = max(j, i + 1)
-    marks = [k for k, w in enumerate(ws[:-1]) if w[-1] in ",.…?!:;"]; dur = c["end"] - c["start"]
-    peso = [len(norm(w)) + 1.2 for w in ws]; tot = sum(peso)
-    # empareja signos y silencios en orden, con el menor desajuste total (dejar uno sin pareja cuesta 0,45 s)
-    esp = [dur * sum(peso[:k + 1]) / tot for k in marks]; mid = [(x + y) / 2 for x, y in sil]; nm, ns = len(marks), len(sil)
-    C = [[0.45 * (i + j) for j in range(ns + 1)] for i in range(nm + 1)]; B = {}
-    for i in range(1, nm + 1):
-        for j in range(1, ns + 1): C[i][j], B[i, j] = min((C[i - 1][j - 1] + abs(esp[i - 1] - mid[j - 1]), "m"), (C[i - 1][j] + .45, "i"), (C[i][j - 1] + .45, "j"))
-    cortes = []; i, j = nm, ns
-    while i and j:
-        b = B[i, j]
-        if b == "m": cortes.insert(0, (marks[i - 1], *sil[j - 1]))
-        i -= b != "j"; j -= b != "i"
-    out = []; k0, t0 = 0, 0.0
-    for k, s0, s1 in cortes + [(len(ws) - 1, dur, dur)]:
-        sub = peso[k0:k + 1]; tt = t0
-        for w, p in zip(ws[k0:k + 1], sub): dd = (s0 - t0) * p / sum(sub); out.append((w, c["start"] + tt, c["start"] + tt + dd)); tt += dd
-        k0, t0 = k + 1, s1
-    return out
-PAL = [palabras(c) for c in cues]
+from tiempos import norm, palabras, grupos
+PAL = [palabras(c, AUD, SR) for c in cues]
 # planos
 SEG = []
 for i, c in enumerate(cues):
@@ -52,6 +24,7 @@ FIN = [s[0] for s in SEG[1:]] + [D]
 # subtítulos: 1-3 palabras
 SUB = []
 for pw in PAL:
+    if getattr(mod, "VIVO", False): SUB += grupos(pw); continue
     g = []
     for w in pw:
         g.append(w); lar = len(" ".join(x[0] for x in g))
@@ -82,9 +55,12 @@ def frame(t):
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); cr = cairo.Context(s)
     z = 1.0 + .035 * lt / max(d, .1) + (.1 * (1 - G.ease(lt / .14)) if i else 0)     # golpe de zoom al entrar + empuje lento
     cr.translate(W / 2, 760); cr.scale(z, z); cr.translate(-W / 2, -760); fn(cr, lt, d); cr.identity_matrix()
+    if VIVO:                                    # acabado antes de los textos: así el subtítulo queda blanco limpio
+        a = np.dstack([vivo.acabado(s), np.full((H, W), 255, np.uint8)]); s.flush(); np.ndarray((H, W, 4), np.uint8, s.get_data())[:] = a; s.mark_dirty()
     subt(cr, t); G.text(cr, "GOLPE MAESTRO", W / 2, 1620 if VIVO else 1530, 34, "Anton", G.BONE, 5, a=.8)
-    if VIVO: return vivo.acabado(s)
-    fr = np.ndarray((H, W, 4), np.uint8, s.get_data())[..., :3].copy(); return cv2.multiply(fr, _tex(), scale=1 / 255)
+    fr = np.ndarray((H, W, 4), np.uint8, s.get_data())[..., :3].copy()
+    if VIVO: return fr
+    return cv2.multiply(fr, _tex(), scale=1 / 255)
 def _raw(i): cv2.setNumThreads(1); return frame(i / FPS).tobytes()
 
 # ---------- audio ----------

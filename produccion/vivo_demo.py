@@ -143,6 +143,7 @@ DEMO = {
     "cuerpo": [(cue_dias, "¿Qué le pasa a tu cuerpo si no duermes en once días?"), (cue_nauseas, "Al tercer día llegan las náuseas."), (cue_alucina, "Y después, las alucinaciones: ves cosas que no están.")],
     "billete": [(bil_pirata, "¿Sobrevivirías una semana en un barco pirata?"), (bil_galleta, "Desayuno: galleta con tantos bichos que decían que andaba sola.")],
     "golpe": [(gol_delante, "¿Por qué la policía no encontró la Mona Lisa, si la tenía delante?"), (gol_huye, "Un hombre descuelga el cuadro… y se lo lleva.")]}
+NOMBRE = dict(simulacro="SIMULACRO", cuerpo="CUERPO EN JAQUE", billete="BILLETE SOLO IDA", golpe="GOLPE MAESTRO")
 FPS, SR, TMP = 30, 44100, "/tmp/vivo_demo"
 def voz():
     import soundfile as sf, voz as V, voz_golpe as vg
@@ -158,9 +159,11 @@ def voz():
 J = json.load(open(TMP + ".json")) if os.path.exists(TMP + ".json") else None
 def frame(t):
     import vert; k = max(i for i, s in enumerate(J["seg"]) if s["t"] <= t + 1e-6); s = J["seg"][k]; fin = J["seg"][k + 1]["t"] if k + 1 < len(J["seg"]) else J["D"]; su, cr = lienzo(); DEMO[s["canal"]][s["i"]][0](cr, t - s["t"], fin - s["t"]); fr = acabado(su)
-    for a, b, x in vert.chunks([dict(text=s["txt"], start=s["v0"], end=s["v1"])]):
-        if a <= t < b + .04: r = vert.text_rgba(x, 88, vert.MONT, vert.WHITE, 12, 940, None, 1.05, 900); vert.blit(fr, r[0], W / 2, 1530, 1, .88 + .12 * ramp(t, a, a + .08)); break
-    return fr
+    if k: fr = vert.golpe_zoom(fr, t - s["t"])
+    vert.AMBER = SUBT[s["canal"]]; ov = _ov(k); ov.draw_vivo(fr, t); return fr
+@functools.lru_cache(None)
+def _ov(k):
+    import vert, soundfile as sf; s = J["seg"][k]; o = vert.Overlay(dict(cues=[dict(text=s["txt"], start=s["v0"], end=s["v1"])], duration=J["D"]), " ", (), NOMBRE[s["canal"]]); o.suby = 1530; o.prepara(*sf.read(TMP + ".wav", dtype="float32")); return o
 def _raw(i): return frame(i / FPS).tobytes()
 if __name__ == "__main__":
     m = sys.argv[1] if len(sys.argv) > 1 else "stills"

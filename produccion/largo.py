@@ -39,8 +39,10 @@ def frame(t):
     s = next(x for x in segs if x["start"] <= t < x["end"]) if t < D else segs[-1]
     lt = t - s["start"]
     fr = getattr(mod, "sc_" + s["scene"])(t, lt, s)
-    if lt < 0.12 and s is not segs[0]: fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), 0.25 * (1 - lt / 0.12), 0)
-    VIVO = getattr(mod, "VIVO", False); fr = vert.vignette(fr, getattr(mod, "VIG", .1 if VIVO else 0.35)); fr = fr if VIVO else vert.grain(fr, t, 2)
+    VIVO = getattr(mod, "VIVO", False)
+    if VIVO and s is not segs[0]: fr = vert.golpe_zoom(fr, lt, .05)
+    elif lt < 0.12 and s is not segs[0]: fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), 0.25 * (1 - lt / 0.12), 0)
+    fr = vert.vignette(fr, getattr(mod, "VIG", .1 if VIVO else 0.35)); fr = fr if VIVO else vert.grain(fr, t, 2)
     if s["scene"] in CAP:
         caption_card(fr, CAP[s["scene"]], lt, list(CAP).index(s["scene"]) + 1)
     lab = vert.text_rgba(C["LABEL"], 26, vert.MONT, C["SUB"], 4, 600, None, 1.0, 700)

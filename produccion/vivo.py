@@ -109,6 +109,7 @@ def capa(cr, fn, *args, blur=0, dx=0.0, dy=0.0, z=1.0):
     cr.save(); cr.translate(W / 2 + clamp(dx, -lx, lx), H / 2 + clamp(dy, -ly, ly)); cr.scale(z, z); cr.translate(-W / 2 - mx, -H / 2 - my); cr.set_source_surface(s, 0, 0); cr.get_source().set_filter(cairo.FILTER_BILINEAR); cr.paint(); cr.restore()
 
 # ---------- texto ----------
+SUBT = dict(simulacro=(255, 206, 20), cuerpo=(255, 112, 104), billete=(255, 190, 84), golpe=(255, 206, 62))      # color de la palabra que se está diciendo en los subtítulos
 FUENTE = {"simulacro": "Archivo Black", "cuerpo": "Lilita One", "billete": "Alfa Slab One", "golpe": "Bangers"}
 def _ancho(cr, s, f, tam): cr.select_font_face(f); cr.set_font_size(tam); return cr.text_extents(s)
 def texto(cr, s, x, y, tam, canal="simulacro", c=AMARILLO, borde=None, giro=0.0, maxw=None, fondo=.13):
@@ -381,7 +382,13 @@ def acabado(s, sat=1.14, bloom=.16):
     """Superficie cairo → fotograma BGR con el color subido y un poco de resplandor en las luces."""
     s.flush(); w, h = s.get_width(), s.get_height(); a = np.ndarray((h, w, 4), np.uint8, s.get_data())[..., :3]
     q = cv2.resize(a, (w // 4, h // 4), interpolation=cv2.INTER_AREA); q = cv2.subtract(q, (150, 150, 150, 0)); q = cv2.resize(cv2.GaussianBlur(q, (0, 0), 9), (w, h), interpolation=cv2.INTER_LINEAR)
-    g = cv2.cvtColor(cv2.cvtColor(a, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR); a = cv2.addWeighted(a, sat, g, 1 - sat, 0); return cv2.addWeighted(a, 1, q, bloom * 3, 0)
+    g = cv2.cvtColor(cv2.cvtColor(a, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR); a = cv2.addWeighted(a, sat, g, 1 - sat, 0); a = cv2.addWeighted(a, 1, q, bloom * 3, 0)
+    return cv2.multiply(a, _luz(w, h), scale=1 / 255) if h > w else a
+@functools.lru_cache(2)
+def _luz(w, h):
+    """Caída de luz hacia abajo en vertical: el suelo vacío deja de competir con la escena y el subtítulo se lee mejor."""
+    y = np.linspace(0, 1, h, dtype=np.float32)[:, None]; k = 1 - .42 * np.clip((y - .7) / .3, 0, 1) ** 1.3; m = (np.repeat(k, w, 1) * 255).astype(np.uint8)
+    return cv2.merge([cv2.convertScaleAbs(m, alpha=.9, beta=25.5), m, m])          # la sombra tira a morado, no a gris
 def esc(g):
     """Decorador de escenas para short.py y largo.py: @e_ def nombre(cr, t, lt, d) → crea sc_nombre. t = tiempo total, lt = tiempo dentro del plano, d = duración del plano."""
     def deco(fn):

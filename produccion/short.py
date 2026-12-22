@@ -20,7 +20,10 @@ for i, c in enumerate(cues):
 for i, s in enumerate(segs):
     s["end"] = segs[i + 1]["start"] if i + 1 < len(segs) else D
     if i: s["cues"] = [x + 0.15 for x in s["cues"]]
-ov = vert.Overlay(voz, mod.HOOK, mod.ACCENT, mod.LABEL); ov.vivo = VIVO = getattr(mod, "VIVO", False); ov.suby = getattr(mod, "SUBY", 1530 if VIVO else 1290)
+ov = vert.Overlay(voz, mod.HOOK, mod.ACCENT, mod.LABEL); VIVO = getattr(mod, "VIVO", False); ov.suby = getattr(mod, "SUBY", 1530 if VIVO else 1290)
+if VIVO:
+    import os, soundfile; wv = mod.VOZ.replace(".json", ".wav")      # sin el wav (clon limpio) los subtítulos se reparten por longitud de palabra
+    ov.prepara(*(soundfile.read(wv, dtype="float32") if os.path.exists(wv) else (np.zeros(int(D * 24000), np.float32), 24000)))
 
 def frame(t):
     s = next(x for x in segs if x["start"] <= t < x["end"]) if t < D else segs[-1]
@@ -28,7 +31,7 @@ def frame(t):
     fr = getattr(mod, "sc_" + s["scene"])(t, lt, s)
     # transición: destello corto en cada corte
     if lt < 0.12 and s is not segs[0]: fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), getattr(mod, "FLASH", 0 if VIVO else 0.35) * (1 - lt / 0.12), 0)
-    fr = vert.vignette(fr, getattr(mod, "VIG", .12 if VIVO else .45)); fr = fr if VIVO else vert.grain(fr, t, 3)
+    fr = vert.vignette(fr, getattr(mod, "VIG", .12 if VIVO else .45)); fr = (vert.golpe_zoom(fr, lt) if s is not segs[0] else fr) if VIVO else vert.grain(fr, t, 3)
     ov.draw(fr, t, D)
     if t > D - END:  # tarjeta final
         k = vert.ramp(t, D - END, D - END + 0.3)
