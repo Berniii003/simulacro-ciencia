@@ -1,9 +1,10 @@
 """Miniaturas de SERIE de SIMULACRO para vídeos que NO están hechos con el estilo VIVO (SIM 01–08).
 Mismo rótulo, flecha, número y color que las miniaturas nuevas, pero el dibujo es el del propio vídeo: nunca un personaje ni una escena que no salga en él.
-uso: python3 vivo_serie.py [función…]  → videos/<nombre>.jpg"""
+uso: python3 vivo_serie.py [función…]  → videos/<nombre>.jpg, <nombre>_en.jpg y, si cambia algo, <nombre>_la.jpg (rótulos en rotulos.py)"""
 import os, sys
 os.environ["FORMAT"] = "16:9"
 from vivo_fondos import *
+from vivo_thumb import idiomas
 SAL = HERE + "/../videos/"
 
 def color(fr, sat=1.35, luz=(44, 6, 30)):
@@ -17,7 +18,7 @@ def serie(fr, num, encima):
     encima(cr); rotulo(cr, f"SIM {num:02d}", 1740, 92, 74, "simulacro", .02)
     s.flush(); return cv2.resize(np.ndarray((H, W, 4), np.uint8, s.get_data())[..., :3].copy(), (1280, 720), interpolation=cv2.INTER_AREA)
 def guarda(fn):
-    nombre, im = fn(); r = f"{SAL}{nombre}.jpg"; cv2.imwrite(r, im, [1, 93]); print(r, os.path.getsize(r) // 1024, "KB")
+    idiomas(lambda: fn()[1], f"{SAL}{fn()[0]}.jpg")
 
 def gusano():
     """SIM 08. La esfera, Saturno y los dos astronautas (el del presente, visera ámbar; el del pasado, visera cian) son los de lg_gusano.py."""
@@ -45,7 +46,7 @@ def antes(n, borra=(), zona=(0, 0, 1280, 720)):
     x0, y0, x1, y1 = zona; return cv2.resize(im[y0:y1, x0:x1], (W, H), interpolation=cv2.INTER_CUBIC)
 ETQ = (1034, 22, 1262, 108)                                     # la etiqueta «SIM 0X» antigua
 def jupiter():
-    def e(cr): rotulo(cr, "SIN SUELO", 640, 165, 180, "simulacro", -.03); flecha(cr, 1720, 470, 1500, 270, .3, 50)
+    def e(cr): rotulo(cr, "SIN SUELO", 640, 165, 180, "simulacro", -.03, maxw=1080); flecha(cr, 1720, 470, 1500, 270, .3, 50)
     return "SIMULACRO_SIM01_jupiter_thumb", serie(antes("SIM01", [(50, 40, 905, 165), ETQ]), 1, e)
 def sol():
     def e(cr): rotulo(cr, "NO ES FUEGO", 700, 185, 180, "simulacro", -.03, maxw=1090); flecha(cr, 860, 480, 700, 780, -.3, 54)
@@ -61,7 +62,7 @@ def ton618():
     im = cv2.imread(f"{HERE}/../marca/miniaturas_antes/SIM05.jpg"); gi = cv2.warpAffine(im, cv2.getRotationMatrix2D((985, 969), -14, 1), (1280, 720), borderMode=cv2.BORDER_REFLECT)
     m = np.zeros((720, 1280), np.float32); m[278:414, 112:334] = 1; m[414:452, 185:255] = 1; m = cv2.GaussianBlur(m, (0, 0), 5)[..., None]; m = np.clip(m * 1.6, 0, 1); im = (im * (1 - m) + gi * m).astype(np.uint8)
     fr = cv2.resize(im[240:720, 0:853], (W, H), interpolation=cv2.INTER_CUBIC)
-    def e(cr): halo(cr, 495, 420, 70, (255, 236, 150), .9); elipse(cr, 495, 420, 13, 13); plano(cr, (255, 250, 220)); rotulo(cr, "TON 618", 700, 160, 190, "simulacro", -.03); texto(cr, "EL SOL", 270, 760, 120, "simulacro"); flecha(cr, 270, 690, 470, 455, .3, 50)
+    def e(cr): halo(cr, 495, 420, 70, (255, 236, 150), .9); elipse(cr, 495, 420, 13, 13); plano(cr, (255, 250, 220)); rotulo(cr, "TON 618", 700, 160, 190, "simulacro", -.03); texto(cr, "EL SOL", 270, 760, 120, "simulacro", maxw=470); flecha(cr, 270, 690, 470, 455, .3, 50)
     return "SIMULACRO_SIM05_ton618_thumb", serie(fr, 5, e)
 def venus():
     def e(cr): rotulo(cr, "464 °C", 540, 190, 210, "simulacro", -.03); flecha(cr, 720, 480, 1040, 690, -.3, 54)

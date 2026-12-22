@@ -9,6 +9,7 @@ _new = [f for f in os.listdir(HERE + "/fuentes") if f.endswith(".ttf") and not o
 for _f in _new: shutil.copy(f"{HERE}/fuentes/{_f}", _fd)
 if _new: subprocess.run(["fc-cache", "-f", _fd])
 import numpy as np, cv2, cairocffi as cairo
+from rotulos import traduce
 
 W, H = (1920, 1080) if os.environ.get("FORMAT") == "16:9" else (1080, 1920)
 TAU = 2 * math.pi
@@ -112,8 +113,10 @@ def capa(cr, fn, *args, blur=0, dx=0.0, dy=0.0, z=1.0):
 SUBT = dict(simulacro=(255, 206, 20), cuerpo=(255, 112, 104), billete=(255, 190, 84), golpe=(255, 206, 62))      # color de la palabra que se está diciendo en los subtítulos
 FUENTE = {"simulacro": "Archivo Black", "cuerpo": "Lilita One", "billete": "Alfa Slab One", "golpe": "Bangers"}
 def _ancho(cr, s, f, tam): cr.select_font_face(f); cr.set_font_size(tam); return cr.text_extents(s)
+IDIOMA = ["es"]                                                    # idioma de los rótulos; solo lo cambia guarda() en las miniaturas de largos
 def texto(cr, s, x, y, tam, canal="simulacro", c=AMARILLO, borde=None, giro=0.0, maxw=None, fondo=.13):
     """Letras gordas con cuerpo (extrusión), degradado y contorno. fondo = grosor de la extrusión."""
+    s = traduce(s, IDIOMA[0])
     f = FUENTE.get(canal, canal); e = _ancho(cr, s, f, tam)
     if maxw and e[2] > maxw: tam *= maxw / e[2]; e = _ancho(cr, s, f, tam)
     b = tam * .17 if borde is None else borde; hy = _ancho(cr, "H", f, tam)[3]
@@ -126,7 +129,7 @@ def texto(cr, s, x, y, tam, canal="simulacro", c=AMARILLO, borde=None, giro=0.0,
 def rotulo(cr, s, x, y, tam=130, canal="simulacro", giro=0.0, k=1.0, maxw=None):
     """El rótulo corto (1–3 palabras o una cifra) que va SOBRE el objeto protagonista. Cada canal tiene el suyo. k = 0–1 entrada con rebote."""
     if k <= 0: return
-    f = FUENTE[canal]; e = _ancho(cr, s, f, tam)
+    s = traduce(s, IDIOMA[0]); f = FUENTE[canal]; e = _ancho(cr, s, f, tam)
     if maxw and e[2] > maxw: tam *= maxw / e[2]; e = _ancho(cr, s, f, tam)
     w, h = e[2] + tam * .75, tam * 1.42
     with en(cr, x, y, rebote(k), giro):

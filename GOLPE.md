@@ -52,7 +52,7 @@ Ejemplo completo: `BANCORIO` en `guiones.py` + `gl_bancorio.py`. Cumple RETENCIO
    - Inventa un **hilo visual** para cada caso, como el corte transversal del banco en L1. `gl_bancorio.py` es el ejemplo de estructura y ritmo, no de dibujo: todo se dibuja en estilo VIVO.
    - Personajes con un color de ropa fijo para reconocerlos. Poco texto en pantalla (el vídeo se dobla a otros idiomas). Libre abajo (120 px, rótulo de capítulo) y arriba a la derecha (marca).
 4. `export FORMAT=16:9`; `python3 largo_golpe.py gl_<tema> cortes` (ninguno < 0,7 s ni > 10 s) → `… stills` (hojas en `/tmp/<NAME>_sheetNN.jpg`: míralas TODAS y corrige) → `… audio` (0 frases con la voz a menos de 8 dB del fondo) → `… video` (en segundo plano: tarda unos 10 min).
-5. Miniatura `videos/GOLPE_<NAME>_thumb.jpg` con la receta de ESTILO.md (ejemplo: `golpe_bancorio` en `vivo_thumb.py`): el momento más absurdo del robo.
+5. Miniatura `videos/GOLPE_<NAME>_thumb.jpg` con la receta de ESTILO.md (ejemplo: `golpe_bancorio` en `vivo_thumb.py`): el momento más absurdo del robo. Traduce el rótulo en `rotulos.py`: sale también `…_thumb_en.jpg`, que va en el mismo commit.
 6. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md con `gl_<tema>` (ejemplo: `doblajes/L1_bancorio.py`).
 7. Commit y push de vídeo, miniatura, `<NAME>_voz.json`, srt, capítulos y código. Item en la oficina con `formato:"largo"`, `thumbUrl` y `srtUrl`.
 

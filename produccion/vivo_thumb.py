@@ -5,9 +5,26 @@ if __name__ == "__main__": os.environ["FORMAT"] = "16:9"
 from vivo_fondos import *
 SAL = HERE + "/../videos/"
 
+def idiomas(dibuja, ruta):
+    """dibuja() → imagen final. Guarda la española en `ruta` y la inglesa en `…_en.jpg`; la latina (`…_la.jpg`) solo si cambia algún rótulo: si no, YouTube enseña la española."""
+    base, original = os.path.splitext(ruta)[0], None
+    for i in ("es", "en", "la"):
+        IDIOMA[0] = i
+        try: im = dibuja()
+        finally: IDIOMA[0] = "es"
+        r = ruta if i == "es" else f"{base}_{i}.jpg"
+        if i == "es": original = im
+        elif np.array_equal(im, original):
+            if os.path.exists(r): os.remove(r)
+            print(f"{r}: igual que la española, no hace falta"); continue
+        cv2.imwrite(r, im, [1, 93]); print(r, os.path.getsize(r) // 1024, "KB")
 def guarda(fn, ruta=None):
-    s, cr = lienzo(); nombre = fn(cr); im = cv2.resize(acabado(s, 1.2, .14), (1280, 720), interpolation=cv2.INTER_AREA)
-    ruta = ruta or f"{SAL}{nombre}.jpg"; cv2.imwrite(ruta, im, [1, 93]); print(ruta, os.path.getsize(ruta) // 1024, "KB")
+    """Miniatura en español, inglés y latino. Los rótulos se traducen en rotulos.py."""
+    nombre = []
+    def dibuja():
+        s, cr = lienzo(); nombre[:] = [fn(cr)]; return cv2.resize(acabado(s, 1.2, .14), (1280, 720), interpolation=cv2.INTER_AREA)
+    if not ruta: dibuja(); ruta = f"{SAL}{nombre[0]}.jpg"
+    idiomas(dibuja, ruta)
 
 def cerebro(cr, x, y, e=1.0, expr="agotado", t=0.0):
     with en(cr, x, y, e):

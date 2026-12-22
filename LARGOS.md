@@ -30,7 +30,7 @@ Cada semana y canal hay dos largos:
    - Estilo por canal: el de ESTILO.md (protagonista, mundo y rótulo propios de cada canal).
 5. `FORMAT=16:9 python3 largo.py lg_<tema> stills <12–20 tiempos repartidos>` → mira `/tmp/<NAME>_sheet.jpg` (textos que se pisan, escenas vacías o feas) y corrige. Repite hasta que esté bien.
 6. `FORMAT=16:9 python3 largo.py lg_<tema>` → `videos/<PREFIX>_<NAME>.mp4` (≤ 90 MB automáticamente), `produccion/<NAME>_capitulos.txt` y `produccion/<NAME>_es.srt`. Tarda ~2–4 min por minuto de vídeo.
-7. Miniatura 1280×720 en `videos/<PREFIX>_<NAME>_thumb.jpg` con la receta de ESTILO.md (función nueva en `vivo_thumb.py`).
+7. Miniatura 1280×720 en `videos/<PREFIX>_<NAME>_thumb.jpg` con la receta de ESTILO.md (función nueva en `vivo_thumb.py`), con su rótulo traducido en `rotulos.py`: salen también `…_thumb_en.jpg` y, si cambia, `…_thumb_la.jpg`. Súbelas en el mismo commit.
 8. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md y súbelo en el mismo commit.
 9. `git add` del vídeo, miniatura, srt, capítulos y código; commit y push a `main`. URL pública:
    `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/<PREFIX>_<NAME>.mp4`

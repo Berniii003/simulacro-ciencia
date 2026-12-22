@@ -1,6 +1,6 @@
 # Doblaje a inglés y español latino (los 4 canales, largos y Shorts)
 
-El dueño quiere que todos los vídeos lleven, como mínimo, inglés y español latino. La herramienta es gratuita: no gastes créditos de vidIQ ni uses voces de pago.
+**Norma fija del dueño (23/12/2026): todos los vídeos de los 4 canales llevan inglés y español latino en audio, subtítulos, título y descripción, y los largos también en la miniatura. Un vídeo no está terminado hasta que esos archivos están en el repositorio.** Las miniaturas traducidas se hacen como dice ESTILO.md («Miniatura en inglés y latino»). La herramienta es gratuita: no gastes créditos de vidIQ ni uses voces de pago.
 
 ## Al terminar el render de un vídeo
 1. Crea `produccion/doblajes/<NAME>.py` (ejemplo: `L2_titanic.py` para largos, `C1_rayo.py` para Shorts):
@@ -33,3 +33,6 @@ El script es `produccion/herramientas/subir_pistas_studio.js` (instrucciones arr
 
 ### Canales sin audio en otros idiomas
 A 22 de diciembre de 2026 solo SIMULACRO tiene la columna «Audio». CUERPO EN JAQUE, BILLETE SOLO IDA y GOLPE MAESTRO muestran «Subtítulos del vídeo»: ahí solo caben títulos y subtítulos (`solotexto(...)`). En CUERPO EN JAQUE y BILLETE están sin activar las funciones intermedias y avanzadas (Configuración > Canal > Acceso a funciones), y las tiene que activar el dueño. Cuando lo haga, sube los `.m4a` de `doblajes/`, que ya están hechos.
+
+### Miniatura por idioma
+Solo en los largos y, a 22 de diciembre de 2026, solo en SIMULACRO: columna «Miniatura» de la misma página «Idiomas». Sube `…_thumb_en.jpg` en la fila «Inglés» y `…_thumb_la.jpg` en «Español (Latinoamérica)» si existe; si no existe, se deja vacía y YouTube enseña la española. En los otros tres canales aparecerá cuando el dueño active las funciones avanzadas.
