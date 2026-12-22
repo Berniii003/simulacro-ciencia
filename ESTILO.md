@@ -68,6 +68,8 @@ Función nueva en `vivo_thumb.py` (dibuja a 1920×1080) y `guarda(fn)` → `vide
 6. **Escenario** lleno y con luz, en colores que contrasten con el personaje.
 
 Lo que se ve tiene que ser verdad en el vídeo (RETENCION.md, punto 7): cifras y situación salen del guion. Compruébala a 320×180: si no se entiende en un segundo, quita cosas y agranda. Dos miniaturas seguidas del mismo canal no comparten ni objeto, ni fondo, ni colocación.
+**Nada de clickbait (lo pidió el dueño el 22/12/2026).** La miniatura solo enseña personajes, objetos y dibujos que salen en ESE vídeo. Si el vídeo no está hecho en estilo VIVO, no se le ponen `dumi`, `rey`, `tique` ni `maestro` de `vivo.py`: se usa un dibujo suyo con el rótulo, la flecha y los colores de la serie. En `vivo_thumb.py`, las del gusano, el Titanic y el Banco Río son solo ejemplos de composición: no se usan en esos vídeos.
+**Los largos de SIMULACRO forman una serie:** todos llevan arriba a la derecha la chapa pequeña «SIM NN» (`rotulo(cr, "SIM 09", 1740, 92, 74, "simulacro", .02)`), también los nuevos. Las de SIM 01 a SIM 08 y la temporada están en `vivo_serie.py`; las originales, en `marca/miniaturas_antes/`.
 Variante B para las pruebas A/B: mismo estilo, otro objeto protagonista y otro rótulo.
 
 ## Antes de renderizar
