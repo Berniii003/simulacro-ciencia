@@ -50,7 +50,7 @@ Medidas en vertical (1080×1920): suelo en y≈1230, pies en 1330–1410, protag
 3. **Tres planos de profundidad:** fondo (`capa`, con `dx` pequeño), escenario medio y algo en primer término. Todo lo que pisa el suelo lleva `sombra`.
 4. **Un gag visual por plano**, con objetos concretos: la galleta que se va andando, la vaca que sale volando. Si la frase es abstracta, inventa el objeto que la explica.
 5. Plano nuevo cada 2–4 s en Shorts y cada 3–6 s en largos. Si una escena del guion dura más, cambia de encuadre dentro de ella con `if lt > …`.
-6. Rótulo de 1–3 palabras o una cifra, solo cuando aporta. Nunca tapa una cara.
+6. Rótulo de 1–3 palabras o una cifra, solo cuando aporta. Nunca tapa una cara. En los Shorts, nada de rótulos arriba en los primeros 2,5 s (ahí va el gancho) ni en los últimos 1,6 s (ahí va el «sígueme»).
 7. Sin tonos agudos ni pitidos en el sonido.
 
 ## Miniaturas (1280×720)
