@@ -1,5 +1,7 @@
 # Vídeos LARGOS horizontales (1920×1080) — los 3 canales
 
+**Todo lo visual (animación y miniaturas) sigue ESTILO.md desde el 22/12/2026: léelo entero antes de dibujar. Si choca con este documento o con tu tarea, manda ESTILO.md.**
+
 **Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
 
 Canales (marca en `produccion/canales.py`):
@@ -20,13 +22,13 @@ Cada semana y canal hay dos largos:
    - 1.300–1.500 palabras (8–10 min a velocidad 0.9). Cada dato verificado con fuentes fiables (búsqueda web). Números escritos como se pronuncian. Frases cortas.
    - Nombres de escena en minúscula. Usa los mismos nombres para frases seguidas de la misma escena; cambia de escena cada 10–25 s.
 3. `cd produccion && python3 voz.py CLAVE` → comprueba la duración (8–10 min).
-4. Crea `produccion/lg_<tema>.py`: NAME, VOZ, CANAL ("simulacro"/"cuerpo"/"billete"), CAPITULOS {escena: "Título corto"} (la escena donde empieza cada capítulo; 5–8 capítulos), SFX {escena: "boom"|"hit"|"whoosh"}, ROOT (nota grave de la música, 40–60) y una función `sc_<escena>(t, lt, s)` por escena que devuelve un frame BGR 1920×1080 dibujado con cairo (`from vert import W, H, surf, to_bgr, glow, ramp, ease, lerp`; helpers en `dib.py`).
+4. Crea `produccion/lg_<tema>.py`: NAME, VOZ, CANAL ("simulacro"/"cuerpo"/"billete"), CAPITULOS {escena: "Título corto"} (la escena donde empieza cada capítulo; 5–8 capítulos), SFX {escena: "boom"|"hit"|"whoosh"}, ROOT (nota grave de la música, 40–60) y una función `sc_<escena>(t, lt, s)` por escena que devuelve un frame BGR 1920×1080 dibujado con cairo (`from vert import W, H, surf, to_bgr, glow, ramp, ease, lerp`; dibujos con `vivo.py` y `vivo_fondos.py`, ver ESTILO.md; `VIVO = True`).
    - Escenas propias y variadas, con movimiento continuo (cámara que se acerca, partículas, objetos que caen). Nada estático más de 4 s.
    - Texto en pantalla corto y grande; nada importante en los 120 px de abajo (ahí van los rótulos de capítulo) ni arriba a la derecha (la marca). Sin subtítulos quemados: van en el .srt.
-   - Estilo por canal: SIMULACRO espacio oscuro con ámbar y cian; CUERPO EN JAQUE anatomía plana estilizada (rojo, blanco, fondos oscuros; nada gore); BILLETE SOLO IDA ilustración histórica tipo grabado/sepia con acentos rojos.
+   - Estilo por canal: el de ESTILO.md (protagonista, mundo y rótulo propios de cada canal).
 5. `FORMAT=16:9 python3 largo.py lg_<tema> stills <12–20 tiempos repartidos>` → mira `/tmp/<NAME>_sheet.jpg` (textos que se pisan, escenas vacías o feas) y corrige. Repite hasta que esté bien.
 6. `FORMAT=16:9 python3 largo.py lg_<tema>` → `videos/<PREFIX>_<NAME>.mp4` (≤ 90 MB automáticamente), `produccion/<NAME>_capitulos.txt` y `produccion/<NAME>_es.srt`. Tarda ~2–4 min por minuto de vídeo.
-7. Miniatura 1280×720 con cairo en `videos/<PREFIX>_<NAME>_thumb.jpg`: imagen protagonista grande, 2–3 palabras enormes en el color de acento con trazo negro.
+7. Miniatura 1280×720 en `videos/<PREFIX>_<NAME>_thumb.jpg` con la receta de ESTILO.md (función nueva en `vivo_thumb.py`).
 8. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md y súbelo en el mismo commit.
 9. `git add` del vídeo, miniatura, srt, capítulos y código; commit y push a `main`. URL pública:
    `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/<PREFIX>_<NAME>.mp4`

@@ -8,6 +8,9 @@ W, H = (1920, 1080) if FORMAT == "16:9" else (1080, 1920)
 FPS = 30
 ARCH = "/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf"
 MONT = "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
+_F = _os.path.dirname(_os.path.abspath(__file__)) + "/fuentes/"   # copia propia por si el equipo no trae las fuentes de Google
+if not _os.path.exists(ARCH): ARCH = _F + "ArchivoBlack-Regular.ttf"
+if not _os.path.exists(MONT): MONT = _F + "Montserrat[wght].ttf"
 AMBER = (255, 176, 32); CYAN = (63, 211, 230); WHITE = (255, 255, 255)
 
 def ease(x): x = min(max(x, 0.0), 1.0); return x * x * (3 - 2 * x)
@@ -76,12 +79,13 @@ def chunks(cues, n=3):
 class Overlay:
     def __init__(self, voz, hook, accent, label):
         self.cues = voz["cues"]; self.D = voz["duration"]; self.ch = chunks(self.cues)
-        self.hook = hook; self.accent = accent; self.label = label
+        self.hook = hook; self.accent = accent; self.label = label; self.suby = 1290; self.vivo = False   # vivo: el gancho solo sale al principio y no tapa la escena
     def draw(self, fr, t, D):
         # gancho arriba: grande los 2.5 primeros segundos, luego encogido y fijo
         k = ramp(t, 2.6, 3.2)
         rg = text_rgba(self.hook, 74, ARCH, WHITE, 9, 980, tuple(self.accent))
-        blit(fr, rg[0], W / 2, lerp(580, 375, k), 1.0, lerp(1.0, 0.70, k))
+        if not self.vivo: blit(fr, rg[0], W / 2, lerp(580, 375, k), 1.0, lerp(1.0, 0.70, k))
+        elif t < 2.4: blit(fr, rg[0], W / 2, 340, 1 - ramp(t, 2.1, 2.4), 0.82)
         # etiqueta SIM
         lab = text_rgba(self.label, 30, MONT, CYAN, 4, 400, None, 1.0, 700)
         blit(fr, lab[0], W / 2, 150, 0.9)
@@ -93,7 +97,7 @@ class Overlay:
             if a <= t < b + 0.05:
                 p = ramp(t, a, a + 0.08)
                 r = text_rgba(s, 88, MONT, WHITE, 10, 940, tuple(self.accent), 1.05, 900)
-                blit(fr, r[0], W / 2, 1290, 1.0, 0.86 + 0.14 * p)
+                blit(fr, r[0], W / 2, self.suby, 1.0, 0.86 + 0.14 * p)
                 break
 
 # ---------- cairo ----------

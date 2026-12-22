@@ -1,5 +1,7 @@
 # GOLPE MAESTRO (@golpemaestrotv): Shorts y largos de robos reales
 
+**Todo lo visual (animación y miniaturas) sigue ESTILO.md desde el 22/12/2026: léelo entero antes de dibujar. Si choca con este documento o con tu tarea, manda ESTILO.md.**
+
 **Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
 
 Canal de robos reales. Tres productos:
@@ -11,11 +13,11 @@ Reglas del dueño: todo gratuito (nada de voces ni vídeo de pago) y voz distint
 
 ## Estilo
 Referencia: Shorts tipo «Comandante Porqué». Copiamos el formato, nunca sus dibujos, textos ni personajes.
-- Caricatura plana: cabezones de trazo negro grueso, gestos exagerados, colores vintage apagados. Paleta en `golpe.py`.
+- Caricatura VIVO (ESTILO.md): volumen, colores saturados, escenarios llenos y personajes de cuerpo entero. `VIVO = True` en el módulo; dibujos con `vivo.py` y `vivo_fondos.py`.
 - Mapas reales con flechas y fichas como puente entre escenas. Onomatopeyas, rótulos de fecha o nombre, sellos y bocadillos.
 - Un plano nuevo cada 1–2,5 s (32–38 por Short), siempre clavado a una palabra del guion. Efecto de sonido en cada corte.
 - Subtítulos automáticos de 1–3 palabras; las palabras de CLAVE salen en rojo o amarillo.
-- La mascota del canal es «El Maestro» (`ladron`): antifaz y bombín con cinta dorada.
+- La mascota del canal es «El Maestro» (`maestro` en `vivo.py`): antifaz, bombín con cinta dorada y traje morado.
 
 ## Guion (cumple también RETENCION.md)
 1. **Gancho:** «¿Por qué…?» chocante, en ≤ 14 palabras, con una imagen absurda en el primer fotograma.
@@ -31,8 +33,8 @@ Referencia: Shorts tipo «Comandante Porqué». Copiamos el formato, nunca sus d
 1. `bash setup.sh; export MODELS=$HOME/models`
 2. Guion en `produccion/guiones.py` como `MONALISA`: `name` "G<n>_<tema>", `lines` [(escena, frase[, pausa en s])], `titles_yt`. Deja 0,4–0,55 s de pausa tras las palabras que llevan sello o susto.
 3. `cd produccion && python3 voz_golpe.py CLAVE` (60–68 s).
-4. `produccion/g_<tema>.py` copiando la estructura de `g_monalisa.py`: NAME, GIRO, CLAVE y PLANOS. Dibujos con `golpe.py` (`toon`, `ladron`, `mapa`, `flecha`, `boom`, `stamp`, `plate`, `bubble`, `lupa`, `huella`, `papel`, `rejas`, `coche`, `barco`, `tren`…). Añade a `golpe.py` los objetos nuevos que puedan servir otra vez. No recicles escenas enteras de otro Short.
-   - Lo importante entre y=250 y y=1250. Subtítulos en 1345. Nada relevante por debajo de 1560. Los rótulos no tapan caras.
+4. `produccion/g_<tema>.py` copiando la estructura de datos de `g_monalisa.py` (NAME, GIRO, CLAVE y PLANOS) más `VIVO = True`. Dibujos con `vivo.py` y `vivo_fondos.py` (ver `gol_delante` y `gol_huye` en `vivo_demo.py`); de `golpe.py`, solo los mapas. Añade a `vivo_fondos.py` lo nuevo que pueda servir otra vez. No recicles escenas enteras de otro Short.
+   - Lo importante entre y=200 y y=1420. Subtítulos en 1500. Nada relevante por debajo de 1560. Los rótulos no tapan caras.
 5. `python3 short_golpe.py g_<tema> cortes` (ningún plano < 0,55 s) y `python3 short_golpe.py g_<tema> stills` → mira `/tmp/<NAME>_sheet*.jpg` y corrige.
 6. `python3 short_golpe.py g_<tema>` → `videos/GOLPE_<NAME>.mp4` (~1 min de render).
 7. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md y súbelo en el mismo commit.
@@ -45,10 +47,10 @@ Ejemplo completo: `BANCORIO` en `guiones.py` + `gl_bancorio.py`. Cumple RETENCIO
    - Lo que sea versión de parte se dice en el vídeo. En `desc_yt`: qué está documentado, qué es versión de parte, en qué no coinciden las fuentes, nuestras cuentas y las fuentes con enlace.
 2. `python3 originalidad.py CLAVE` → OK. Después `python3 voz_golpe.py CLAVE` (guarda cada frase: al retocar solo regraba lo cambiado). Voz + 9 s de cierre tienen que pasar de 8:00.
 3. `gl_<tema>.py`: NAME, GIRO, CLAVE = {}, CAPITULOS, MUSICA {escena: misterio|tension|fuga|triste|silencio} y PLANOS (130–150 planos, uno cada 3 s de media, clavados a palabras del guion).
-   - Inventa un **hilo visual** para cada caso, como el corte transversal del banco en L1. Los objetos y personajes de `gl_bancorio.py` (patrulla, furgo, radio, muro_cajas, tubo, gomon, tv, joya…) se pueden importar, pero no las escenas enteras.
+   - Inventa un **hilo visual** para cada caso, como el corte transversal del banco en L1. `gl_bancorio.py` es el ejemplo de estructura y ritmo, no de dibujo: todo se dibuja en estilo VIVO.
    - Personajes con un color de ropa fijo para reconocerlos. Poco texto en pantalla (el vídeo se dobla a otros idiomas). Libre abajo (120 px, rótulo de capítulo) y arriba a la derecha (marca).
 4. `export FORMAT=16:9`; `python3 largo_golpe.py gl_<tema> cortes` (ninguno < 0,7 s ni > 10 s) → `… stills` (hojas en `/tmp/<NAME>_sheetNN.jpg`: míralas TODAS y corrige) → `… audio` (0 frases con la voz a menos de 8 dB del fondo) → `… video` (en segundo plano: tarda unos 10 min).
-5. Miniatura `videos/GOLPE_<NAME>_thumb.jpg` con los mismos dibujos (ejemplo: `thumb_golpe_L1.py`): el momento más absurdo del robo y 1–2 palabras enormes.
+5. Miniatura `videos/GOLPE_<NAME>_thumb.jpg` con la receta de ESTILO.md (ejemplo: `golpe_bancorio` en `vivo_thumb.py`): el momento más absurdo del robo.
 6. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md con `gl_<tema>` (ejemplo: `doblajes/L1_bancorio.py`).
 7. Commit y push de vídeo, miniatura, `<NAME>_voz.json`, srt, capítulos y código. Item en la oficina con `formato:"largo"`, `thumbUrl` y `srtUrl`.
 

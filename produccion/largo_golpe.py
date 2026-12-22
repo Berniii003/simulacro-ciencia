@@ -28,7 +28,10 @@ def frame(t):
     G.text(cr, "GOLPE MAESTRO", W - 50, 52, 32, "Anton", G.BONE, 5, a=.8, align=1)
     if t > S.D + .4:                           # cierre: fondo oscuro con hueco para las tarjetas
         k = G.ease((t - S.D - .4) / .5); cr.rectangle(0, 0, W, H); G.col(cr, G.INK, .72 * k); cr.fill()
-        G.ladron(cr, 960, G.lerp(1700, 1010, k), .95, t=t, look=(math.sin(t * 1.5), 0), hl=(-210, -330), hr=(210, -330)); G.text(cr, "¿EL SIGUIENTE GOLPE?", 960, 170, 110, "Anton", G.GOLD, 10, a=k)
+        if S.VIVO: S.vivo.maestro(cr, 960, G.lerp(1800, 1030, k), .95, t=t, mira=(math.sin(t * 1.5), 0), mi=(-210, -330), md=(210, -330))
+        else: G.ladron(cr, 960, G.lerp(1700, 1010, k), .95, t=t, look=(math.sin(t * 1.5), 0), hl=(-210, -330), hr=(210, -330))
+        G.text(cr, "¿EL SIGUIENTE GOLPE?", 960, 170, 110, "Anton", G.GOLD, 10, a=k)
+    if S.VIVO: return S.vivo.acabado(s)
     fr = np.ndarray((H, W, 4), np.uint8, s.get_data())[..., :3].copy(); return cv2.multiply(fr, S._tex(), scale=1 / 255)
 def _raw(i): cv2.setNumThreads(1); return frame(i / FPS).tobytes()
 

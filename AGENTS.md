@@ -1,5 +1,7 @@
 # Estudio · producción automática (4 canales)
 
+**Todo lo visual (animación y miniaturas) sigue ESTILO.md desde el 22/12/2026: léelo entero antes de dibujar. Si choca con este documento o con tu tarea, manda ESTILO.md.**
+
 **Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
 
 **ANTES DE ESCRIBIR CUALQUIER GUION lee RETENCION.md y cúmplelo (gancho, bucles, escalada, autoexamen).**
@@ -18,10 +20,10 @@ Canal: YouTube @simulacro.ciencia (UCOkjWIlBW9j4JKuea-llhUA) y TikTok @simulacro
    - Cada dato verificado con fuentes fiables (NASA, ESA, papers). Números escritos como se pronuncian.
    - Pasa el autoexamen de RETENCION.md (todo ≥ 4) antes de seguir.
 3. `cd produccion && python3 voz.py CLAVE` → comprueba que dura 60–65 s; si no, ajusta frases.
-4. Crea `produccion/sh_<tema>.py` copiando la estructura de `sh_sol.py` o `sh_gira.py`: NAME, VOZ, HOOK (la pregunta en mayúsculas), ACCENT, LABEL, ENDCARD, ROOT, SFX y una función `sc_<escena>(t, lt, s)` por cada escena del guion, dibujada con cairo (helpers en `dib.py`).
-   - Zona segura 1080×1920: nada importante en el 11 % superior ni por debajo de 1700 px. Subtítulos en 1290 px; rótulos (`label_box`) entre 1500 y 1600 px.
+4. Crea `produccion/sh_<tema>.py` con el estilo VIVO (plantilla en ESTILO.md, ejemplos en `vivo_demo.py`): NAME, VOZ, HOOK (la pregunta en mayúsculas), ACCENT, LABEL, ENDCARD, ROOT, SFX y una función `sc_<escena>(t, lt, s)` por cada escena del guion, dibujada con `vivo.py` y `vivo_fondos.py`.
+   - Zona segura 1080×1920: nada importante en el 11 % superior ni por debajo de 1700 px. Con `VIVO = True` los subtítulos van en 1530 px y los rótulos (`rotulo`) entre 200 y 400 px.
 5. `python3 short.py sh_<tema> stills 1 6 12 …` → revisa `/tmp/<NAME>_sheet.jpg` (textos que se pisan, escenas vacías) y corrige.
-6. `python3 short.py sh_<tema>` → `videos/SIMULACRO_<NAME>.mp4` (~40 MB). Grano 3, CRF 22, maxrate 7M.
+6. `python3 short.py sh_<tema>` → `videos/SIMULACRO_<NAME>.mp4` (~40 MB). CRF 22, maxrate 7M.
 7. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md y súbelo en el mismo commit.
 8. `git add` del vídeo y el código, commit y push a `main`. URL pública del vídeo:
    `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/SIMULACRO_<NAME>.mp4`

@@ -1,5 +1,6 @@
 """Render de un Short ¿Y si…?  uso: python3 short.py MODULO [stills t1 t2 ...]"""
 import sys, json, importlib, numpy as np, cv2
+from multiprocessing import Pool
 HERE = __import__("os").path.dirname(__import__("os").path.abspath(__file__)); sys.path.insert(0, HERE)
 import vert
 from vert import W, H, FPS
@@ -19,22 +20,23 @@ for i, c in enumerate(cues):
 for i, s in enumerate(segs):
     s["end"] = segs[i + 1]["start"] if i + 1 < len(segs) else D
     if i: s["cues"] = [x + 0.15 for x in s["cues"]]
-ov = vert.Overlay(voz, mod.HOOK, mod.ACCENT, mod.LABEL)
+ov = vert.Overlay(voz, mod.HOOK, mod.ACCENT, mod.LABEL); ov.vivo = VIVO = getattr(mod, "VIVO", False); ov.suby = getattr(mod, "SUBY", 1530 if VIVO else 1290)
 
 def frame(t):
     s = next(x for x in segs if x["start"] <= t < x["end"]) if t < D else segs[-1]
     lt = t - s["start"]
     fr = getattr(mod, "sc_" + s["scene"])(t, lt, s)
     # transición: destello corto en cada corte
-    if lt < 0.12 and s is not segs[0]: fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), getattr(mod, "FLASH", 0.35) * (1 - lt / 0.12), 0)
-    fr = vert.vignette(fr); fr = vert.grain(fr, t, 3)
+    if lt < 0.12 and s is not segs[0]: fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), getattr(mod, "FLASH", 0 if VIVO else 0.35) * (1 - lt / 0.12), 0)
+    fr = vert.vignette(fr, getattr(mod, "VIG", .12 if VIVO else .45)); fr = fr if VIVO else vert.grain(fr, t, 3)
     ov.draw(fr, t, D)
     if t > D - END:  # tarjeta final
         k = vert.ramp(t, D - END, D - END + 0.3)
         r = vert.text_rgba(mod.ENDCARD, 64, vert.ARCH, vert.WHITE, 8, 900, ("SÍGUEME",))
-        vert.blit(fr, r[0], W / 2, getattr(mod, "ENDY", 980), k)
+        vert.blit(fr, r[0], W / 2, getattr(mod, "ENDY", 380 if VIVO else 980), k)
     return fr
 
+def cuadro(i): return frame(i / FPS)
 if __name__ == "__main__":
     if len(sys.argv) > 2 and sys.argv[2] == "stills":
         ts = [float(x) for x in sys.argv[3:]]
@@ -48,5 +50,5 @@ if __name__ == "__main__":
         ev = [(s["start"], mod.SFX.get(s["scene"], "whoosh")) for s in segs[1:]]
         vert.mix(mod.VOZ.replace(".json", ".wav"), D, ev, wav, getattr(mod, "ROOT", 55.0))
         n = int(D * FPS)
-        vert.encode((frame(i / FPS) for i in range(n)), D, wav, f"{HERE}/../videos/{getattr(mod, 'PREFIX', 'SIMULACRO')}_{mod.NAME}.mp4")
+        with Pool(4) as po: vert.encode(po.imap(cuadro, range(n), chunksize=8), D, wav, f"{HERE}/../videos/{getattr(mod, 'PREFIX', 'SIMULACRO')}_{mod.NAME}.mp4")
         print("listo", D)

@@ -1,0 +1,100 @@
+"""Miniaturas VIVO (1280×720). uso: python3 vivo_thumb.py [función…]  → videos/<nombre>.jpg
+Receta: 1 protagonista del canal con reacción exagerada + 1 objeto imposible en el centro con rótulo de 1–3 palabras + 1 secundario que oculta o sabe algo + flecha al detalle absurdo + escenario lleno."""
+import os, sys
+if __name__ == "__main__": os.environ["FORMAT"] = "16:9"
+from vivo_fondos import *
+SAL = HERE + "/../videos/"
+
+def guarda(fn, ruta=None):
+    s, cr = lienzo(); nombre = fn(cr); im = cv2.resize(acabado(s, 1.2, .14), (1280, 720), interpolation=cv2.INTER_AREA)
+    ruta = ruta or f"{SAL}{nombre}.jpg"; cv2.imwrite(ruta, im, [1, 93]); print(ruta, os.path.getsize(ruta) // 1024, "KB")
+
+def cerebro(cr, x, y, e=1.0, expr="agotado", t=0.0):
+    with en(cr, x, y, e):
+        suave(cr, [(-120, 20), (-128, -40), (-84, -92), (-20, -104), (50, -100), (112, -62), (128, 0), (100, 52), (40, 70), (-60, 66)]); vol(cr, (255, 140, 170), 10)
+        for p in ([(-20, -98), (-30, -70), (-6, -54)], [(-96, -52), (-70, -60), (-58, -40)], [(60, -90), (50, -66), (78, -52)], [(112, 20), (88, 16), (84, 34)], [(-114, 20), (-90, 14), (-86, 34)]): linea(cr, p, 7, (190, 50, 100), curva=True)
+        ojos(cr, 0, -14, 28, expr, (0, 0), t, (255, 140, 170)); boca(cr, 2, 38, 24, expr, t)
+
+def simulacro_gusano(cr):
+    """SIM08: sales antes de haber entrado (−1 año)."""
+    capa(cr, espacio, blur=0); planeta(cr, 1700, 190, 120, (255, 170, 80), (255, 220, 150), ((-.5, .2, (230, 110, 60)), (.1, .25, (255, 220, 150)), (.55, .15, (230, 110, 60)))); capa(cr, suelo_lunar, 800)
+    X, Y, R = 1090, 500, 330                                                   # la puerta: esfera-ventana a otro cielo
+    sombra(cr, X, 905, 460, .7); [(poli(cr, [(X + sg * 210, 740), (X + sg * 300, 740), (X + sg * 370, 910), (X + sg * 200, 910)]), vol(cr, METAL, 10)) for sg in (-1, 1)]
+    elipse(cr, X, Y, R + 62, R + 62); vol(cr, (120, 132, 168), 13)
+    for i in range(16): a = TAU * i / 16; elipse(cr, X + math.cos(a) * (R + 32), Y + math.sin(a) * (R + 32), 13, 13); vol(cr, (255, 200, 40) if i % 2 else (90, 230, 255), 5)
+    elipse(cr, X, Y, R, R); vol(cr, (10, 150, 190), 12, brillo=False); cr.save(); elipse(cr, X, Y, R - 5, R - 5); cr.clip(); rayos(cr, X, Y, (150, 255, 220), .4, 22, .2)
+    for i in range(7): cr.new_path(); cr.arc(X, Y, R * (1 - i * .13), i * .9, i * .9 + 3.4); col(cr, ((255, 255, 255), (110, 255, 214), (255, 236, 120))[i % 3], .75); cr.set_line_width(18 - i * 1.6); cr.stroke()
+    halo(cr, X, Y, R, (255, 255, 230), .9); cr.restore()
+    dumi(cr, X + 40, 905, 1.08, "panico", (-1, .1), traje="astro", pi=(-120, 6), pd=(120, -50), mi=(-215, -330), md=(190, -420), incl=-.1, apd=-.35)       # el que sale
+    rotulo(cr, "-1 AÑO", X + 10, 118, 150, "simulacro", -.03)
+    dumi(cr, 330, 960, 1.28, "feliz", (1, 0), traje="astro", pi=(-120, -40), pd=(130, 0), mi=(-150, -200), md=(205, -330), incl=.1, api=.4, gd="abierta")   # el que aún no ha entrado
+    grietas(cr, X + 190, 915, 150); flecha(cr, 860, 1000, 560, 800, .3, 54); return "SIMULACRO_L1_gusano_thumb_vivo"
+
+def cuerpo_insomnio(cr):
+    """11 días sin dormir: el cerebro sigue de guardia dentro del despertador."""
+    capa(cr, dormitorio, 790); halo(cr, 980, 480, 760, (255, 200, 120), .35)
+    X, Y = 985, 560                                                             # despertador gigante
+    sombra(cr, X, 960, 400, .65)
+    for sg in (-1, 1): linea(cr, [(X + sg * 170, Y + 260), (X + sg * 250, 950)], 66); linea(cr, [(X + sg * 170, Y + 260), (X + sg * 250, 950)], 46, (250, 190, 30)); cr.save(); cr.translate(X + sg * 210, Y - 330); cr.rotate(sg * .55); elipse(cr, 0, 0, 128, 100, TAU / 2, TAU); cr.close_path(); vol(cr, (255, 200, 30), 12); cr.restore()
+    linea(cr, [(X, Y - 330), (X, Y - 400)], 42); linea(cr, [(X, Y - 330), (X, Y - 400)], 22, METAL); caja(cr, X - 62, Y - 452, 124, 60, 24); vol(cr, METAL, 10)
+    elipse(cr, X, Y, 352, 352); vol(cr, (236, 40, 66), 14); elipse(cr, X, Y, 296, 296); vol(cr, (255, 248, 230), 11, som=.25)
+    for i in range(12):
+        a = TAU * i / 12
+        if not 1 < i < 5: linea(cr, [(X + math.sin(a) * 250, Y - math.cos(a) * 250), (X + math.sin(a) * 276, Y - math.cos(a) * 276)], 14)
+    caja(cr, X - 200, Y + 10, 400, 236, 34); vol(cr, (70, 16, 90), 11, brillo=False); cr.save(); caja(cr, X - 196, Y + 14, 392, 228, 32); cr.clip(); halo(cr, X, Y + 130, 230, (255, 120, 190), .8); cerebro(cr, X - 10, Y + 146, .98); cr.restore(); gotas(cr, X + 120, Y + 90, n=2, e=.8)
+    poli(cr, [(X - 200, Y + 246), (X + 200, Y + 246), (X + 248, Y + 318), (X - 248, Y + 318)]); vol(cr, (236, 40, 66), 11); caja(cr, X - 40, Y + 270, 80, 28, 12); vol(cr, AMARILLO, 7)
+    rotulo(cr, "11 DÍAS", X, Y - 110, 142, "cuerpo", -.03); tiembla(cr, X, Y, 392, -.75, -.25); tiembla(cr, X, Y, 392, TAU / 2 + .25, TAU / 2 + .75)
+    rey(cr, 330, 985, 1.24, "agotado", (.5, 0), organo="panico", pi=(-80, 0), pd=(90, 0), mi=(-150, -190), md=(150, -300), incl=.07, gc=.08, gd="agarra", ad=0)
+    with en(cr, 575, 640, 1.15, -.1): [linea(cr, [(80, -70), (124, -66), (120, -10), (78, -16)], w, c, curva=True) for w, c in ((38, INK), (20, BLANCO))]; caja(cr, -76, -120, 156, 150, 24); vol(cr, BLANCO, 10); elipse(cr, 2, -118, 76, 20); vol(cr, (110, 60, 34), 8); corazon(cr, 2, -44, .62, "panico")
+    cr.save(); cr.rectangle(1500, 0, 420, 1080); cr.clip()                       # la alucinación asoma detrás de la puerta
+    for sg, r in ((-1, -.12), (1, .16)):
+        with en(cr, 1690 + sg * 66, 420, 1, r): elipse(cr, 0, -90, 46, 150); vol(cr, (180, 110, 255), 11); elipse(cr, 0, -76, 22, 104); vol(cr, (255, 160, 220), 6, som=.2)
+    suave(cr, [(1530, 1100), (1530, 760), (1560, 480), (1690, 380), (1830, 480), (1880, 1100)]); vol(cr, (180, 110, 255), 13); ojos(cr, 1680, 560, 62, "picaro", (-1, .1), piel=(180, 110, 255)); boca(cr, 1672, 710, 72, "feliz"); cr.restore()
+    caja(cr, 1790, -40, 200, 1010, 10); vol(cr, (255, 180, 60), 13); elipse(cr, 1836, 560, 24, 24); vol(cr, METAL, 8); mano(cr, 1812, 800, 0, "agarra", (180, 110, 255), 1.7)
+    flecha(cr, 1480, 1010, 1175, 780, .3, 54); return "CUERPO_C2_insomnio_thumb_vivo"
+
+def titanic(cr, x, y, e=1.0, r=0.0):
+    with en(cr, x, y, e, r):
+        for i in range(4): poli(cr, [(-290 + i * 150, -300), (-280 + i * 150, -120), (-206 + i * 150, -120), (-216 + i * 150, -300)]); vol(cr, (255, 170, 50), 10); caja(cr, -294 + i * 150, -330, 82, 46, 4); vol(cr, (40, 30, 60), 9)
+        caja(cr, -400, -140, 760, 70, 8); vol(cr, BLANCO, 10); caja(cr, -470, -84, 920, 60, 8); vol(cr, (255, 240, 214), 10)
+        poli(cr, [(-640, -40), (620, -40), (560, 150), (-560, 150)]); vol(cr, (44, 34, 74), 12, d=.08); poli(cr, [(-582, 96), (574, 96), (560, 150), (-560, 150)]); vol(cr, (220, 40, 50), 8)
+        for yy, n, q in ((-108, 17, -380), (-56, 21, -450), (10, 26, -560), (56, 24, -530)): [(elipse(cr, q + i * 44, yy, 9, 9), plano(cr, (255, 230, 120), 4)) for i in range(n)]
+def billete_titanic(cr):
+    """BSI 01: los botes bajan medio vacíos y tú vas en tercera."""
+    capa(cr, cielo_mar, 610, "noche"); suave(cr, [(1540, 660), (1580, 420), (1660, 330), (1720, 170), (1810, 280), (1900, 360), (2000, 660)]); vol(cr, (190, 236, 255), 11, d=.2)
+    titanic(cr, 900, 490, 1.05, .16); cr.rectangle(-100, 640, 2200, 600); vol(cr, (16, 84, 160), 0, som=0, brillo=False)
+    for j in range(4):
+        yy = 640 + j * 95; suave(cr, [(-200, 1400)] + [(-200 + i * 150, yy + (26 if i % 2 else -20)) for i in range(17)] + [(2300, 1400)]); vol(cr, mez((20, 110, 190), (10, 50, 120), j / 3), 9, d=.01, som=0)
+    X, Y = 1190, 800                                                            # bote enorme, casi sin nadie
+    for sg in (-1, 1): linea(cr, [(X + sg * 420, Y - 60), (X + sg * 300, -40)], 24); linea(cr, [(X + sg * 420, Y - 60), (X + sg * 300, -40)], 12, (230, 180, 110))
+    suave(cr, [(X - 590, Y - 90), (X, Y - 40), (X + 590, Y - 90), (X + 540, Y), (X, Y + 20), (X - 540, Y)]); vol(cr, (130, 70, 36), 11); [(caja(cr, X - 400 + i * 190, Y - 78, 130, 32, 8), vol(cr, (226, 150, 80), 8)) for i in range(5)]
+    persona(cr, X + 330, Y + 120, .82, "chulo", (-1, .1), gorro="chistera", cg=(40, 34, 60), bigote=True, pelo=(120, 60, 30), ropa=(60, 46, 90), mi=(-90, -330), gi="agarra", ai=-1.2, md=(150, -260), sombra_=False)
+    with en(cr, X + 238, Y - 172, 1, -.12): caja(cr, -28, -30, 60, 52, 12); vol(cr, BLANCO, 8); elipse(cr, 2, -28, 28, 8); vol(cr, (150, 80, 30), 5)
+    cr.move_to(X - 640, Y - 120); cr.curve_to(X - 300, Y - 10, X + 300, Y - 10, X + 640, Y - 120); cr.curve_to(X + 600, Y + 130, X + 400, Y + 210, X, Y + 214); cr.curve_to(X - 400, Y + 210, X - 600, Y + 130, X - 640, Y - 120); cr.close_path(); vol(cr, (255, 250, 236), 14, d=.1)
+    cr.move_to(X - 640, Y - 120); cr.curve_to(X - 300, Y - 10, X + 300, Y - 10, X + 640, Y - 120); cr.line_to(X + 632, Y - 74); cr.curve_to(X + 300, Y + 36, X - 300, Y + 36, X - 632, Y - 74); cr.close_path(); vol(cr, (236, 60, 50), 11, d=.1)
+    rotulo(cr, "MEDIO VACÍO", X + 10, Y + 106, 116, "billete", 0)
+    poli(cr, [(-60, 830), (520, 930), (520, 1000), (-60, 1200)]); vol(cr, (214, 134, 66), 13, d=.06); [linea(cr, [(-60, 875 + i * 50), (515, 945 + i * 14)], 6, (130, 60, 50)) for i in range(4)]
+    tique(cr, 290, 916, 1.2, "panico", (1, .1), pi=(-110, -18), pd=(110, 24), mi=(-170, -430), md=(270, -350), incl=.22, api=.12, apd=.17, gd="abierta"); gotas(cr, 330, 150, n=3, e=1.2)
+    flecha(cr, 860, 330, 1010, 700, -.3, 54); return "BILLETE_L2_titanic_thumb_vivo"
+
+def fajo(cr, x, y, r=0.0, e=1.0):
+    with en(cr, x, y, e, r): caja(cr, -62, -32, 124, 64, 6); vol(cr, (70, 190, 90), 7); caja(cr, -48, -20, 96, 40, 4); col(cr, (200, 250, 190)); cr.set_line_width(5); cr.stroke(); caja(cr, -14, -34, 28, 68, 3); vol(cr, (255, 244, 200), 5)
+def golpe_bancorio(cr):
+    """L1: 200 policías arriba, el botín se va en barca por el desagüe."""
+    capa(cr, tunel, 760, (84, 84, 220)); X, Y = 960, 860
+    suave(cr, [(X - 640, Y - 40), (X - 600, Y - 130), (X, Y - 90), (X + 600, Y - 130), (X + 650, Y - 40), (X + 560, Y + 70), (X, Y + 100), (X - 560, Y + 70)]); vol(cr, (30, 40, 90), 13, d=.14)
+    caja(cr, X - 260, Y - 610, 560, 560, 36); vol(cr, (120, 136, 176), 15, d=.09); caja(cr, X - 212, Y - 350, 464, 252, 14); vol(cr, (40, 26, 66), 11, brillo=False); cr.save(); caja(cr, X - 208, Y - 346, 456, 244, 14); cr.clip(); halo(cr, X + 20, Y - 210, 300, AMARILLO, .7)
+    g = np.random.default_rng(7); [fajo(cr, X - 170 + (i % 5) * 96, Y - 125 - (i // 5) * 56, (g.random() - .5) * .5) for i in range(17)]; cr.restore()
+    poli(cr, [(X - 212, Y - 98), (X + 252, Y - 98), (X + 320, Y - 20), (X - 280, Y - 20)]); vol(cr, (150, 166, 206), 12); [(elipse(cr, X + q, Y - 58, 13, 13), vol(cr, AMARILLO, 6)) for q in (-190, 230)]; fajo(cr, X - 60, Y - 62, -.2); fajo(cr, X + 110, Y - 48, .25)
+    for sx, sy in ((-226, -576), (266, -576)): elipse(cr, X + sx, Y + sy, 13, 13); vol(cr, METAL, 6)
+    rotulo(cr, "19 MILLONES", X + 20, Y - 460, 150, "golpe", -.025, maxw=500)
+    suave(cr, [(X - 670, Y - 30), (X - 600, Y - 66), (X, Y - 20), (X + 600, Y - 66), (X + 670, Y - 30), (X + 590, Y + 100), (X, Y + 130), (X - 590, Y + 100)]); vol(cr, (255, 120, 30), 14, d=.16); [linea(cr, [(X - 520 + i * 260, Y + 18 - abs(i - 2) * 9), (X - 516 + i * 260, Y + 96 - abs(i - 2) * 12)], 9, osc((255, 120, 30), .4)) for i in range(5)]
+    maestro(cr, X - 480, Y - 6, 1.16, "picaro", (1, -.35), pi=(-80, 0), pd=(80, 0), mi=(-150, -260), md=(176, -262), gd="señala", ad=-.12, incl=.05, atras="i", sombra_=False)
+    linea(cr, [(X - 760, 1040), (X - 590, 430)], 34); linea(cr, [(X - 760, 1040), (X - 590, 430)], 18, (220, 150, 80)); mano(cr, X - 652, Y - 300 + 90, -1.2, "agarra", BLANCO, 1.2)
+    poli(cr, [(1450, 60), (1870, 60), (1990, 760), (1330, 760)]); col(cr, (255, 246, 170), .3); cr.fill()   # la alcantarilla y el policía que mira al otro lado
+    elipse(cr, 1660, 66, 270, 92); vol(cr, (90, 100, 130), 14); elipse(cr, 1660, 66, 222, 68); vol(cr, (150, 220, 255), 9, brillo=False)
+    cr.save(); cr.translate(1650, 100); cr.rotate(math.pi); cr.scale(-1, 1); persona(cr, 0, 420, .95, "duda", (.9, .5), gorro="policia", ropa=(40, 100, 220), cg=(30, 70, 190), bigote=True, sombra_=False, mi=(-160, -300), md=(160, -300)); cr.restore()
+    flecha(cr, 1560, 700, 1235, 660, .32, 54); return "GOLPE_L1_bancorio_thumb_vivo"
+
+TODAS = [simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]

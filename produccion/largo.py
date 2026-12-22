@@ -4,6 +4,7 @@ El módulo define: NAME, VOZ (json de voz.py), CANAL (clave de canales.py), CAPI
 SFX {escena: "whoosh"|"boom"|"hit"}, ROOT, y sc_<escena>(t, lt, s) -> frame BGR 1920x1080 por cada escena.
 Salida: videos/<PREFIX>_<NAME>.mp4 + <NAME>_capitulos.txt + <NAME>_es.srt"""
 import os, sys, json, importlib, numpy as np, cv2
+from multiprocessing import Pool
 assert os.environ.get("FORMAT") == "16:9", "lanza con FORMAT=16:9"
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import vert
@@ -39,7 +40,7 @@ def frame(t):
     lt = t - s["start"]
     fr = getattr(mod, "sc_" + s["scene"])(t, lt, s)
     if lt < 0.12 and s is not segs[0]: fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), 0.25 * (1 - lt / 0.12), 0)
-    fr = vert.vignette(fr, 0.35); fr = vert.grain(fr, t, 2)
+    VIVO = getattr(mod, "VIVO", False); fr = vert.vignette(fr, getattr(mod, "VIG", .1 if VIVO else 0.35)); fr = fr if VIVO else vert.grain(fr, t, 2)
     if s["scene"] in CAP:
         caption_card(fr, CAP[s["scene"]], lt, list(CAP).index(s["scene"]) + 1)
     lab = vert.text_rgba(C["LABEL"], 26, vert.MONT, C["SUB"], 4, 600, None, 1.0, 700)
@@ -67,6 +68,7 @@ def extras():
             f.write(f"{i}\n{fmt(c['start'], True)} --> {fmt(c['end'], True)}\n{c['text']}\n\n")
     print("\n".join(lines))
 
+def cuadro(i): return frame(i / FPS)
 if __name__ == "__main__":
     if len(sys.argv) > 2 and sys.argv[2] == "stills":
         ts = [float(x) for x in sys.argv[3:]]
@@ -84,6 +86,6 @@ if __name__ == "__main__":
         out = f"{HERE}/../videos/{C['PREFIX']}_{mod.NAME}.mp4"
         # GitHub y Windsor no aceptan archivos de más de 100 MB: tope de ~88 MB
         kbps = int(88 * 8192 / D) - 200
-        vert.encode((frame(i / FPS) for i in range(int(D * FPS))), D, wav, out, crf=24, maxrate=f"{min(kbps, 7000)}k")
+        with Pool(4) as po: vert.encode(po.imap(cuadro, range(int(D * FPS)), chunksize=8), D, wav, out, crf=24, maxrate=f"{min(kbps, 7000)}k")
         print("MB", round(os.path.getsize(out) / 2**20, 1))
         print("listo", round(D, 1), out)

@@ -64,13 +64,15 @@ def _tex():
     r = np.random.default_rng(4); n = cv2.GaussianBlur(r.standard_normal((H // 2, W // 2)).astype(np.float32), (0, 0), 1.2); n = cv2.resize(n / np.abs(n).max(), (W, H))
     y, x = np.mgrid[0:H, 0:W].astype(np.float32); v = 1 - .3 * np.clip(((x / W - .5) ** 2 + (y / H - .5) ** 2) * 1.7, 0, 1)
     k = (v * (.985 + .05 * n) * 255).clip(0, 255).astype(np.uint8); return cv2.merge([cv2.convertScaleAbs(k, alpha=.93), cv2.convertScaleAbs(k, alpha=.985), k])
+VIVO = getattr(mod, "VIVO", False)      # estilo nuevo (ESTILO.md): sin textura de papel, colores vivos
+if VIVO: import vivo
 def subt(cr, t):
     for a, b, s in SUBT:
         if a <= t < b:
             ws = s.split(); cr.select_font_face("Anton"); size = 128; cr.set_font_size(size)
             wd = [cr.text_extents(w)[4] for w in ws]; sp = 30; tot = sum(wd) + sp * (len(ws) - 1)
             if tot > 930: k = 930 / tot; size *= k; wd = [w * k for w in wd]; sp *= k; tot = 930
-            with G.at(cr, W / 2, 1345, .84 + .16 * G.back((t - a) / .1)):
+            with G.at(cr, W / 2, 1500 if VIVO else 1345, .84 + .16 * G.back((t - a) / .1)):
                 x = -tot / 2
                 for w, q in zip(ws, wd):
                     G.text(cr, w, x, 0, size, "Anton", {"r": (255, 74, 66), "a": (255, 206, 62)}.get(mod.CLAVE.get(norm(w)), (255, 255, 255)), 13, (0, 0, 0), align=0); x += q + sp
@@ -80,7 +82,8 @@ def frame(t):
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); cr = cairo.Context(s)
     z = 1.0 + .035 * lt / max(d, .1) + (.1 * (1 - G.ease(lt / .14)) if i else 0)     # golpe de zoom al entrar + empuje lento
     cr.translate(W / 2, 760); cr.scale(z, z); cr.translate(-W / 2, -760); fn(cr, lt, d); cr.identity_matrix()
-    subt(cr, t); G.text(cr, "GOLPE MAESTRO", W / 2, 1530, 34, "Anton", G.BONE, 5, a=.8)
+    subt(cr, t); G.text(cr, "GOLPE MAESTRO", W / 2, 1620 if VIVO else 1530, 34, "Anton", G.BONE, 5, a=.8)
+    if VIVO: return vivo.acabado(s)
     fr = np.ndarray((H, W, 4), np.uint8, s.get_data())[..., :3].copy(); return cv2.multiply(fr, _tex(), scale=1 / 255)
 def _raw(i): cv2.setNumThreads(1); return frame(i / FPS).tobytes()
 
