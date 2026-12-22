@@ -1,60 +1,60 @@
 1
-00:00:00,150 --> 00:00:02,458
+00:00:00,150 --> 00:00:02,399
 ¿Sobrevivirías una semana en un barco pirata?
 
 2
-00:00:03,344 --> 00:00:07,797
+00:00:03,344 --> 00:00:07,580
 Mil setecientos veinte. Ochenta hombres donde un mercante lleva veinte.
 
 3
-00:00:08,160 --> 00:00:11,206
+00:00:08,160 --> 00:00:11,245
 Duermes hombro con hombro, entre ratas y agua podrida.
 
 4
-00:00:11,821 --> 00:00:15,495
+00:00:11,821 --> 00:00:15,548
 Desayuno: galleta con tantos bichos que decían que andaba sola.
 
 5
-00:00:16,232 --> 00:00:20,850
+00:00:16,232 --> 00:00:20,923
 Pero aquí hay reglas. Las del pirata Roberts: a las ocho, velas apagadas.
 
 6
-00:00:21,105 --> 00:00:25,276
+00:00:21,105 --> 00:00:25,286
 Al capitán lo eligen ustedes, a votos. Y el botín, casi a partes iguales.
 
 7
-00:00:25,473 --> 00:00:29,590
+00:00:25,473 --> 00:00:29,633
 Si pierdes un brazo luchando, te pagan ochocientos pesos de plata.
 
 8
-00:00:30,012 --> 00:00:33,776
+00:00:30,012 --> 00:00:33,968
 Un solo botín puede valer más que años enteros de marinero honrado.
 
 9
-00:00:34,290 --> 00:00:36,871
+00:00:34,290 --> 00:00:36,986
 Parece el sueño de cualquiera. Pero tiene trampa.
 
 10
-00:00:37,551 --> 00:00:41,371
+00:00:37,551 --> 00:00:41,568
 Si robas a tus compañeros, te abandonan en una isla desierta.
 
 11
-00:00:41,727 --> 00:00:46,397
+00:00:41,727 --> 00:00:46,482
 Con un fusil, un poco de pólvora y una botella de agua. Para sobrevivir… o no.
 
 12
-00:00:46,682 --> 00:00:51,599
+00:00:46,682 --> 00:00:51,568
 Y aunque te portes bien, la Marina te caza: casi ninguno duró más de dos años.
 
 13
-00:00:51,946 --> 00:00:55,444
+00:00:51,946 --> 00:00:55,375
 Los gobernadores ahorcaron a cientos, a la vista del puerto.
 
 14
-00:00:55,803 --> 00:01:00,947
+00:00:55,803 --> 00:01:00,872
 Una semana, quizá la aguantas. Pero de un barco pirata nadie se baja tan pronto.
 
 15
-00:01:01,131 --> 00:01:03,987
+00:01:01,131 --> 00:01:04,032
 Así que antes de subir, pregúntate otra vez…
 

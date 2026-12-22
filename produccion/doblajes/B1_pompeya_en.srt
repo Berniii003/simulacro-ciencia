@@ -1,37 +1,37 @@
 1
-00:00:00,150 --> 00:00:02,678
+00:00:00,150 --> 00:00:02,604
 Would you survive Pompeii the day Vesuvius woke up?
 
 2
-00:00:04,028 --> 00:00:08,279
+00:00:04,028 --> 00:00:08,479
 The year seventy-nine. You have eighteen hours to live… and you don't know it.
 
 3
-00:00:08,652 --> 00:00:12,911
+00:00:08,652 --> 00:00:12,992
 The mountain behind you is covered in vineyards. No one knows it's a volcano.
 
 4
-00:00:13,468 --> 00:00:17,122
+00:00:13,468 --> 00:00:17,211
 At one o'clock, it blows: a column of ash thirty kilometers high.
 
 5
-00:00:17,943 --> 00:00:20,057
+00:00:17,943 --> 00:00:20,081
 Pliny the Younger saw it as a giant pine tree.
 
 6
-00:00:20,834 --> 00:00:23,724
+00:00:20,834 --> 00:00:23,666
 And it starts raining rock. Pumice, without stopping.
 
 7
-00:00:24,435 --> 00:00:28,030
+00:00:24,435 --> 00:00:28,019
 Fifteen centimeters every hour. It's night… in broad daylight.
 
 8
-00:00:28,364 --> 00:00:29,311
+00:00:28,364 --> 00:00:29,359
 Many neighbors flee.
 
 9
-00:00:30,322 --> 00:00:32,939
+00:00:30,322 --> 00:00:32,839
 You lock yourself indoors, and wait for it to pass.
 
 10
@@ -39,26 +39,26 @@ You lock yourself indoors, and wait for it to pass.
 Before dawn, under two meters of rock, the roofs collapse.
 
 11
-00:00:37,865 --> 00:00:40,185
+00:00:37,865 --> 00:00:40,193
 But the worst isn't the rock. It arrives at dawn.
 
 12
-00:00:41,023 --> 00:00:44,750
+00:00:41,023 --> 00:00:44,652
 A cloud of burning gas races down the slope, faster than you can run.
 
 13
-00:00:45,819 --> 00:00:48,810
+00:00:45,819 --> 00:00:48,815
 Up to three hundred degrees Celsius. It's over in seconds.
 
 14
-00:00:48,928 --> 00:00:52,649
+00:00:48,928 --> 00:00:52,823
 Centuries later, they filled with plaster the hollows left by the bodies.
 
 15
-00:00:53,468 --> 00:00:57,057
+00:00:53,468 --> 00:00:57,156
 Those who made it did just one thing: they left in the first few hours.
 
 16
-00:00:58,135 --> 00:01:01,159
+00:00:58,135 --> 00:01:01,018
 So if the mountain roars… don't wait eighteen hours.
 
