@@ -25,3 +25,11 @@ Hace falta el PC del dueño encendido y su permiso: la carga de archivos se hace
 2. «Añadir idioma» → «Español (Latinoamérica)» o «Inglés». Rellena título y descripción con `_meta.json`, después «Audio» (`.m4a`) y «Publicar», y «Subtítulos manuales» → «Subir archivo» → «Con tiempos» (`.srt`) y «Publicar». Si pregunta, «Guardar cambios».
 3. Recarga y comprueba que la fila dice «Publicados» en título y descripción, «1 publicado» en subtítulos y que el audio pasa de «Procesando…» a publicado.
 - La descripción no puede llevar `<` ni `>`: Studio no la guarda y no avisa.
+- Si el vídeo no tiene idioma, elige «Español (España)» y desmarca la casilla que lo pone por defecto en el canal.
+- Si el título del vídeo ha cambiado después de doblarlo, traduce el nuevo: no uses el de `_meta.json`.
+- No cierres ni cambies de página hasta que se cierre el diálogo del audio. Si se corta, la fila acaba en «No se ha podido procesar»: quita esa pista y súbela otra vez.
+
+El script es `produccion/herramientas/subir_pistas_studio.js` (instrucciones arriba del archivo). Pégalo entero en la página: Studio no deja cargarlo como texto. Con el panel del navegador oculto, los diálogos solo avanzan si haces una captura cada 5 segundos.
+
+### Canales sin audio en otros idiomas
+A 22 de diciembre de 2026 solo SIMULACRO tiene la columna «Audio». CUERPO EN JAQUE, BILLETE SOLO IDA y GOLPE MAESTRO muestran «Subtítulos del vídeo»: ahí solo caben títulos y subtítulos (`solotexto(...)`). En CUERPO EN JAQUE y BILLETE están sin activar las funciones intermedias y avanzadas (Configuración > Canal > Acceso a funciones), y las tiene que activar el dueño. Cuando lo haga, sube los `.m4a` de `doblajes/`, que ya están hechos.
