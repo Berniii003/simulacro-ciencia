@@ -11,8 +11,17 @@ def leer(p): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i",
 def separar(x):
     m = os.environ.get("SEP", "/home/user/sep") + "/UVR-MDX-NET-Inst_HQ_3.onnx"
     s = so.OfflineSourceSeparation(so.OfflineSourceSeparationConfig(model=so.OfflineSourceSeparationModelConfig(
-        uvr=so.OfflineSourceSeparationUvrModelConfig(model=m), num_threads=4)))
-    o = s.process(sample_rate=SR, samples=np.ascontiguousarray(x.T)); return [np.array(q.data).T for q in o.stems]
+        uvr=so.OfflineSourceSeparationUvrModelConfig(model=m), num_threads=2)))
+    T, M = 8 * SR, SR                        # trozos de 8 s con 1 s de margen: entero no cabe en memoria
+    out = [np.zeros_like(x), np.zeros_like(x)]
+    for i in range(0, len(x), T):
+        A, B = max(0, i - M), min(len(x), i + T + M)
+        for k, q in enumerate(s.process(sample_rate=SR, samples=np.ascontiguousarray(x[A:B].T)).stems):
+            y = np.array(q.data).T[:B - A]; w = np.ones(len(y), np.float32)
+            if A: w[:2 * M] = np.linspace(0, 1, 2 * M)[:len(w)]
+            if B < len(x) and i + T < len(x): w[-2 * M:] = np.linspace(1, 0, 2 * M)[-len(w):]
+            out[k][A:A + len(y)] += y * w[:, None]
+    return out
 def env(x, n=SR // 20): x = np.abs(x).mean(1) if x.ndim > 1 else np.abs(x); return x[:len(x) // n * n].reshape(-1, n).mean(1)
 
 x = leer(SRC); a, b = separar(x); g = json.load(open(GUION))
@@ -24,6 +33,6 @@ print("desfase", round(des, 2), "parecido", round(c, 2)); assert c > .18, "los t
 v = voz.mean(1); act = np.abs(v) > .02; D = len(x) / SR
 cues = [dict(start=max(0, i + des), end=f + des) for i, f, _ in g]; txt = [t for *_, t in g]
 out, tt = d.pista(CANAL, "la", txt, cues, D, SR, np.sqrt((v[act] ** 2).mean()))
-m = fondo[:len(out)] + out[:len(fondo), None]; m /= max(1, np.abs(m).max()); sf.write("/tmp/viejo.wav", m, SR)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/viejo.wav", "-af", "loudnorm=I=-14:TP=-1.5", "-ar", "48000", "-c:a", "aac", "-b:a", "160k", SAL + "_la.m4a"], check=True)
-d.srt(SAL + "_la.srt", tt, txt); sf.write("/tmp/viejo_fondo.wav", fondo, SR); print("listo", round(D, 1), "s")
+m = fondo[:len(out)] + out[:len(fondo), None]; m /= max(1, np.abs(m).max()); sf.write(SAL + "_tmp.wav", m, SR)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SAL + "_tmp.wav", "-af", "loudnorm=I=-14:TP=-1.5", "-ar", "48000", "-c:a", "aac", "-b:a", "160k", SAL + "_la.m4a"], check=True)
+d.srt(SAL + "_la.srt", tt, txt); sf.write(SAL + "_fondo.wav", fondo, SR); print("listo", round(D, 1), "s")
