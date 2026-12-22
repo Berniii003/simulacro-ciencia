@@ -27,6 +27,15 @@ def gusano():
     def encima(cr): rotulo(cr, "-1 AÑO", 1060, 170, 175, "simulacro", -.03); flecha(cr, 1130, 1010, 1390, 800, -.3, 54)
     return "SIMULACRO_L1_gusano_thumb", serie(fr, 8, encima)
 
+def gusano_b():
+    """SIM 08, variante B para la prueba A/B: el embudo de la garganta que se cierra (sc_pellizco de lg_gusano.py) con el astronauta cayendo dentro."""
+    import lg_gusano as L
+    s, cr = L.begin(3.0, 0.0); [L.funnel(cr, 1000 + dx, 600 + dy, 34, 1.0, .8, L.RED, 760, 380, rings=15) for dx, dy in ((-2, 0), (2, 0), (0, -2), (0, 2), (0, 0))]   # trazo más grueso: se lee a 320×180
+    L.glow_dot(cr, 1000, 600, 230, L.RED, .75); L.glow_dot(cr, 1040, 330, 70, L.AMB, .95); L.circle(cr, 1040, 330, 11, L.WHITE)
+    L.astronaut(cr, 1450, 380, 2.2, -.55, 1, L.AMB, mirror=True); fr = L.finish(s, .25)
+    def encima(cr): rotulo(cr, "SE CIERRA", 640, 150, 190, "simulacro", -.03, maxw=1050); flecha(cr, 560, 860, 900, 640, .3, 56)
+    return "SIMULACRO_L1_gusano_thumbB", serie(fr, 8, encima)
+
 # ---------- vídeos ya publicados: parten de su miniatura de siempre (marca/miniaturas_antes), sin las letras viejas ----------
 def antes(n, borra=(), zona=(0, 0, 1280, 720)):
     """Miniatura original a 1920×1080. borra = [(x0, y0, x1, y1)] en píxeles de 1280×720: letras viejas que se rellenan con lo que hay alrededor. zona = recorte."""
@@ -70,5 +79,5 @@ def temporada():
     for p in ([(w, -20), (w, H + 20)], [(2 * w, -20), (2 * w, H + 20)], [(-20, h), (W + 20, h)]): linea(cr, p, 26); linea(cr, p, 10, AMARILLO)
     rotulo(cr, "6 CAÍDAS", 960, 540, 230, "simulacro", -.03); s.flush()
     return "SIMULACRO_T1_temporada_thumb", cv2.resize(np.ndarray((H, W, 4), np.uint8, s.get_data())[..., :3].copy(), (1280, 720), interpolation=cv2.INTER_AREA)
-TODAS = [gusano, jupiter, sol, neutrones, agujero, ton618, venus, titan, temporada]
+TODAS = [gusano, gusano_b, jupiter, sol, neutrones, agujero, ton618, venus, titan, temporada]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]
