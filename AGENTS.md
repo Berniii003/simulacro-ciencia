@@ -17,12 +17,12 @@ Canal: YouTube @simulacro.ciencia (UCOkjWIlBW9j4JKuea-llhUA) y TikTok @simulacro
 ## Cómo hacer un Short nuevo
 1. `bash setup.sh` y `export MODELS=$HOME/models`.
 2. Añade el guion a `produccion/guiones.py` como un dict nuevo (CLAVE en mayúsculas) con `name` ("Y<n>_<tema>"), `lines` [(escena, frase)…], `titles_yt` y `text_tt`.
-   - 14–16 frases, ~62 s a velocidad 0.9 (TikTok paga a partir de 60 s). La primera frase ES la pregunta «¿Y si…?».
+   - 14–21 frases y 980–1.050 caracteres en total, ~62–65 s con la voz natural (TikTok paga a partir de 60 s). La primera frase ES la pregunta «¿Y si…?».
    - Trae el espacio a tu casa o a la Tierra, en 2ª persona, con una imagen brutal y concreta; un giro a mitad («Pero no le daría tiempo»); final que enlaza con el principio.
    - Cada dato verificado con fuentes fiables (NASA, ESA, papers). Números escritos como se pronuncian.
    - Pasa el autoexamen de RETENCION.md (todo ≥ 4) antes de seguir.
 3. `cd produccion && python3 voz.py CLAVE` → comprueba que dura 60–65 s; si no, ajusta frases.
-   - **Voz natural:** `voz.py` habla con la voz que eligió el dueño para cada canal. Tarda unos 6–8 min por Short: lánzalo en segundo plano con salida a un log. Guarda los trozos hechos, así que al retocar un guion solo regraba lo cambiado, y si se corta puedes repetir el comando.
+   - **Voz natural:** `voz.py` habla con la voz que eligió el dueño para cada canal. Tarda unos 6–10 min por Short: lánzalo en segundo plano con salida a un log. Guarda los trozos hechos, así que al retocar un guion solo regraba lo cambiado, y si se corta puedes repetir el comando.
    - Cada trozo se escucha con Whisper y se repite si se dice mal. Si queda un «⚠ escúchala», cambia esa frase por otra más fácil de pronunciar.
    - Si dice «AVISO … RESPALDO», ejecuta `bash setup_voz.sh` y repite `voz.py` una vez. Si vuelve a pasar, sigue con la de respaldo (el vídeo no se queda sin hacer) y cuéntalo en el informe y en el `detail` del item.
    - La voz sale ya con sonido de estudio (`estudio.py`: volumen igualado, ecualización por canal, compresión y brillo) y la mezcla va a 44,1 kHz. No añadas más filtros a la voz.

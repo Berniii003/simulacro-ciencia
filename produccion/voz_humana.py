@@ -4,9 +4,9 @@ Se ejecuta con su propio Python, el que instala setup_voz.sh: $MODELS/voxcpm/v/b
 entrada: {canal, frases: [texto…]} · salida: {sr, trozos: [{wav, frases: [[inicio, fin]…]}…]}
 Habla en trozos de varias frases (así la entonación enlaza), escucha cada trozo con Whisper, repite los que salen mal dichos y saca
 de ahí los tiempos de cada frase. Guarda los trozos en ~/.cache/voz_humana: al retocar un guion solo se regraba lo cambiado."""
-import os, sys, json, time, difflib, hashlib, unicodedata, numpy as np
+import os, sys, json, time, difflib, hashlib, subprocess, unicodedata, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); MOD = os.environ.get("MODELS", os.path.expanduser("~/models")) + "/voxcpm"
-CACHE = os.path.expanduser("~/.cache/voz_humana"); LARGO = 230; INTENTOS = 4
+CACHE = os.path.expanduser("~/.cache/voz_humana"); LARGO = 230; INTENTOS = 4; TONO = 2.5      # TONO: semitonos que puede apartarse un trozo del tono de la voz de referencia
 ESTILO = {"simulacro": "Natural and expressive, talking to a friend, suspenseful documentary storyteller, varied intonation",
           "cuerpo": "Natural and expressive, warm and curious, talking to a friend, varied intonation",
           "billete": "Natural and expressive, deep storyteller, intimate, dramatic pauses, varied intonation"}
@@ -66,24 +66,46 @@ def reparte(frases, oido, a, sr):
     if any(y - x < .15 * sr for x, y in zip(ini, fin)): mal += 5          # frases sin tiempo propio: el reparto no vale
     return mal, [(x / sr, y / sr) for x, y in zip(ini, fin)]
 
+def tono(a, sr):
+    """Tono medio de la voz en Hz (mediana por autocorrelación en las partes sonoras)."""
+    p = sr // 12000; x = np.convolve(a, np.ones(p) / p, "same")[::p]; sr = sr / p; n = int(.08 * sr); o = []; u = .1 * np.abs(x).max()
+    for i in range(0, len(x) - n, int(.02 * sr)):
+        y = x[i:i + n]
+        if np.sqrt((y ** 2).mean()) < u: continue
+        y = y - y.mean(); c = np.correlate(y, y, "full")[n - 1:]; c = c / c[0]; lo, hi = int(sr / 350), int(sr / 65); k = lo + int(np.argmax(c[lo:hi]))
+        if c[k] > .55: o.append(sr / k)
+    return float(np.median(o)) if o else 0.0
+
+def sube(a, sr, st):
+    """Cambia el tono st semitonos sin tocar la duración ni el timbre."""
+    p = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f"rubberband=pitch={2 ** (st / 12):.5f}:formant=preserved:pitchq=quality",
+                        "-f", "f32le", "-"], input=a.astype(np.float32).tobytes(), capture_output=True)
+    if p.returncode: return a                                             # ffmpeg sin rubberband: se queda como está
+    b = np.frombuffer(p.stdout, np.float32)[:len(a)]; return np.pad(b, (0, len(a) - len(b)))
+
 def trozo(canal, frases):
     import soundfile as sf
     os.makedirs(CACHE, exist_ok=True); texto = " ".join(frases); ref = hashlib.sha1(open(f"{HERE}/voces_ref/{canal}.flac", "rb").read()).hexdigest()
-    base = f"{CACHE}/{hashlib.sha1(repr((canal, ref, ESTILO[canal], frases)).encode()).hexdigest()}"
+    base = f"{CACHE}/{hashlib.sha1(repr((2, canal, ref, ESTILO[canal], frases)).encode()).hexdigest()}"
     if os.path.exists(base + ".json"): return json.load(open(base + ".json"))
-    mejor = None; pal = len(texto.split())
+    mejor = None; pal = len(texto.split()); quiero = tono(*sf.read(f"{HERE}/voces_ref/{canal}.flac", dtype="float32"))
     for s in range(INTENTOS):
-        t = time.time(); a, sr = habla(canal, texto, 11 + s); v = np.flatnonzero(np.abs(a) > .02)
-        a = a[max(0, v[0] - int(.03 * sr)):v[-1] + int(.08 * sr)]; mal, ts = reparte(frases, escucha(a, sr), a, sr)
+        t = time.time(); toma = f"{base}_{s}.wav"
+        if os.path.exists(toma): a, sr = sf.read(toma, dtype="float32")
+        else:
+            a, sr = habla(canal, texto, 11 + s); v = np.flatnonzero(np.abs(a) > .02); a = a[max(0, v[0] - int(.03 * sr)):v[-1] + int(.08 * sr)]; sf.write(toma, a, sr)
+        mal, ts = reparte(frases, escucha(a, sr), a, sr); st = 12 * np.log2(max(tono(a, sr), 1) / quiero)      # semitonos por encima de la referencia
         if len(a) / sr > pal * .75 + 2: mal += 5                          # demasiado largo: se ha inventado algo o se ha quedado parado
-        print(f"  {len(a) / sr:.1f} s en {time.time() - t:.0f} s · palabras dudosas: {mal} · {texto[:50]}", flush=True)
-        if mejor is None or mal < mejor[0]: mejor = (mal, a, ts, sr)
-        if mal == 0: break
-    mal, a, ts, sr = mejor
+        print(f"  {len(a) / sr:.1f} s en {time.time() - t:.0f} s · palabras dudosas: {mal} · tono {st:+.1f} · {texto[:50]}", flush=True)
+        nota = mal * 3 + max(0, abs(st) - TONO)                           # primero que se diga bien; después, que el tono no salte de un trozo a otro
+        if mejor is None or nota < mejor[0]: mejor = (nota, mal, a, ts, sr, st)
+        if nota == 0: break
+    nota, mal, a, ts, sr, st = mejor
     if mal > max(1, pal * .06):
         if len(frases) == 1: raise RuntimeError(f"no sale bien dicha: {texto}")
         return None                                                       # se parte en trozos más cortos
     if mal: print("  ⚠ escúchala:", texto)
+    if abs(st) > 1: a = sube(a, sr, -float(np.sign(st)) * min(abs(st) - 1, 2))        # retoque fino: lo que pase de 1 semitono
     sf.write(base + ".wav", a, sr); r = dict(wav=base + ".wav", sr=sr, frases=ts); json.dump(r, open(base + ".json", "w")); return r
 
 def graba(canal, frases):
