@@ -139,7 +139,8 @@ def music_bed(D, root=55.0, seed=1, pulse=True):
     pad *= 0.22
     if pulse:
         beat = 60 / 92; ph = (t % beat) / beat
-        kick = np.sin(2 * np.pi * 50 * t * (1 + 2 * np.exp(-ph * 30))) * np.exp(-ph * 9) * 0.25
+        # fase integrada dentro de cada golpe (150 → 50 Hz). Con el tiempo absoluto dentro del seno, el barrido subía a varios kHz y pitaba
+        kick = np.sin(2 * np.pi * 50 * beat * (ph + 2 / 30 * (1 - np.exp(-ph * 30)))) * np.exp(-ph * 9) * 0.25
         pad += kick
     n = rng.standard_normal(len(t)).astype(np.float32)
     air = cv2.GaussianBlur(n.reshape(1, -1), (0, 0), 6).ravel() * 0.05
