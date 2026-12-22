@@ -1,476 +1,476 @@
 1
-00:00:00,150 --> 00:00:03,361
+00:00:00,150 --> 00:00:03,485
 Tu boleto de tercera acaba de decidir si vives o mueres.
 
 2
-00:00:04,086 --> 00:00:08,913
+00:00:04,086 --> 00:00:08,898
 Estás en el Titanic. Es la noche del catorce de abril de mil novecientos doce.
 
 3
-00:00:09,371 --> 00:00:14,683
+00:00:09,371 --> 00:00:14,455
 El barco más grande del mundo se está hundiendo, y tú estás en el peor sitio posible.
 
 4
-00:00:14,948 --> 00:00:19,543
+00:00:14,948 --> 00:00:19,646
 Abajo del todo. En un extremo del barco. Lejos, muy lejos de los botes.
 
 5
-00:00:19,765 --> 00:00:22,570
+00:00:19,765 --> 00:00:22,414
 Esta noche van a morir casi mil quinientas personas.
 
 6
-00:00:23,365 --> 00:00:29,456
+00:00:23,365 --> 00:00:29,258
 Al final sabrás cuántas posibilidades tenías tú… y la razón de verdad, la que casi nadie cuenta.
 
 7
-00:00:29,589 --> 00:00:33,333
+00:00:29,589 --> 00:00:33,290
 Esto es Billete Solo Ida, episodio uno. Y el barco zarpa ya.
 
 8
-00:00:33,830 --> 00:00:37,290
+00:00:33,830 --> 00:00:37,454
 Diez de abril. Puerto de Southampton, Inglaterra. Mediodía.
 
 9
-00:00:37,622 --> 00:00:40,171
+00:00:37,622 --> 00:00:40,431
 Llevas una maleta de cartón con todo lo que tienes.
 
 10
-00:00:41,030 --> 00:00:45,599
+00:00:41,030 --> 00:00:45,696
 Vas a América a empezar de cero, como cientos de familias que suben contigo.
 
 11
-00:00:46,080 --> 00:00:51,593
+00:00:46,080 --> 00:00:51,533
 Esa noche el barco para en Cherburgo, en Francia, y al día siguiente en Queenstown, en Irlanda.
 
 12
-00:00:51,835 --> 00:00:53,741
+00:00:51,835 --> 00:00:53,885
 Luego, mar abierto rumbo a Nueva York.
 
 13
-00:00:54,582 --> 00:00:58,073
+00:00:54,582 --> 00:00:57,990
 En tu boleto dice tercera clase. Parece solo un precio.
 
 14
-00:00:58,566 --> 00:01:05,471
+00:00:58,566 --> 00:01:05,259
 Pero ese papel ya ha decidido dónde dormirás, por qué escaleras puedes subir… y a qué distancia estarás de un bote.
 
 15
-00:01:05,683 --> 00:01:11,427
+00:01:05,683 --> 00:01:11,196
 A bordo hay unas dos mil doscientas personas. Tú eres una de las setecientas de tercera.
 
 16
-00:01:11,694 --> 00:01:15,531
+00:01:11,694 --> 00:01:15,500
 Tu camarote está en las cubiertas bajas, en un extremo del barco.
 
 17
-00:01:15,889 --> 00:01:20,507
+00:01:15,889 --> 00:01:20,451
 Literas de hierro, paredes blancas y el zumbido de las máquinas, día y noche.
 
 18
-00:01:20,741 --> 00:01:27,781
+00:01:20,741 --> 00:01:27,530
 Para la época, la tercera del Titanic es de las mejores del Atlántico. Hay comedor, manteles y agua corriente.
 
 19
-00:01:27,903 --> 00:01:29,622
+00:01:27,903 --> 00:01:29,550
 Durante cuatro días, todo va bien.
 
 20
-00:01:30,500 --> 00:01:33,748
+00:01:30,500 --> 00:01:33,935
 Catorce de abril. Domingo. Hace un frío que corta la cara.
 
 21
-00:01:34,478 --> 00:01:38,539
+00:01:34,478 --> 00:01:38,504
 Esa tarde, otros barcos avisan por radio: hay hielo en la ruta.
 
 22
-00:01:38,715 --> 00:01:42,591
+00:01:38,715 --> 00:01:42,660
 Antes de las siete y media, el Titanic ya ha recibido cinco avisos.
 
 23
-00:01:43,211 --> 00:01:47,596
+00:01:43,211 --> 00:01:47,420
 Pero el mar está liso como un espejo. No hay luna. Y el barco no frena.
 
 24
-00:01:47,785 --> 00:01:50,902
+00:01:47,785 --> 00:01:50,951
 Tú te vas a dormir. No sabes nada de esos avisos.
 
 25
-00:01:51,459 --> 00:01:55,315
+00:01:51,459 --> 00:01:55,229
 Arriba, en la cofa del mástil, dos vigías miran la oscuridad.
 
 26
-00:01:55,529 --> 00:02:00,980
+00:01:55,529 --> 00:02:00,943
 Poco antes de las doce menos veinte, uno de ellos, Frederick Fleet, ve una sombra delante.
 
 27
-00:02:01,325 --> 00:02:04,152
+00:02:01,325 --> 00:02:04,224
 Toca la campana tres veces. Toma el teléfono.
 
 28
-00:02:04,521 --> 00:02:05,746
+00:02:04,521 --> 00:02:05,776
 Iceberg, justo delante.
 
 29
-00:02:06,457 --> 00:02:10,683
+00:02:06,457 --> 00:02:10,751
 El barco gira. Durante unos segundos eternos parece que lo va a esquivar.
 
 30
-00:02:11,210 --> 00:02:13,948
+00:02:11,210 --> 00:02:13,913
 No lo esquiva. Lo roza por el costado derecho.
 
 31
-00:02:14,362 --> 00:02:17,850
+00:02:14,362 --> 00:02:17,866
 Y aquí viene lo extraño: tú, abajo, casi no notas nada.
 
 32
-00:02:18,197 --> 00:02:23,109
+00:02:18,197 --> 00:02:23,130
 Un temblor. Un chirrido largo, como una cadena arrastrada por debajo del suelo.
 
 33
-00:02:23,364 --> 00:02:28,512
+00:02:23,364 --> 00:02:28,583
 Algunos pasajeros suben a mirar. En la cubierta de proa han caído trozos de hielo.
 
 34
-00:02:28,756 --> 00:02:32,105
+00:02:28,756 --> 00:02:32,090
 Hay quien los agarra y juega con ellos, como si fuera nieve.
 
 35
-00:02:32,334 --> 00:02:35,652
+00:02:32,334 --> 00:02:35,785
 Nadie grita. Nadie corre. El barco es insumergible, ¿no?
 
 36
-00:02:36,161 --> 00:02:39,959
+00:02:36,161 --> 00:02:39,841
 Pero unos metros por debajo de tus pies, el mar ya está entrando.
 
 37
-00:02:40,417 --> 00:02:43,345
+00:02:40,417 --> 00:02:43,369
 El casco está dividido en compartimentos estancos.
 
 38
-00:02:44,060 --> 00:02:46,439
+00:02:44,060 --> 00:02:46,584
 El Titanic puede flotar con cuatro inundados.
 
 39
-00:02:47,042 --> 00:02:48,582
+00:02:47,042 --> 00:02:48,424
 El iceberg ha abierto cinco.
 
 40
-00:02:49,277 --> 00:02:54,702
+00:02:49,277 --> 00:02:54,712
 Es como una hielera inclinada: el agua llena uno, se desborda al siguiente, y al siguiente.
 
 41
-00:02:54,928 --> 00:02:58,999
+00:02:54,928 --> 00:02:58,888
 El hombre que diseñó el barco, Thomas Andrews, baja a ver los daños.
 
 42
-00:02:59,104 --> 00:03:02,541
+00:02:59,104 --> 00:03:02,493
 Hace sus cálculos. Al Titanic le quedan una o dos horas.
 
 43
-00:03:03,153 --> 00:03:08,037
+00:03:03,153 --> 00:03:08,029
 Una o dos horas. Para más de dos mil personas, en mitad del Atlántico Norte.
 
 44
-00:03:08,182 --> 00:03:11,813
+00:03:08,182 --> 00:03:11,761
 Y entonces llega la pregunta que lo cambia todo: ¿cuántos botes hay?
 
 45
-00:03:12,634 --> 00:03:14,168
+00:03:12,634 --> 00:03:14,048
 Hay veinte botes salvavidas.
 
 46
-00:03:14,955 --> 00:03:19,855
+00:03:14,955 --> 00:03:19,848
 Si los llenas hasta el último asiento, caben mil ciento setenta y ocho personas.
 
 47
-00:03:20,219 --> 00:03:21,817
+00:03:20,219 --> 00:03:21,794
 A bordo hay dos mil doscientas.
 
 48
-00:03:22,582 --> 00:03:27,497
+00:03:22,582 --> 00:03:27,498
 Haz la cuenta. Aunque todo saliera perfecto, casi la mitad no tendría sitio.
 
 49
-00:03:27,697 --> 00:03:28,912
+00:03:27,697 --> 00:03:28,808
 Y lo peor es que era legal.
 
 50
-00:03:29,682 --> 00:03:37,084
+00:03:29,682 --> 00:03:36,947
 Las normas británicas pedían dieciséis botes para un barco así, con sitio para unas novecientas sesenta personas.
 
 51
-00:03:37,293 --> 00:03:42,751
+00:03:37,293 --> 00:03:42,792
 El Titanic llevaba cuatro más de los obligatorios. Cumplía la ley. El problema era la ley.
 
 52
-00:03:43,016 --> 00:03:44,693
+00:03:43,016 --> 00:03:44,725
 Mientras tanto, tú sigues abajo.
 
 53
-00:03:45,379 --> 00:03:48,991
+00:03:45,379 --> 00:03:49,156
 Los botes están en la cubierta más alta, junto a las chimeneas.
 
 54
-00:03:49,342 --> 00:03:54,173
+00:03:49,342 --> 00:03:54,040
 Para llegar tienes que subir varias cubiertas por pasillos que nunca has recorrido.
 
 55
-00:03:54,543 --> 00:04:01,984
+00:03:54,543 --> 00:04:01,947
 Escaleras que acaban en puertas. Pasillos que dan la vuelta. Carteles en inglés que muchos de tus vecinos no saben leer.
 
 56
-00:04:02,176 --> 00:04:08,561
+00:04:02,176 --> 00:04:08,359
 Y nadie te ha enseñado el camino, porque en todo el viaje no se ha hecho ni un solo simulacro con los botes.
 
 57
-00:04:08,698 --> 00:04:11,294
+00:04:08,698 --> 00:04:11,442
 A las doce y veinte se ordena preparar los botes.
 
 58
-00:04:12,128 --> 00:04:15,979
+00:04:12,128 --> 00:04:15,892
 A las doce y cuarenta y cinco baja el primero, el número siete.
 
 59
-00:04:16,229 --> 00:04:18,516
+00:04:16,229 --> 00:04:18,459
 Tiene sitio para sesenta y cinco personas.
 
 60
-00:04:19,272 --> 00:04:20,410
+00:04:19,272 --> 00:04:20,561
 Baja con veintisiete.
 
 61
-00:04:21,185 --> 00:04:28,360
+00:04:21,185 --> 00:04:28,580
 Mucha gente no quiere subir. El barco está iluminado y caliente. El bote es una cáscara colgando sobre el mar negro.
 
 62
-00:04:28,732 --> 00:04:33,718
+00:04:28,732 --> 00:04:33,818
 A esa misma hora sube el primer cohete de socorro. Estalla en blanco sobre el barco.
 
 63
-00:04:34,039 --> 00:04:37,780
+00:04:34,039 --> 00:04:37,565
 En el horizonte se ven las luces de otro barco, el Californian.
 
 64
-00:04:38,023 --> 00:04:44,318
+00:04:38,023 --> 00:04:44,306
 Su único radiotelegrafista se acaba de ir a dormir. Desde allí ven luces en el cielo. Y no vienen.
 
 65
-00:04:44,436 --> 00:04:50,549
+00:04:44,436 --> 00:04:50,728
 El barco que sí viene, el Carpathia, está a noventa y tres kilómetros. Necesita casi cuatro horas.
 
 66
-00:04:50,809 --> 00:04:52,396
+00:04:50,809 --> 00:04:52,453
 Al Titanic le quedan menos de dos.
 
 67
-00:04:53,386 --> 00:04:57,475
+00:04:53,386 --> 00:04:57,534
 Pasa la una de la madrugada. La proa se hunde y el suelo se inclina.
 
 68
-00:04:57,781 --> 00:05:00,361
+00:04:57,781 --> 00:05:00,322
 Tú por fin has encontrado una escalera que sube.
 
 69
-00:05:01,090 --> 00:05:07,003
+00:05:01,090 --> 00:05:07,074
 Hay gente cargando maletas. Familias que no quieren separarse. Alguien que regresa por lo que dejó.
 
 70
-00:05:07,844 --> 00:05:11,104
+00:05:07,844 --> 00:05:11,079
 Cada minuto que pierdes aquí abajo es un bote que se va sin ti.
 
 71
-00:05:12,011 --> 00:05:17,393
+00:05:12,011 --> 00:05:17,226
 Seguro que has visto la película. Las rejas cerradas. La tercera clase encerrada abajo.
 
 72
-00:05:17,808 --> 00:05:19,150
+00:05:17,808 --> 00:05:19,040
 Pues aquí viene lo incómodo.
 
 73
-00:05:19,915 --> 00:05:28,909
+00:05:19,915 --> 00:05:29,164
 La investigación británica de mil novecientos doce estudió esa acusación. Y concluyó que no hubo ningún intento de retener a la tercera clase.
 
 74
-00:05:29,361 --> 00:05:31,914
+00:05:29,361 --> 00:05:31,858
 Lo que te mata no es un candado. Es el mapa.
 
 75
-00:05:32,513 --> 00:05:39,063
+00:05:32,513 --> 00:05:39,428
 Tu camarote está en un extremo. Los botes, arriba. Y tú vas tarde, cargado, sin saber el camino ni el idioma.
 
 76
-00:05:39,565 --> 00:05:48,118
+00:05:39,565 --> 00:05:47,969
 Algunos historiadores creen que aquella conclusión fue demasiado amable. Pero aunque no hubiera ni una reja, la distancia ya juega contra ti.
 
 77
-00:05:48,292 --> 00:05:50,066
+00:05:48,292 --> 00:05:50,054
 Y hay un dato que casi nadie cuenta.
 
 78
-00:05:50,954 --> 00:05:57,263
+00:05:50,954 --> 00:05:57,530
 Los hombres de segunda clase, con los camarotes más cerca de los botes, sobrevivieron menos que los de tercera.
 
 79
-00:05:57,733 --> 00:05:58,842
+00:05:57,733 --> 00:05:58,910
 Solo uno de cada doce.
 
 80
-00:05:59,661 --> 00:06:07,253
+00:05:59,661 --> 00:06:07,378
 Porque esa noche había una regla más fuerte que el boleto: mujeres y niños primero. Y muchos la cumplieron hasta el final.
 
 81
-00:06:07,463 --> 00:06:10,810
+00:06:07,463 --> 00:06:10,922
 Las dos de la madrugada. Los botes casi se han acabado.
 
 82
-00:06:11,276 --> 00:06:14,395
+00:06:11,276 --> 00:06:14,363
 El agua sube por las escaleras que tú acabas de subir.
 
 83
-00:06:15,004 --> 00:06:19,284
+00:06:15,004 --> 00:06:19,438
 La gente se va hacia la popa, la parte que todavía sigue fuera del agua.
 
 84
-00:06:19,712 --> 00:06:24,656
+00:06:19,712 --> 00:06:24,702
 A las dos y cinco baja el último bote que consigue salir: un plegable de lona.
 
 85
-00:06:24,827 --> 00:06:26,983
+00:06:24,827 --> 00:06:27,039
 Quedan unas mil quinientas personas a bordo.
 
 86
-00:06:27,900 --> 00:06:29,025
+00:06:27,900 --> 00:06:28,960
 Y ya no hay más botes.
 
 87
-00:06:29,836 --> 00:06:35,351
+00:06:29,836 --> 00:06:35,173
 Hacia las dos y cuarto, la popa se levanta en el aire. Las luces parpadean y se apagan.
 
 88
-00:06:35,634 --> 00:06:39,417
+00:06:35,634 --> 00:06:39,388
 Se oye un estruendo como un trueno. El barco se parte en dos.
 
 89
-00:06:39,682 --> 00:06:44,009
+00:06:39,682 --> 00:06:43,978
 La popa se queda un momento de pie, como un edificio negro… y se hunde.
 
 90
-00:06:44,093 --> 00:06:47,261
+00:06:44,093 --> 00:06:47,249
 Dos y veinte de la madrugada. El Titanic desaparece.
 
 91
-00:06:47,821 --> 00:06:51,595
+00:06:47,821 --> 00:06:51,590
 Si estás en el agua, lo primero no es el miedo. Es el golpe.
 
 92
-00:06:51,806 --> 00:06:56,682
+00:06:51,806 --> 00:06:56,601
 El mar está a dos grados bajo cero. No se congela solo porque es agua salada.
 
 93
-00:06:57,049 --> 00:07:02,933
+00:06:57,049 --> 00:07:03,027
 Tu cuerpo da una bocanada sin querer. El corazón se dispara. No controlas la respiración.
 
 94
-00:07:03,122 --> 00:07:07,058
+00:07:03,122 --> 00:07:07,113
 En pocos minutos tus brazos ya no obedecen. Dejas de poder nadar.
 
 95
-00:07:07,767 --> 00:07:10,507
+00:07:07,767 --> 00:07:10,695
 La mayoría no aguanta más de quince o treinta minutos.
 
 96
-00:07:11,560 --> 00:07:18,877
+00:07:11,560 --> 00:07:18,758
 Alrededor, cientos de personas piden ayuda a gritos. Los botes están ahí, a unos cientos de metros, medio vacíos.
 
 97
-00:07:18,958 --> 00:07:23,010
+00:07:18,958 --> 00:07:22,914
 Casi ninguno vuelve. Tienen miedo de que la gente desesperada los vuelque.
 
 98
-00:07:23,695 --> 00:07:27,799
+00:07:23,695 --> 00:07:27,975
 Solo uno da la vuelta. El bote catorce, del oficial Harold Lowe.
 
 99
-00:07:28,085 --> 00:07:31,484
+00:07:28,085 --> 00:07:31,712
 Lowe espera a que los gritos se apaguen. Llega hacia las tres.
 
 100
-00:07:31,856 --> 00:07:35,332
+00:07:31,856 --> 00:07:35,190
 Saca a cuatro hombres del agua. Uno muere poco después.
 
 101
-00:07:35,456 --> 00:07:36,599
+00:07:35,456 --> 00:07:36,509
 Cuatro. De cientos.
 
 102
-00:07:37,030 --> 00:07:41,260
+00:07:37,030 --> 00:07:41,299
 En los botes, las horas no pasan. Nadie habla. Solo se oye el agua.
 
 103
-00:07:41,435 --> 00:07:46,890
+00:07:41,435 --> 00:07:46,875
 Hacia las cuatro de la madrugada aparecen unas luces en el horizonte. Es el Carpathia.
 
 104
-00:07:47,169 --> 00:07:50,987
+00:07:47,169 --> 00:07:51,134
 Recoge a unas setecientas personas. Casi todas, de los botes.
 
 105
-00:07:51,452 --> 00:07:54,350
+00:07:51,452 --> 00:07:54,338
 Ahora sí. Vamos con la pregunta del principio.
 
 106
-00:07:54,519 --> 00:07:57,871
+00:07:54,519 --> 00:07:57,870
 En primera clase se salvaron seis de cada diez pasajeros.
 
 107
-00:07:58,503 --> 00:08:00,216
+00:07:58,503 --> 00:07:59,963
 En segunda, cuatro de cada diez.
 
 108
-00:08:00,824 --> 00:08:03,071
+00:08:00,824 --> 00:08:02,963
 En tercera, tu clase, uno de cada cuatro.
 
 109
-00:08:03,805 --> 00:08:12,471
+00:08:03,805 --> 00:08:12,152
 Pero el boleto no es lo único que cuenta. Si eres mujer en primera, te salvas casi seguro: ciento cuarenta de ciento cuarenta y cuatro.
 
 110
-00:08:12,641 --> 00:08:16,825
+00:08:12,641 --> 00:08:16,693
 Si eres mujer en tercera, es lanzar una moneda. Menos de la mitad.
 
 111
-00:08:17,128 --> 00:08:20,216
+00:08:17,128 --> 00:08:20,054
 Y si eres un hombre en tercera… uno de cada seis.
 
 112
-00:08:20,344 --> 00:08:24,780
+00:08:20,344 --> 00:08:24,819
 Así que la respuesta honesta es esta: probablemente, no sobrevivirías.
 
 113
-00:08:24,905 --> 00:08:30,869
+00:08:24,905 --> 00:08:30,873
 Pero esa noche, en tercera clase, viajaba un bebé de nueve semanas. Se llamaba Millvina Dean.
 
 114
-00:08:31,035 --> 00:08:33,100
+00:08:31,035 --> 00:08:33,099
 Su padre no sobrevivió. Ella sí.
 
 115
-00:08:33,413 --> 00:08:40,059
+00:08:33,413 --> 00:08:39,947
 Millvina vivió noventa y siete años. Murió en dos mil nueve, y fue la última superviviente del Titanic.
 
 116
-00:08:40,149 --> 00:08:44,161
+00:08:40,149 --> 00:08:44,152
 La última persona viva de aquel barco… venía de tercera clase.
 
 117
-00:08:44,375 --> 00:08:46,242
+00:08:44,375 --> 00:08:46,336
 El próximo boleto es todavía peor.
 
 118
-00:08:47,207 --> 00:08:57,148
+00:08:47,207 --> 00:08:56,919
 Francia, mil ochocientos dieciséis. Tu fragata encalla, no hay botes para todos, y a ti te toca una balsa de madera con ciento cuarenta y seis personas más.
 
 119
-00:08:57,250 --> 00:09:00,636
+00:08:57,250 --> 00:09:00,777
 Trece días después, solo quedan quince. ¿Serías uno de ellos?
 
