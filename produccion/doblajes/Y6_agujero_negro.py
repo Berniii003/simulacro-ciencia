@@ -14,10 +14,10 @@ You'd only see warped stars… as if through a glass.
 And about a hundred million of them wander our galaxy.
 In twenty twenty-two, Hubble caught a lonely one.
 Seven suns… squeezed into a ball forty kilometers wide.
-And it's traveling at about a hundred and eighty thousand kilometers an hour.
+And it travels fifty kilometers every second.
 You'd think it would swallow the Sun, the planets… and you.
 But that's not how it works.
-It doesn't suck things in: from afar, it pulls just like a star of the same mass.
+It doesn't suck things in: from afar, it pulls like any star of its mass.
 If the Sun were one, Earth would keep orbiting just the same.
 The danger is a close pass: it would scramble the orbits.
 It could stretch our year, freeze the Earth… or throw it out, into the dark.
