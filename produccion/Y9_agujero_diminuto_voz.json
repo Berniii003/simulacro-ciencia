@@ -1,0 +1,131 @@
+{
+ "duration": 64.597875,
+ "cues": [
+  {
+   "scene": "zas",
+   "text": "Te acaba de atravesar un agujero negro.",
+   "start": 0.15,
+   "end": 2.764
+  },
+  {
+   "scene": "nada",
+   "text": "¿Lo has notado? Seguramente no.",
+   "start": 3.044,
+   "end": 5.088
+  },
+  {
+   "scene": "montana",
+   "text": "Pesa como una montaña, y es tan pequeño como un protón.",
+   "start": 5.368,
+   "end": 8.74
+  },
+  {
+   "scene": "veloz",
+   "text": "Va a doscientos kilómetros por segundo.",
+   "start": 9.02,
+   "end": 11.401
+  },
+  {
+   "scene": "cruza",
+   "text": "Cruza tu cuerpo en dos millonésimas de segundo.",
+   "start": 11.681,
+   "end": 14.717
+  },
+  {
+   "scene": "traga",
+   "text": "No le da tiempo a tragarse casi nada.",
+   "start": 14.997,
+   "end": 17.528
+  },
+  {
+   "scene": "cafe",
+   "text": "Y tú sigues con tu café.",
+   "start": 17.808,
+   "end": 19.529
+  },
+  {
+   "scene": "gordo",
+   "text": "Vale. Ahora, uno más bestia.",
+   "start": 19.809,
+   "end": 21.679
+  },
+  {
+   "scene": "asteroide",
+   "text": "Con la masa de un asteroide de cinco kilómetros.",
+   "start": 21.959,
+   "end": 24.884
+  },
+  {
+   "scene": "atomo",
+   "text": "Aun así, cabría de sobra dentro de un átomo.",
+   "start": 25.164,
+   "end": 27.834
+  },
+  {
+   "scene": "onda",
+   "text": "Pero este deja detrás una onda de choque.",
+   "start": 28.114,
+   "end": 30.945
+  },
+  {
+   "scene": "bala",
+   "text": "Y el golpe se parece al de una bala.",
+   "start": 31.225,
+   "end": 33.479
+  },
+  {
+   "scene": "mito",
+   "text": "Ni te absorbe, ni te vuelve un espagueti.",
+   "start": 33.759,
+   "end": 36.29
+  },
+  {
+   "scene": "fisico",
+   "text": "Lo calculó un físico en dos mil veinticinco.",
+   "start": 36.57,
+   "end": 39.719
+  },
+  {
+   "scene": "cerebro",
+   "text": "Para dañarte el cerebro solo con su gravedad, tendría que pesar cincuenta veces más.",
+   "start": 39.999,
+   "end": 45.431
+  },
+  {
+   "scene": "humanidad",
+   "text": "¿Te puede tocar? Echó la cuenta con toda la humanidad.",
+   "start": 45.711,
+   "end": 48.916
+  },
+  {
+   "scene": "trillon",
+   "text": "Saldría un golpe cada trillón de años.",
+   "start": 49.196,
+   "end": 51.791
+  },
+  {
+   "scene": "edad",
+   "text": "Y el universo no tiene ni catorce mil millones.",
+   "start": 52.071,
+   "end": 55.156
+  },
+  {
+   "scene": "existen",
+   "text": "Además, nadie ha visto nunca uno. Quizá ni existan.",
+   "start": 55.436,
+   "end": 58.544
+  },
+  {
+   "scene": "tranqui",
+   "text": "Yo me preocuparía más por ese café.",
+   "start": 58.824,
+   "end": 61.248
+  },
+  {
+   "scene": "final",
+   "text": "Aunque… ¿qué ha sido eso en tu espalda?",
+   "start": 61.528,
+   "end": 63.718
+  }
+ ]
+}

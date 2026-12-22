@@ -1,0 +1,131 @@
+{
+ "duration": 65.21708333333333,
+ "cues": [
+  {
+   "scene": "falta",
+   "text": "Miras al cielo esta noche… y falta la Luna.",
+   "start": 0.15,
+   "end": 2.98
+  },
+  {
+   "scene": "oscuro",
+   "text": "Lo primero que notas es la oscuridad.",
+   "start": 3.26,
+   "end": 5.683
+  },
+  {
+   "scene": "venus",
+   "text": "La Luna llena brilla dos mil veces más que Venus.",
+   "start": 5.963,
+   "end": 9.113
+  },
+  {
+   "scene": "playa",
+   "text": "Bajas a la playa, y el mar casi no se mueve.",
+   "start": 9.393,
+   "end": 12.244
+  },
+  {
+   "scene": "tercio",
+   "text": "Las mareas se quedan en un tercio.",
+   "start": 12.524,
+   "end": 14.692
+  },
+  {
+   "scene": "solmar",
+   "text": "No desaparecen, porque el Sol también tira del agua.",
+   "start": 14.972,
+   "end": 18.207
+  },
+  {
+   "scene": "tortuga",
+   "text": "Las crías de tortuga buscan el mar por su brillo.",
+   "start": 18.487,
+   "end": 21.509
+  },
+  {
+   "scene": "perdida",
+   "text": "Sin Luna, muchas se perderían.",
+   "start": 21.789,
+   "end": 23.893
+  },
+  {
+   "scene": "coral",
+   "text": "Y muchos corales la usan de reloj para reproducirse a la vez.",
+   "start": 24.173,
+   "end": 28.176
+  },
+  {
+   "scene": "planton",
+   "text": "Se quedarían esperando.",
+   "start": 28.456,
+   "end": 30.095
+  },
+  {
+   "scene": "lunes",
+   "text": "¿Y tú? Al día siguiente, a trabajar como siempre.",
+   "start": 30.375,
+   "end": 33.461
+  },
+  {
+   "scene": "lento",
+   "text": "Porque lo gordo viene muchísimo después.",
+   "start": 33.741,
+   "end": 36.401
+  },
+  {
+   "scene": "peonza",
+   "text": "La Tierra es una peonza inclinada, y la Luna la sujeta.",
+   "start": 36.681,
+   "end": 40.064
+  },
+  {
+   "scene": "estaciones",
+   "text": "Por eso tus veranos y tus inviernos se repiten.",
+   "start": 40.344,
+   "end": 43.324
+  },
+  {
+   "scene": "cabeceo",
+   "text": "Sin ella, empezaría a cabecear.",
+   "start": 43.604,
+   "end": 45.822
+  },
+  {
+   "scene": "tumbada",
+   "text": "En miles de millones de años podría acabar casi tumbada.",
+   "start": 46.102,
+   "end": 49.742
+  },
+  {
+   "scene": "polos",
+   "text": "Con el Sol cayendo a plomo sobre los polos.",
+   "start": 50.022,
+   "end": 52.631
+  },
+  {
+   "scene": "dudas",
+   "text": "Otros cálculos dicen que sería más suave. No está cerrado.",
+   "start": 52.911,
+   "end": 56.53
+  },
+  {
+   "scene": "seva",
+   "text": "Y ojo: la Luna se aleja de verdad.",
+   "start": 56.81,
+   "end": 59.043
+  },
+  {
+   "scene": "cm",
+   "text": "Casi cuatro centímetros cada año.",
+   "start": 59.323,
+   "end": 61.697
+  },
+  {
+   "scene": "final",
+   "text": "Así que aprovecha, y mira hacia arriba.",
+   "start": 61.977,
+   "end": 64.337
+  }
+ ]
+}

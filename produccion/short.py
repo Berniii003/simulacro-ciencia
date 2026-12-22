@@ -26,13 +26,13 @@ def frame(t):
     lt = t - s["start"]
     fr = getattr(mod, "sc_" + s["scene"])(t, lt, s)
     # transición: destello corto en cada corte
-    if lt < 0.12 and s is not segs[0]: fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), 0.35 * (1 - lt / 0.12), 0)
+    if lt < 0.12 and s is not segs[0]: fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), getattr(mod, "FLASH", 0.35) * (1 - lt / 0.12), 0)
     fr = vert.vignette(fr); fr = vert.grain(fr, t, 3)
     ov.draw(fr, t, D)
     if t > D - END:  # tarjeta final
         k = vert.ramp(t, D - END, D - END + 0.3)
         r = vert.text_rgba(mod.ENDCARD, 64, vert.ARCH, vert.WHITE, 8, 900, ("SÍGUEME",))
-        vert.blit(fr, r[0], W / 2, 980, k)
+        vert.blit(fr, r[0], W / 2, getattr(mod, "ENDY", 980), k)
     return fr
 
 if __name__ == "__main__":

@@ -1,0 +1,131 @@
+{
+ "duration": 65.5915,
+ "cues": [
+  {
+   "scene": "casco",
+   "text": "Te quitas el casco en la Luna.",
+   "start": 0.15,
+   "end": 2.196
+  },
+  {
+   "scene": "reloj",
+   "text": "Te quedan unos diez segundos despierto.",
+   "start": 2.476,
+   "end": 5.034
+  },
+  {
+   "scene": "grito",
+   "text": "Primero, gritas… y no se oye nada.",
+   "start": 5.314,
+   "end": 7.569
+  },
+  {
+   "scene": "aire",
+   "text": "El aire se te escapa de golpe por la boca.",
+   "start": 7.849,
+   "end": 10.444
+  },
+  {
+   "scene": "aguanta",
+   "text": "¿Aguantar la respiración? Ni se te ocurra.",
+   "start": 10.724,
+   "end": 13.404
+  },
+  {
+   "scene": "pulmon",
+   "text": "El aire atrapado te rompería los pulmones.",
+   "start": 13.684,
+   "end": 16.28
+  },
+  {
+   "scene": "saliva",
+   "text": "Luego, la saliva te hierve en la lengua.",
+   "start": 16.56,
+   "end": 18.918
+  },
+  {
+   "scene": "presion",
+   "text": "No quema: sin presión, el agua hierve sola.",
+   "start": 19.198,
+   "end": 21.857
+  },
+  {
+   "scene": "camara",
+   "text": "En mil novecientos sesenta y seis le pasó a un ingeniero de la NASA.",
+   "start": 22.137,
+   "end": 26.311
+  },
+  {
+   "scene": "manguera",
+   "text": "Se le soltó la manguera del traje, en una cámara de vacío.",
+   "start": 26.591,
+   "end": 30.136
+  },
+  {
+   "scene": "desmayo",
+   "text": "Notó las burbujas… y se desmayó.",
+   "start": 30.416,
+   "end": 32.67
+  },
+  {
+   "scene": "vivo",
+   "text": "Vivió, porque le devolvieron el aire enseguida.",
+   "start": 32.95,
+   "end": 35.706
+  },
+  {
+   "scene": "hincha",
+   "text": "A ti nadie te ayuda. Y empiezas a hincharte.",
+   "start": 35.986,
+   "end": 39.008
+  },
+  {
+   "scene": "doble",
+   "text": "Hasta el doble de tu tamaño.",
+   "start": 39.288,
+   "end": 41.179
+  },
+  {
+   "scene": "piel",
+   "text": "Pero no explotas: la piel aguanta.",
+   "start": 41.459,
+   "end": 43.711
+  },
+  {
+   "scene": "hielo",
+   "text": "Tampoco te congelas como en las películas.",
+   "start": 43.991,
+   "end": 46.585
+  },
+  {
+   "scene": "termo",
+   "text": "En el vacío no hay aire que te robe el calor. Eres un termo.",
+   "start": 46.865,
+   "end": 50.502
+  },
+  {
+   "scene": "rescate",
+   "text": "Si te rescatan antes de noventa segundos, puedes salvarte.",
+   "start": 50.782,
+   "end": 54.443
+  },
+  {
+   "scene": "tarde",
+   "text": "A los dos minutos, casi seguro que no.",
+   "start": 54.723,
+   "end": 57.169
+  },
+  {
+   "scene": "causa",
+   "text": "Así que no te mata el frío: te mata quedarte sin oxígeno.",
+   "start": 57.449,
+   "end": 61.047
+  },
+  {
+   "scene": "final",
+   "text": "La próxima vez… piénsatelo antes de tocar el cierre.",
+   "start": 61.327,
+   "end": 64.712
+  }
+ ]
+}

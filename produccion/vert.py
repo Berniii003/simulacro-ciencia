@@ -159,6 +159,10 @@ def sfx_hit(seed=2):
     t = np.arange(int(0.5 * SR)) / SR
     return (np.sin(2 * np.pi * 70 * t) * np.exp(-t * 10) * 0.8).astype(np.float32)
 
+def sfx_pop(seed=3):
+    t = np.arange(int(0.12 * SR)) / SR
+    return (np.sin(2 * np.pi * (320 + 2600 * t) * t) * np.exp(-t * 38) * 0.55).astype(np.float32)
+
 def mix(voice_wav, D, events, out_wav, root=55.0, bed_gain=0.55):
     import soundfile as sf
     v, sr = sf.read(voice_wav, dtype="float32")
@@ -170,7 +174,8 @@ def mix(voice_wav, D, events, out_wav, root=55.0, bed_gain=0.55):
     env = env / (env.max() + 1e-9); duck = 1 - 0.65 * np.clip(env * 4, 0, 1)
     fx = np.zeros(N, np.float32)
     for t0, kind in events:
-        s = {"whoosh": sfx_whoosh(), "boom": sfx_boom(), "hit": sfx_hit()}[kind]
+        if not kind: continue
+        s = {"whoosh": sfx_whoosh(), "boom": sfx_boom(), "hit": sfx_hit(), "pop": sfx_pop()}[kind]
         i = int(t0 * SR); j = min(N, i + len(s)); fx[i:j] += s[:j - i]
     m = vo * 1.0 + bed * duck * bed_gain + fx * 0.45 * duck
     m = m / (np.abs(m).max() + 1e-9) * 0.89

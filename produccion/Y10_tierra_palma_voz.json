@@ -1,0 +1,125 @@
+{
+ "duration": 59.81275,
+ "cues": [
+  {
+   "scene": "mano",
+   "text": "Tienes la Tierra entera en la palma de la mano.",
+   "start": 0.15,
+   "end": 2.982
+  },
+  {
+   "scene": "canica",
+   "text": "Mide menos de dos centímetros: una canica.",
+   "start": 3.262,
+   "end": 6.028
+  },
+  {
+   "scene": "negra",
+   "text": "Y acabas de fabricar un agujero negro.",
+   "start": 6.308,
+   "end": 8.903
+  },
+  {
+   "scene": "tiron",
+   "text": "Mala idea tenerlo tan cerca.",
+   "start": 9.183,
+   "end": 11.223
+  },
+  {
+   "scene": "billones",
+   "text": "A un metro, tira de ti cuarenta billones de veces más que el suelo.",
+   "start": 11.503,
+   "end": 15.399
+  },
+  {
+   "scene": "adios",
+   "text": "No te daría tiempo ni a soltarlo.",
+   "start": 15.678,
+   "end": 17.816
+  },
+  {
+   "scene": "rebobina",
+   "text": "Rebobina. Esta vez, quédate en tu casa.",
+   "start": 18.096,
+   "end": 20.648
+  },
+  {
+   "scene": "suelo",
+   "text": "La Tierra se encoge, y te quedas sin suelo.",
+   "start": 20.928,
+   "end": 23.587
+  },
+  {
+   "scene": "igual",
+   "text": "A esa distancia te atrae igual que siempre.",
+   "start": 23.867,
+   "end": 26.697
+  },
+  {
+   "scene": "debajo",
+   "text": "Solo que ya no hay nada debajo.",
+   "start": 26.977,
+   "end": 29.068
+  },
+  {
+   "scene": "cae",
+   "text": "Así que caes.",
+   "start": 29.348,
+   "end": 30.453
+  },
+  {
+   "scene": "flota",
+   "text": "Y durante quince minutos no notas nada: flotas.",
+   "start": 30.733,
+   "end": 33.861
+  },
+  {
+   "scene": "estira",
+   "text": "Hasta que, a veinticinco kilómetros, empiezas a estirarte.",
+   "start": 34.141,
+   "end": 37.739
+  },
+  {
+   "scene": "decima",
+   "text": "Lo que queda dura una décima de segundo.",
+   "start": 38.019,
+   "end": 40.664
+  },
+  {
+   "scene": "luna",
+   "text": "¿Y la Luna? Ni se entera.",
+   "start": 40.944,
+   "end": 42.557
+  },
+  {
+   "scene": "orbita",
+   "text": "Sigue dando vueltas a la canica, tan tranquila.",
+   "start": 42.837,
+   "end": 45.795
+  },
+  {
+   "scene": "satelites",
+   "text": "Y los satélites, también.",
+   "start": 46.075,
+   "end": 47.796
+  },
+  {
+   "scene": "pesa",
+   "text": "Porque un agujero negro no es una aspiradora: solo pesa mucho.",
+   "start": 48.076,
+   "end": 52.012
+  },
+  {
+   "scene": "masa",
+   "text": "¿Podría pasar? No. A la Tierra le falta muchísima masa para hundirse sola.",
+   "start": 52.292,
+   "end": 56.933
+  },
+  {
+   "scene": "final",
+   "text": "Ya puedes abrir la mano.",
+   "start": 57.213,
+   "end": 58.933
+  }
+ ]
+}
