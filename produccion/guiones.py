@@ -1270,3 +1270,120 @@ MAGNETAR = dict(   # SIMULACRO · Short Y12 · arranque: objeto en marcha (la br
     text_tt="¿Y si un magnetar ocupara el lugar de la Luna? 🧲 Lo peor no sería su imán. #ciencia #espacio #magnetar #astronomia #parati",
     tags=["magnetar", "estrella de neutrones", "y si", "que pasaria si", "luna", "campo magnetico", "sgr 1806-20", "espacio", "astronomia", "ciencia", "simulacro"],
 )
+
+CINCOFINES = dict(   # SIMULACRO · largo L2 · 5 ESCENARIOS · arranque: escena cotidiana en marcha (la tostada) · estructura: ranking de destrucción que se da la vuelta por probabilidad · cada capítulo con un caso real
+    name="L2_cinco_fines", canal="simulacro",
+    lines=[
+        ("tostada", "Son las ocho de la mañana. Salta la tostada, humea el café… y ahí fuera, el universo tiene cinco formas de borrar la Tierra."),
+        ("tostada", "Una cae del cielo. Otra llega sin avisar, a la velocidad de la luz."),
+        ("lista", "Hoy las vamos a probar una a una, contigo y con tu vecina Marga en primera fila."),
+        ("lista", "Y ojo: no todas son igual de raras. Una de las cinco podría pasar mientras estás vivo. Al final te digo cuál."),
+        # 1 · asteroide
+        ("roca", "Primera forma: una roca del espacio."),
+        ("roca", "Chelyabinsk, Rusia. Quince de febrero de dos mil trece, nueve y veinte de la mañana."),
+        ("roca", "Una piedra de unos veinte metros, como un edificio de seis plantas, entra en el cielo a toda velocidad."),
+        ("destello", "Estalla a treinta kilómetros de altura con la energía de unas treinta bombas de Hiroshima."),
+        ("destello", "Durante un instante brilla más que el Sol. Y la gente hace lo que harías tú: correr a la ventana para mirar."),
+        ("cristal", "Ese fue el error. La onda expansiva todavía no había llegado."),
+        ("cristal", "Hemos hecho la cuenta: el sonido tarda, como poco, casi un minuto y medio en bajar treinta kilómetros."),
+        ("cristal", "Cuando por fin llega, revienta los cristales en la cara de los curiosos."),
+        ("cristal", "Mil quinientas personas acaban en el médico. Siete mil doscientos edificios, dañados."),
+        ("dino", "Y eso era una piedra de veinte metros. La que acabó con los dinosaurios medía unos diez kilómetros."),
+        ("dart", "Pero aquí viene lo bueno: es la única de las cinco que podemos parar."),
+        ("dart", "En septiembre de dos mil veintidós, la NASA estrelló a propósito una nave, DART, contra el asteroide Dimorfos."),
+        ("dart", "Su órbita duraba once horas y cincuenta y cinco minutos. Después del golpe, treinta y dos minutos menos."),
+        ("dart", "Por primera vez, movimos una roca del cielo. Si una viene a por nosotros con años de aviso, hay plan."),
+        ("dart", "Contra lo que viene después, no hay nave que valga."),
+        # 2 · estrella errante
+        ("rotonda", "Segunda forma: una estrella que se cuela en casa."),
+        ("rotonda", "Las estrellas no están quietas. El Sol y sus vecinas dan vueltas por la galaxia como coches en una rotonda gigante."),
+        ("rotonda", "Y a veces, una pasa demasiado cerca."),
+        ("scholz", "Hace setenta mil años, cuando ya había humanos como tú en la Tierra, pasó una."),
+        ("scholz", "La estrella de Scholz, una enana roja pequeñita, cruzó a solo cero coma ocho años luz del Sol."),
+        ("scholz", "Atravesó el borde de la nube de Oort, la nube de cometas helados que rodea el sistema solar."),
+        ("scholz", "Nadie la vio. Era cincuenta veces más débil de lo que alcanza el ojo humano. Salvo, quizá, cuando lanzaba una llamarada."),
+        ("nueces", "Y aquí se cae un mito: una estrella errante no tiene que chocar contra nosotros para hacernos daño."),
+        ("nueces", "Le basta con atravesar esa nube y sacudirla, como quien da una patada a un nogal."),
+        ("nueces", "Algunos cometas saldrían despedidos hacia dentro, hacia nosotros."),
+        ("gliese", "Y ya sabemos quién viene. Gliese setecientos diez, una estrella con algo más de la mitad de la masa del Sol."),
+        ("gliese", "Dentro de un millón trescientos mil años pasará a unas dieciséis mil veces la distancia de la Tierra al Sol. En plena nube de cometas."),
+        ("gliese", "Esa noche será el objeto más brillante y más rápido del cielo."),
+        ("orbita", "Hay algo aún más inquietante. En dos mil veinticuatro, Nathan Kaib y Sean Raymond estudiaron otra estrella que pasó hace dos coma ocho millones de años."),
+        ("orbita", "Según sus cálculos, si pasó lo bastante cerca, pudo empujar a los planetas gigantes… y ellos, poco a poco, cambiar la forma de la órbita de la Tierra."),
+        ("orbita", "Para arrancarnos del Sol de golpe, haría falta una estrella casi rozándolo. Y eso es rarísimo."),
+        ("orbita", "El problema de la tercera forma es que no avisa ni con un millón de años."),
+        # 3 · rayos gamma
+        ("faro", "Tercera forma: un disparo desde otra galaxia."),
+        ("faro", "Nueve de octubre de dos mil veintidós. Los detectores de varios satélites se ciegan a la vez."),
+        ("faro", "Es un estallido de rayos gamma: una estrella gigante que se hunde sobre sí misma y dispara dos chorros de energía, como un faro."),
+        ("boat", "Lo bautizan BOAT: el más brillante de todos los tiempos."),
+        ("boat", "Venía de casi dos mil millones de años luz. Salió cuando en la Tierra solo había seres de una sola célula."),
+        ("boat", "Y aun así, desde tan lejos, alteró la parte alta de nuestra atmósfera durante horas."),
+        ("ozono", "Ahora acércalo. Según un estudio de la NASA, uno a menos de seis mil años luz, apuntando hacia aquí, sería devastador."),
+        ("ozono", "Diez segundos de rayos gamma. Y en pocas semanas, hasta la mitad de la capa de ozono, destruida."),
+        ("ozono", "Sales a la calle un día normal y el sol te quema como nunca. Las cosechas se queman. Y la vida de la superficie del mar sufre."),
+        ("ozono", "Para recuperarse, la capa de ozono tardaría al menos cinco años."),
+        ("hipotesis", "Hay científicos que creen que esto ya pasó. Hace unos cuatrocientos cincuenta millones de años, una extinción mató a seis de cada diez invertebrados del mar."),
+        ("hipotesis", "Pero ojo: no hay pruebas directas. Es una hipótesis, y la explicación más aceptada es una glaciación brutal."),
+        ("hipotesis", "Hasta aquí, cosas que destruyen planetas. La cuarta destruye algo mucho más grande."),
+        # 4 · vacío
+        ("pelota", "Cuarta forma: el propio vacío."),
+        ("pelota", "Imagina el vacío como una pelota en un hoyo, en mitad de una ladera. Parece quieta. Pero quizá más abajo hay otro hoyo, más hondo."),
+        ("pelota", "La masa del bosón de Higgs, descubierto en el CERN en dos mil doce, sugiere que nuestro universo está justo así: en el hoyo de arriba."),
+        ("burbuja", "Si en algún punto el vacío cae al hoyo de abajo, nace una burbuja."),
+        ("burbuja", "Y esa burbuja crece a la velocidad de la luz, en todas direcciones."),
+        ("burbuja", "Dentro, las partículas se vuelven mucho más pesadas, y los átomos se desmoronan."),
+        ("aviso", "Lo peor es que no la verías venir. La luz que te avisaría viaja igual de rápido que la burbuja."),
+        ("aviso", "Estás desayunando con Marga… y al instante siguiente no hay ni desayuno, ni Marga, ni física como la conocemos."),
+        ("aviso", "Sin dolor. Sin tiempo para darte cuenta."),
+        ("vuelta", "Y aquí viene el giro de este vídeo. Hasta ahora te he ordenado las cinco formas de menos a más destructiva."),
+        ("vuelta", "Si las ordenas por probabilidad, la lista se da la vuelta."),
+        ("vuelta", "Los cálculos más recientes dicen que, en un trozo de universo enorme, esto pasaría de media una vez cada uno seguido de setecientos noventa ceros años."),
+        ("vuelta", "El universo tiene unos catorce mil millones de años. Es como temer un examen que cae dentro de más tiempo del que existe."),
+        ("vuelta", "Y aun eso depende de física que no conocemos. Puede que el hoyo de abajo ni exista."),
+        ("vuelta", "Lo más destructivo es lo menos probable. Y la última forma es justo al revés."),
+        # 5 · tormenta solar
+        ("interruptor", "Quinta forma: nuestra propia estrella."),
+        ("interruptor", "No va a borrar la Tierra. Va a borrar algo que das por hecho: la luz cuando pulsas el interruptor."),
+        ("telegrafo", "Septiembre de mil ochocientos cincuenta y nueve. Una tormenta solar golpea la Tierra."),
+        ("telegrafo", "Hay auroras hasta en Cuba. Los cables del telégrafo echan chispas, y algunas oficinas llegan a arder."),
+        ("telegrafo", "Entonces lo único enchufado era el telégrafo. Hoy lo es todo."),
+        ("quebec", "En marzo de mil novecientos ochenta y nueve, una tormenta mucho más floja dejó a oscuras Quebec, en Canadá."),
+        ("quebec", "Seis millones de personas, entre nueve y doce horas sin luz."),
+        ("quebec", "Y en mayo de dos mil veinticuatro, a lo mejor la viste tú: aquella noche hubo auroras en el cielo de España."),
+        ("julio", "Pero lo más cerca que hemos estado de otro Carrington fue el veintitrés de julio de dos mil doce."),
+        ("julio", "El Sol lanzó una nube gigante de plasma justo por el camino que sigue la Tierra en su órbita."),
+        ("julio", "Si hubiera salido una semana antes, nos habría dado de lleno."),
+        ("apagon", "Imagina que nos da. Transformadores quemados. Sin luz, sin cobertura, y el congelador goteando en la cocina."),
+        ("apagon", "La Academia Nacional de Ciencias de Estados Unidos calculó que el golpe podría superar los dos billones de dólares."),
+        ("riesgo", "Y llegamos a la pregunta del principio: ¿cuál de las cinco podría pasar de verdad?"),
+        ("riesgo", "El físico Pete Riley calculó un doce por ciento de que una tormenta como la de Carrington nos golpee en una década."),
+        ("riesgo", "Otros científicos, con otros métodos, creen que es bastante menos. Nosotros no nos atrevemos a dar una cifra exacta."),
+        ("riesgo", "Pero de las cinco, es la única que se mide en décadas, y no en millones de años."),
+        ("riesgo", "Y no te borraría a ti. Te dejaría a oscuras, mirando las auroras más bonitas de tu vida."),
+        # cierre
+        ("ventana", "Así que, de las cinco formas de borrar la Tierra, la que hay que vigilar no viene de otra galaxia. Sale cada mañana por tu ventana."),
+        ("ventana", "Y si quieres algo extremo de verdad: el martes aterrizas en una estrella de neutrones, donde un terrón pesa como una montaña."),
+    ],
+    titles_yt="5 formas en que el universo podría borrar la Tierra",
+    desc_yt=("Chelyabinsk (Rusia, 2013), la estrella de Scholz, el estallido de rayos gamma BOAT (2022), la burbuja de vacío del bosón de Higgs y la tormenta solar de Carrington (1859): "
+             "cinco formas en que el universo podría borrar la Tierra, ordenadas de menos a más destructiva… y por qué, si las ordenas por probabilidad, la lista se da la vuelta.\n\n"
+             "Cálculo propio: el meteoro de Chelyabinsk estalló a unos 30 km de altura; el sonido viaja a unos 343 m/s, así que la onda tarda como mínimo 30.000 / 343 ≈ 87 s "
+             "(casi un minuto y medio) en llegar al suelo: tiempo de sobra para asomarse a la ventana. Sobre la tormenta solar, dos estimaciones no coinciden (Riley: 12 % por década; otros autores, bastante menos): "
+             "no damos una cifra, pero es la única de las cinco cuyo riesgo se mide en décadas.\n\n"
+             "Fuentes:\n"
+             "· The Planetary Society: What was the Chelyabinsk meteor event? (20 m, 500 kt, 1.500 heridos, 7.200 edificios)\n"
+             "· NASA (11/10/2022): NASA confirms DART mission impact changed asteroid's motion in space (de 11 h 55 min a 11 h 23 min)\n"
+             "· Universidad de Rochester / Mamajek et al. (2015): A close call of 0.8 light years (estrella de Scholz)\n"
+             "· ESA Gaia (2017): Close encounters of the stellar kind (Gliese 710, dentro de 1,3 millones de años, a ~16.000 UA)\n"
+             "· Kaib y Raymond (2024), The Astrophysical Journal Letters: Passing stars as an important driver of paleoclimate and the Solar System's orbital evolution\n"
+             "· ESA (14/11/2023): Blast from the past: gamma-ray burst strikes Earth from distant exploding star (GRB 221009A)\n"
+             "· NASA / Melott et al. (2004): Did a gamma-ray burst initiate the late Ordovician mass extinction? (6.000 años luz, mitad del ozono)\n"
+             "· Quanta Magazine (2024): Vacuum of space to decay sooner than expected, but still not soon (10^790 años)\n"
+             "· NASA Science (2014): Near miss: the solar superstorm of July 2012 (Riley, 12 %; Academia Nacional de Ciencias, 2 billones de dólares)\n"
+             "· Astronomy: March 13, 1989, Quebec goes dark\n\n"
+             "#espacio #ciencia #findelmundo #asteroide #tormentasolar #simulacro"),
+    tags=["fin del mundo", "cómo podría acabar la Tierra", "qué pasaría si", "asteroide", "Chelyabinsk", "misión DART", "estrella errante",
+          "estrella de Scholz", "Gliese 710", "estallido de rayos gamma", "GRB 221009A", "BOAT", "decaimiento del vacío", "falso vacío",
+          "bosón de Higgs", "tormenta solar", "evento Carrington", "auroras en España", "espacio", "ciencia", "simulacro", "divulgación científica"],
+)

@@ -136,5 +136,22 @@ def gota_t(cr, x, y, e, expr="picaro"):
         c = (90, 200, 255); cr.move_to(0, -90); cr.curve_to(30, -40, 64, 0, 64, 30); cr.curve_to(64, 70, 34, 92, 0, 92); cr.curve_to(-34, 92, -64, 70, -64, 30); cr.curve_to(-64, 0, -30, -40, 0, -90); cr.close_path(); vol(cr, c, 8)
         ojos(cr, 0, 26, 18, expr, (-.6, -.4), 0, c); boca(cr, 0, 58, 15, expr, 0)
 
-TODAS = [cuerpo_extremos, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+def simulacro_cinco_fines(cr):
+    """SIM09 L2_cinco_fines: la Tierra rodeada por las cinco formas (roca, estrella errante, rayo gamma, burbuja de vacío) y el Sol, el único que sonríe."""
+    from lg_cinco_fines import asteroide, estrella_c, tierra_c, chorros
+    capa(cr, espacio, (30, 12, 100), (130, 40, 190), (255, 110, 160), 31)
+    cr.new_sub_path(); cr.arc(2050, 420, 420, 0, TAU); col(cr, (20, 240, 200), .9); cr.fill_preserve(); col(cr, BLANCO); cr.set_line_width(16); cr.stroke(); halo(cr, 2050, 420, 520, (150, 255, 230), .4)
+    chorros(cr, -40, 980, 1400, -.42, 0)
+    estrella_c(cr, 1500, 150, 90, (255, 90, 80), 0, "enfado")
+    asteroide(cr, 560, 170, 110, 0, "enfado", 1, 3.6)
+    X, Y = 990, 560
+    tierra_c(cr, X, Y, 270, 0, "panico", (.3, -.2), atm=1)
+    rotulo(cr, "¿CUÁL?", X, 170, 170, "simulacro", -.04, maxw=760)
+    estrella_c(cr, 1640, 820, 190, (255, 205, 40), 0, "picaro", mira=(-.6, -.2))
+    flecha(cr, 1330, 380, 1560, 620, .35, 56, AMARILLO)
+    dumi(cr, 330, 1000, 1.0, "panico", (.8, -.3), 0, traje="astro", casco=True, mi=(-230, -560), md=(230, -520), incl=-.06, sombra_=False)
+    rotulo(cr, "SIM 09", 1740, 92, 74, "simulacro", .02)
+    return "SIMULACRO_L2_cinco_fines_thumb"
+
+TODAS = [simulacro_cinco_fines, cuerpo_extremos, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]

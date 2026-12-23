@@ -467,3 +467,62 @@ def socavon(cr, y=None, semilla=18):
         halo(cr, vx, vy - 40 * u, 220 * u, (255, 190, 90), .8); caja(cr, vx - 12 * u, vy - 30 * u, 24 * u, 60 * u, 6); vol(cr, BLANCO, 5); elipse(cr, vx, vy - 48 * u, 9 * u, 18 * u); plano(cr, AMARILLO)
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (120, 50, 50), 10, som=0, brillo=False, d=.02)
     for i in range(26): elipse(cr, g.uniform(0, W), g.uniform(y + 30, H), 26, 14); vol(cr, (160, 80, 64), 5)
+
+# ---------- SIMULACRO (L2: 5 formas de borrar la Tierra) ----------
+def cocina_sim(cr, y=None, pared=(150, 70, 220), noche=False):
+    """SIMULACRO: cocina violeta con ventanal a la ciudad (de día o de noche), estantes, tostadora y mesa a la derecha."""
+    y = y or H * .74; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .35), pared, cla(pared, .25))
+    for i in range(-1, int(W / 96) + 2):
+        for j in range(int(y / 96) + 1): caja(cr, i * 96 + 5, j * 96 + 5, 86, 86, 10); plano(cr, BLANCO, 0, .1 if (i + j) % 2 else .04)
+    vx, vy, vw, vh = W * .36, y - 760 * u, 620 * u, 440 * u
+    caja(cr, vx - vw / 2 - 24, vy - 24, vw + 48, vh + 48, 16); vol(cr, (255, 236, 214), 10); caja(cr, vx - vw / 2, vy, vw, vh, 8); plano(cr, (24, 20, 96) if noche else (90, 200, 255), 7)
+    cr.save(); caja(cr, vx - vw / 2, vy, vw, vh, 8); cr.clip(); grad(cr, vy, vy + vh, *(((20, 16, 90), (90, 40, 170)) if noche else ((60, 160, 255), (200, 236, 255))))
+    if not noche: nube(cr, vx - 120 * u, vy + 90 * u, .7 * u); nube(cr, vx + 200 * u, vy + 150 * u, .5 * u)
+    g = np.random.default_rng(21)
+    for i in range(9): h = (120 + 160 * g.random()) * u; x = vx - vw / 2 + i * vw / 8 - 20; caja(cr, x, vy + vh - h, vw / 8 + 6, h + 20, 4); vol(cr, ((255, 120, 170), (80, 160, 255), (255, 190, 90))[i % 3], 5, brillo=False); [(caja(cr, x + 14, vy + vh - h + 20 + 46 * b, 16, 22, 3), plano(cr, (255, 226, 130) if noche else (220, 240, 255))) for b in range(int(h / (46 * u)))]
+    cr.restore(); linea(cr, [(vx, vy), (vx, vy + vh)], 22); linea(cr, [(vx, vy), (vx, vy + vh)], 10, (255, 236, 214))
+    for k in range(2): caja(cr, W * .66, y - (720 - 170 * k) * u, 520 * u, 22 * u, 6); vol(cr, MADERA, 7)
+    for i in range(5): c = ((255, 90, 120), (255, 200, 40), (60, 200, 200), (255, 140, 40), (120, 220, 90))[i]; caja(cr, W * .68 + i * 96 * u, y - 800 * u, 64 * u, 80 * u, 14); vol(cr, c, 7)
+    for i in range(4): elipse(cr, W * .70 + i * 120 * u, y - 590 * u, 42 * u, 40 * u); vol(cr, cla(((255, 90, 120), (60, 200, 200), (255, 200, 40), (150, 110, 255))[i], .2), 7)
+    caja(cr, -W, y - 230 * u, W * .78 + W, 230 * u, 10); vol(cr, (60, 190, 200), 10); caja(cr, -W, y - 262 * u, W * .8 + W, 40 * u, 10); vol(cr, (250, 240, 225), 8)
+    for i in range(3): caja(cr, 40 + i * 190 * u, y - 196 * u, 160 * u, 150 * u, 12); vol(cr, (90, 210, 220), 6); elipse(cr, 120 + i * 190 * u, y - 170 * u, 16, 8); plano(cr, BLANCO, 4)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (240, 200, 160), 9, som=0, brillo=False); damas(cr, y, (250, 226, 190), (220, 150, 190))
+def ciudad_nieve(cr, y=None, semilla=23):
+    """SIMULACRO: ciudad de bloques de colores un día de invierno: cielo azul pálido, tejados nevados, calle con nieve."""
+    y = y or H * .76; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (70, 140, 250), (140, 200, 255), (225, 240, 255)); [nube(cr, W * q, y * r, e * u, (250, 252, 255)) for q, r, e in ((.15, .2, 1.2), (.55, .12, .9), (.88, .28, 1.4))]
+    for k, (cc, h0) in enumerate((((150, 150, 230), 420), ((255, 140, 120), 300))):
+        x = -60 - 90 * k
+        while x < W + 60:
+            w = (180 + 80 * g.random()) * u; h = (h0 + 160 * g.random()) * u; c = mez(cc, ((60, 200, 200), (255, 200, 60), (120, 120, 255), (255, 110, 150))[int(g.random() * 4)], .45)
+            caja(cr, x, y - h + 40 * k, w - 12, h + 20, 6); vol(cr, c, 8, d=.05, brillo=False); caja(cr, x - 8, y - h + 40 * k - 16, w + 4, 30 * u, 14); vol(cr, (250, 252, 255), 7)
+            for a in range(max(1, int((w - 40) / (50 * u)))):
+                for b in range(int((h - 60) / (64 * u))): caja(cr, x + 22 * u + a * 50 * u, y - h + 40 * k + 40 * u + b * 64 * u, 28 * u, 36 * u, 4); plano(cr, (200, 236, 255) if (a + b) % 3 else (255, 236, 160), 4)
+            x += w
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (232, 240, 255), 9, som=0, brillo=False)
+    for i in range(16): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 30 + f * (H - y), 70 + 120 * f, 12 + 18 * f); plano(cr, (196, 210, 250), 0, .6)
+def pueblo_blanco(cr, y=None, semilla=25):
+    """SIMULACRO: pueblo de casas blancas y tejas rojas, de noche, con una aurora rosa y verde en el cielo (mayo de 2024 en España)."""
+    y = y or H * .74; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (20, 14, 80), (90, 40, 150), (200, 80, 160))
+    for k in range(4): suave(cr, [(-W * .1, y * (.15 + .08 * k)), (W * .25, y * (.05 + .1 * k)), (W * .55, y * (.3 + .06 * k)), (W * .85, y * (.1 + .08 * k)), (W * 1.1, y * (.2 + .08 * k)), (W * 1.1, y * (.32 + .08 * k)), (W * .85, y * (.24 + .08 * k)), (W * .55, y * (.42 + .06 * k)), (W * .25, y * (.18 + .1 * k)), (-W * .1, y * (.3 + .08 * k))]); plano(cr, ((255, 90, 190), (120, 255, 170), (255, 130, 220), (90, 220, 255))[k], 0, .26)
+    for i in range(110): r = 1.4 + 3 * g.random() ** 3; elipse(cr, g.random() * W, g.random() * y * .7, r, r); plano(cr, (255, 250, 230), 0, .8)
+    suave(cr, [(-W, 2 * H), (-.1 * W, y - 200 * u), (W * .3, y - 300 * u), (W * .6, y - 220 * u), (W * 1.1, y - 320 * u), (2 * W, 2 * H)]); vol(cr, (70, 50, 130), 8, d=.03, som=.3)
+    x = -40 * u
+    while x < W + 60:
+        w = (170 + 90 * g.random()) * u; h = (150 + 110 * g.random()) * u
+        caja(cr, x, y - h, w, h + 10, 4); vol(cr, (236, 232, 250), 7, d=.04); poli(cr, [(x - 14, y - h + 4), (x + w * .5, y - h - 60 * u), (x + w + 14, y - h + 4)]); vol(cr, (220, 90, 60), 7)
+        caja(cr, x + w * .5 - 22 * u, y - h * .62, 44 * u, 54 * u, 6); plano(cr, (255, 220, 130) if g.random() > .4 else (60, 50, 110), 5); x += w + 30 * u * g.random()
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (150, 110, 150), 9, som=0, brillo=False); damas(cr, y, (170, 130, 170), (130, 100, 150))
+def selva(cr, y=None, semilla=27):
+    """SIMULACRO: selva prehistórica con volcán humeante, helechos gigantes y cielo naranja."""
+    y = y or H * .76; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (255, 120, 90), (255, 180, 110), (255, 230, 170))
+    poli(cr, [(W * .55, y), (W * .72, y - 520 * u), (W * .8, y - 520 * u), (W * .98, y)]); vol(cr, (150, 80, 110), 9); caja(cr, W * .71, y - 540 * u, W * .1, 40 * u, 16); vol(cr, (255, 90, 40), 7)
+    for i in range(6): elipse(cr, W * .76 + 40 * math.sin(i) * u, y - (620 + 80 * i) * u, (60 + 20 * i) * u, (44 + 14 * i) * u); plano(cr, (200, 170, 190), 0, .55)
+    for k, c in enumerate(((60, 150, 90), (40, 180, 90))):
+        for i in range(12):
+            x = g.uniform(-.05, 1.05) * W; h = (240 + 220 * g.random()) * u * (1 - .3 * k)
+            linea(cr, [(x, y + 20), (x + 20, y - h)], 26, osc(c, .3)); [linea(cr, [(x + 20, y - h), (x + 20 + 150 * math.cos(a) * u, y - h + 90 * math.sin(a) * u)], 30, c, curva=False) for a in (-2.8, -2.2, -1.6, -1.0, -.4)]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (120, 170, 80), 9, som=0, brillo=False)
+    for i in range(20): f = g.random(); x = g.uniform(-.05, 1.05) * W; yy = y + 20 + f * (H - y); linea(cr, [(x, yy), (x + 30, yy - 40 - 50 * f)], 12, (60, 150, 70))
