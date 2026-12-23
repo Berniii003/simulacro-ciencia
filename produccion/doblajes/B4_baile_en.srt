@@ -1,72 +1,72 @@
 1
-00:00:00,150 --> 00:00:04,814
+00:00:00,170 --> 00:00:04,856
 Strasbourg, July fifteen eighteen. Your neighbor walks into the street to dance.
 
 2
-00:00:05,218 --> 00:00:08,073
+00:00:06,340 --> 00:00:09,450
 There's no music. She isn't smiling. And she can't stop.
 
 3
-00:00:08,452 --> 00:00:11,328
+00:00:10,502 --> 00:00:13,290
 The next day she's still going, her feet swollen and bleeding.
 
 4
-00:00:11,850 --> 00:00:13,874
+00:00:13,876 --> 00:00:15,842
 Within a week, more than thirty are dancing.
 
 5
-00:00:14,304 --> 00:00:16,590
+00:00:16,404 --> 00:00:18,791
 One chronicle speaks of four hundred in a month.
 
 6
-00:00:16,793 --> 00:00:19,522
+00:00:19,023 --> 00:00:21,855
 And the doctors? They say it's blood that runs too hot.
 
 7
-00:00:19,857 --> 00:00:22,050
+00:00:21,955 --> 00:00:24,115
 Their cure: dance even more, and sweat it out.
 
 8
-00:00:22,273 --> 00:00:24,470
+00:00:24,519 --> 00:00:26,588
 The city builds stages in the horse market.
 
 9
-00:00:25,427 --> 00:00:28,629
+00:00:27,540 --> 00:00:30,653
 And pays musicians with drums and flutes so no one stops.
 
 10
-00:00:29,003 --> 00:00:30,571
+00:00:31,264 --> 00:00:32,697
 But the cure makes the plague worse.
 
 11
-00:00:30,757 --> 00:00:35,552
+00:00:33,199 --> 00:00:37,620
 Today people repeat that fifteen died a day. No source from the time confirms it.
 
 12
-00:00:35,666 --> 00:00:40,864
+00:00:37,730 --> 00:00:43,092
 And it wasn't poisoned bread: that fungus cuts blood to the legs. You can't dance for days like that.
 
 13
-00:00:41,372 --> 00:00:45,817
+00:00:43,239 --> 00:00:47,584
 They'd lived through three years of hunger, and they believed in a curse: Saint Vitus.
 
 14
-00:00:46,254 --> 00:00:48,772
+00:00:47,899 --> 00:00:50,717
 What made them dance wasn't a drug. It was fear.
 
 15
-00:00:49,485 --> 00:00:51,084
+00:00:51,449 --> 00:00:52,929
 In the end, the city bans music.
 
 16
-00:00:51,822 --> 00:00:56,564
+00:00:53,554 --> 00:00:58,126
 And takes them to a shrine of Saint Vitus, with red shoes and a cross in their hands.
 
 17
-00:00:56,651 --> 00:00:58,339
+00:00:58,216 --> 00:00:59,936
 By September, the plague fades out.
 
 18
-00:00:58,536 --> 00:01:02,842
+00:01:00,556 --> 00:01:04,693
 So, if your neighbor starts dancing with no music… don't bring her a band.
 

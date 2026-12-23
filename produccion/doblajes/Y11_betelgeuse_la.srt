@@ -1,76 +1,76 @@
 1
-00:00:00,150 --> 00:00:02,617
+00:00:00,174 --> 00:00:02,641
 ¿Y si Betelgeuse explotara esta noche?
 
 2
-00:00:02,869 --> 00:00:05,592
+00:00:02,902 --> 00:00:05,625
 Es esa estrella roja, en el hombro de Orión.
 
 3
-00:00:05,698 --> 00:00:09,168
+00:00:05,911 --> 00:00:09,381
 El primer aviso te llegaría horas antes. Y no lo verías.
 
 4
-00:00:09,341 --> 00:00:12,891
+00:00:09,989 --> 00:00:13,389
 Una lluvia de neutrinos te atravesaría sin que notaras nada.
 
 5
-00:00:13,021 --> 00:00:17,515
+00:00:13,579 --> 00:00:18,201
 Bajo tierra, los detectores se volverían locos medio día antes que la luz.
 
 6
-00:00:17,667 --> 00:00:21,649
+00:00:18,334 --> 00:00:22,316
 Luego sales al balcón… y en Orión brilla una segunda media Luna.
 
 7
-00:00:21,736 --> 00:00:24,411
+00:00:23,226 --> 00:00:25,901
 Tanto que tu perro haría sombra a medianoche.
 
 8
-00:00:24,605 --> 00:00:27,840
+00:00:26,111 --> 00:00:29,427
 Y durante casi un año, la verías también de día.
 
 9
-00:00:27,971 --> 00:00:30,281
+00:00:29,597 --> 00:00:31,907
 ¿Corres a esconderte? No hace falta.
 
 10
-00:00:30,440 --> 00:00:34,932
+00:00:32,232 --> 00:00:36,342
 Para hacernos daño tendría que estar a menos de ciento sesenta años luz.
 
 11
-00:00:35,051 --> 00:00:36,857
+00:00:36,583 --> 00:00:38,264
 Está a más de quinientos.
 
 12
-00:00:36,979 --> 00:00:40,363
+00:00:38,415 --> 00:00:41,778
 Lo raro es otra cosa: no habría explotado esta noche.
 
 13
-00:00:40,558 --> 00:00:43,865
+00:00:41,861 --> 00:00:44,947
 Su luz tarda unos quinientos treinta años en llegar.
 
 14
-00:00:43,945 --> 00:00:47,052
+00:00:45,039 --> 00:00:47,997
 Explotó más o menos cuando Colón llegó a América.
 
 15
-00:00:47,183 --> 00:00:51,314
+00:00:48,127 --> 00:00:51,810
 ¿Y el apagón de dos mil diecinueve, cuando parecía que iba a estallar?
 
 16
-00:00:51,480 --> 00:00:54,580
+00:00:52,039 --> 00:00:55,139
 Era una nube de polvo que la propia estrella escupió.
 
 17
-00:00:54,685 --> 00:00:58,261
+00:00:55,469 --> 00:00:59,045
 Le pueden quedar cien mil años… o su luz ya viene de camino.
 
 18
-00:00:58,371 --> 00:01:01,521
+00:00:59,563 --> 00:01:02,713
 Sígueme: el próximo, un magnetar donde está la Luna.
 
 19
-00:01:01,610 --> 00:01:03,841
+00:01:03,485 --> 00:01:05,716
 Y esta noche, mira el hombro de Orión.
 

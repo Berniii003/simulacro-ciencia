@@ -1,113 +1,113 @@
 {
- "duration": 64.6172335600907,
+ "duration": 67.46181405895692,
  "cues": [
   {
    "scene": "deposito",
    "text": "Boston, enero de mil novecientos diecinueve. Al lado de tu calle revienta un depósito.",
-   "start": 0.15,
-   "end": 5.394
+   "start": 0.162,
+   "end": 5.9
   },
   {
    "scene": "ola",
    "text": "Una ola marrón más alta que una casa. Es melaza.",
-   "start": 5.674,
-   "end": 8.482
+   "start": 6.451,
+   "end": 9.573
   },
   {
    "scene": "banera",
    "text": "Casi nueve millones de litros: cincuenta y ocho mil bañeras.",
-   "start": 8.762,
-   "end": 12.264
+   "start": 10.263,
+   "end": 13.676
   },
   {
    "scene": "velocidad",
    "text": "Baja a cincuenta y cinco kilómetros por hora. Más rápido que Usain Bolt.",
-   "start": 12.544,
-   "end": 16.533
+   "start": 14.03,
+   "end": 17.814
   },
   {
    "scene": "tren",
    "text": "Dobla las vías del tren y arranca un cuartel de bomberos.",
-   "start": 16.813,
-   "end": 19.888
+   "start": 18.253,
+   "end": 20.73
   },
   {
    "scene": "altura",
    "text": "¿Cómo de alta? Unos dicen siete metros y medio; otros, cuatro y medio.",
-   "start": 20.168,
-   "end": 23.952
+   "start": 21.251,
+   "end": 25.123
   },
   {
    "scene": "almibar",
    "text": "Pero piensas: es almíbar. Se puede nadar.",
-   "start": 24.232,
-   "end": 26.645
+   "start": 25.51,
+   "end": 28.398
   },
   {
    "scene": "giro",
    "text": "Ese es el error.",
-   "start": 26.925,
-   "end": 27.664
+   "start": 28.888,
+   "end": 29.624
   },
   {
    "scene": "frio",
    "text": "Hace cinco grados, y con el frío se vuelve cuatro veces más espesa.",
-   "start": 27.944,
-   "end": 31.829
+   "start": 30.2,
+   "end": 33.94
   },
   {
    "scene": "atrapado",
    "text": "Cada vez que sacas una pierna, la otra se hunde más.",
-   "start": 32.109,
-   "end": 34.647
+   "start": 34.498,
+   "end": 37.238
   },
   {
    "scene": "caballos",
    "text": "Un periódico escribió que los caballos morían como moscas en papel matamoscas.",
-   "start": 34.927,
-   "end": 39.343
+   "start": 37.613,
+   "end": 41.485
   },
   {
    "scene": "bombero",
    "text": "Un bombero aguanta horas con la cabeza fuera… hasta que no puede más.",
-   "start": 39.623,
-   "end": 43.731
+   "start": 41.956,
+   "end": 45.446
   },
   {
    "scene": "balance",
    "text": "Mueren veintiuna personas y ciento cincuenta acaban heridas.",
-   "start": 44.011,
-   "end": 47.306
+   "start": 45.935,
+   "end": 48.858
   },
   {
    "scene": "pintura",
    "text": "Y el depósito ya goteaba: lo habían pintado de marrón para disimularlo.",
-   "start": 47.586,
-   "end": 51.848
+   "start": 49.251,
+   "end": 53.19
   },
   {
    "scene": "sabotaje",
    "text": "Culpó a un sabotaje. Los investigadores, a la empresa.",
-   "start": 52.128,
-   "end": 55.399
+   "start": 53.918,
+   "end": 57.143
   },
   {
    "scene": "mar",
    "text": "Las calles se limpian con agua del mar.",
-   "start": 55.679,
-   "end": 57.5
+   "start": 57.693,
+   "end": 59.263
   },
   {
    "scene": "final",
    "text": "¿Sobrevivirías? Solo si corres antes de que se enfríe.",
-   "start": 57.78,
-   "end": 60.724
+   "start": 59.922,
+   "end": 62.845
   },
   {
    "scene": "bucle",
    "text": "Y oye… ¿eso que cruje es el depósito de tu calle?",
-   "start": 61.004,
-   "end": 63.637
+   "start": 63.244,
+   "end": 66.404
   }
  ]
 }

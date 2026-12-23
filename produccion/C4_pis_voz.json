@@ -1,101 +1,101 @@
 {
- "duration": 64.46498866213152,
+ "duration": 68.23746031746032,
  "cues": [
   {
    "scene": "coche",
    "text": "Llevas tres horas en el coche y la próxima gasolinera está a cuarenta kilómetros.",
-   "start": 0.15,
-   "end": 4.942
+   "start": 0.152,
+   "end": 4.407
   },
   {
    "scene": "coche",
    "text": "Tu vejiga ya te ha avisado. Hace rato.",
-   "start": 5.222,
-   "end": 7.495
+   "start": 5.727,
+   "end": 8.68
   },
   {
    "scene": "vejiga",
    "text": "El primer aviso llega con unos doscientos mililitros: menos que un vaso.",
-   "start": 7.775,
-   "end": 11.799
+   "start": 9.531,
+   "end": 14.346
   },
   {
    "scene": "vejiga",
    "text": "Pero se estira hasta unos seiscientos: casi dos latas de refresco.",
-   "start": 12.079,
-   "end": 15.912
+   "start": 14.67,
+   "end": 18.348
   },
   {
    "scene": "vejiga",
    "text": "Cuanto más se llena, más fuerte grita.",
-   "start": 16.192,
-   "end": 18.349
+   "start": 18.916,
+   "end": 21.011
   },
   {
    "scene": "tycho",
    "text": "En mil seiscientos uno, el astrónomo Tycho Brahe no quiso dejar un banquete. Por educación.",
-   "start": 18.629,
-   "end": 23.741
+   "start": 21.742,
+   "end": 27.783
   },
   {
    "scene": "tycho",
    "text": "Murió días después. Y nació la leyenda de la vejiga que revienta.",
-   "start": 24.021,
-   "end": 27.597
+   "start": 28.07,
+   "end": 32.145
   },
   {
    "scene": "giro",
    "text": "Quienes estudiaron sus restos apuntan a la vejiga. Pero nadie puede probarlo.",
-   "start": 27.877,
-   "end": 32.286
+   "start": 32.38,
+   "end": 37.096
   },
   {
    "scene": "rotura",
    "text": "Lo que sí se sabe: una vejiga sana casi nunca revienta sola, sin un golpe.",
-   "start": 32.566,
-   "end": 36.803
+   "start": 37.235,
+   "end": 42.241
   },
   {
    "scene": "cerebro",
    "text": "El peligro de verdad es más silencioso. Está en tu cabeza.",
-   "start": 37.083,
-   "end": 40.575
+   "start": 42.592,
+   "end": 45.615
   },
   {
    "scene": "cerebro",
    "text": "Si ignoras los avisos a menudo, tu cerebro aprende a no escucharlos.",
-   "start": 40.855,
-   "end": 44.687
+   "start": 45.95,
+   "end": 49.686
   },
   {
    "scene": "cerebro",
    "text": "El aviso de los doscientos empieza a llegar a los cuatrocientos.",
-   "start": 44.967,
-   "end": 48.437
+   "start": 50.22,
+   "end": 53.192
   },
   {
    "scene": "estira",
    "text": "Y un músculo estirado una y otra vez se cansa: luego no se vacía del todo.",
-   "start": 48.717,
-   "end": 52.933
+   "start": 53.55,
+   "end": 57.194
   },
   {
    "scene": "bacterias",
    "text": "El pis que se queda dentro es una piscina para bacterias.",
-   "start": 53.213,
-   "end": 56.427
+   "start": 57.526,
+   "end": 60.266
   },
   {
    "scene": "porsiacaso",
    "text": "Ir siempre por si acaso tampoco ayuda: también la confunde.",
-   "start": 56.707,
-   "end": 59.942
+   "start": 60.412,
+   "end": 63.74
   },
   {
    "scene": "final",
    "text": "Cuarenta kilómetros. Y tu vejiga acaba de mandar otro aviso.",
-   "start": 60.222,
-   "end": 63.585
+   "start": 64.073,
+   "end": 67.263
   }
  ]
 }

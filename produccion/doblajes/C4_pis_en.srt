@@ -1,64 +1,64 @@
 1
-00:00:00,150 --> 00:00:05,040
+00:00:00,152 --> 00:00:05,159
 You've been in the car for three hours and the next gas station is forty kilometers away.
 
 2
-00:00:05,222 --> 00:00:07,669
+00:00:05,727 --> 00:00:08,238
 Your bladder already warned you. A while ago.
 
 3
-00:00:07,775 --> 00:00:11,996
+00:00:09,531 --> 00:00:13,904
 The first warning comes at about two hundred milliliters: less than a glass.
 
 4
-00:00:12,079 --> 00:00:15,836
+00:00:14,670 --> 00:00:18,427
 But it stretches up to about six hundred: almost two cans of soda.
 
 5
-00:00:16,192 --> 00:00:18,459
+00:00:18,916 --> 00:00:21,183
 The fuller it gets, the louder it screams.
 
 6
-00:00:18,629 --> 00:00:23,813
+00:00:21,742 --> 00:00:26,926
 In sixteen oh one, astronomer Tycho Brahe wouldn't leave a banquet. Out of politeness.
 
 7
-00:00:24,021 --> 00:00:27,790
+00:00:28,070 --> 00:00:32,235
 He died days later. And the legend of the bursting bladder was born.
 
 8
-00:00:27,877 --> 00:00:32,302
+00:00:32,380 --> 00:00:36,805
 The people who studied his remains point to the bladder. But nobody can prove it.
 
 9
-00:00:32,566 --> 00:00:36,981
+00:00:37,235 --> 00:00:41,882
 What we do know: a healthy bladder almost never bursts on its own, without a blow.
 
 10
-00:00:37,083 --> 00:00:39,774
+00:00:42,592 --> 00:00:45,283
 The real danger is quieter. It's in your head.
 
 11
-00:00:40,855 --> 00:00:44,735
+00:00:45,950 --> 00:00:49,830
 If you ignore the warnings often, your brain learns to stop listening.
 
 12
-00:00:44,967 --> 00:00:47,965
+00:00:50,220 --> 00:00:53,218
 The two hundred warning starts arriving at four hundred.
 
 13
-00:00:48,717 --> 00:00:52,959
+00:00:53,550 --> 00:00:57,356
 And a muscle stretched again and again gets tired: then it won't empty fully.
 
 14
-00:00:53,213 --> 00:00:56,541
+00:00:57,526 --> 00:01:00,449
 Pee that stays inside is a swimming pool for bacteria.
 
 15
-00:00:56,707 --> 00:01:00,068
+00:01:00,509 --> 00:01:03,870
 Always going just in case doesn't help either: it confuses it too.
 
 16
-00:01:00,222 --> 00:01:03,606
+00:01:04,073 --> 00:01:07,457
 Forty kilometers. And your bladder just sent another warning.
 

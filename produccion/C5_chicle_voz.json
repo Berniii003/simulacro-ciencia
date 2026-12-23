@@ -1,107 +1,107 @@
 {
- "duration": 64.57603174603175,
+ "duration": 63.61195011337868,
  "cues": [
   {
    "scene": "mito",
    "text": "Siete años: eso dicen que se queda un chicle en tu estómago.",
-   "start": 0.15,
-   "end": 3.47
+   "start": 0.157,
+   "end": 3.333
   },
   {
    "scene": "mito",
    "text": "Vamos a seguirlo, a ver si es verdad.",
-   "start": 3.75,
-   "end": 6.025
+   "start": 3.826,
+   "end": 5.405
   },
   {
    "scene": "traga",
    "text": "Tragas. En unos segundos baja por el esófago.",
-   "start": 6.305,
-   "end": 8.983
+   "start": 5.988,
+   "end": 8.915
   },
   {
    "scene": "estomago",
    "text": "Cae al estómago: un saco de ácido.",
-   "start": 9.263,
-   "end": 11.389
+   "start": 9.097,
+   "end": 11.409
   },
   {
    "scene": "estomago",
    "text": "El azúcar y el sabor se disuelven. La goma, no.",
-   "start": 11.669,
-   "end": 14.477
+   "start": 11.866,
+   "end": 14.978
   },
   {
    "scene": "goma",
    "text": "Puede llevar caucho butilo, el mismo de las cámaras de las bicis.",
-   "start": 14.757,
-   "end": 18.363
+   "start": 15.311,
+   "end": 18.292
   },
   {
    "scene": "goma",
    "text": "Y tu cuerpo no tiene ninguna herramienta para romperlo.",
-   "start": 18.643,
-   "end": 21.665
+   "start": 18.58,
+   "end": 21.13
   },
   {
    "scene": "giro",
    "text": "¿Entonces se queda ahí pegado siete años? Pues no.",
-   "start": 21.945,
-   "end": 24.839
+   "start": 21.591,
+   "end": 24.557
   },
   {
    "scene": "empuje",
    "text": "Tu estómago no lo digiere: lo empuja, como a las pieles del maíz.",
-   "start": 25.119,
-   "end": 28.779
+   "start": 24.87,
+   "end": 27.844
   },
   {
    "scene": "tiempo",
    "text": "En una o dos horas se vacía, y el chicle sigue el viaje.",
-   "start": 29.059,
-   "end": 32.081
+   "start": 28.675,
+   "end": 31.281
   },
   {
    "scene": "tiempo",
    "text": "Unos dos días después, sale. Casi intacto.",
-   "start": 32.361,
-   "end": 34.785
+   "start": 31.89,
+   "end": 34.938
   },
   {
    "scene": "medico",
    "text": "Una especialista de la Universidad Duke nunca ha visto en sus endoscopias un chicle olvidado.",
-   "start": 35.065,
-   "end": 40.242
+   "start": 35.305,
+   "end": 40.32
   },
   {
    "scene": "ninos",
    "text": "Pero en mil novecientos noventa y ocho, unos médicos describieron a tres niños con atascos de chicle.",
-   "start": 40.522,
-   "end": 46.457
+   "start": 40.696,
+   "end": 46.146
   },
   {
    "scene": "ninos",
    "text": "Dos se tragaban siempre los chicles que les daban como premio.",
-   "start": 46.737,
-   "end": 49.972
+   "start": 46.511,
+   "end": 49.329
   },
   {
    "scene": "bola",
    "text": "Se juntaron en una bola pegajosa que hubo que sacar.",
-   "start": 50.252,
-   "end": 53.359
+   "start": 49.596,
+   "end": 52.39
   },
   {
    "scene": "monedas",
    "text": "Y a una niña de año y medio, un chicle le había pegado cuatro monedas en el esófago.",
-   "start": 53.639,
-   "end": 58.346
+   "start": 52.495,
+   "end": 56.699
   },
   {
    "scene": "final",
    "text": "El problema nunca fue uno: era tragarlos todos los días. ¿Siete años? Ni siete días.",
-   "start": 58.626,
-   "end": 63.696
+   "start": 57.034,
+   "end": 62.635
   }
  ]
 }

@@ -1,72 +1,72 @@
 1
-00:00:00,150 --> 00:00:05,104
+00:00:00,170 --> 00:00:05,153
 Estrasburgo, julio de mil quinientos dieciocho. Tu vecina sale a la calle a bailar.
 
 2
-00:00:05,218 --> 00:00:08,327
+00:00:06,340 --> 00:00:09,682
 No suena música. Ella no sonríe. Y no puede parar.
 
 3
-00:00:08,452 --> 00:00:11,766
+00:00:10,502 --> 00:00:13,742
 Al día siguiente sigue, con los pies hinchados y sangrando.
 
 4
-00:00:11,850 --> 00:00:14,142
+00:00:13,876 --> 00:00:16,264
 En una semana ya son más de treinta bailando.
 
 5
-00:00:14,304 --> 00:00:16,560
+00:00:16,404 --> 00:00:18,817
 Una crónica habla de cuatrocientos en un mes.
 
 6
-00:00:16,793 --> 00:00:19,733
+00:00:19,023 --> 00:00:21,743
 ¿Y los médicos? Dicen que es sangre demasiado caliente.
 
 7
-00:00:19,857 --> 00:00:22,052
+00:00:21,955 --> 00:00:24,126
 Su remedio: que bailen más, hasta sudarla.
 
 8
-00:00:22,273 --> 00:00:25,184
+00:00:24,519 --> 00:00:27,273
 La ciudad monta tarimas en el mercado de los caballos.
 
 9
-00:00:25,427 --> 00:00:28,729
+00:00:27,540 --> 00:00:30,984
 Y paga a músicos con tambores y flautas para que nadie se pare.
 
 10
-00:00:29,003 --> 00:00:30,613
+00:00:31,264 --> 00:00:32,808
 Pero el remedio empeora la plaga.
 
 11
-00:00:30,757 --> 00:00:35,501
+00:00:33,199 --> 00:00:37,580
 Hoy se repite que morían quince al día. Ninguna fuente de la época lo confirma.
 
 12
-00:00:35,666 --> 00:00:41,115
+00:00:37,730 --> 00:00:42,810
 Tampoco fue pan envenenado: ese hongo corta la sangre de las piernas. Así no bailas días.
 
 13
-00:00:41,372 --> 00:00:46,115
+00:00:43,239 --> 00:00:47,587
 Venían de tres años de hambre, y creían en una maldición: la de San Vito.
 
 14
-00:00:46,254 --> 00:00:49,233
+00:00:47,899 --> 00:00:51,098
 Lo que les hacía bailar no era una droga. Era el miedo.
 
 15
-00:00:49,485 --> 00:00:51,606
+00:00:51,449 --> 00:00:53,454
 Al final, la ciudad prohíbe la música.
 
 16
-00:00:51,822 --> 00:00:56,413
+00:00:53,554 --> 00:00:57,881
 Y los lleva a un santuario de San Vito, con zapatos rojos y una cruz en la mano.
 
 17
-00:00:56,651 --> 00:00:58,366
+00:00:58,216 --> 00:01:00,002
 En septiembre, la plaga se apaga.
 
 18
-00:00:58,536 --> 00:01:03,378
+00:01:00,556 --> 00:01:05,395
 Así que, si tu vecina sale a bailar sin música… no le pongas una orquesta.
 

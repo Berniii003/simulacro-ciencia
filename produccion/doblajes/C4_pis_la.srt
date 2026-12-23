@@ -1,64 +1,64 @@
 1
-00:00:00,150 --> 00:00:03,913
+00:00:00,152 --> 00:00:03,915
 Tres horas en el auto, y la gasolinera a cuarenta kilómetros.
 
 2
-00:00:05,222 --> 00:00:07,640
+00:00:05,727 --> 00:00:08,145
 Tu vejiga ya te ha avisado. Hace rato.
 
 3
-00:00:07,775 --> 00:00:11,258
+00:00:09,531 --> 00:00:13,014
 Primer aviso: doscientos mililitros. Menos que un vaso.
 
 4
-00:00:12,079 --> 00:00:15,011
+00:00:14,670 --> 00:00:17,602
 Pero se estira hasta seiscientos: casi dos latas.
 
 5
-00:00:16,192 --> 00:00:18,238
+00:00:18,916 --> 00:00:20,962
 Cuanto más se llena, más grita.
 
 6
-00:00:18,629 --> 00:00:23,869
+00:00:21,742 --> 00:00:27,238
 En mil seiscientos uno, el astrónomo Tycho Brahe no quiso dejar un banquete. Por educación.
 
 7
-00:00:24,021 --> 00:00:27,683
+00:00:28,070 --> 00:00:31,967
 Murió días después. Y nació la leyenda de la vejiga que revienta.
 
 8
-00:00:27,877 --> 00:00:32,434
+00:00:32,380 --> 00:00:37,079
 Quienes estudiaron sus restos apuntan a la vejiga. Pero nadie puede probarlo.
 
 9
-00:00:32,566 --> 00:00:36,974
+00:00:37,235 --> 00:00:41,857
 Lo que sí se sabe: una vejiga sana casi nunca revienta sola, sin un golpe.
 
 10
-00:00:37,083 --> 00:00:40,724
+00:00:42,592 --> 00:00:45,806
 El peligro de verdad es más silencioso. Está en tu cabeza.
 
 11
-00:00:40,855 --> 00:00:44,837
+00:00:45,950 --> 00:00:50,081
 Si ignoras los avisos a menudo, tu cerebro aprende a no escucharlos.
 
 12
-00:00:44,967 --> 00:00:48,565
+00:00:50,220 --> 00:00:53,434
 El aviso de los doscientos empieza a llegar a los cuatrocientos.
 
 13
-00:00:48,717 --> 00:00:53,104
+00:00:53,550 --> 00:00:57,468
 Y un músculo estirado una y otra vez se cansa: luego no se vacía del todo.
 
 14
-00:00:53,213 --> 00:00:56,597
+00:00:57,528 --> 00:01:00,507
 El pis que se queda dentro es una piscina para bacterias.
 
 15
-00:00:56,707 --> 00:01:00,027
+00:01:00,567 --> 00:01:03,887
 Ir siempre por las dudas tampoco ayuda: también la confunde.
 
 16
-00:01:00,222 --> 00:01:03,900
+00:01:04,073 --> 00:01:07,751
 Cuarenta kilómetros. Y tu vejiga acaba de mandar otro aviso.
 

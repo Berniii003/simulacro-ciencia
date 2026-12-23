@@ -1,113 +1,113 @@
 {
- "duration": 63.91408163265306,
+ "duration": 65.5178231292517,
  "cues": [
   {
    "scene": "calle",
    "text": "Estrasburgo, julio de mil quinientos dieciocho. Tu vecina sale a la calle a bailar.",
-   "start": 0.15,
-   "end": 4.938
+   "start": 0.17,
+   "end": 5.658
   },
   {
    "scene": "calle",
    "text": "No suena música. Ella no sonríe. Y no puede parar.",
-   "start": 5.218,
-   "end": 8.172
+   "start": 6.34,
+   "end": 9.896
   },
   {
    "scene": "pies",
    "text": "Al día siguiente sigue, con los pies hinchados y sangrando.",
-   "start": 8.452,
-   "end": 11.57
+   "start": 10.502,
+   "end": 13.49
   },
   {
    "scene": "contagio",
    "text": "En una semana ya son más de treinta bailando.",
-   "start": 11.85,
-   "end": 14.024
+   "start": 13.876,
+   "end": 16.241
   },
   {
    "scene": "cuatrocientos",
    "text": "Una crónica habla de cuatrocientos en un mes.",
-   "start": 14.304,
-   "end": 16.513
+   "start": 16.404,
+   "end": 18.524
   },
   {
    "scene": "medicos",
    "text": "¿Y los médicos? Dicen que es sangre demasiado caliente.",
-   "start": 16.793,
-   "end": 19.577
+   "start": 19.023,
+   "end": 21.564
   },
   {
    "scene": "medicos",
    "text": "Su remedio: que bailen más, hasta sudarla.",
-   "start": 19.857,
-   "end": 21.993
+   "start": 21.955,
+   "end": 24.141
   },
   {
    "scene": "tarima",
    "text": "La ciudad monta tarimas en el mercado de los caballos.",
-   "start": 22.273,
-   "end": 25.147
+   "start": 24.519,
+   "end": 27.229
   },
   {
    "scene": "musicos",
    "text": "Y paga a músicos con tambores y flautas para que nadie se pare.",
-   "start": 25.427,
-   "end": 28.723
+   "start": 27.54,
+   "end": 30.845
   },
   {
    "scene": "peor",
    "text": "Pero el remedio empeora la plaga.",
-   "start": 29.003,
-   "end": 30.477
+   "start": 31.264,
+   "end": 32.808
   },
   {
    "scene": "quince",
    "text": "Hoy se repite que morían quince al día. Ninguna fuente de la época lo confirma.",
-   "start": 30.757,
-   "end": 35.386
+   "start": 33.199,
+   "end": 37.31
   },
   {
    "scene": "pan",
    "text": "Tampoco fue pan envenenado: ese hongo corta la sangre de las piernas. Así no bailas días.",
-   "start": 35.666,
-   "end": 41.092
+   "start": 37.73,
+   "end": 42.894
   },
   {
    "scene": "miedo",
    "text": "Venían de tres años de hambre, y creían en una maldición: la de San Vito.",
-   "start": 41.372,
-   "end": 45.974
+   "start": 43.239,
+   "end": 47.332
   },
   {
    "scene": "miedo",
    "text": "Lo que les hacía bailar no era una droga. Era el miedo.",
-   "start": 46.254,
-   "end": 49.205
+   "start": 47.899,
+   "end": 50.99
   },
   {
    "scene": "prohibe",
    "text": "Al final, la ciudad prohíbe la música.",
-   "start": 49.485,
-   "end": 51.542
+   "start": 51.449,
+   "end": 53.139
   },
   {
    "scene": "santuario",
    "text": "Y los lleva a un santuario de San Vito, con zapatos rojos y una cruz en la mano.",
-   "start": 51.822,
-   "end": 56.371
+   "start": 53.554,
+   "end": 57.677
   },
   {
    "scene": "final",
    "text": "En septiembre, la plaga se apaga.",
-   "start": 56.651,
-   "end": 58.256
+   "start": 58.216,
+   "end": 60.058
   },
   {
    "scene": "bucle",
    "text": "Así que, si tu vecina sale a bailar sin música… no le pongas una orquesta.",
-   "start": 58.536,
-   "end": 63.034
+   "start": 60.556,
+   "end": 64.514
   }
  ]
 }
