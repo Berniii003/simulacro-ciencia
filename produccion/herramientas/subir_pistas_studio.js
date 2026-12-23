@@ -63,7 +63,7 @@ window.subir = async f => {
     const c = q('#choose-upload-file'); if (c) { c.click(); return 1; }
     const i = item('Subir archivo'); if (i) { i.click(); return 1; }
     // YouTube a veces abre el editor con una traducción automática: el archivo se sube desde el menú de tres puntos.
-    if (btn('Editar tiempos') && ++n % 4 == 0) { const m = [...document.querySelectorAll('#more-actions-menu')].filter(vis).pop(); if (m) m.click(); }
+    if ((btn('Editar tiempos') || btn('Editar como texto')) && ++n % 4 == 0) { const m = [...document.querySelectorAll('#more-actions-menu')].filter(vis).pop(); if (m) m.click(); }
     return 0;
   });
   await zz(1000); NF = f; (await has(() => btn('Continuar'))).click(); await zz(4000);
@@ -154,3 +154,20 @@ window.solotexto = (ls, base, sha, tit = {}) => lanza((async () => {
   }
   S.fin = 1;
 })());
+
+// Sustituye los subtítulos ya publicados de un idioma por <base>_<l>.srt, editándolos (no borra la pista).
+window.cambiasubs = (l, base, sha) => lanza((async () => {
+  const f = await baja(base, l, '.srt', sha); (await has(() => fila(l))).querySelector('button').click();
+  await has(() => q('#textbox')); await zz(2000); q('#language-details-more-options-button-subtitles').click();
+  (await has(() => item('Editar'))).click(); await has(() => btn('Editar tiempos') || btn('Editar como texto')); await zz(3000);
+  await subir(f); await zz(3000); S[l] = 'hecho'; S.fin = 1;
+})());
+// Sustituye la miniatura de un idioma. La vieja se borra de YouTube: solo con el visto bueno del dueño para ese vídeo.
+window.cambiamini = async (l, n, sha) => {
+  const r = await fetch(B + sha + '/videos/' + n + '.jpg'); if (!r.ok) throw Error(n + ' ' + r.status);
+  const f = new File([await r.blob()], n + '.jpg', { type: 'image/jpeg' }), bt = t => [...document.querySelectorAll('button')].filter(x => vis(x) && x.innerText.trim() == t).pop();
+  (await has(() => fila(l))).querySelector('button').click(); await has(() => q('#textbox')); await zz(2000);
+  (await has(() => bt('Eliminar'), 20)).click(); await has(() => !bt('Eliminar'), 20); await zz(1000);
+  NF = f; q('#language-details-text-button-localized-thumbnail').querySelector('button').click();
+  await has(() => bt('Eliminar')); await zz(1500); (await has(() => on('Actualizar'))).click(); await has(() => !q('#textbox')); await zz(2500); S[n] = 'hecho';
+};
