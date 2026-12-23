@@ -1,64 +1,64 @@
 1
-00:00:00,150 --> 00:00:04,919
+00:00:00,180 --> 00:00:04,356
 Cuarenta y cinco kilos de piedra a la espalda. Y subes una escalera a oscuras.
 
 2
-00:00:05,035 --> 00:00:06,864
+00:00:04,580 --> 00:00:06,498
 Y te quedan veinticuatro sacos más hoy.
 
 3
-00:00:06,959 --> 00:00:09,284
+00:00:06,940 --> 00:00:09,527
 Más de una tonelada al día: un auto pequeño.
 
 4
-00:00:09,488 --> 00:00:13,821
+00:00:10,044 --> 00:00:14,657
 Estás en Potosí, a más de cuatro mil metros: más arriba que el Teide.
 
 5
-00:00:13,922 --> 00:00:16,845
+00:00:15,295 --> 00:00:18,497
 Encima, el Cerro Rico: una montaña llena de plata.
 
 6
-00:00:17,063 --> 00:00:22,429
+00:00:18,993 --> 00:00:24,038
 Hacia mil seiscientos cincuenta presume de ciento sesenta mil vecinos: el doble que Madrid.
 
 7
-00:00:22,575 --> 00:00:28,156
+00:00:24,185 --> 00:00:29,635
 Tú no has venido por gusto. Es la mita: uno de cada siete hombres de tu pueblo, cada año.
 
 8
-00:00:28,285 --> 00:00:31,728
+00:00:30,187 --> 00:00:33,541
 Has llegado andando desde el lago Titicaca: dos meses de camino.
 
 9
-00:00:31,925 --> 00:00:35,981
+00:00:33,763 --> 00:00:37,677
 La plata se saca con mercurio, de otra mina aún peor: Huancavelica.
 
 10
-00:00:36,382 --> 00:00:39,577
+00:00:37,859 --> 00:00:41,116
 Pero mira alrededor: casi nadie está obligado como tú.
 
 11
-00:00:39,759 --> 00:00:45,924
+00:00:41,460 --> 00:00:46,956
 En mil seiscientos tres, de cincuenta y ocho mil indígenas trabajando, solo unos cinco mil eran de la mita.
 
 12
-00:00:46,399 --> 00:00:51,587
+00:00:47,296 --> 00:00:52,525
 Los demás cobraban sueldo, y muchos mitayos volvían en sus semanas libres… a cobrar.
 
 13
-00:00:51,909 --> 00:00:54,740
+00:00:52,746 --> 00:00:55,682
 A ti te tocaba lo que nadie quería. Y por menos dinero.
 
 14
-00:00:54,845 --> 00:00:58,085
+00:00:56,126 --> 00:00:59,572
 ¿Cuántos murieron? Los historiadores todavía lo discuten.
 
 15
-00:00:58,292 --> 00:00:59,923
+00:00:59,749 --> 00:01:01,474
 Y la mita duró dos siglos y medio.
 
 16
-00:01:00,109 --> 00:01:03,549
+00:01:01,901 --> 00:01:05,390
 Respira, si el aire te llega. Quedan veinticuatro sacos.
 

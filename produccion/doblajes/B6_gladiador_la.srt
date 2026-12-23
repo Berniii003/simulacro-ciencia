@@ -1,68 +1,68 @@
 1
-00:00:00,150 --> 00:00:03,697
+00:00:00,173 --> 00:00:03,898
 Pulgar abajo: así crees que moría un gladiador en el Coliseo.
 
 2
-00:00:03,939 --> 00:00:08,085
+00:00:04,378 --> 00:00:08,063
 Esa imagen salió de un cuadro pintado en mil ochocientos setenta y dos.
 
 3
-00:00:08,362 --> 00:00:12,354
+00:00:08,356 --> 00:00:12,251
 Nadie sabe qué gesto pedía la muerte. Quizá era el pulgar arriba.
 
 4
-00:00:12,442 --> 00:00:16,368
+00:00:12,498 --> 00:00:16,477
 Ahora sales tú a la arena. Y tienes un secreto: eres carísimo.
 
 5
-00:00:16,554 --> 00:00:20,966
+00:00:17,200 --> 00:00:22,052
 Tu dueño te alquila. Si mueres, el que paga el espectáculo tiene que pagarte entero.
 
 6
-00:00:21,256 --> 00:00:26,251
+00:00:22,621 --> 00:00:27,133
 Te cuidan como a un atleta: el gran médico Galeno aprendió curando gladiadores.
 
 7
-00:00:26,352 --> 00:00:29,207
+00:00:27,328 --> 00:00:30,159
 ¿Y qué comes? Nada de chuletones: cebada y habas.
 
 8
-00:00:29,326 --> 00:00:31,044
+00:00:31,488 --> 00:00:33,075
 Los llamaban «comedores de cebada».
 
 9
-00:00:31,366 --> 00:00:33,942
+00:00:33,595 --> 00:00:36,112
 Y después de entrenar, bebes ceniza de plantas.
 
 10
-00:00:34,082 --> 00:00:38,151
+00:00:36,755 --> 00:00:40,724
 En Éfeso, los huesos de un cementerio de gladiadores aún lo delatan.
 
 11
-00:00:38,317 --> 00:00:40,484
+00:00:40,854 --> 00:00:43,486
 ¿Pero sobrevives al combate? Casi siempre, sí.
 
 12
-00:00:40,875 --> 00:00:46,018
+00:00:43,695 --> 00:00:48,055
 Los historiadores calculan que muere alguien en uno de cada cinco combates, o de cada diez.
 
 13
-00:00:46,316 --> 00:00:49,252
+00:00:48,328 --> 00:00:51,124
 Lo normal es que el que cae levante un dedo y pida clemencia.
 
 14
-00:00:49,508 --> 00:00:52,830
+00:00:51,288 --> 00:00:54,625
 La trampa no es un combate. Es pelear año tras año.
 
 15
-00:00:52,918 --> 00:00:57,582
+00:00:54,968 --> 00:00:59,600
 Con una muerte de cada nueve, tras diez combates solo uno de cada tres sigue vivo.
 
 16
-00:00:57,703 --> 00:01:00,029
+00:00:59,746 --> 00:01:01,735
 Muchos no pasaban de los veinticinco años.
 
 17
-00:01:00,148 --> 00:01:03,626
+00:01:02,113 --> 00:01:05,470
 Así que, si caes, levanta el dedo. Y olvídate del pulgar.
 
