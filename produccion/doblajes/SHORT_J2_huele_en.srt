@@ -1,48 +1,44 @@
 1
-00:00:00,060 --> 00:00:02,165
+00:00:00,110 --> 00:00:02,215
 You punch through the ammonia layer.
 
 2
-00:00:03,369 --> 00:00:06,201
+00:00:02,609 --> 00:00:05,441
 Below, everything turns brown, ochre, dirty.
 
 3
-00:00:06,322 --> 00:00:08,217
+00:00:05,562 --> 00:00:07,457
 It's ammonium hydrosulfide.
 
 4
-00:00:08,285 --> 00:00:13,166
+00:00:07,525 --> 00:00:12,096
 If you could smell it through your helmet, it would smell of rotten eggs… and urine.
 
 5
-00:00:13,628 --> 00:00:15,604
+00:00:12,248 --> 00:00:14,224
 Up close, Jupiter stinks.
 
 6
-00:00:16,202 --> 00:00:17,476
+00:00:14,822 --> 00:00:16,096
 The light goes out.
 
 7
-00:00:17,684 --> 00:00:19,980
+00:00:16,304 --> 00:00:18,600
 The Sun disappears completely.
 
 8
-00:00:20,074 --> 00:00:25,911
+00:00:18,694 --> 00:00:24,105
 You're a hundred kilometers below the clouds we see from outside, and everything is darkness…
 
 9
-00:00:27,206 --> 00:00:29,012
+00:00:24,266 --> 00:00:26,072
 until the sky cracks open.
 
 10
-00:00:29,126 --> 00:00:29,949
+00:00:26,186 --> 00:00:27,009
 Lightning.
 
 11
-00:00:30,411 --> 00:00:32,056
+00:00:27,471 --> 00:00:29,116
 And not just any lightning.
-
-12
-00:00:32,383 --> 00:00:35,981
-Simulation saved. Subscribe for the next fall.
 
