@@ -1,328 +1,328 @@
 1
-00:00:00,150 --> 00:00:03,221
+00:00:00,177 --> 00:00:03,248
 You're about to be dropped in five places your body shouldn't be.
 
 2
-00:00:04,518 --> 00:00:11,599
+00:00:04,957 --> 00:00:12,552
 Forty below. Fifty degrees. A hundred meters under the sea. The top of Everest. And three days without a drop of water.
 
 3
-00:00:11,738 --> 00:00:17,077
+00:00:15,150 --> 00:00:20,489
 In each one, your body has a secret plan to hold on. And an exact point where it gives up.
 
 4
-00:00:17,813 --> 00:00:22,586
+00:00:21,704 --> 00:00:26,477
 And at the end, I'll tell you who survived one of them six times longer than the books say.
 
 5
-00:00:23,567 --> 00:00:29,590
+00:00:27,917 --> 00:00:33,940
 First place: forty below. You step out in your pajamas for the paper… and the door shuts behind you.
 
 6
-00:00:30,552 --> 00:00:36,617
+00:00:34,244 --> 00:00:40,309
 In seconds you get goosebumps. Your body is trying to puff up fur you no longer have, like a scared cat.
 
 7
-00:00:38,312 --> 00:00:43,683
+00:00:41,141 --> 00:00:46,512
 Then it turns off the tap. The veins in your hands and feet narrow to keep the heat in your chest.
 
 8
-00:00:44,750 --> 00:00:50,927
+00:00:47,384 --> 00:00:53,561
 Your fingers go white. Your heart stays warm. It sacrifices the outside to save the inside.
 
 9
-00:00:51,293 --> 00:00:56,767
+00:00:54,321 --> 00:00:59,795
 And you start shivering: muscles contracting nonstop, burning energy just to make heat.
 
 10
-00:00:57,596 --> 00:01:01,800
+00:00:59,895 --> 00:01:04,099
 As long as your core stays above thirty-two degrees, you shiver and you think.
 
 11
-00:01:02,838 --> 00:01:06,219
+00:01:05,148 --> 00:01:08,261
 Below that, something very strange happens: you stop shivering.
 
 12
-00:01:06,333 --> 00:01:11,978
+00:01:08,398 --> 00:01:13,919
 And that's not a good sign. You move clumsily, think foggily, and make bad choices without noticing.
 
 13
-00:01:12,173 --> 00:01:17,413
+00:01:14,066 --> 00:01:19,306
 Below twenty-eight degrees, your heart beats slow and weak, and a simple bump can throw it off.
 
 14
-00:01:18,751 --> 00:01:22,171
+00:01:20,833 --> 00:01:24,253
 But look what happened in Minnesota, in December nineteen eighty.
 
 15
-00:01:23,747 --> 00:01:31,256
+00:01:25,501 --> 00:01:33,010
 Jean Hilliard, nineteen, slid off the road at night, at almost thirty below, and walked about three kilometers to a friend's house.
 
 16
-00:01:32,930 --> 00:01:36,317
+00:01:34,251 --> 00:01:37,638
 She collapsed at the door. She lay there for hours in the snow.
 
 17
-00:01:36,978 --> 00:01:42,098
+00:01:39,141 --> 00:01:44,261
 In the morning, her friend found her stiff as a board. But little bubbles were coming out of her nose.
 
 18
-00:01:43,047 --> 00:01:47,593
+00:01:46,467 --> 00:01:51,013
 Doctors even considered amputating her legs. By noon, she was talking.
 
 19
-00:01:48,930 --> 00:01:51,705
+00:01:51,540 --> 00:01:54,315
 She went home with blistered toes. Nothing more.
 
 20
-00:01:53,319 --> 00:01:58,148
+00:01:56,663 --> 00:02:02,036
 The cold almost killed her… and at the same time it slowed her down inside, like hibernation.
 
 21
-00:01:58,221 --> 00:02:03,746
+00:02:02,170 --> 00:02:07,695
 That's why emergency rooms have a famous saying: nobody is dead until they're warm and dead.
 
 22
-00:02:04,743 --> 00:02:07,436
+00:02:08,202 --> 00:02:10,895
 But the second place doesn't chill you. It cooks you.
 
 23
-00:02:07,800 --> 00:02:12,656
+00:02:12,578 --> 00:02:17,434
 Second place: fifty degrees. Like the air that hits your face when you open the oven.
 
 24
-00:02:13,064 --> 00:02:18,758
+00:02:18,299 --> 00:02:23,993
 Your body has a trick for that: sweat. Every drop that evaporates takes heat away from your skin.
 
 25
-00:02:19,139 --> 00:02:26,121
+00:02:25,977 --> 00:02:33,237
 That's why humidity changes everything. If the air is already soaked, sweat won't dry. It drips… and cools nothing.
 
 26
-00:02:26,255 --> 00:02:34,784
+00:02:34,059 --> 00:02:42,588
 In seventeen seventy-five, in London, a doctor named Charles Blagden walked into a room heated to a hundred and twenty-seven degrees.
 
 27
-00:02:35,850 --> 00:02:37,299
+00:02:43,114 --> 00:02:44,563
 Hotter than boiling water.
 
 28
-00:02:38,341 --> 00:02:43,634
+00:02:45,784 --> 00:02:51,077
 He brought eggs and steaks to check the thermometer. The eggs came out hard in about twenty minutes.
 
 29
-00:02:45,205 --> 00:02:49,108
+00:02:52,351 --> 00:02:56,254
 One steak was cooked and almost dry. Blagden walked out alive.
 
 30
-00:02:49,616 --> 00:02:56,154
+00:02:56,702 --> 00:03:03,112
 The air was dry, his sweat evaporated, and he was one of the first to understand that sweating cools us down.
 
 31
-00:02:56,480 --> 00:03:03,260
+00:03:03,276 --> 00:03:09,437
 Now the twist. In twenty twenty-two, in Pennsylvania, twenty-four healthy young people were put in a chamber.
 
 32
-00:03:03,536 --> 00:03:08,173
+00:03:09,624 --> 00:03:13,712
 Each one swallowed a capsule with a sensor that measured their temperature inside.
 
 33
-00:03:08,920 --> 00:03:11,893
+00:03:13,862 --> 00:03:16,835
 And the heat and humidity were raised, little by little.
 
 34
-00:03:12,264 --> 00:03:17,810
+00:03:17,414 --> 00:03:22,960
 With the air saturated with water, their bodies lost control of heat at just thirty-one degrees.
 
 35
-00:03:18,622 --> 00:03:23,525
+00:03:23,512 --> 00:03:28,415
 Thirty-one. A summer scorcher, but with air so humid your sweat has nowhere to go.
 
 36
-00:03:24,869 --> 00:03:32,016
+00:03:30,490 --> 00:03:37,637
 If your core temperature shoots past forty, heatstroke hits: you get dizzy, confused, and your body loses control.
 
 37
-00:03:33,812 --> 00:03:39,173
+00:03:39,172 --> 00:03:43,922
 So what puts you in danger isn't just the number on the thermometer. It's the water in the air.
 
 38
-00:03:39,909 --> 00:03:44,019
+00:03:43,982 --> 00:03:48,093
 And in the third place, the problem is water too… but all of it on top of you.
 
 39
-00:03:44,884 --> 00:03:49,798
+00:03:48,525 --> 00:03:53,439
 Third place: a hundred meters under the sea. No tank. With a single breath of air.
 
 40
-00:03:50,339 --> 00:03:58,225
+00:03:53,959 --> 00:04:00,678
 Every ten meters, the water adds the weight of the whole atmosphere. At a hundred, you take eleven times the pressure of the beach.
 
 41
-00:03:58,347 --> 00:04:04,329
+00:04:00,799 --> 00:04:06,781
 Do the math on the palm of your hand: it's like having a small car on top, more than a thousand kilos.
 
 42
-00:04:04,743 --> 00:04:07,462
+00:04:07,607 --> 00:04:10,326
 Your lungs are balloons of air, so they get crushed.
 
 43
-00:04:08,362 --> 00:04:14,310
+00:04:10,772 --> 00:04:16,720
 The air that filled six liters at the beach fits in just over half a liter down there: a little water bottle.
 
 44
-00:04:15,461 --> 00:04:19,143
+00:04:17,239 --> 00:04:20,921
 And here your body pulls out a built-in plan: the diving reflex.
 
 45
-00:04:20,022 --> 00:04:26,665
+00:04:21,768 --> 00:04:28,411
 When your face goes in the water, your heart slows. In elite divers it has dropped to twenty or thirty beats a minute.
 
 46
-00:04:28,081 --> 00:04:32,179
+00:04:28,893 --> 00:04:32,991
 Your spleen squeezes like a sponge and releases more red blood cells.
 
 47
-00:04:32,556 --> 00:04:36,731
+00:04:33,084 --> 00:04:37,259
 And blood moves into your chest to fill the space the lungs leave behind.
 
 48
-00:04:37,627 --> 00:04:43,061
+00:04:38,817 --> 00:04:43,632
 That's how, in nineteen seventy-six, Jacques Mayol went down a hundred meters on one breath.
 
 49
-00:04:43,340 --> 00:04:47,052
+00:04:43,878 --> 00:04:47,590
 And in two thousand seven, Herbert Nitsch reached two hundred fourteen.
 
 50
-00:04:47,495 --> 00:04:50,809
+00:04:48,188 --> 00:04:51,617
 But the danger isn't at the bottom. It's almost at the top.
 
 51
-00:04:50,893 --> 00:04:58,682
+00:04:51,875 --> 00:04:59,664
 On the way up, your lungs expand again, the little oxygen left gets diluted… and in the last ten meters many people black out.
 
 52
-00:04:59,699 --> 00:05:03,438
+00:05:00,323 --> 00:05:04,062
 That's why competitions have safety divers waiting right there.
 
 53
-00:05:04,877 --> 00:05:09,007
+00:05:06,043 --> 00:05:10,722
 The fourth place is the opposite: you don't have too much pressure. You don't have enough.
 
 54
-00:05:09,203 --> 00:05:16,652
+00:05:11,739 --> 00:05:19,188
 Fourth place: the top of Everest, almost eight thousand eight hundred fifty meters. But you don't hike up: you're dropped there at once.
 
 55
-00:05:17,323 --> 00:05:22,861
+00:05:19,711 --> 00:05:25,249
 The air has so little pressure that each breath gives you about a third of the oxygen you get at home.
 
 56
-00:05:23,732 --> 00:05:30,242
+00:05:25,775 --> 00:05:31,831
 This already happened to someone. In eighteen seventy-five, three Frenchmen rose in a balloon called the Zénith.
 
 57
-00:05:31,150 --> 00:05:37,320
+00:05:32,060 --> 00:05:38,012
 They wanted to break the altitude record. They carried three small bags of oxygen, enough for an hour at most.
 
 58
-00:05:37,468 --> 00:05:41,316
+00:05:38,133 --> 00:05:41,981
 At eight thousand meters they already felt sick. And they kept climbing.
 
 59
-00:05:41,751 --> 00:05:48,736
+00:05:43,022 --> 00:05:50,007
 The most treacherous thing about lack of oxygen is that it doesn't hurt. You get slow, clumsy, and nothing seems to matter.
 
 60
-00:05:49,020 --> 00:05:50,326
+00:05:50,860 --> 00:05:52,166
 All three passed out.
 
 61
-00:05:50,936 --> 00:05:54,838
+00:05:53,788 --> 00:05:57,194
 Only Gaston Tissandier woke up in time to bring the balloon down.
 
 62
-00:05:55,155 --> 00:06:00,164
+00:05:57,395 --> 00:06:02,404
 His two companions, Sivel and Crocé-Spinelli, had died. He was left half deaf.
 
 63
-00:06:00,932 --> 00:06:05,195
+00:06:02,961 --> 00:06:07,224
 And here's the twist: if you climb slowly, over weeks, your body adapts.
 
 64
-00:06:06,366 --> 00:06:12,757
+00:06:08,051 --> 00:06:14,442
 You breathe deeper, your blood makes more red cells, and that's how some have reached the top without oxygen tanks.
 
 65
-00:06:13,977 --> 00:06:16,900
+00:06:15,316 --> 00:06:18,239
 The mountain is the same. What kills is the rush.
 
 66
-00:06:17,684 --> 00:06:22,353
+00:06:18,332 --> 00:06:23,001
 And the last place isn't extreme at all. It's an ordinary room. With no water.
 
 67
-00:06:22,991 --> 00:06:28,574
+00:06:23,272 --> 00:06:28,855
 Fifth place: three days without drinking. They say it's the most a person can last. Let's check.
 
 68
-00:06:29,714 --> 00:06:36,130
+00:06:31,062 --> 00:06:37,478
 Lose just two percent of your weight in water and thirst kicks in. Your kidneys start saving and your pee darkens.
 
 69
-00:06:37,504 --> 00:06:40,802
+00:06:38,271 --> 00:06:41,569
 Your blood gets thicker, and your heart beats faster to move it.
 
 70
-00:06:42,643 --> 00:06:49,843
+00:06:43,368 --> 00:06:50,568
 Around five percent, it's hard to think. Past seven, your body's salts go haywire and your kidneys start to suffer.
 
 71
-00:06:51,511 --> 00:06:57,877
+00:06:51,827 --> 00:06:58,193
 And the clock depends on the heat: in the sun and sweating, water escapes far faster than lying in the shade.
 
 72
-00:06:58,886 --> 00:07:02,659
+00:06:58,429 --> 00:07:02,202
 That's why the famous three-day rule isn't a law. It's an average.
 
 73
-00:07:03,421 --> 00:07:05,606
+00:07:03,516 --> 00:07:05,701
 And now, what I promised you at the start.
 
 74
-00:07:06,317 --> 00:07:14,250
+00:07:06,443 --> 00:07:14,376
 Austria, April first, nineteen seventy-nine. Andreas Mihavecz, eighteen, is a passenger in a car that crashes.
 
 75
-00:07:15,485 --> 00:07:21,263
+00:07:15,162 --> 00:07:20,940
 The police lock him in a basement cell. And each of the three officers thinks another one released him.
 
 76
-00:07:22,478 --> 00:07:25,065
+00:07:22,223 --> 00:07:24,965
 Nobody hears his screams. Nobody comes back.
 
 77
-00:07:25,225 --> 00:07:30,144
+00:07:25,096 --> 00:07:30,015
 They find him eighteen days later, close to death. He has lost twenty-four kilos.
 
 78
-00:07:30,639 --> 00:07:34,695
+00:07:31,115 --> 00:07:35,102
 How did he survive? With the water that condensed on the walls of the cell.
 
 79
-00:07:35,078 --> 00:07:41,108
+00:07:35,209 --> 00:07:41,239
 Guinness lists it as the record for survival without food or water: six times the three-day rule.
 
 80
-00:07:42,710 --> 00:07:47,892
+00:07:42,195 --> 00:07:47,377
 Although those drops on the wall were exactly what saved him. It took him weeks to recover.
 
 81
-00:07:49,127 --> 00:07:57,857
+00:07:49,878 --> 00:07:58,608
 Notice what the five places have in common. What saves you is almost never strength: it's time, and a way out for heat, air or water.
 
 82
-00:07:58,998 --> 00:08:07,060
+00:07:59,074 --> 00:08:07,136
 On Monday, another journey: you're shipwrecked in the middle of the ocean, surrounded by water everywhere… and you can't drink a single drop.
 

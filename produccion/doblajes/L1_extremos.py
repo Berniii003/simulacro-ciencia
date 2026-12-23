@@ -21,12 +21,12 @@ Sources:
 
 Chapters:
 0:00 Intro
-0:23 −40 °C
-2:07 50 °C
-3:44 100 meters under the sea
-5:09 The top of Everest
-6:22 Three days without water
-7:48 What saves you
+0:27 −40 °C
+2:12 50 °C
+3:48 100 meters under the sea
+5:11 The top of Everest
+6:23 Three days without water
+7:49 What saves you
 
 #humanbody #science #survival""")
 EN = """
@@ -114,6 +114,7 @@ Notice what the five places have in common. What saves you is almost never stren
 On Monday, another journey: you're shipwrecked in the middle of the ocean, surrounded by water everywhere… and you can't drink a single drop.
 """
 LA = {
+ 36: "Así que lo peligroso no es solo lo que marca el termómetro. Es el agua que hay en el aire.",
  4: "Primer sitio: cuarenta bajo cero. Sales en pijama a buscar el periódico… y la puerta se cierra detrás de ti.",
  14: "Jean Hilliard, diecinueve años, se salió del camino con el auto de noche, a casi treinta bajo cero, y caminó unos tres kilómetros hasta la casa de un amigo.",
  40: "Haz la cuenta sobre la palma de tu mano: es como tener encima un auto pequeño, de más de mil kilos.",
