@@ -923,6 +923,60 @@ CHICLE = dict(   # CUERPO EN JAQUE · Short C5 · arranque: mito (dato imposible
     text_tt="¿Qué le pasa a tu cuerpo si te tragas un chicle? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
 )
 
+ESTORNUDO = dict(   # CUERPO EN JAQUE · Short C6 · arranque: la pregunta (C4 escena, C5 mito) · estructura: mito desmontado + caso real · desenlace: se cura solo
+    name="C6_estornudo",
+    speed=0.99,   # voz de respaldo (sin la natural en esta sesión): 0,9 daba 67,9 s
+    hook="¿QUÉ LE PASA A TU CUERPO SI AGUANTAS UN ESTORNUDO?",
+    lines=[
+        ("pregunta", "¿Qué le pasa a tu cuerpo si aguantas un estornudo?"),
+        ("pica", "Te pica la nariz, coges aire… y en plena reunión te tapas nariz y boca."),
+        ("tapon", "Ese aire ya venía lanzado. Y le acabas de cerrar las dos salidas."),
+        ("mito", "Dicen que un estornudo sale a trescientos sesenta kilómetros por hora."),
+        ("mito", "Cuando lo grabaron con cámaras rápidas, iba a unos dieciséis. Como una bici."),
+        ("giro", "Así que el peligro no es la velocidad. Es la presión."),
+        ("veinte", "Con todo cerrado, la presión en tu garganta puede ser más de veinte veces mayor."),
+        ("coche", "En Escocia, un conductor con alergia lo aguantó justo así."),
+        ("cuello", "Notó un chasquido en el cuello, y se le empezó a hinchar."),
+        ("agujero", "Tenía un agujero de dos milímetros en la tráquea: el tubo por el que respiras."),
+        ("cura", "No hizo falta operar. En cinco semanas se había cerrado solo."),
+        ("otro", "Y no era el primero: en dos mil dieciocho, a otro hombre se le rompió la garganta igual."),
+        ("otro", "Pasó días sin poder tragar."),
+        ("raro", "Son casos rarísimos. Por eso salen en las revistas médicas."),
+        ("tapon2", "Lo que te hizo daño no fue el estornudo. Fue el tapón."),
+        ("final", "Los médicos lo dicen claro: no cierres las dos salidas. Y ahora… ¿te pica la nariz?"),
+    ],
+    titles_yt="¿Qué le pasa a tu cuerpo si aguantas un estornudo? 🤧 #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si aguantas un estornudo? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+)
+
+AGUA = dict(   # CUERPO EN JAQUE · Short C7 · arranque: la pregunta · estructura: mito desmontado + dos estudios que se contradicen + giro por dentro
+    name="C7_agua",
+    speed=1.02,   # voz de respaldo: 0,9 daba 69 s
+    hook="¿QUÉ LE PASA A TU CUERPO SI TE PASAS HORAS EN EL AGUA?",
+    lines=[
+        ("pregunta", "¿Qué le pasa a tu cuerpo si te pasas horas en el agua?"),
+        ("dedos", "Llevas media hora en la bañera y tus dedos parecen pasas."),
+        ("mito", "Te habrán dicho que la piel chupa agua y se hincha."),
+        ("giro", "Pues no. Es una orden de tus nervios."),
+        ("vasos", "Cierran los vasitos bajo la piel, y la yema se hunde en surcos."),
+        ("cortado", "Desde los años treinta se sabe: si el nervio de un dedo está cortado, no se arruga."),
+        ("cortado", "Por mucha agua que haya."),
+        ("para", "¿Y para qué querría tu cuerpo arrugarse a propósito?"),
+        ("canicas", "En dos mil trece, veinte voluntarios movieron canicas mojadas con los dedos arrugados."),
+        ("canicas", "Fueron más rápidos. Con las secas, no había diferencia."),
+        ("rueda", "Quizá los surcos echan el agua, como el dibujo de una rueda."),
+        ("duda", "Pero otro equipo lo repitió con cuarenta personas y no vio ninguna ventaja."),
+        ("duda", "Así que todavía no se sabe para qué sirve."),
+        ("dentro", "Por dentro pasa algo más raro."),
+        ("sangre", "El agua te aprieta las piernas y empuja la sangre hacia el pecho."),
+        ("rinon", "Tu corazón cree que te sobra líquido, y tus riñones fabrican más pis."),
+        ("seis", "En un experimento, tras horas en agua templada, orinaron seis veces más."),
+        ("final", "Así que, tras media hora en la bañera, no solo tus dedos te piden salir."),
+    ],
+    titles_yt="¿Qué le pasa a tu cuerpo si te pasas horas en el agua? 🛁 #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si te pasas horas en el agua? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+)
+
 BAILE = dict(   # BILLETE SOLO IDA · Estrasburgo, julio-septiembre de 1518
     name="B4_baile", canal="billete", speed=0.97,
     lines=[

@@ -1,0 +1,113 @@
+{
+ "duration": 64.68222222222222,
+ "cues": [
+  {
+   "scene": "pregunta",
+   "text": "¿Qué le pasa a tu cuerpo si te pasas horas en el agua?",
+   "start": 0.15,
+   "end": 3.066
+  },
+  {
+   "scene": "dedos",
+   "text": "Llevas media hora en la bañera y tus dedos parecen pasas.",
+   "start": 3.446,
+   "end": 6.724
+  },
+  {
+   "scene": "mito",
+   "text": "Te habrán dicho que la piel chupa agua y se hincha.",
+   "start": 7.004,
+   "end": 9.721
+  },
+  {
+   "scene": "giro",
+   "text": "Pues no. Es una orden de tus nervios.",
+   "start": 10.001,
+   "end": 12.163
+  },
+  {
+   "scene": "vasos",
+   "text": "Cierran los vasitos bajo la piel, y la yema se hunde en surcos.",
+   "start": 12.443,
+   "end": 15.7
+  },
+  {
+   "scene": "cortado",
+   "text": "Desde los años treinta se sabe: si el nervio de un dedo está cortado, no se arruga.",
+   "start": 15.98,
+   "end": 20.388
+  },
+  {
+   "scene": "cortado",
+   "text": "Por mucha agua que haya.",
+   "start": 20.668,
+   "end": 22.153
+  },
+  {
+   "scene": "para",
+   "text": "¿Y para qué querría tu cuerpo arrugarse a propósito?",
+   "start": 22.433,
+   "end": 25.306
+  },
+  {
+   "scene": "canicas",
+   "text": "En dos mil trece, veinte voluntarios movieron canicas mojadas con los dedos arrugados.",
+   "start": 25.686,
+   "end": 30.521
+  },
+  {
+   "scene": "canicas",
+   "text": "Fueron más rápidos. Con las secas, no había diferencia.",
+   "start": 30.801,
+   "end": 33.928
+  },
+  {
+   "scene": "rueda",
+   "text": "Quizá los surcos echan el agua, como el dibujo de una rueda.",
+   "start": 34.208,
+   "end": 37.486
+  },
+  {
+   "scene": "duda",
+   "text": "Pero otro equipo lo repitió con cuarenta personas y no vio ninguna ventaja.",
+   "start": 37.766,
+   "end": 41.968
+  },
+  {
+   "scene": "duda",
+   "text": "Así que todavía no se sabe para qué sirve.",
+   "start": 42.248,
+   "end": 44.651
+  },
+  {
+   "scene": "dentro",
+   "text": "Por dentro pasa algo más raro.",
+   "start": 44.931,
+   "end": 46.932
+  },
+  {
+   "scene": "sangre",
+   "text": "El agua te aprieta las piernas y empuja la sangre hacia el pecho.",
+   "start": 47.212,
+   "end": 50.682
+  },
+  {
+   "scene": "rinon",
+   "text": "Tu corazón cree que te sobra líquido, y tus riñones fabrican más pis.",
+   "start": 50.962,
+   "end": 54.958
+  },
+  {
+   "scene": "seis",
+   "text": "En un experimento, tras horas en agua templada, orinaron seis veces más.",
+   "start": 55.238,
+   "end": 59.562
+  },
+  {
+   "scene": "final",
+   "text": "Así que, tras media hora en la bañera, no solo tus dedos te piden salir.",
+   "start": 59.842,
+   "end": 63.802
+  }
+ ]
+}
