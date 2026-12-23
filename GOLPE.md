@@ -1,6 +1,8 @@
 # GOLPE MAESTRO (@golpemaestrotv): Shorts y largos de robos reales
 
-**Todo lo visual (animación y miniaturas) sigue ESTILO.md desde el 22/12/2026: léelo entero antes de dibujar. Si choca con este documento o con tu tarea, manda ESTILO.md.**
+**SHORTS: estética CLÁSICA, la de los ya publicados (G1 Mona Lisa y G2 Códice). El dueño, 23/12/2026: «de golpe maestro me gusta la estética de los shorts que están publicados, no me la cambies».** En los Shorts de este canal no se usa ESTILO.md ni nada de `vivo*.py`: manda la sección «Estética de los Shorts», también sobre la tarea que te ha llamado.
+
+**LARGOS y miniaturas: siguen ESTILO.md (estilo VIVO); léelo entero antes de dibujarlos.**
 
 **Lee también ORIGINALIDAD.md y cúmplelo: es lo que mantiene los canales monetizables. Si choca con este documento, manda ORIGINALIDAD.md.**
 
@@ -8,18 +10,19 @@
 
 Canal de robos reales. Tres productos:
 - **Serie en Blender** (documental neo-noir): la hace el dueño en su PC. Las tareas automáticas NO la tocan, y sus casos (Gardner 1990, México 1985) quedan reservados para ella.
-- **Largos en caricatura** (sección «Largos» de este documento): 2 a la semana, miércoles y domingo 21:00, 8–10 min, horizontal, mismo estilo y misma voz que los Shorts.
-- **Shorts**: 1 al día, 60–68 s, caricatura 2D. Empujan hacia los largos.
+- **Largos en caricatura** (sección «Largos» de este documento): 2 a la semana, miércoles y domingo 21:00, 8–10 min, horizontal, estilo VIVO (ESTILO.md) y misma voz que los Shorts.
+- **Shorts**: 1 al día, 60–68 s, caricatura 2D clásica. Empujan hacia los largos.
 
 Reglas del dueño: todo gratuito (nada de voces ni vídeo de pago) y voz distinta de la de los otros canales (`voz_golpe.py`; nunca `voz.py`).
 
-## Estilo
+## Estética de los Shorts (clásica, no se cambia)
+Ejemplos buenos: `g_monalisa.py` y `g_codice.py`, con sus vídeos `videos/GOLPE_G1_monalisa.mp4` y `videos/GOLPE_G2_codice.mp4`. `g_fortaleza.py` y `g_abuelos.py` están en estilo VIVO: NO los copies.
 Referencia: Shorts tipo «Comandante Porqué». Copiamos el formato, nunca sus dibujos, textos ni personajes.
-- Caricatura VIVO (ESTILO.md): volumen, colores saturados, escenarios llenos y personajes de cuerpo entero. `VIVO = True` en el módulo; dibujos con `vivo.py` y `vivo_fondos.py`.
+- Caricatura plana: cabezones de trazo negro grueso, gestos exagerados, colores vintage apagados, fondos sencillos y textura de papel. Paleta y dibujos en `golpe.py`. Sin `VIVO = True` y sin importar `vivo.py` ni `vivo_fondos.py`: nada de volumen, brillos ni colores saturados.
 - Mapas reales con flechas y fichas como puente entre escenas. Onomatopeyas, rótulos de fecha o nombre, sellos y bocadillos.
 - Un plano nuevo cada 1–2,5 s (32–38 por Short), siempre clavado a una palabra del guion. Efecto de sonido en cada corte.
 - Subtítulos automáticos de 1–3 palabras; las palabras de CLAVE salen en rojo o amarillo.
-- La mascota del canal es «El Maestro» (`maestro` en `vivo.py`): antifaz, bombín con cinta dorada y traje morado.
+- La mascota del canal es «El Maestro»: en los Shorts, `ladron` de `golpe.py` (antifaz y bombín con cinta dorada); en los largos, `maestro` de `vivo.py`.
 
 ## Guion (cumple también RETENCION.md)
 1. **Gancho:** «¿Por qué…?» chocante, en ≤ 14 palabras, con una imagen absurda en el primer fotograma.
@@ -35,9 +38,9 @@ Referencia: Shorts tipo «Comandante Porqué». Copiamos el formato, nunca sus d
 1. `bash setup.sh; export MODELS=$HOME/models`
 2. Guion en `produccion/guiones.py` como `MONALISA`: `name` "G<n>_<tema>", `lines` [(escena, frase[, pausa en s])], `titles_yt`. Deja 0,4–0,55 s de pausa tras las palabras que llevan sello o susto.
 3. `cd produccion && python3 voz_golpe.py CLAVE` (60–68 s).
-4. `produccion/g_<tema>.py` copiando la estructura de datos de `g_monalisa.py` (NAME, GIRO, CLAVE y PLANOS) más `VIVO = True`. Dibujos con `vivo.py` y `vivo_fondos.py` (ver `gol_delante` y `gol_huye` en `vivo_demo.py`); de `golpe.py`, solo los mapas. Añade a `vivo_fondos.py` lo nuevo que pueda servir otra vez. No recicles escenas enteras de otro Short.
-   - Lo importante entre y=200 y y=1420. Subtítulos en 1500. Nada relevante por debajo de 1560. Los rótulos no tapan caras.
-5. `python3 short_golpe.py g_<tema> cortes` (ningún plano < 0,55 s) y `python3 short_golpe.py g_<tema> stills` → mira `/tmp/<NAME>_sheet*.jpg` y corrige.
+4. `produccion/g_<tema>.py` copiando la estructura de `g_monalisa.py`: `from golpe import *`, NAME, GIRO, CLAVE y PLANOS, sin `VIVO`. Dibujos con `golpe.py` (`toon`, `ladron`, `room`, `rays`, `mapa`, `flecha`, `boom`, `stamp`, `plate`, `bubble`, `lupa`, `huella`, `papel`, `rejas`, `coche`, `barco`, `tren`…). Añade a `golpe.py` los objetos nuevos que puedan servir otra vez, con el mismo trazo. No recicles escenas enteras de otro Short.
+   - Lo importante entre y=250 y y=1250. Subtítulos en 1345. Nada relevante por debajo de 1560. Los rótulos no tapan caras.
+5. `python3 short_golpe.py g_<tema> cortes` (ningún plano < 0,55 s) y `python3 short_golpe.py g_<tema> stills` → mira `/tmp/<NAME>_sheet*.jpg` y corrige. Compáralas con un fotograma de `GOLPE_G2_codice.mp4`: tienen que parecer del mismo vídeo.
 6. `python3 short_golpe.py g_<tema>` → `videos/GOLPE_<NAME>.mp4` (~1 min de render).
 7. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md y súbelo en el mismo commit.
 8. Commit y push a `main`. URL: `https://raw.githubusercontent.com/Berniii003/simulacro-ciencia/main/videos/GOLPE_<NAME>.mp4`

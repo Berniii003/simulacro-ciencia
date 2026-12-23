@@ -1,5 +1,7 @@
 # ESTILO VIVO: animaciones y miniaturas de los 4 canales (OBLIGATORIO desde el 22/12/2026)
 
+**Excepción: los Shorts de GOLPE MAESTRO.** El dueño quiere que sigan con la estética de los ya publicados (23/12/2026: «no me la cambies»). Para esos Shorts (`g_<tema>.py`) no vale nada de este documento: sigue GOLPE.md, sección «Estética de los Shorts». Los largos y las miniaturas de GOLPE MAESTRO sí van en estilo VIVO.
+
 Lo pidió el dueño con una imagen de referencia: «vamos a hacer animaciones así a partir de ahora y con miniaturas de este palo, para todos los canales».
 **En todo lo visual manda este documento**, también sobre la tarea que te ha llamado y sobre AGENTS.md, LARGOS.md y GOLPE.md. Lo antiguo («anatomía plana sobre fondo oscuro», «grabado sepia», «espacio oscuro con ámbar», «colores vintage apagados») ya no se usa. En guion, voz, fuentes y monetización siguen mandando RETENCION.md y ORIGINALIDAD.md.
 
@@ -40,9 +42,9 @@ def reloj(cr, t, lt, d):           # crea sc_reloj. t = tiempo total, lt = dentr
         rey(cr, 540, 1390, 1.2, "agotado", (.5, 0), lt, organo="panico", incl=.05 * math.sin(lt * 2))
     rotulo(cr, "DÍA 11", 540, 270, 150, "cuerpo", -.03, lt / .3)
 ```
-**GOLPE MAESTRO** (`g_<tema>.py`, `gl_<tema>.py`): `VIVO = True`, `from vivo_fondos import *` y las mismas funciones `(cr, t, d)` en PLANOS. No uses `toon`, `ladron`, `room` ni `rays` de `golpe.py`. De ahí solo se aprovechan los mapas, y repintados con colores vivos.
+**GOLPE MAESTRO, solo largos** (`gl_<tema>.py`; los Shorts `g_<tema>.py` NO, ver la excepción de arriba): `VIVO = True`, `from vivo_fondos import *` y las mismas funciones `(cr, t, d)` en PLANOS. No uses `toon`, `ladron`, `room` ni `rays` de `golpe.py`. De ahí solo se aprovechan los mapas, y repintados con colores vivos.
 
-Medidas en vertical (1080×1920): suelo en y≈1230, pies en 1330–1410, protagonista a escala 1.1–1.4 (unos 640 px × escala; `rey` con corona, 830), rótulos en y 200–400, subtítulos automáticos en 1530 (GOLPE: 1500). En horizontal (1920×1080): suelo en 760–800, pies en 900–985, escala 1.1–1.3; libre abajo (120 px) y arriba a la derecha.
+Medidas en vertical (1080×1920): suelo en y≈1230, pies en 1330–1410, protagonista a escala 1.1–1.4 (unos 640 px × escala; `rey` con corona, 830), rótulos en y 200–400, subtítulos automáticos en 1530. En horizontal (1920×1080): suelo en 760–800, pies en 900–985, escala 1.1–1.3; libre abajo (120 px) y arriba a la derecha.
 
 ## Lo que ya hace el motor con `VIVO = True` (no lo repitas en las escenas)
 - Subtítulos de 1–3 palabras cortados con sentido, sincronizados con la voz y con la palabra activa en el color del canal. En GOLPE los colores siguen saliendo de `CLAVE`.
