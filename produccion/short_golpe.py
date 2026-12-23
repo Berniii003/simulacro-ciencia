@@ -131,9 +131,11 @@ if __name__ == "__main__":
         for k in range(0, len(ims), 18): cv2.imwrite(f"/tmp/{mod.NAME}_sheet{k // 18}.jpg", np.vstack([np.hstack(ims[i:i + 6]) for i in range(k, min(k + 18, len(ims)), 6)]), [1, 85])
         print("hojas", math.ceil(len(ims) / 18), "duración", D, "planos", len(SEG))
     else:
-        wav = f"/tmp/{mod.NAME}_mix.wav"; mezcla(wav); out = f"{HERE}/../videos/GOLPE_{mod.NAME}.mp4"
+        wav = f"/tmp/{mod.NAME}_mix.wav"; out = f"{HERE}/../videos/GOLPE_{getattr(mod, 'SALIDA', mod.NAME)}.mp4"; son = ["-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.5", "-ar", "44100"]
+        if hasattr(mod, "AUDIO"): wav, son = f"{HERE}/../videos/GOLPE_{mod.AUDIO}.mp4", ["-map", "0:v", "-map", "1:a", "-c:a", "copy"]   # redibujado: conserva la mezcla ya aprobada
+        else: mezcla(wav)
         p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "8M", "-bufsize", "8M",
-            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.5", "-ar", "44100", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+            "-pix_fmt", "yuv420p", *son, "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
         with Pool(4) as po:
             for b in po.imap(_raw, range(int(D * FPS)), chunksize=6): p.stdin.write(b)
         p.stdin.close(); p.wait(); print("listo", out, round(D, 1), "s", len(SEG), "planos")

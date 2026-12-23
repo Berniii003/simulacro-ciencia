@@ -62,3 +62,7 @@ Ejemplo completo: `BANCORIO` en `guiones.py` + `gl_bancorio.py`. Cumple RETENCIO
 Descripción del vídeo: gancho + qué está documentado y qué es leyenda + fuentes con enlace + #historia #robos #shorts.
 Subida: YouTube Studio en el PC del dueño (como CUERPO EN JAQUE), siempre con su OK en la oficina (channel "canal4").
 Perfil y banner: `marca/` (se regeneran con `produccion/marca_golpe.py`).
+
+
+## G3 y G4 en estética clásica (23/12)
+Por la norma de Miquel sobre la estética de los Shorts, `g_fortaleza_clasico.py` y `g_abuelos_clasico.py` redibujan los dos episodios con el mismo guion, cortes y audio. Salen en `videos/GOLPE_G3_fortaleza_clasico.mp4` y `videos/GOLPE_G4_abuelos_clasico.mp4`; las versiones VIVO se conservan sin `_clasico`. Pendiente de su OK para cambiarlas en YouTube. En `short_golpe.py`, `SALIDA` cambia el nombre del vídeo y `AUDIO` copia la mezcla de otro ya montado. Usar estos dos módulos como modelo de robos modernos.

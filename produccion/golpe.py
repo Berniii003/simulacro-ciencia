@@ -450,3 +450,38 @@ def equis(cr, x, y, t=1.0, s=1.0, c=RED):
     if t < 0: return
     with at(cr, x, y, s * lerp(2.2, 1, ease(t / .12)), .1):
         for ww, cc in ((52, INK), (34, c)): line(cr, [(-52, -52), (52, 52)], ww, cc); line(cr, [(52, -52), (-52, 52)], ww, cc)
+
+# ---------- robos modernos (Shorts G3 y G4) ----------
+def nubes(cr, t, y=260):
+    for x, dy, e in ((100, 40, 1.0), (640, -50, .8), (1150, 90, 1.1)): ell(cr, (x + t * 26) % 1400 - 150, y + dy, 115 * e, 40 * e); col(cr, WHITE, .85); cr.fill()
+def saco(cr, x, y, s=1.0, rot=0.0, c=(176, 140, 92)):
+    """Saco de tierra; (x,y) = base."""
+    with at(cr, x, y, s, rot):
+        ell(cr, 0, -146, 58, 26); ink(cr, (104, 72, 50), 7); cr.move_to(-62, -142); cr.curve_to(-120, -90, -104, 4, -70, 4); cr.line_to(70, 4); cr.curve_to(104, 4, 120, -90, 62, -142); cr.curve_to(30, -126, -30, -126, -62, -142); cr.close_path(); ink(cr, c, 8)
+        line(cr, [(-46, -96), (-56, -40)], 5, dark(c, .7)); line(cr, [(44, -100), (58, -36)], 5, dark(c, .7)); line(cr, [(-18, -60), (22, -60)], 5, dark(c, .7))
+def pala(cr, x, y, s=1.0, rot=0.0):
+    with at(cr, x, y, s, rot): line(cr, [(0, -170), (0, 60)], 30); line(cr, [(0, -170), (0, 60)], 16, WOOD); rr(cr, -40, -190, 80, 26, 10); ink(cr, WOOD, 7); poly(cr, [(-46, 50), (46, 50), (44, 130), (0, 178), (-44, 130)]); ink(cr, GREY, 8)
+def pico(cr, x, y, s=1.0, rot=0.0):
+    with at(cr, x, y, s, rot): line(cr, [(0, -120), (0, 140)], 30); line(cr, [(0, -120), (0, 140)], 16, WOOD); cr.move_to(-150, -70); cr.curve_to(-60, -150, 60, -150, 150, -70); cr.curve_to(60, -112, -60, -112, -150, -70); cr.close_path(); ink(cr, GREY, 8)
+def monton(cr, x, y, w=600, h=400, n=60, seed=5, k=1.0, c=(128, 164, 118), sim="$", s=.9):
+    """Montaña de billetes; (x,y) = centro de la base. k = 0–1 lo que ha crecido."""
+    R = np.random.default_rng(seed)
+    for i in range(int(n * k)): q = R.random(4); u = i / n; billete(cr, x + (q[0] - .5) * w * (1 - u * .85), y - 30 - u * h + q[1] * 26, s, (q[2] - .5) * 1.0, (c, light(c, .15), dark(c, .9))[i % 3], sim)
+def fajo(cr, x, y, s=1.0, rot=0.0, c=(128, 164, 118)):
+    with at(cr, x, y, s, rot): cr.rectangle(-80, -24, 160, 48); ink(cr, c, 7); [line(cr, [(-76, q), (76, q)], 2, dark(c, .7)) for q in (-10, 2, 13)]; cr.rectangle(-20, -26, 40, 52); ink(cr, BONE, 5)
+def auto(cr, x, y, s=1.0, c=RED, t=0.0, flip=False, abierto=False):
+    """Coche actual de lado; (x,y) = suelo bajo el centro. abierto = maletero levantado (a la izquierda)."""
+    with at(cr, x, y + 2 * math.sin(t * 34), sx=-s if flip else s, sy=s):
+        ell(cr, 0, 4, 250, 18); col(cr, INK, .25); cr.fill()
+        if abierto: poly(cr, [(-150, -150), (-236, -250), (-222, -262), (-128, -166)]); ink(cr, c, 8)
+        cr.move_to(-142, -120); cr.curve_to(-110, -210, -80, -222, 0, -222); cr.curve_to(70, -222, 100, -190, 140, -122); cr.close_path(); ink(cr, c, 9); poly(cr, [(-108, -128), (-76, -196), (-10, -200), (-10, -128)]); ink(cr, (168, 196, 200), 6); poly(cr, [(12, -128), (12, -200), (62, -188), (104, -128)]); ink(cr, (168, 196, 200), 6)
+        cr.move_to(-230, -44); cr.line_to(-228, -112); cr.curve_to(-200, -132, 120, -134, 150, -122); cr.curve_to(210, -110, 236, -92, 236, -44); cr.close_path(); ink(cr, c, 9); line(cr, [(0, -118), (0, -50)], 5); line(cr, [(18, -92), (48, -92)], 7); ell(cr, 220, -86, 12, 15); ink(cr, GOLD, 5); cr.rectangle(-232, -98, 16, 24); ink(cr, RED, 5)
+        for q in (-136, 138): ell(cr, q, -42, 44, 44); ink(cr, INK, 6); ell(cr, q, -42, 20, 20); ink(cr, GREY, 5)
+def rollo(cr, x, y, s=1.0, rot=0.0, c=(96, 140, 74)):
+    """Rollo de césped artificial."""
+    with at(cr, x, y, s, rot): rr(cr, -120, -44, 230, 88, 36); ink(cr, c, 8); [line(cr, [(-90 + i * 26, -20 + (i % 3) * 20), (-84 + i * 26, -34 + (i % 3) * 20)], 5, dark(c, .7)) for i in range(7)]; ell(cr, 106, 0, 24, 44); ink(cr, light(c, .3), 7); ell(cr, 106, 0, 10, 20); ink(cr, dark(c, .7), 5)
+def taladro(cr, x, y, s=1.0, rot=0.0, t=0.0):
+    """Taladro grande, con la broca hacia la derecha."""
+    with at(cr, x, y, s, rot): rr(cr, -130, -66, 230, 130, 24); ink(cr, RED, 10); rr(cr, -60, 56, 56, 90, 10); ink(cr, INK, 6); cr.rectangle(-100, -44, 90, 30); ink(cr, BONE, 5); cr.rectangle(98, -40, 50, 78); ink(cr, GREY, 8); poly(cr, [(148, -26), (360, -20), (400, 0), (360, 20), (148, 24)]); ink(cr, light(GREY, .4), 8); [line(cr, [(170 + i * 46 + (t * 90) % 46, -22), (150 + i * 46 + (t * 90) % 46, 20)], 6) for i in range(4)]
+def joya(cr, x, y, s=1.0, rot=0.0, c=(140, 200, 210)):
+    with at(cr, x, y, s, rot): poly(cr, [(-60, -14), (-32, -54), (32, -54), (60, -14), (0, 62)]); ink(cr, c, 8); line(cr, [(-58, -14), (58, -14)], 5); line(cr, [(-22, -52), (0, 56), (22, -52)], 4)
