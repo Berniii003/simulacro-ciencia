@@ -17,7 +17,6 @@ def tts():
     global _tts
     if _tts is None:
         import torch
-        import torch
         torch.set_num_threads(os.cpu_count())
         torch.jit.script = lambda f=None, *a, **k: f          # voxcpm lo usa y las versiones nuevas de torch ya no lo traen
         from voxcpm import VoxCPM

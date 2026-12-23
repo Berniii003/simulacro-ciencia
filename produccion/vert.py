@@ -223,7 +223,7 @@ def mix(voice_wav, D, events, out_wav, root=55.0, bed_gain=0.55):
 def encode(frames_iter, D, wav, out, crf=22, maxrate="7M"):
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-maxrate", maxrate, "-bufsize", maxrate, "-pix_fmt", "yuv420p",
-                          "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.5", "-shortest", "-movflags", "+faststart", out],
+                          "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.5", "-ar", "44100", "-shortest", "-movflags", "+faststart", out],
                          stdin=subprocess.PIPE)
     for fr in frames_iter: p.stdin.write(fr.tobytes())
     p.stdin.close(); p.wait()
