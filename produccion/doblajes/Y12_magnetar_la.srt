@@ -1,68 +1,68 @@
 1
-00:00:00,150 --> 00:00:03,364
+00:00:00,170 --> 00:00:03,597
 Abres la brújula del móvil… y la aguja se vuelve loca.
 
 2
-00:00:03,495 --> 00:00:06,392
+00:00:04,978 --> 00:00:07,875
 Esta noche, donde estaba la Luna, hay un magnetar.
 
 3
-00:00:06,540 --> 00:00:11,375
+00:00:08,961 --> 00:00:13,983
 Una estrella muerta del tamaño de una ciudad, con el imán más bestia del universo.
 
 4
-00:00:11,460 --> 00:00:14,716
+00:00:14,217 --> 00:00:17,261
 Su imán es hasta mil billones de veces el de la Tierra.
 
 5
-00:00:14,826 --> 00:00:18,744
+00:00:17,355 --> 00:00:21,102
 A mil kilómetros te deformaría los átomos: morirías enseguida.
 
 6
-00:00:18,917 --> 00:00:23,347
+00:00:21,262 --> 00:00:25,841
 Según la NASA, a medio camino de la Luna borraría las tarjetas del planeta.
 
 7
-00:00:23,435 --> 00:00:26,246
+00:00:25,943 --> 00:00:28,754
 Pero no es el imán lo que acabaría contigo.
 
 8
-00:00:26,387 --> 00:00:30,087
+00:00:29,002 --> 00:00:32,595
 Pesa casi un Sol y medio, en una bola de veinte kilómetros.
 
 9
-00:00:30,217 --> 00:00:34,348
+00:00:32,704 --> 00:00:37,006
 Desde donde estaba la Luna, tiraría de ti cuatro veces más que la Tierra.
 
 10
-00:00:34,521 --> 00:00:39,015
+00:00:37,124 --> 00:00:41,699
 Si estás en la cara que lo mira, te despegas del suelo… y caes hacia arriba.
 
 11
-00:00:39,124 --> 00:00:41,826
+00:00:41,911 --> 00:00:44,613
 Detrás, los mares, las rocas y tu casa.
 
 12
-00:00:41,914 --> 00:00:44,552
+00:00:45,289 --> 00:00:47,927
 La Tierra entera acabaría hecha trizas.
 
 13
-00:00:44,683 --> 00:00:49,156
+00:00:48,091 --> 00:00:52,457
 El veintisiete de diciembre de dos mil cuatro, un magnetar nos dio un aviso.
 
 14
-00:00:49,286 --> 00:00:51,604
+00:00:52,541 --> 00:00:54,752
 Estaba en la otra punta de la galaxia.
 
 15
-00:00:51,734 --> 00:00:56,548
+00:00:54,896 --> 00:00:59,326
 En menos de un segundo soltó más energía que el Sol en ciento cincuenta mil años.
 
 16
-00:00:56,657 --> 00:00:59,551
+00:00:59,476 --> 00:01:02,370
 Y aun así, sacudió lo alto de nuestra atmósfera.
 
 17
-00:00:59,639 --> 00:01:03,898
+00:01:02,885 --> 00:01:07,144
 Así que esta noche mira la Luna… y comprueba que tu brújula está quieta.
 
