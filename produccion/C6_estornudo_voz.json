@@ -1,101 +1,101 @@
 {
- "duration": 64.92192743764173,
+ "duration": 61.407052154195014,
  "cues": [
   {
    "scene": "pregunta",
    "text": "¿Qué le pasa a tu cuerpo si aguantas un estornudo?",
-   "start": 0.15,
-   "end": 2.937
+   "start": 0.17,
+   "end": 2.554
   },
   {
    "scene": "pica",
    "text": "Te pica la nariz, coges aire… y en plena reunión te tapas nariz y boca.",
-   "start": 3.317,
-   "end": 7.425
+   "start": 2.921,
+   "end": 7.799
   },
   {
    "scene": "tapon",
    "text": "Ese aire ya venía lanzado. Y le acabas de cerrar las dos salidas.",
-   "start": 7.705,
-   "end": 11.559
+   "start": 7.925,
+   "end": 11.504
   },
   {
    "scene": "mito",
    "text": "Dicen que un estornudo sale a trescientos sesenta kilómetros por hora.",
-   "start": 11.839,
-   "end": 15.884
+   "start": 11.788,
+   "end": 15.039
   },
   {
    "scene": "mito",
    "text": "Cuando lo grabaron con cámaras rápidas, iba a unos dieciséis. Como una bici.",
-   "start": 16.164,
-   "end": 20.379
+   "start": 15.276,
+   "end": 19.73
   },
   {
    "scene": "giro",
    "text": "Así que el peligro no es la velocidad. Es la presión.",
-   "start": 20.659,
-   "end": 23.83
+   "start": 19.796,
+   "end": 22.752
   },
   {
    "scene": "veinte",
    "text": "Con todo cerrado, la presión en tu garganta puede ser más de veinte veces mayor.",
-   "start": 24.11,
-   "end": 28.775
+   "start": 23.108,
+   "end": 27.016
   },
   {
    "scene": "coche",
    "text": "En Escocia, un conductor con alergia lo aguantó justo así.",
-   "start": 29.055,
-   "end": 32.46
+   "start": 27.367,
+   "end": 30.512
   },
   {
    "scene": "cuello",
    "text": "Notó un chasquido en el cuello, y se le empezó a hinchar.",
-   "start": 32.74,
-   "end": 35.762
+   "start": 30.925,
+   "end": 33.482
   },
   {
    "scene": "agujero",
    "text": "Tenía un agujero de dos milímetros en la tráquea: el tubo por el que respiras.",
-   "start": 36.042,
-   "end": 40.365
+   "start": 33.813,
+   "end": 37.615
   },
   {
    "scene": "cura",
    "text": "No hizo falta operar. En cinco semanas se había cerrado solo.",
-   "start": 40.645,
-   "end": 44.285
+   "start": 38.185,
+   "end": 41.39
   },
   {
    "scene": "otro",
    "text": "Y no era el primero: en dos mil dieciocho, a otro hombre se le rompió la garganta igual.",
-   "start": 44.565,
-   "end": 49.461
+   "start": 42.074,
+   "end": 46.168
   },
   {
    "scene": "otro",
    "text": "Pasó días sin poder tragar.",
-   "start": 49.741,
-   "end": 51.605
+   "start": 46.53,
+   "end": 47.911
   },
   {
    "scene": "raro",
    "text": "Son casos rarísimos. Por eso salen en las revistas médicas.",
-   "start": 51.885,
-   "end": 55.504
+   "start": 48.299,
+   "end": 51.606
   },
   {
    "scene": "tapon2",
    "text": "Lo que te hizo daño no fue el estornudo. Fue el tapón.",
-   "start": 55.784,
-   "end": 58.955
+   "start": 52.133,
+   "end": 54.802
   },
   {
    "scene": "final",
    "text": "Los médicos lo dicen claro: no cierres las dos salidas. Y ahora… ¿te pica la nariz?",
-   "start": 59.235,
-   "end": 63.942
+   "start": 55.309,
+   "end": 60.287
   }
  ]
 }

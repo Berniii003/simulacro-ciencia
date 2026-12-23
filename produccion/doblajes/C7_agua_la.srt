@@ -1,72 +1,72 @@
 1
-00:00:00,150 --> 00:00:03,232
+00:00:00,171 --> 00:00:03,044
 ¿Qué le pasa a tu cuerpo si te pasas horas en el agua?
 
 2
-00:00:03,446 --> 00:00:06,873
+00:00:03,159 --> 00:00:06,373
 Llevas media hora en la bañera y tus dedos parecen pasas.
 
 3
-00:00:07,004 --> 00:00:09,913
+00:00:06,477 --> 00:00:09,094
 Te habrán dicho que la piel chupa agua y se hincha.
 
 4
-00:00:10,001 --> 00:00:12,293
+00:00:09,175 --> 00:00:11,467
 Pues no. Es una orden de tus nervios.
 
 5
-00:00:12,443 --> 00:00:15,806
+00:00:12,041 --> 00:00:15,553
 Cierran los vasitos bajo la piel, y la yema se hunde en surcos.
 
 6
-00:00:15,980 --> 00:00:20,516
+00:00:16,837 --> 00:00:21,672
 Desde los años treinta se sabe: si el nervio de un dedo está cortado, no se arruga.
 
 7
-00:00:20,668 --> 00:00:22,217
+00:00:22,424 --> 00:00:23,973
 Por mucha agua que haya.
 
 8
-00:00:22,433 --> 00:00:25,476
+00:00:24,081 --> 00:00:27,124
 ¿Y para qué querría tu cuerpo arrugarse a propósito?
 
 9
-00:00:25,686 --> 00:00:30,713
+00:00:27,576 --> 00:00:32,134
 En dos mil trece, veinte voluntarios movieron canicas mojadas con los dedos arrugados.
 
 10
-00:00:30,801 --> 00:00:34,051
+00:00:32,194 --> 00:00:35,279
 Fueron más rápidos. Con las secas, no había diferencia.
 
 11
-00:00:34,208 --> 00:00:37,649
+00:00:35,407 --> 00:00:38,473
 Quizá los surcos echan el agua, como el dibujo de una rueda.
 
 12
-00:00:37,766 --> 00:00:42,070
+00:00:38,623 --> 00:00:42,911
 Pero otro equipo lo repitió con cuarenta personas y no vio ninguna ventaja.
 
 13
-00:00:42,248 --> 00:00:44,843
+00:00:43,075 --> 00:00:45,521
 Así que todavía no se sabe para qué sirve.
 
 14
-00:00:44,931 --> 00:00:47,101
+00:00:45,657 --> 00:00:47,760
 Por dentro pasa algo más raro.
 
 15
-00:00:47,212 --> 00:00:50,789
-El agua te aprieta las piernas y empuja la sangre hacia el pecho.
+00:00:47,848 --> 00:00:50,891
+El agua te aprieta las piernas y la sangre sube al pecho.
 
 16
-00:00:50,962 --> 00:00:55,065
+00:00:51,006 --> 00:00:55,216
 Tu corazón cree que te sobra líquido, y tus riñones fabrican más pis.
 
 17
-00:00:55,238 --> 00:00:59,689
+00:00:55,405 --> 00:00:59,792
 En un experimento, tras horas en agua templada, orinaron seis veces más.
 
 18
-00:00:59,842 --> 00:01:04,071
+00:00:59,880 --> 00:01:04,109
 Así que, tras media hora en la bañera, no solo tus dedos te piden salir.
 

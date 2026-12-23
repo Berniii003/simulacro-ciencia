@@ -7,7 +7,9 @@ Sources: Kareklas, Nettle & Smulders 2013, Biology Letters (via Nature and Scien
 Educational content with sources; not medical advice.
 
 #humanbody #shorts""")
-LA = {}
+LA = {
+ 14: "El agua te aprieta las piernas y la sangre sube al pecho.",
+}
 EN = """What happens to your body if you spend hours in water?
 Half an hour in the tub and your fingers look like raisins.
 You've probably heard your skin soaks up water and swells.

@@ -1,72 +1,72 @@
 1
-00:00:00,150 --> 00:00:03,157
+00:00:00,171 --> 00:00:03,073
 What happens to your body if you spend hours in water?
 
 2
-00:00:03,446 --> 00:00:06,769
+00:00:03,159 --> 00:00:06,354
 Half an hour in the tub and your fingers look like raisins.
 
 3
-00:00:07,004 --> 00:00:09,883
+00:00:06,477 --> 00:00:09,095
 You've probably heard your skin soaks up water and swells.
 
 4
-00:00:10,001 --> 00:00:11,984
+00:00:09,175 --> 00:00:11,158
 Nope. It's an order from your nerves.
 
 5
-00:00:12,443 --> 00:00:15,894
+00:00:12,041 --> 00:00:15,882
 Vessels under the skin shrink, and the fingertip folds into grooves.
 
 6
-00:00:15,980 --> 00:00:20,140
+00:00:16,837 --> 00:00:20,997
 We've known since the thirties: if a finger's nerve is cut, it doesn't wrinkle.
 
 7
-00:00:20,668 --> 00:00:22,178
+00:00:22,424 --> 00:00:23,934
 No matter how much water.
 
 8
-00:00:22,433 --> 00:00:24,721
+00:00:24,081 --> 00:00:26,369
 So why would your body wrinkle on purpose?
 
 9
-00:00:25,686 --> 00:00:30,356
+00:00:27,576 --> 00:00:31,843
 In twenty thirteen, twenty volunteers moved wet marbles with wrinkled fingers.
 
 10
-00:00:30,801 --> 00:00:33,512
+00:00:31,998 --> 00:00:34,709
 They were faster. With dry ones, no difference.
 
 11
-00:00:34,208 --> 00:00:37,548
+00:00:35,407 --> 00:00:38,454
 Maybe the grooves channel water away, like the tread on a tire.
 
 12
-00:00:37,766 --> 00:00:41,850
+00:00:38,623 --> 00:00:42,707
 But another team repeated it with forty people and saw no advantage.
 
 13
-00:00:42,248 --> 00:00:43,952
+00:00:43,075 --> 00:00:44,779
 So we still don't know what it's for.
 
 14
-00:00:44,931 --> 00:00:46,994
+00:00:45,657 --> 00:00:47,720
 Inside, something weirder happens.
 
 15
-00:00:47,212 --> 00:00:50,561
+00:00:47,848 --> 00:00:50,911
 The water squeezes your legs and pushes blood up to your chest.
 
 16
-00:00:50,962 --> 00:00:54,759
+00:00:51,006 --> 00:00:54,803
 Your heart thinks you have too much fluid, and your kidneys make more pee.
 
 17
-00:00:55,238 --> 00:00:59,674
+00:00:55,405 --> 00:00:59,767
 In one experiment, after hours in warm water, people peed six times more.
 
 18
-00:00:59,842 --> 00:01:04,260
+00:00:59,880 --> 00:01:04,298
 So after half an hour in the tub, it's not just your fingers telling you to get out.
 
