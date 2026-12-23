@@ -38,11 +38,25 @@ def respaldo(c, textos, vel):
     for x in textos: a = decir(x, vel); r.append((a, [(0.0, len(a) / SR)]))
     return r
 
+MINIMO = 488                                                            # segundos de un largo: por debajo de 8 min no caben anuncios a mitad de vídeo
+def respira(lines, trozos, falta):
+    """Reparte `falta` segundos en las pausas entre frases (el triple al cambiar de escena), sin tocar la voz. La pausa va en mitad del silencio."""
+    corte = [1 if a[0] == b[0] else 3 for a, b in zip(lines, lines[1:])] + [0]; u = min(falta / sum(corte), .35); n = 0; r = []
+    for a, fr in trozos:
+        ps, t, i0, ts = [], 0.0, 0, []
+        for j, (x, y) in enumerate(fr):
+            ts.append((x + t, y + t)); ex = u * corte[n]; n += 1
+            i1 = int((y + fr[j + 1][0]) / 2 * SR) if j + 1 < len(fr) else len(a)
+            ps += [a[i0:i1], np.zeros(int(ex * SR), np.float32)]; t += int(ex * SR) / SR; i0 = i1
+        r.append((np.concatenate(ps), ts))
+    return r
+
 def run(key):
     g = getattr(guiones, key); c = canal(g); textos = [x for _, x in g["lines"]]; perfil = "natural"
     try:
         if not os.path.exists(MOTOR): raise RuntimeError("falta el motor: ejecuta setup_voz.sh")
-        trozos = natural(c, textos)
+        trozos = natural(c, textos); falta = MINIMO - sum(len(a) / SR + .28 for a, _ in trozos)
+        if g["name"][0] == "L" and falta > 0: trozos = respira(g["lines"], trozos, falta)
     except Exception as e:
         print(f"AVISO: {key} se graba con la voz de RESPALDO, no con la natural del canal ({e}). Detalle: /tmp/voz_humana.log")
         trozos = respaldo(c, textos, g.get("speed", 0.9)); perfil = c

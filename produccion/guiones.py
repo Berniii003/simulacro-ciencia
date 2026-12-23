@@ -977,7 +977,7 @@ MELAZA = dict(   # BILLETE SOLO IDA · Boston, 15 de enero de 1919
 
 EXTREMOS = dict(   # CUERPO EN JAQUE · largo L1 · 5 ESCENARIOS · arranque: lista de lugares + bucle grande (Mihavecz) · cada capítulo con un caso real
     name="L1_extremos", canal="cuerpo",
-    speed=0.86,   # voz de respaldo (sin la natural en esta sesión): 0,9 daba 7:51
+    speed=0.86,   # solo cuenta con la voz de respaldo: 0,9 daba 7:51
     lines=[
         ("cinco", "Te van a soltar en cinco sitios donde tu cuerpo no debería estar."),
         ("cinco", "Cuarenta bajo cero. Cincuenta grados. Cien metros bajo el mar. La cima del Everest. Y tres días sin una gota de agua."),

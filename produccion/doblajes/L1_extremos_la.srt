@@ -1,328 +1,328 @@
 1
-00:00:00,150 --> 00:00:04,047
+00:00:00,177 --> 00:00:04,074
 Te van a soltar en cinco sitios donde tu cuerpo no debería estar.
 
 2
-00:00:04,518 --> 00:00:11,265
+00:00:04,957 --> 00:00:11,704
 Cuarenta bajo cero. Cincuenta grados. Cien metros bajo el mar. La cima del Everest. Y tres días sin una gota de agua.
 
 3
-00:00:11,738 --> 00:00:17,426
+00:00:15,150 --> 00:00:20,838
 En cada uno, tu cuerpo tiene un plan secreto para aguantar. Y un punto exacto en el que se rinde.
 
 4
-00:00:17,813 --> 00:00:23,181
+00:00:21,704 --> 00:00:27,072
 Y al final te contaré quién aguantó uno de ellos seis veces más de lo que dicen los libros.
 
 5
-00:00:23,567 --> 00:00:30,144
+00:00:27,917 --> 00:00:34,130
 Primer sitio: cuarenta bajo cero. Sales en pijama a buscar el periódico… y la puerta se cierra detrás de ti.
 
 6
-00:00:30,552 --> 00:00:37,755
+00:00:34,244 --> 00:00:40,892
 En segundos se te pone la piel de gallina. Es tu cuerpo intentando erizar un pelo que ya no tienes, como un gato asustado.
 
 7
-00:00:38,312 --> 00:00:44,128
+00:00:41,141 --> 00:00:46,957
 Entonces cierra el grifo. Las venas de manos y pies se estrechan para guardar el calor en el pecho.
 
 8
-00:00:44,750 --> 00:00:50,716
+00:00:47,384 --> 00:00:53,350
 Tus dedos se quedan blancos. Tu corazón, caliente. Sacrifica lo de fuera para salvar lo de dentro.
 
 9
-00:00:51,293 --> 00:00:57,152
+00:00:54,321 --> 00:00:59,689
 Y empiezas a tiritar: músculos que se contraen sin parar, quemando energía solo para dar calor.
 
 10
-00:00:57,596 --> 00:01:02,388
+00:00:59,895 --> 00:01:04,687
 Mientras por dentro estés por encima de treinta y dos grados, tiritas y piensas.
 
 11
-00:01:02,838 --> 00:01:05,987
+00:01:05,148 --> 00:01:08,297
 Por debajo pasa algo muy raro: dejas de tiritar.
 
 12
-00:01:06,333 --> 00:01:11,744
+00:01:08,398 --> 00:01:13,809
 Y no es buena señal. Te mueves torpe, piensas borroso, y decides mal sin darte cuenta.
 
 13
-00:01:12,173 --> 00:01:18,295
+00:01:14,066 --> 00:01:20,188
 Por debajo de veintiocho grados, tu corazón late lento y débil, y un simple golpe puede descontrolarlo.
 
 14
-00:01:18,751 --> 00:01:23,317
+00:01:20,833 --> 00:01:25,399
 Pero mira lo que pasó en Minnesota, en diciembre de mil novecientos ochenta.
 
 15
-00:01:23,747 --> 00:01:32,784
+00:01:25,501 --> 00:01:34,090
 Jean Hilliard, diecinueve años, se salió del camino con el auto de noche, a casi treinta bajo cero, y caminó unos tres kilómetros hasta la casa de un amigo.
 
 16
-00:01:32,930 --> 00:01:36,592
+00:01:34,251 --> 00:01:37,913
 Se desplomó en la puerta. Pasó allí horas, tirada en la nieve.
 
 17
-00:01:36,978 --> 00:01:42,616
+00:01:39,141 --> 00:01:44,779
 Por la mañana, su amigo la encontró dura como una tabla. Pero le salían burbujitas por la nariz.
 
 18
-00:01:43,047 --> 00:01:48,522
+00:01:46,467 --> 00:01:51,452
 Los médicos llegaron a pensar en amputarle las piernas. A mediodía, ella estaba hablando.
 
 19
-00:01:48,930 --> 00:01:52,933
+00:01:51,540 --> 00:01:55,543
 Se fue a casa con los dedos de los pies llenos de ampollas. Nada más.
 
 20
-00:01:53,319 --> 00:01:57,728
+00:01:56,663 --> 00:02:01,072
 El frío casi la mata… y a la vez la frenó por dentro, como una hibernación.
 
 21
-00:01:58,221 --> 00:02:04,185
+00:02:02,170 --> 00:02:07,980
 Por eso, en urgencias, hay una frase famosa: nadie está muerto hasta que está caliente y muerto.
 
 22
-00:02:04,743 --> 00:02:07,456
+00:02:08,202 --> 00:02:10,915
 Pero el segundo sitio no te enfría. Te cocina.
 
 23
-00:02:07,800 --> 00:02:12,720
+00:02:12,578 --> 00:02:17,498
 Segundo sitio: cincuenta grados. Como el aire que te da en la cara al abrir el horno.
 
 24
-00:02:13,064 --> 00:02:18,581
+00:02:18,299 --> 00:02:23,816
 Tu cuerpo tiene un truco para eso: sudar. Cada gota que se evapora se lleva calor de tu piel.
 
 25
-00:02:19,139 --> 00:02:25,719
+00:02:25,977 --> 00:02:32,557
 Por eso la humedad lo cambia todo. Si el aire ya está empapado, el sudor no se seca. Chorrea… y no enfría nada.
 
 26
-00:02:26,255 --> 00:02:35,293
+00:02:34,059 --> 00:02:42,841
 En mil setecientos setenta y cinco, en Londres, un médico llamado Charles Blagden se metió en una habitación calentada a ciento veintisiete grados.
 
 27
-00:02:35,850 --> 00:02:37,933
+00:02:43,114 --> 00:02:45,197
 Más caliente que el agua hirviendo.
 
 28
-00:02:38,341 --> 00:02:44,584
+00:02:45,784 --> 00:02:52,027
 Se llevó huevos y filetes para comprobar el termómetro. Los huevos salieron duros en unos veinte minutos.
 
 29
-00:02:45,205 --> 00:02:49,144
+00:02:52,351 --> 00:02:56,290
 Un filete quedó hecho y casi seco. Blagden salió de allí vivo.
 
 30
-00:02:49,616 --> 00:02:56,030
+00:02:56,702 --> 00:03:03,116
 El aire era seco, su sudor se evaporaba, y fue de los primeros en entender que sudar sirve para enfriarnos.
 
 31
-00:02:56,480 --> 00:03:03,022
+00:03:03,276 --> 00:03:09,455
 Ahora el giro. En dos mil veintidós, en Pensilvania, metieron a veinticuatro jóvenes sanos en una cámara.
 
 32
-00:03:03,536 --> 00:03:08,434
+00:03:09,624 --> 00:03:13,883
 Cada uno se tragó una cápsula con un sensor que medía su temperatura por dentro.
 
 33
-00:03:08,920 --> 00:03:11,856
+00:03:13,943 --> 00:03:16,879
 Y fueron subiendo el calor y la humedad, poco a poco.
 
 34
-00:03:12,264 --> 00:03:18,107
+00:03:17,414 --> 00:03:23,257
 Con el aire saturado de agua, sus cuerpos dejaron de controlar el calor a solo treinta y un grados.
 
 35
-00:03:18,622 --> 00:03:24,418
+00:03:23,512 --> 00:03:29,308
 Treinta y uno. Un bochorno de verano, pero con el aire tan húmedo que el sudor no tiene adónde ir.
 
 36
-00:03:24,869 --> 00:03:33,319
+00:03:30,490 --> 00:03:38,940
 Si tu temperatura interior se dispara por encima de los cuarenta, llega el golpe de calor: te mareas, te confundes, y el cuerpo pierde el control.
 
 37
-00:03:33,812 --> 00:03:39,458
-Así que lo que te pone en peligro no es solo el número del termómetro. Es el agua que hay en el aire.
+00:03:39,172 --> 00:03:43,559
+Así que lo peligroso no es solo lo que marca el termómetro. Es el agua que hay en el aire.
 
 38
-00:03:39,909 --> 00:03:44,357
+00:03:43,806 --> 00:03:48,254
 Y en el tercer sitio, el problema también es el agua… pero toda encima de ti.
 
 39
-00:03:44,884 --> 00:03:49,952
+00:03:48,525 --> 00:03:53,593
 Tercer sitio: cien metros bajo el mar. Sin botella. Con una sola bocanada de aire.
 
 40
-00:03:50,339 --> 00:03:57,712
+00:03:53,959 --> 00:04:00,480
 Cada diez metros, el agua añade el peso de toda la atmósfera. A cien, soportas once veces la presión de la playa.
 
 41
-00:03:58,347 --> 00:04:04,163
+00:04:00,799 --> 00:04:06,615
 Haz la cuenta sobre la palma de tu mano: es como tener encima un auto pequeño, de más de mil kilos.
 
 42
-00:04:04,743 --> 00:04:07,977
+00:04:07,607 --> 00:04:10,690
 Tus pulmones son globos de aire, así que se aplastan.
 
 43
-00:04:08,362 --> 00:04:15,032
+00:04:10,772 --> 00:04:17,079
 El aire que en la playa llenaba seis litros, allí abajo cabe en poco más de medio litro: una botellita de agua.
 
 44
-00:04:15,461 --> 00:04:19,613
+00:04:17,239 --> 00:04:21,391
 Y aquí tu cuerpo saca un plan que viene de serie: el reflejo de buceo.
 
 45
-00:04:20,022 --> 00:04:27,524
+00:04:21,768 --> 00:04:28,694
 Al meter la cara en el agua, tu corazón frena. En buceadores de élite se ha visto bajar a veinte o treinta latidos por minuto.
 
 46
-00:04:28,081 --> 00:04:32,169
+00:04:28,893 --> 00:04:32,981
 El bazo se exprime como una esponja y suelta más glóbulos rojos.
 
 47
-00:04:32,556 --> 00:04:37,284
+00:04:33,084 --> 00:04:37,812
 Y la sangre se mueve hacia el pecho, para rellenar el hueco que dejan los pulmones.
 
 48
-00:04:37,627 --> 00:04:42,761
+00:04:38,817 --> 00:04:43,738
 Así, en mil novecientos setenta y seis, Jacques Mayol bajó a cien metros a pulmón.
 
 49
-00:04:43,340 --> 00:04:47,044
+00:04:43,878 --> 00:04:47,582
 Y en dos mil siete, Herbert Nitsch llegó a doscientos catorce.
 
 50
-00:04:47,495 --> 00:04:50,365
+00:04:48,188 --> 00:04:51,058
 Pero el peligro no está abajo. Está casi arriba.
 
 51
-00:04:50,893 --> 00:04:59,142
+00:04:51,875 --> 00:05:00,124
 Al subir, los pulmones se hinchan de nuevo, el poco oxígeno que queda se diluye… y en los últimos diez metros mucha gente se desmaya.
 
 52
-00:04:59,699 --> 00:05:04,362
+00:05:00,323 --> 00:05:04,986
 Por eso, en las competiciones, hay buceadores de seguridad esperando justo ahí.
 
 53
-00:05:04,877 --> 00:05:08,774
+00:05:06,043 --> 00:05:09,940
 El cuarto sitio es justo al revés: no te sobra presión. Te falta.
 
 54
-00:05:09,203 --> 00:05:16,914
+00:05:11,739 --> 00:05:19,450
 Cuarto sitio: la cima del Everest, casi ocho mil ochocientos cincuenta metros. Pero sin subir andando: te dejan allí de golpe.
 
 55
-00:05:17,323 --> 00:05:23,302
+00:05:19,711 --> 00:05:25,690
 El aire tiene tan poca presión que cada bocanada te da alrededor de un tercio del oxígeno de tu casa.
 
 56
-00:05:23,732 --> 00:05:30,615
+00:05:25,775 --> 00:05:31,970
 Esto ya le pasó a alguien. En mil ochocientos setenta y cinco, tres franceses subieron en un globo llamado Zénith.
 
 57
-00:05:31,150 --> 00:05:36,974
+00:05:32,060 --> 00:05:37,884
 Querían batir el récord de altura. Llevaban tres bolsitas de oxígeno, para una hora como mucho.
 
 58
-00:05:37,468 --> 00:05:41,322
+00:05:38,133 --> 00:05:41,987
 A ocho mil metros ya se encontraban mal. Y siguieron subiendo.
 
 59
-00:05:41,751 --> 00:05:48,541
+00:05:43,022 --> 00:05:49,812
 Lo más traicionero de la falta de oxígeno es que no duele. Te vuelves lento, torpe, y todo te da un poco igual.
 
 60
-00:05:49,020 --> 00:05:50,596
+00:05:50,860 --> 00:05:52,436
 Los tres se desmayaron.
 
 61
-00:05:50,936 --> 00:05:54,790
+00:05:53,788 --> 00:05:57,237
 Solo Gaston Tissandier despertó a tiempo de hacer bajar el globo.
 
 62
-00:05:55,155 --> 00:06:00,481
+00:05:57,395 --> 00:06:02,721
 Sus dos compañeros, Sivel y Crocé-Spinelli, habían muerto. Él se quedó medio sordo.
 
 63
-00:06:00,932 --> 00:06:05,916
+00:06:02,961 --> 00:06:07,945
 Y aquí viene el giro: si subes poco a poco, durante semanas, tu cuerpo se adapta.
 
 64
-00:06:06,366 --> 00:06:13,547
+00:06:08,051 --> 00:06:15,232
 Respiras más hondo, tu sangre fabrica más glóbulos rojos, y así hay quien ha llegado a la cima sin botellas de oxígeno.
 
 65
-00:06:13,977 --> 00:06:17,340
+00:06:15,316 --> 00:06:18,231
 La montaña es la misma. Lo que mata es la prisa.
 
 66
-00:06:17,684 --> 00:06:22,583
+00:06:18,332 --> 00:06:23,167
 Y el último sitio no tiene nada de extremo. Es una habitación normal. Sin agua.
 
 67
-00:06:22,991 --> 00:06:29,177
+00:06:23,272 --> 00:06:29,458
 Quinto sitio: tres días sin beber. Dicen que es lo máximo que aguanta una persona. Vamos a comprobarlo.
 
 68
-00:06:29,714 --> 00:06:36,968
+00:06:31,062 --> 00:06:38,179
 Con perder solo un dos por ciento de tu peso en agua, aparece la sed. Tus riñones empiezan a ahorrar y el pis se oscurece.
 
 69
-00:06:37,504 --> 00:06:42,256
+00:06:38,271 --> 00:06:43,023
 Tu sangre se vuelve más espesa, y el corazón late más rápido para moverla.
 
 70
-00:06:42,643 --> 00:06:50,934
+00:06:43,368 --> 00:06:51,659
 Hacia el cinco por ciento, te cuesta pensar. Más allá del siete, las sales de tu cuerpo se descontrolan y los riñones empiezan a sufrir.
 
 71
-00:06:51,511 --> 00:06:58,437
+00:06:51,827 --> 00:06:58,326
 Y el reloj depende del calor: al sol y sudando, el agua se te escapa muchísimo más rápido que tumbado a la sombra.
 
 72
-00:06:58,886 --> 00:07:03,033
+00:06:58,429 --> 00:07:02,576
 Por eso la famosa regla de los tres días no es una ley. Es una media.
 
 73
-00:07:03,421 --> 00:07:05,952
+00:07:03,516 --> 00:07:06,047
 Y ahora, lo que te prometí al principio.
 
 74
-00:07:06,317 --> 00:07:14,864
+00:07:06,443 --> 00:07:14,990
 Austria, uno de abril de mil novecientos setenta y nueve. Andreas Mihavecz, dieciocho años, va de pasajero en un auto que tiene un accidente.
 
 75
-00:07:15,485 --> 00:07:21,984
+00:07:15,162 --> 00:07:21,661
 La policía lo encierra en una celda del sótano. Y cada uno de los tres agentes cree que otro lo ha soltado.
 
 76
-00:07:22,478 --> 00:07:24,860
+00:07:22,223 --> 00:07:24,605
 Nadie oye sus gritos. Nadie vuelve.
 
 77
-00:07:25,225 --> 00:07:30,316
+00:07:25,096 --> 00:07:30,187
 Lo encuentran dieciocho días después, casi muerto. Ha perdido veinticuatro kilos.
 
 78
-00:07:30,639 --> 00:07:34,714
+00:07:31,115 --> 00:07:35,117
 ¿Cómo sobrevivió? Con el agua que se condensaba en las paredes de la celda.
 
 79
-00:07:35,078 --> 00:07:42,132
+00:07:35,209 --> 00:07:42,092
 El libro Guinness lo apunta como el récord de supervivencia sin comida ni agua: seis veces la regla de los tres días.
 
 80
-00:07:42,710 --> 00:07:48,719
+00:07:42,195 --> 00:07:48,204
 Aunque esas gotas de la pared fueron, justamente, lo que le salvó. Tardó semanas en recuperarse.
 
 81
-00:07:49,127 --> 00:07:58,197
+00:07:49,878 --> 00:07:58,948
 Fíjate en lo que tienen en común los cinco sitios. Lo que te salva casi nunca es la fuerza: es el tiempo, y una salida para el calor, el aire o el agua.
 
 82
-00:07:58,998 --> 00:08:06,135
+00:07:59,074 --> 00:08:06,211
 El lunes, otro viaje: naufragas en mitad del océano, rodeado de agua por todas partes… y no puedes beber ni una gota.
 
