@@ -1029,6 +1029,55 @@ MELAZA = dict(   # BILLETE SOLO IDA · Boston, 15 de enero de 1919
     text_tt="",
 )
 
+GLADIADOR = dict(   # BILLETE SOLO IDA · Short B6 · arranque: mito (los 2 anteriores abrían con escena en marcha) · estructura: mito desmontado + cálculo
+    name="B6_gladiador", canal="billete", speed=0.97,
+    lines=[
+        ("pulgar", "Pulgar abajo: así crees que moría un gladiador en el Coliseo."),
+        ("cuadro", "Esa imagen salió de un cuadro pintado en mil ochocientos setenta y dos."),
+        ("gesto", "Nadie sabe qué gesto pedía la muerte. Quizá era el pulgar arriba."),
+        ("arena", "Ahora sales tú a la arena. Y tienes un secreto: eres carísimo."),
+        ("alquiler", "Tu dueño te alquila. Si mueres, el que paga el espectáculo tiene que pagarte entero."),
+        ("galeno", "Te cuidan como a un atleta: el gran médico Galeno aprendió curando gladiadores."),
+        ("comida", "¿Y qué comes? Nada de chuletones: cebada y habas."),
+        ("cebada", "Os llamaban «comedores de cebada»."),
+        ("ceniza", "Y después de entrenar, bebes ceniza de plantas."),
+        ("efeso", "En Éfeso, los huesos de un cementerio de gladiadores aún lo delatan."),
+        ("giro", "¿Pero sobrevives al combate? Casi siempre, sí."),
+        ("diez", "Los historiadores calculan que muere alguien en uno de cada cinco combates, o de cada diez."),
+        ("dedo", "Lo normal es que el que cae levante un dedo y pida clemencia."),
+        ("trampa", "La trampa no es un combate. Es pelear año tras año."),
+        ("cuenta", "Con una muerte de cada nueve, tras diez combates solo uno de cada tres sigue vivo."),
+        ("edad", "Muchos no pasaban de los veinticinco años."),
+        ("bucle", "Así que, si caes, levanta el dedo. Y olvídate del pulgar."),
+    ],
+    titles_yt="¿Sobrevivirías como gladiador en el Coliseo? ⚔️ #shorts",
+    text_tt="",
+)
+
+POTOSI = dict(   # BILLETE SOLO IDA · Short B7 · arranque: escena en marcha con cifra · estructura: cuenta atrás de sacos + dato que lo cambia todo
+    name="B7_potosi", canal="billete", speed=0.97,
+    lines=[
+        ("escalera", "Cuarenta y cinco kilos de piedra a la espalda. Y subes una escalera a oscuras."),
+        ("sacos", "Y te quedan veinticuatro sacos más hoy."),
+        ("tonelada", "Más de una tonelada al día: un coche pequeño."),
+        ("ciudad", "Estás en Potosí, a más de cuatro mil metros: más arriba que el Teide."),
+        ("cerro", "Encima, el Cerro Rico: una montaña llena de plata."),
+        ("madrid", "Hacia mil seiscientos cincuenta presume de ciento sesenta mil vecinos: el doble que Madrid."),
+        ("mita", "Tú no has venido por gusto. Es la mita: uno de cada siete hombres de tu pueblo, cada año."),
+        ("camino", "Has llegado andando desde el lago Titicaca: dos meses de camino."),
+        ("mercurio", "La plata se saca con mercurio, de otra mina aún peor: Huancavelica."),
+        ("giro", "Pero mira alrededor: casi nadie está obligado como tú."),
+        ("cifras", "En mil seiscientos tres, de cincuenta y ocho mil indígenas trabajando, solo unos cinco mil eran de la mita."),
+        ("sueldo", "Los demás cobraban sueldo, y muchos mitayos volvían en sus semanas libres… a cobrar."),
+        ("peor", "A ti te tocaba lo que nadie quería. Y por menos dinero."),
+        ("muertos", "¿Cuántos murieron? Los historiadores todavía lo discuten."),
+        ("siglos", "Y la mita duró dos siglos y medio."),
+        ("bucle", "Respira, si el aire te llega. Quedan veinticuatro sacos."),
+    ],
+    titles_yt="¿Sobrevivirías en las minas de plata de Potosí? ⛏️ #shorts",
+    text_tt="",
+)
+
 EXTREMOS = dict(   # CUERPO EN JAQUE · largo L1 · 5 ESCENARIOS · arranque: lista de lugares + bucle grande (Mihavecz) · cada capítulo con un caso real
     name="L1_extremos", canal="cuerpo",
     speed=0.86,   # solo cuenta con la voz de respaldo: 0,9 daba 7:51

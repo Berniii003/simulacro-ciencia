@@ -1,0 +1,107 @@
+{
+ "duration": 64.3815873015873,
+ "cues": [
+  {
+   "scene": "pulgar",
+   "text": "Pulgar abajo: así crees que moría un gladiador en el Coliseo.",
+   "start": 0.15,
+   "end": 3.659
+  },
+  {
+   "scene": "cuadro",
+   "text": "Esa imagen salió de un cuadro pintado en mil ochocientos setenta y dos.",
+   "start": 3.939,
+   "end": 8.082
+  },
+  {
+   "scene": "gesto",
+   "text": "Nadie sabe qué gesto pedía la muerte. Quizá era el pulgar arriba.",
+   "start": 8.362,
+   "end": 12.162
+  },
+  {
+   "scene": "arena",
+   "text": "Ahora sales tú a la arena. Y tienes un secreto: eres carísimo.",
+   "start": 12.442,
+   "end": 16.274
+  },
+  {
+   "scene": "alquiler",
+   "text": "Tu dueño te alquila. Si mueres, el que paga el espectáculo tiene que pagarte entero.",
+   "start": 16.554,
+   "end": 20.976
+  },
+  {
+   "scene": "galeno",
+   "text": "Te cuidan como a un atleta: el gran médico Galeno aprendió curando gladiadores.",
+   "start": 21.256,
+   "end": 26.072
+  },
+  {
+   "scene": "comida",
+   "text": "¿Y qué comes? Nada de chuletones: cebada y habas.",
+   "start": 26.352,
+   "end": 29.046
+  },
+  {
+   "scene": "cebada",
+   "text": "Os llamaban «comedores de cebada».",
+   "start": 29.326,
+   "end": 31.086
+  },
+  {
+   "scene": "ceniza",
+   "text": "Y después de entrenar, bebes ceniza de plantas.",
+   "start": 31.366,
+   "end": 33.802
+  },
+  {
+   "scene": "efeso",
+   "text": "En Éfeso, los huesos de un cementerio de gladiadores aún lo delatan.",
+   "start": 34.082,
+   "end": 38.037
+  },
+  {
+   "scene": "giro",
+   "text": "¿Pero sobrevives al combate? Casi siempre, sí.",
+   "start": 38.317,
+   "end": 40.595
+  },
+  {
+   "scene": "diez",
+   "text": "Los historiadores calculan que muere alguien en uno de cada cinco combates, o de cada diez.",
+   "start": 40.875,
+   "end": 46.036
+  },
+  {
+   "scene": "dedo",
+   "text": "Lo normal es que el que cae levante un dedo y pida clemencia.",
+   "start": 46.316,
+   "end": 49.228
+  },
+  {
+   "scene": "trampa",
+   "text": "La trampa no es un combate. Es pelear año tras año.",
+   "start": 49.508,
+   "end": 52.638
+  },
+  {
+   "scene": "cuenta",
+   "text": "Con una muerte de cada nueve, tras diez combates solo uno de cada tres sigue vivo.",
+   "start": 52.918,
+   "end": 57.423
+  },
+  {
+   "scene": "edad",
+   "text": "Muchos no pasaban de los veinticinco años.",
+   "start": 57.703,
+   "end": 59.868
+  },
+  {
+   "scene": "bucle",
+   "text": "Así que, si caes, levanta el dedo. Y olvídate del pulgar.",
+   "start": 60.148,
+   "end": 63.502
+  }
+ ]
+}

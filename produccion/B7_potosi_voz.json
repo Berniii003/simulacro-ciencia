@@ -1,0 +1,101 @@
+{
+ "duration": 64.17256235827665,
+ "cues": [
+  {
+   "scene": "escalera",
+   "text": "Cuarenta y cinco kilos de piedra a la espalda. Y subes una escalera a oscuras.",
+   "start": 0.15,
+   "end": 4.755
+  },
+  {
+   "scene": "sacos",
+   "text": "Y te quedan veinticuatro sacos más hoy.",
+   "start": 5.035,
+   "end": 6.679
+  },
+  {
+   "scene": "tonelada",
+   "text": "Más de una tonelada al día: un coche pequeño.",
+   "start": 6.959,
+   "end": 9.208
+  },
+  {
+   "scene": "ciudad",
+   "text": "Estás en Potosí, a más de cuatro mil metros: más arriba que el Teide.",
+   "start": 9.488,
+   "end": 13.642
+  },
+  {
+   "scene": "cerro",
+   "text": "Encima, el Cerro Rico: una montaña llena de plata.",
+   "start": 13.922,
+   "end": 16.783
+  },
+  {
+   "scene": "madrid",
+   "text": "Hacia mil seiscientos cincuenta presume de ciento sesenta mil vecinos: el doble que Madrid.",
+   "start": 17.063,
+   "end": 22.295
+  },
+  {
+   "scene": "mita",
+   "text": "Tú no has venido por gusto. Es la mita: uno de cada siete hombres de tu pueblo, cada año.",
+   "start": 22.575,
+   "end": 28.005
+  },
+  {
+   "scene": "camino",
+   "text": "Has llegado andando desde el lago Titicaca: dos meses de camino.",
+   "start": 28.285,
+   "end": 31.645
+  },
+  {
+   "scene": "mercurio",
+   "text": "La plata se saca con mercurio, de otra mina aún peor: Huancavelica.",
+   "start": 31.925,
+   "end": 36.102
+  },
+  {
+   "scene": "giro",
+   "text": "Pero mira alrededor: casi nadie está obligado como tú.",
+   "start": 36.382,
+   "end": 39.479
+  },
+  {
+   "scene": "cifras",
+   "text": "En mil seiscientos tres, de cincuenta y ocho mil indígenas trabajando, solo unos cinco mil eran de la mita.",
+   "start": 39.759,
+   "end": 46.119
+  },
+  {
+   "scene": "sueldo",
+   "text": "Los demás cobraban sueldo, y muchos mitayos volvían en sus semanas libres… a cobrar.",
+   "start": 46.399,
+   "end": 51.629
+  },
+  {
+   "scene": "peor",
+   "text": "A ti te tocaba lo que nadie quería. Y por menos dinero.",
+   "start": 51.909,
+   "end": 54.565
+  },
+  {
+   "scene": "muertos",
+   "text": "¿Cuántos murieron? Los historiadores todavía lo discuten.",
+   "start": 54.845,
+   "end": 58.012
+  },
+  {
+   "scene": "siglos",
+   "text": "Y la mita duró dos siglos y medio.",
+   "start": 58.292,
+   "end": 59.829
+  },
+  {
+   "scene": "bucle",
+   "text": "Respira, si el aire te llega. Quedan veinticuatro sacos.",
+   "start": 60.109,
+   "end": 63.293
+  }
+ ]
+}

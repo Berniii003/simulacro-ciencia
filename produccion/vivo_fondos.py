@@ -414,3 +414,56 @@ def bocadillo(cr, s, x, y, tam=70, k=1.0, cola=(-60, 120), c=INK, piensa=False):
         if not piensa: poli(cr, [(-23, h * .28), (23, h * .28), (cola[0] * .5, cola[1] * .62)]); plano(cr, BLANCO)
         texto(cr, s, 0, 0, tam, "golpe", c, borde=0, fondo=0)
 def _anch(cr, s, tam): cr.select_font_face("Bangers"); cr.set_font_size(tam); return cr.text_extents(s)[2]
+
+# ---------- BILLETE SOLO IDA: Shorts B6 (gladiador) y B7 (Potosí) ----------
+def coliseo(cr, y=None, semilla=16, gente=True):
+    """Arena del Coliseo a pleno sol: gradas de arcos de travertino llenas de público de colores, toldos rojos y arena dorada."""
+    y = y or H * .68; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (30, 110, 230), (110, 190, 255), (255, 230, 170)); halo(cr, W * .18, y * .12, 300 * u, (255, 246, 200), .9)
+    for k in range(5):                                                   # toldos (velarium) en abanico
+        x0 = W * (k / 4); poli(cr, [(x0 - 160 * u, -40), (x0 + 160 * u, -40), (x0 + 90 * u, y * .22), (x0 - 90 * u, y * .22)]); vol(cr, ((220, 50, 50), (255, 214, 120))[k % 2], 7, d=.04)
+    piedra = (238, 206, 160)
+    for n, (h, ar) in enumerate(((y * .36, 150), (y * .27, 120), (y * .2, 96))):   # tres pisos de arcos, de arriba abajo
+        top = y - (y * .63) + sum((y * .36, y * .27, y * .2)[:n]) - 20 * u
+        cr.rectangle(-W, top, 3 * W, h); vol(cr, mez(piedra, (200, 150, 110), n * .2), 8, d=.03, som=.25)
+        a = ar * u
+        for i in range(-1, int(W / a) + 2):
+            ax = i * a + (n % 2) * a / 2; caja(cr, ax + a * .16, top + h * .3, a * .68, h * .62, a * .34); plano(cr, (120, 60, 70), 4)
+            if gente:
+                for j in range(2): elipse(cr, ax + a * (.33 + .34 * j), top + h * .6, a * .13, a * .16); plano(cr, ((255, 90, 80), (60, 150, 255), (255, 210, 60), (120, 220, 120), (240, 130, 220))[g.integers(5)], 3)
+        linea(cr, [(-W, top + h * .14), (2 * W, top + h * .14)], 10 * u, osc(piedra, .3))
+    cr.rectangle(-W, y - 110 * u, 3 * W, 110 * u); vol(cr, (180, 60, 50), 9, som=.2, d=.03)       # muro del podio
+    for i in range(-1, int(W / (200 * u)) + 2): caja(cr, i * 200 * u + 40 * u, y - 90 * u, 120 * u, 60 * u, 8); plano(cr, (255, 214, 120), 4)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (240, 196, 120), 9, som=0, brillo=False)
+    for i in range(40): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 20 + f * (H - y), 30 + 80 * f, 6 + 12 * f); plano(cr, (220, 170, 100), 0, .55)
+def cerro_rico(cr, y=None, semilla=17):
+    """Potosí hacia 1600: el Cerro Rico rojo y cónico detrás de la ciudad de tejados y torres, cielo andino muy azul y frío."""
+    y = y or H * .68; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (20, 70, 200), (80, 160, 255), (220, 230, 255)); [nube(cr, W * q, y * r, e * u) for q, r, e in ((.15, .1, .9), (.85, .16, 1.1))]
+    for k, c in enumerate(((150, 140, 210), (180, 170, 230))): suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 7, y - (260 - 90 * k) * u - 120 * g.random() * u) for i in range(8)] + [(2 * W, 2 * H)]); vol(cr, c, 8, d=.03, som=.3)
+    cx = W * .55; poli(cr, [(cx - 620 * u, y - 120 * u), (cx - 40 * u, y - 1000 * u), (cx + 60 * u, y - 990 * u), (cx + 640 * u, y - 120 * u)]); vol(cr, (200, 80, 60), 10, d=.05)   # el Cerro Rico
+    for i in range(7): q = g.uniform(-.7, .7); poli(cr, [(cx + q * 500 * u, y - 140 * u), (cx + q * 120 * u, y - 900 * u), (cx + q * 150 * u + 30 * u, y - 880 * u), (cx + q * 520 * u + 60 * u, y - 140 * u)]); plano(cr, ((170, 60, 50), (230, 120, 80))[i % 2], 0, .5)
+    for i in range(9): bx, by = cx + g.uniform(-380, 380) * u, y - g.uniform(240, 700) * u; caja(cr, bx - 18 * u, by - 22 * u, 36 * u, 30 * u, 14 * u); plano(cr, (50, 20, 40), 3)   # bocaminas
+    x = -40 * u; i = 0
+    while x < W + 40:
+        w = (180 + 90 * g.random()) * u; h = (150 + 120 * g.random()) * u; c = ((255, 236, 200), (250, 200, 150), (230, 240, 255), (255, 214, 170))[i % 4]; i += 1
+        caja(cr, x, y - h, w, h + 10, 4); vol(cr, c, 8, d=.04); poli(cr, [(x - 16 * u, y - h + 4), (x + w / 2, y - h - 70 * u), (x + w + 16 * u, y - h + 4)]); vol(cr, (200, 90, 60), 8)
+        for q in range(2): caja(cr, x + w * (q + .5) / 2 - 18 * u, y - h * .62, 36 * u, 52 * u, 14 * u); plano(cr, (80, 60, 90), 4)
+        if i == 3:                                                       # torre de iglesia
+            caja(cr, x + w * .3, y - h - 330 * u, w * .4, 330 * u, 4); vol(cr, (255, 240, 214), 8); caja(cr, x + w * .38, y - h - 290 * u, w * .24, 70 * u, 20 * u); plano(cr, (80, 60, 90), 4); elipse(cr, x + w * .5, y - h - 340 * u, w * .22, 50 * u, TAU / 2, TAU); vol(cr, (240, 180, 60), 7)
+        x += w + 6
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (190, 150, 130), 9, som=0, brillo=False)
+    for i in range(30): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 20 + f * (H - y), 20 + 50 * f, 8 + 14 * f); vol(cr, (160, 120, 110), 4)
+def socavon(cr, y=None, semilla=18):
+    """Dentro de la mina: roca roja con vetas de plata brillante, puntales de madera, velas encendidas y una escalera de palos que sube a la luz."""
+    y = y or H * .68; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, H, (70, 30, 60), (130, 50, 60), (90, 34, 50))
+    for i in range(90): x, yy, r = g.uniform(-60, W + 60), g.uniform(-40, H), g.uniform(14, 46); elipse(cr, x, yy, r * 1.3, r); vol(cr, ((180, 80, 64), (140, 60, 60), (200, 110, 80))[i % 3], 5)
+    for i in range(6): x0, y0 = g.uniform(0, W), g.uniform(0, y); linea(cr, [(x0, y0), (x0 + 120 * u, y0 + 40 * u), (x0 + 260 * u, y0 + 10 * u)], 12 * u, (220, 230, 255), .9, curva=True); halo(cr, x0 + 130 * u, y0 + 30 * u, 90 * u, (220, 230, 255), .35)
+    for sx in (W * .12, W * .88):                                         # puntales
+        caja(cr, sx - 30 * u, y - 900 * u, 60 * u, 920 * u, 8); vol(cr, (170, 100, 50), 8)
+    caja(cr, W * .06, y - 930 * u, W * .88, 64 * u, 8); vol(cr, (170, 100, 50), 8)
+    for vx, vy in ((W * .2, y - 520 * u), (W * .8, y - 600 * u)):        # velas en la roca
+        halo(cr, vx, vy - 40 * u, 220 * u, (255, 190, 90), .8); caja(cr, vx - 12 * u, vy - 30 * u, 24 * u, 60 * u, 6); vol(cr, BLANCO, 5); elipse(cr, vx, vy - 48 * u, 9 * u, 18 * u); plano(cr, AMARILLO)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (120, 50, 50), 10, som=0, brillo=False, d=.02)
+    for i in range(26): elipse(cr, g.uniform(0, W), g.uniform(y + 30, H), 26, 14); vol(cr, (160, 80, 64), 5)
