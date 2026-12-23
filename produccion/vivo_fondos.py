@@ -307,3 +307,110 @@ def hospital(cr, y=None):
     for sg in (-1, 1): cr.move_to(W * .78 + sg * 20, y - 760 * u); [cr.line_to(W * .78 + sg * (40 + 40 * (i % 2)) + sg * i * 30, y - 760 * u + i * 90 * u) for i in range(9)]; cr.line_to(W * .78, y); cr.close_path(); vol(cr, (255, 120, 170), 9)
     linea(cr, [(W * .6, y - 770 * u), (W * .96, y - 770 * u)], 16, METAL)
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, BLANCO, 9, som=0, brillo=False); damas(cr, y, (245, 250, 255), (150, 220, 220))
+
+# ---------- GOLPE MAESTRO: escenarios y atrezzo (Fortaleza 2005 y Hatton Garden 2015) ----------
+def palmera(cr, x, y, e=1.0):
+    with en(cr, x, y, e):
+        tubo(cr, [(0, 0), (26, -260), (-10, -520)], 34, (180, 120, 70), 8); [linea(cr, [(2 + 14 * math.sin(i * .5), -60 - i * 62), (30 + 10 * math.sin(i * .5), -66 - i * 62)], 7, osc((180, 120, 70), .4)) for i in range(7)]
+        for a in (-2.9, -2.3, -1.6, -.9, -.3, .25, 2.95): q = (math.cos(a) * 210, math.sin(a) * 130 + 60); suave(cr, [(-10, -520), (q[0] * .5 - 10, -560 + q[1] * .4), (q[0], -520 + q[1]), (q[0] * .55 - 10, -510 + q[1] * .5)]); vol(cr, (40, 170, 80), 8)
+        [(elipse(cr, q, -500, 18, 18), vol(cr, (150, 90, 50), 6)) for q in (-24, 10)]
+def calle_brasil(cr, y=None):
+    """Calle de Fortaleza a pleno sol: casas bajas de colores, palmeras y mar al fondo."""
+    y = y or H * .64; grad(cr, 0, y, (20, 130, 250), (90, 210, 255), (240, 250, 220)); halo(cr, W * .8, 330, 420, (255, 240, 150), .9); elipse(cr, W * .8, 330, 84, 84); vol(cr, AMARILLO, 9); [nube(cr, W * a, b, e) for a, b, e in ((.2, 380, 1.1), (.55, 520, .8))]
+    cr.rectangle(-W, y - 300, 3 * W, 300); vol(cr, (30, 160, 210), 8, som=0); palmera(cr, W * .06, y, 1.25); palmera(cr, W * .95, y, 1.1)
+    for i in range(-1, int(W / 230) + 2): x = i * 230 - 20; h = 270 + (i * 71) % 130; c = ((255, 120, 90), (255, 200, 60), (90, 200, 190), (240, 120, 180), (120, 170, 255))[i % 5]; caja(cr, x, y - h, 224, h + 30, 6); vol(cr, c, 9, d=.06); poli(cr, [(x - 12, y - h + 8), (x + 20, y - h - 54), (x + 204, y - h - 54), (x + 236, y - h + 8)]); vol(cr, (214, 92, 56), 8); caja(cr, x + 34, y - h + 60, 60, 84, 6); vol(cr, (60, 110, 170), 7); caja(cr, x + 134, y - h + 60, 60, 84, 6); vol(cr, (60, 110, 170), 7)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (232, 196, 140), 10, som=0, brillo=False); [linea(cr, [(W / 2 + i * 180, y + 6), (W / 2 + i * 420, H * 1.12)], 5, (190, 150, 100)) for i in range(-7, 8)]; [linea(cr, [(-W, y + 50 + k * k * 26), (2 * W, y + 50 + k * k * 26)], 5, (190, 150, 100)) for k in range(6)]
+def subsuelo(cr, y=600):
+    """Corte del terreno: tierra con capas, piedras, raíces y algún hueso. La calle, en y; lo de arriba se dibuja en la escena."""
+    grad(cr, 0, y, (30, 24, 100), (110, 60, 180), (250, 130, 150)); g = np.random.default_rng(21)
+    for i in range(26): elipse(cr, g.uniform(-60, W + 60), g.uniform(0, y * .6), 4, 4); plano(cr, BLANCO, 0, .8)
+    for q, c in ((y, (176, 104, 58)), (y + 330, (150, 82, 50)), (y + 700, (120, 62, 50))): suave(cr, [(-W, q)] + [(i * 160, q + (18 * (-1) ** i if q > y else 0)) for i in range(-2, int(W / 160) + 4)] + [(2 * W, 3 * H), (-W, 3 * H)]); vol(cr, c, 10, som=0, brillo=False, d=.02)
+    for i in range(60): x, yy, r = g.uniform(-80, W + 80), g.uniform(y + 60, H * 1.08), g.uniform(8, 32); elipse(cr, x, yy, r * 1.3, r); vol(cr, ((210, 150, 100), (150, 130, 140), (110, 70, 60))[i % 3], 5)
+    for x, yy, r in ((W * .12, y + 560, -.4), (W * .86, y + 640, .5)): 
+        with en(cr, x, yy, 1, r): linea(cr, [(-50, 0), (50, 0)], 34); linea(cr, [(-50, 0), (50, 0)], 20, BLANCO); [(elipse(cr, sx * 58, sy * 13, 17, 15), vol(cr, BLANCO, 6)) for sx in (-1, 1) for sy in (-1, 1)]
+def galeria(cr, y=None):
+    """Túnel de tierra por dentro: puntales de madera, plástico, bombillas y punto de fuga."""
+    y = y or H * .66; X, Y = W * .5, y - 330; grad(cr, 0, H, (96, 48, 40), (150, 80, 50)); g = np.random.default_rng(8)
+    for i in range(70): x, yy, r = g.uniform(-60, W + 60), g.uniform(-40, H), g.uniform(10, 36); elipse(cr, x, yy, r * 1.3, r); vol(cr, ((180, 108, 66), (130, 70, 50))[i % 2], 5)
+    for k in range(6):
+        f = .74 ** k; w, h = W * .56 * f, 620 * f; yb = Y + 330 * f + 60 * (1 - k / 6); c = mez((206, 134, 70), (120, 62, 60), k / 6)
+        if k: caja(cr, X - w, yb - h * 1.2, 2 * w, h * 1.2, 40 * f); plano(cr, mez((150, 80, 50), (70, 30, 50), k / 6), 7)
+        for sg in (-1, 1): caja(cr, X + sg * w - 30 * f, yb - h * 1.2, 60 * f, h * 1.2 + 14, 6); vol(cr, c, 9 * f + 2)
+        caja(cr, X - w - 50 * f, yb - h * 1.2 - 34 * f, 2 * w + 100 * f, 66 * f, 6); vol(cr, c, 9 * f + 2)
+        bx = X + (60 if k % 2 else -60) * f; linea(cr, [(bx, yb - h * 1.2), (bx, yb - h * 1.2 + 90 * f)], 6); halo(cr, bx, yb - h * 1.2 + 120 * f, 260 * f, (255, 230, 130), .75); elipse(cr, bx, yb - h * 1.2 + 116 * f, 30 * f, 36 * f); vol(cr, (255, 240, 150), 6)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (164, 94, 56), 10, som=0, brillo=False, d=.02); [(elipse(cr, g.uniform(0, W), g.uniform(y + 30, H), 22, 12), vol(cr, (200, 130, 80), 5)) for _ in range(26)]
+def boveda(cr, y=None, pared=(70, 96, 190), cajas=True, n=0):
+    """Cámara acorazada: pared de cajas de seguridad, foco y suelo brillante. n = cajas abiertas."""
+    y = y or H * .64; grad(cr, 0, y, osc(pared, .5), pared, cla(pared, .2)); g = np.random.default_rng(4)
+    if cajas:
+        nx = int(W / 118) + 3; ab = set(g.permutation(nx * 9)[:n].tolist())
+        for j in range(9):
+            for i in range(nx):
+                x, yy = -110 + i * 118, y - 60 - (9 - j) * 100
+                caja(cr, x, yy, 108, 90, 8); a = j * nx + i in ab; vol(cr, (40, 26, 66) if a else (166, 182, 216), 6, som=.2)
+                if a: caja(cr, x + 80, yy - 8, 60, 90, 8); vol(cr, (190, 204, 232), 6)
+                else: elipse(cr, x + 80, yy + 45, 9, 9); vol(cr, AMARILLO, 4); caja(cr, x + 18, yy + 22, 36, 16, 3); plano(cr, BLANCO, 3)
+    for x in (W * .25, W * .75): poli(cr, [(x - 40, -40), (x + 40, -40), (x + 330, y), (x - 330, y)]); col(cr, (255, 250, 200), .13); cr.fill()
+    cr.rectangle(-W, y - 40, 3 * W, 46); vol(cr, (244, 178, 30), 8, som=0); damas(cr, y, (200, 216, 250), (110, 130, 210))
+def oficina(cr, y=None, pared=(250, 150, 60)):
+    """Despacho u oficina alegre: ventana, archivador, planta y corcho."""
+    y = y or H * .64; grad(cr, 0, y, osc(pared, .15), pared, cla(pared, .3)); [(caja(cr, i * 140, -H, 70, y + H, 0), plano(cr, BLANCO, 0, .09)) for i in range(-1, int(W / 140) + 2)]
+    caja(cr, 90, y - 800, 340, 360, 14); vol(cr, BLANCO, 10); caja(cr, 114, y - 776, 292, 312, 8); vol(cr, (110, 210, 255), 8, brillo=False); nube(cr, 250, y - 590, .5); linea(cr, [(260, y - 776), (260, y - 464)], 14, BLANCO)
+    caja(cr, W - 430, y - 790, 340, 250, 10); vol(cr, (190, 116, 60), 10); [(caja(cr, W - 400 + a * 104, y - 762 + b * 110, 82, 78, 4), vol(cr, ((255, 240, 150), (255, 170, 190), (170, 230, 255))[(a + b) % 3], 5)) for a in range(3) for b in range(2)]
+    caja(cr, W - 250, y - 380, 190, 400, 10); vol(cr, METAL, 10); [(caja(cr, W - 232, y - 360 + q * 122, 154, 108, 6), vol(cr, cla(METAL, .2), 6), caja(cr, W - 180, y - 316 + q * 122, 50, 16, 6), vol(cr, AMARILLO, 4)) for q in range(3)]
+    cr.rectangle(-W, y - 26, 3 * W, 34); vol(cr, BLANCO, 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (196, 110, 70), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 170, y + 6), (W / 2 + i * 400, H * 1.1)], 6, (150, 76, 56)) for i in range(-6, 7)]
+def calle_londres(cr, y=None, joyas=True, luna=True):
+    """Hatton Garden de noche: ladrillo rojo, escaparates con la persiana echada, farolas, la torre del reloj y la luna."""
+    y = y or H * .64; grad(cr, 0, y, (16, 14, 84), (60, 50, 170), (190, 110, 210)); (halo(cr, W * .2, 300, 330, (255, 250, 200), .8), elipse(cr, W * .2, 300, 86, 86), vol(cr, (255, 246, 196), 8)) if luna else None; g = np.random.default_rng(5); [(elipse(cr, g.uniform(0, W), g.uniform(0, 520), 4, 4), plano(cr, BLANCO)) for _ in range(26)]
+    with en(cr, W * .74, y - 300, 1): caja(cr, -60, -520, 120, 560, 6); vol(cr, (214, 160, 90), 9); elipse(cr, 0, -430, 46, 46); vol(cr, (255, 250, 210), 7); linea(cr, [(0, -462), (0, -430), (24, -416)], 7); poli(cr, [(-74, -516), (0, -690), (74, -516)]); vol(cr, (70, 90, 150), 9)
+    for i in range(-1, int(W / 300) + 2):
+        x = i * 300 - 40; h = 640 + (i * 83) % 120; c = ((196, 70, 60), (220, 120, 70), (170, 60, 90))[i % 3]; caja(cr, x, y - h, 294, h + 20, 5); vol(cr, c, 10, d=.05)
+        [linea(cr, [(x + 20 + (k * 67) % 230, y - h + 40 + k * 38), (x + 56 + (k * 67) % 230, y - h + 40 + k * 38)], 5, osc(c, .3), .7) for k in range(9)]; [(caja(cr, x + 40 + a * 130, y - h + 60 + b * 150, 84, 104, 6), vol(cr, (255, 226, 120) if (a + b + i) % 3 == 0 else (60, 70, 150), 7), linea(cr, [(x + 82 + a * 130, y - h + 62 + b * 150), (x + 82 + a * 130, y - h + 162 + b * 150)], 6)) for a in range(2) for b in range(2)]
+        caja(cr, x + 24, y - 250, 246, 250, 6); vol(cr, (150, 160, 190), 9); [linea(cr, [(x + 32, y - 228 + k * 28), (x + 262, y - 228 + k * 28)], 5, (100, 108, 150)) for k in range(8)]; caja(cr, x + 14, y - 312, 266, 70, 8); vol(cr, ((30, 120, 110), (40, 60, 150), (120, 40, 110))[i % 3], 8)
+        if joyas: texto(cr, "JOYAS", x + 147, y - 277, 48, "golpe", AMARILLO, fondo=.04)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (100, 92, 150), 10, som=0, brillo=False); cr.rectangle(-W, y, 3 * W, 40); vol(cr, (160, 156, 206), 8, som=0); [(caja(cr, i * 280 - 120, y + 230, 160, 24, 6), plano(cr, BLANCO, 0, .6)) for i in range(7)]
+def sotano(cr, y=None, pared=(60, 150, 150)):
+    """Pasillo del sótano: muro de hormigón, tuberías y bombilla."""
+    y = y or H * .64; grad(cr, 0, y, osc(pared, .45), pared, cla(pared, .2)); u = min(W, H) / 1080
+    for j in range(9):
+        for i in range(-1, int(W / 240) + 2): caja(cr, i * 240 + (j % 2) * 120, y - (j + 1) * 130, 232, 122, 6); vol(cr, mez(pared, (200, 210, 210), .25 + .06 * ((i + j) % 3)), 5, som=.14, d=.05)
+    for q, c in ((210, (240, 120, 60)), (270, (90, 190, 90))): cr.rectangle(-W, q, 3 * W, 36); vol(cr, c, 8); [(caja(cr, x, q - 10, 36, 56, 6), vol(cr, METAL, 6)) for x in (150, 620, 980)]
+    linea(cr, [(W * .5, 0), (W * .5, 330)], 8); halo(cr, W * .5, 390, 500, (255, 240, 160), .7); elipse(cr, W * .5, 380, 40, 48); vol(cr, (255, 246, 170), 8); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (110, 112, 150), 10, som=0, brillo=False); [linea(cr, [(W / 2 + i * 200, y + 6), (W / 2 + i * 450, H * 1.1)], 5, (76, 76, 116)) for i in range(-6, 7)]
+
+def fajo_(cr, x, y, r=0.0, e=1.0, c=(96, 200, 110)):
+    """Fajo de billetes."""
+    with en(cr, x, y, e, r): caja(cr, -62, -30, 124, 60, 8); vol(cr, c, 7); caja(cr, -48, -19, 96, 38, 4); plano(cr, cla(c, .4)); elipse(cr, 0, 0, 14, 15); vol(cr, c, 4); caja(cr, -40, -31, 18, 62, 3); vol(cr, (255, 226, 120), 5)
+def monton(cr, x, y, w, h, semilla=3, e=1.0, k=1.0):
+    """Montaña de fajos con la base en y. k = 0–1 lo que ha crecido."""
+    g = np.random.default_rng(semilla); f = [(j, i) for j in range(int(h / (46 * e))) for i in range(int(w * (1 - j * 46 * e / h) / (92 * e)) + 1)]
+    for j, i in f[:max(1, int(len(f) * k))]: n = int(w * (1 - j * 46 * e / h) / (92 * e)) + 1; fajo_(cr, x + (i - (n - 1) / 2) * 92 * e + g.uniform(-8, 8), y - 28 * e - j * 46 * e, g.uniform(-.22, .22), e, ((96, 200, 110), (80, 184, 120))[(i + j) % 2])
+def saco(cr, x, y, e=1.0, r=0.0, c=(214, 160, 96), tierra=True):
+    """Saco de tierra con la base en (x, y)."""
+    with en(cr, x, y, e, r):
+        if tierra: elipse(cr, 0, -168, 56, 30); vol(cr, (130, 72, 46), 7)
+        suave(cr, [(-70, 0), (-92, -60), (-64, -130), (-66, -176), (0, -160), (66, -176), (64, -130), (92, -60), (70, 0), (0, 8)]); vol(cr, c, 9); linea(cr, [(-56, -128), (0, -118), (56, -128)], 9, (150, 96, 50), curva=True); [linea(cr, [(-30 + 24 * q, -80), (-20 + 24 * q, -50)], 5, osc(c, .3), .7) for q in range(4)]
+def auto(cr, x, y, e=1.0, c=ROJO, t=0.0, flip=False, techo=None, dentro=None):
+    """Coche de lado con las ruedas en y (mira a la derecha)."""
+    with en(cr, x, y, e, 0, -1 if flip else 1):
+        sombra(cr, 0, 4, 260); poli(cr, [(-130, -118), (-84, -206), (66, -206), (138, -118)]); vol(cr, techo or c, 9); poli(cr, [(-104, -122), (-70, -188), (-8, -188), (-8, -122)]); vol(cr, (160, 230, 255), 6, som=.15); poli(cr, [(8, -122), (8, -188), (56, -188), (106, -122)]); vol(cr, (160, 230, 255), 6, som=.15)
+        dentro(cr) if dentro else None
+        suave(cr, [(-226, -40), (-226, -112), (-120, -128), (130, -128), (220, -104), (232, -40), (0, -34)]); vol(cr, c, 10); elipse(cr, 212, -84, 16, 16); vol(cr, (255, 246, 170), 6); caja(cr, -224, -92, 22, 26, 6); vol(cr, (255, 90, 60), 5); linea(cr, [(0, -124), (0, -48)], 5); caja(cr, 20, -100, 34, 10, 5); plano(cr, INK)
+        for q in (-128, 134):
+            elipse(cr, q, -40, 46, 46); vol(cr, (52, 44, 72), 9)
+            with en(cr, q, -40, 1, t * 9): elipse(cr, 0, 0, 22, 22); vol(cr, METAL, 5); linea(cr, [(-18, 0), (18, 0)], 5); linea(cr, [(0, -18), (0, 18)], 5)
+def camaravig(cr, x, y, e=1.0, r=0.0, on=True, t=0.0, ex=1):
+    """Cámara de vigilancia con ojo."""
+    with en(cr, x, y, e, 0, ex):
+        caja(cr, -16, -110, 32, 80, 6); vol(cr, METAL, 7); caja(cr, -50, -124, 100, 26, 8); vol(cr, METAL, 7)
+        with en(cr, 0, -10, 1, r): caja(cr, -100, -46, 180, 92, 18); vol(cr, (236, 240, 252), 9); elipse(cr, 84, 0, 50, 50); vol(cr, (52, 44, 80), 8); elipse(cr, 88, 0, 34, 34); vol(cr, (130, 220, 255) if on else (90, 90, 120), 6); (elipse(cr, 94, 0, 15, 17), plano(cr, INK)) if on else (caja(cr, 52, -34, 72, 34, 6), vol(cr, (190, 196, 214), 6)); elipse(cr, -72, -20, 10, 10); plano(cr, ROJO if on and math.sin(t * 8) > 0 else (110, 60, 80), 4)
+def bocadillo(cr, s, x, y, tam=70, k=1.0, cola=(-60, 120), c=INK, piensa=False):
+    """Globo de cómic con texto corto; cola = punta relativa al centro."""
+    if k <= 0: return
+    e = _anch(cr, s, tam); w, h = e + tam * 1.1, tam * 1.9
+    with en(cr, x, y, rebote(k)):
+        if piensa: [(elipse(cr, cola[0] * q, cola[1] * q, r, r * .8), vol(cr, BLANCO, 7, som=.15)) for q, r in ((.75, 20), (1.0, 12))]
+        else: poli(cr, [(-28, h * .3), (28, h * .3), cola]); vol(cr, BLANCO, 8, som=0, brillo=False)
+        caja(cr, -w / 2, -h / 2, w, h, h * .42); vol(cr, BLANCO, 8, som=.12)
+        if not piensa: poli(cr, [(-23, h * .28), (23, h * .28), (cola[0] * .5, cola[1] * .62)]); plano(cr, BLANCO)
+        texto(cr, s, 0, 0, tam, "golpe", c, borde=0, fondo=0)
+def _anch(cr, s, tam): cr.select_font_face("Bangers"); cr.set_font_size(tam); return cr.text_extents(s)[2]

@@ -1,0 +1,113 @@
+{
+ "duration": 67.46356009070294,
+ "cues": [
+  {
+   "scene": "bus0",
+   "text": "Este señor tiene setenta y seis años. Va a robar una cámara acorazada… en autobús.",
+   "start": 0.12,
+   "end": 5.584
+  },
+  {
+   "scene": "abono",
+   "text": "Viaja gratis, con un abono que ni siquiera es suyo.",
+   "start": 5.784,
+   "end": 8.235
+  },
+  {
+   "scene": "londres",
+   "text": "Londres, dos mil quince. Semana Santa. El barrio de las joyas está cerrado.",
+   "start": 8.435,
+   "end": 12.761
+  },
+  {
+   "scene": "banda",
+   "text": "Su banda le espera. Uno cumple sesenta y siete en pleno robo.",
+   "start": 12.961,
+   "end": 16.394
+  },
+  {
+   "scene": "taladro",
+   "text": "Bajan por el hueco del ascensor y taladran medio metro de hormigón.",
+   "start": 16.644,
+   "end": 20.089
+  },
+  {
+   "scene": "alarma",
+   "text": "¡Salta la alarma! La policía recibe el aviso… y decide no ir.",
+   "start": 20.289,
+   "end": 24.719
+  },
+  {
+   "scene": "vigilante",
+   "text": "Llega un vigilante. Ve la puerta cerrada… y se marcha.",
+   "start": 24.969,
+   "end": 28.44
+  },
+  {
+   "scene": "tope",
+   "text": "Pero dentro hay un armario de acero. Empujan… ¡y se les rompe la máquina!",
+   "start": 28.64,
+   "end": 33.21
+  },
+  {
+   "scene": "casa",
+   "text": "Se van con las manos vacías. El del autobús abandona.",
+   "start": 33.51,
+   "end": 36.734
+  },
+  {
+   "scene": "compra",
+   "text": "Otro compra una máquina nueva, por menos de cien libras.",
+   "start": 36.984,
+   "end": 39.837
+  },
+  {
+   "scene": "vuelven",
+   "text": "Y dos noches después, vuelven. ¡Nadie ha visto el agujero!",
+   "start": 40.037,
+   "end": 43.175
+  },
+  {
+   "scene": "botin",
+   "text": "Setenta y tres cajas. Unos catorce millones de libras. En cubos de basura.",
+   "start": 43.375,
+   "end": 47.943
+  },
+  {
+   "scene": "libro",
+   "text": "Ni una huella. Uno tenía un libro: ciencia forense para torpes.",
+   "start": 48.143,
+   "end": 52.101
+  },
+  {
+   "scene": "coche",
+   "text": "¿Su error? Uno había ido… ¡con su propio coche!",
+   "start": 52.301,
+   "end": 55.07
+  },
+  {
+   "scene": "micros",
+   "text": "La policía le puso micrófonos. Y los escuchó presumir.",
+   "start": 55.27,
+   "end": 58.34
+  },
+  {
+   "scene": "porque",
+   "text": "No eran genios. Es que nadie bajó a mirar.",
+   "start": 58.54,
+   "end": 60.809
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete: pronto, otros huyen en barca por una alcantarilla.",
+   "start": 61.009,
+   "end": 64.702
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si ves a un abuelo con prisa en la parada…",
+   "start": 64.902,
+   "end": 67.364
+  }
+ ]
+}

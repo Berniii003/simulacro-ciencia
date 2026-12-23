@@ -1,0 +1,119 @@
+{
+ "duration": 68.01551020408164,
+ "cues": [
+  {
+   "scene": "tienda0",
+   "text": "Esta tienda vende césped de mentira. ¿Por qué saca toneladas de tierra?",
+   "start": 0.12,
+   "end": 3.757
+  },
+  {
+   "scene": "mapa",
+   "text": "Fortaleza, Brasil, dos mil cinco. Una empresa nueva alquila una casa.",
+   "start": 4.107,
+   "end": 8.1
+  },
+  {
+   "scene": "gorras",
+   "text": "Tiene cartel, furgoneta… y se cuenta que hasta regala gorras.",
+   "start": 8.3,
+   "end": 11.86
+  },
+  {
+   "scene": "vecinos",
+   "text": "Nadie sospecha nada.",
+   "start": 12.11,
+   "end": 13.232
+  },
+  {
+   "scene": "tunel",
+   "text": "Pero debajo hay un túnel. Con luz… y con aire acondicionado.",
+   "start": 13.582,
+   "end": 17.328
+  },
+  {
+   "scene": "tierra",
+   "text": "La prensa habló de treinta toneladas de tierra. A nosotros nos salen más de cuarenta.",
+   "start": 17.628,
+   "end": 22.635
+  },
+  {
+   "scene": "metros",
+   "text": "Tres meses cavando. Ochenta metros. ¿Y qué hay justo encima?",
+   "start": 22.885,
+   "end": 26.184
+  },
+  {
+   "scene": "banco",
+   "text": "¡La cámara acorazada del Banco Central!",
+   "start": 26.584,
+   "end": 28.567
+  },
+  {
+   "scene": "suelo",
+   "text": "Un viernes por la noche, rompen un metro de hormigón.",
+   "start": 29.017,
+   "end": 31.533
+  },
+  {
+   "scene": "camaras",
+   "text": "¿Y las cámaras? Allí estaban. Pero no grababan.",
+   "start": 31.733,
+   "end": 34.241
+  },
+  {
+   "scene": "botin",
+   "text": "Se llevan tres toneladas y media de billetes. Apilados, como la Torre Eiffel.",
+   "start": 34.541,
+   "end": 38.932
+  },
+  {
+   "scene": "lunes",
+   "text": "Y el banco no se entera… hasta el lunes.",
+   "start": 39.232,
+   "end": 41.517
+  },
+  {
+   "scene": "giro",
+   "text": "Pero ahora, ¿dónde escondes una montaña de billetes?",
+   "start": 42.017,
+   "end": 44.521
+  },
+  {
+   "scene": "coches",
+   "text": "Uno compra once coches. De golpe. Y en efectivo.",
+   "start": 44.821,
+   "end": 47.511
+  },
+  {
+   "scene": "camion",
+   "text": "La policía para el camión… ¡y los coches van rellenos de dinero!",
+   "start": 47.811,
+   "end": 51.789
+  },
+  {
+   "scene": "caida",
+   "text": "Ciento diecinueve condenados. Y casi dos de cada tres billetes, sin aparecer.",
+   "start": 52.189,
+   "end": 56.639
+  },
+  {
+   "scene": "ironia",
+   "text": "¿Lo más tonto? Bajo tierra fueron invisibles. Los delató ir de compras.",
+   "start": 56.939,
+   "end": 61.055
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete, que ahora vienen unos abuelos con taladro.",
+   "start": 61.305,
+   "end": 64.156
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si abren una tienda en tu calle, mira qué sale por la puerta…",
+   "start": 64.356,
+   "end": 67.916
+  }
+ ]
+}

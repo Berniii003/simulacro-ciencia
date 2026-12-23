@@ -352,7 +352,7 @@ def maestro(cr, x, y, e=1.0, expr="picaro", mira=(0, 0), t=0.0, **k):
     cuerpo(cr, x, y, e, cab, tor, **_p(k, manga=T, pant=(66, 34, 120), zap=(40, 26, 50), guante=BLANCO))
 
 def persona(cr, x, y, e=1.0, expr="normal", mira=(0, 0), t=0.0, piel=PIEL, pelo=(96, 48, 30), peinado="corto", ropa=(40, 150, 220), falda=None, gorro=None, cg=(36, 60, 150), bigote=False, barba=False, gafas=False, ancho=1.0, torso=None, **k):
-    """Secundario de cualquier canal. peinado: corto, largo, moño, calvo, rizos · gorro: policia, chistera, casco, marinero, pirata, None · ancho = corpulencia · falda = color. NO sustituye al protagonista del canal."""
+    """Secundario de cualquier canal. peinado: corto, largo, moño, calvo, rizos · gorro: policia, chistera, casco, marinero, pirata, gorra, boina, None · ancho = corpulencia · falda = color. NO sustituye al protagonista del canal."""
     def cab(cr):
         caja(cr, -24, -22, 48, 40, 12); vol(cr, piel, 8)
         with en(cr, 0, -98):
@@ -370,6 +370,8 @@ def persona(cr, x, y, e=1.0, expr="normal", mira=(0, 0), t=0.0, piel=PIEL, pelo=
             if gorro == "policia": cr.move_to(-96, -56); cr.line_to(-134, -120); cr.curve_to(-80, -172, 80, -172, 134, -120); cr.line_to(96, -56); cr.close_path(); vol(cr, cg, 9); caja(cr, -98, -82, 196, 28, 8); vol(cr, (28, 26, 50), 7); cr.move_to(-92, -58); cr.curve_to(-50, -24, 60, -24, 104, -50); cr.line_to(94, -62); cr.close_path(); vol(cr, (28, 26, 50), 7); elipse(cr, 0, -114, 20, 22); vol(cr, AMARILLO, 6)
             if gorro == "chistera": poli(cr, [(-80, -66), (-90, -230), (90, -230), (80, -66)]); vol(cr, cg, 10); caja(cr, -84, -108, 168, 32, 4); vol(cr, ROJO, 7); caja(cr, -136, -80, 272, 28, 14); vol(cr, cg, 9)
             if gorro == "casco": cr.move_to(-112, -44); cr.curve_to(-116, -176, 116, -176, 112, -44); cr.close_path(); vol(cr, cg, 10); caja(cr, -132, -60, 264, 26, 13); vol(cr, cg, 8)
+            if gorro == "gorra": cr.move_to(-106, -44); cr.curve_to(-112, -168, 104, -172, 106, -48); cr.close_path(); vol(cr, cg, 10); cr.move_to(-30, -62); cr.curve_to(40, -84, 130, -76, 168, -36); cr.curve_to(110, -44, 30, -40, -30, -40); cr.close_path(); vol(cr, osc(cg, .2), 8); elipse(cr, 0, -142, 12, 8); vol(cr, cla(cg, .3), 4)
+            if gorro == "boina": cr.move_to(-112, -46); cr.curve_to(-150, -120, -40, -160, 40, -146); cr.curve_to(120, -136, 150, -80, 132, -44); cr.curve_to(60, -66, -50, -66, -112, -46); cr.close_path(); vol(cr, cg, 10); cr.move_to(20, -58); cr.curve_to(70, -70, 130, -62, 156, -30); cr.curve_to(110, -36, 60, -38, 20, -38); cr.close_path(); vol(cr, osc(cg, .25), 7)
             if gorro == "marinero": caja(cr, -94, -86, 188, 42, 12); vol(cr, BLANCO, 8); elipse(cr, 0, -96, 86, 34); vol(cr, BLANCO, 8)
             if gorro == "pirata": suave(cr, [(-160, -40), (-110, -90), (-70, -170), (0, -184), (70, -170), (110, -90), (160, -40), (60, -66), (-60, -66)]); vol(cr, cg, 10); elipse(cr, 0, -112, 24, 22); vol(cr, BLANCO, 5); [(elipse(cr, sg * 9, -114, 6, 7), plano(cr, INK)) for sg in (-1, 1)]; caja(cr, -11, -98, 22, 14, 4); vol(cr, BLANCO, 4)
     def tor(cr, _):
