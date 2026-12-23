@@ -3,38 +3,42 @@
 Y pesas.
 
 2
-00:00:01,042 --> 00:00:02,365
+00:00:01,092 --> 00:00:02,415
 Pesas muchísimo.
 
 3
-00:00:02,564 --> 00:00:06,183
+00:00:02,614 --> 00:00:06,233
 La gravedad aquí es casi veintiocho veces la de la Tierra.
 
 4
-00:00:06,341 --> 00:00:09,618
+00:00:06,391 --> 00:00:09,668
 Tu cuerpo de setenta y cinco kilos pesa lo que un auto.
 
 5
-00:00:09,966 --> 00:00:12,196
+00:00:10,016 --> 00:00:12,246
 Tu sangre ya no sube a la cabeza.
 
 6
-00:00:12,904 --> 00:00:15,051
+00:00:12,954 --> 00:00:15,101
 Bajo tus pies, el plasma hierve.
 
 7
-00:00:16,251 --> 00:00:20,638
+00:00:16,301 --> 00:00:20,688
 Celdas brillantes suben, se enfrían y se hunden por los bordes oscuros.
 
 8
-00:00:20,817 --> 00:00:22,304
+00:00:20,867 --> 00:00:22,354
 Se llaman gránulos.
 
 9
-00:00:22,504 --> 00:00:25,817
+00:00:22,554 --> 00:00:25,867
 Cada uno es del tamaño de España y Portugal juntos…
 
 10
-00:00:26,234 --> 00:00:28,232
+00:00:26,284 --> 00:00:28,282
 y dura apenas unos minutos.
+
+11
+00:00:28,670 --> 00:00:32,225
+Simulación guardada. Suscríbete para la siguiente caída.
 

@@ -1,0 +1,40 @@
+1
+00:00:00,500 --> 00:00:02,117
+Cincuenta kilómetros.
+
+2
+00:00:02,317 --> 00:00:03,797
+Treinta grados fuera.
+
+3
+00:00:03,997 --> 00:00:06,912
+La presión, la misma que en una playa de la Tierra.
+
+4
+00:00:07,662 --> 00:00:11,365
+Es el lugar más parecido a la Tierra de todo el sistema solar…
+
+5
+00:00:11,915 --> 00:00:13,064
+fuera de la Tierra.
+
+6
+00:00:13,814 --> 00:00:17,924
+Aquí, el aire que respiras sería más ligero que la atmósfera de Venus.
+
+7
+00:00:18,124 --> 00:00:20,676
+Un globo lleno de aire normal flotaría.
+
+8
+00:00:21,426 --> 00:00:26,549
+Si te quitaras el casco aquí, no te aplastaría la presión ni te quemaría el calor.
+
+9
+00:00:26,749 --> 00:00:32,164
+Pero no hay oxígeno: te ahogarías en dióxido de carbono, y el ácido te quemaría la piel.
+
+10
+00:00:32,517 --> 00:00:36,072
+Simulación guardada. Suscríbete para la siguiente caída.
+

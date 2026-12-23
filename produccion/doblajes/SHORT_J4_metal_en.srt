@@ -3,42 +3,42 @@
 The simulation pushes you further down.
 
 2
-00:00:03,095 --> 00:00:04,695
+00:00:03,195 --> 00:00:04,795
 Ten thousand kilometers.
 
 3
-00:00:04,803 --> 00:00:06,609
+00:00:04,903 --> 00:00:06,709
 A million atmospheres.
 
 4
-00:00:06,701 --> 00:00:10,818
+00:00:06,801 --> 00:00:10,918
 At this pressure, hydrogen can no longer be normal hydrogen.
 
 5
-00:00:11,296 --> 00:00:16,707
+00:00:11,396 --> 00:00:16,807
 Its atoms are packed so tightly… that they start letting go of their electrons.
 
 6
-00:00:17,433 --> 00:00:20,906
+00:00:17,533 --> 00:00:21,006
 And the lightest gas in the universe… turns into metal.
 
 7
-00:00:21,231 --> 00:00:22,656
+00:00:21,331 --> 00:00:22,756
 Metallic hydrogen.
 
 8
-00:00:22,917 --> 00:00:27,453
+00:00:23,017 --> 00:00:27,553
 A liquid, silvery ocean that conducts electricity like copper.
 
 9
-00:00:27,589 --> 00:00:32,588
+00:00:27,689 --> 00:00:32,688
 On Earth we've only managed to touch it for fractions of a second in a lab.
 
 10
-00:00:33,251 --> 00:00:35,667
+00:00:33,351 --> 00:00:35,586
 Down here there's a whole ocean of it.
 
 11
-00:00:36,563 --> 00:00:40,161
+00:00:35,833 --> 00:00:39,431
 Simulation saved. Subscribe for the next fall.
 

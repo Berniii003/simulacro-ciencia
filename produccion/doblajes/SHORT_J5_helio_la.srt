@@ -47,6 +47,6 @@ La temperatura supera los diez mil grados: más que la superficie del Sol.
 Y aún no has llegado al fondo.
 
 13
-00:00:35,995 --> 00:00:39,550
+00:00:35,200 --> 00:00:38,755
 Simulación guardada. Suscríbete para la siguiente caída.
 

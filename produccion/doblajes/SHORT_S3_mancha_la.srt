@@ -30,3 +30,7 @@ Cuando se retuercen y se rompen, liberan en minutos la energía de miles de mill
 00:00:30,536 --> 00:00:32,107
 Eso es una llamarada.
 
+9
+00:00:32,467 --> 00:00:36,022
+Simulación guardada. Suscríbete para la siguiente caída.
+

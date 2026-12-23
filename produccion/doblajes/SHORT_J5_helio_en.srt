@@ -47,6 +47,6 @@ It's over ten thousand degrees: hotter than the Sun's surface.
 And you still haven't hit bottom.
 
 13
-00:00:35,995 --> 00:00:39,593
+00:00:35,200 --> 00:00:38,798
 Simulation saved. Subscribe for the next fall.
 

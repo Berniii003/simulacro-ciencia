@@ -1,0 +1,40 @@
+1
+00:00:00,600 --> 00:00:02,598
+Y ahora viene lo que no esperas.
+
+2
+00:00:03,298 --> 00:00:09,471
+En el agujero negro anterior, mil kilómetros antes del borde, la gravedad ya te estiraba como un hilo.
+
+3
+00:00:10,221 --> 00:00:12,005
+Aquí esperas ese tirón.
+
+4
+00:00:12,705 --> 00:00:13,703
+Y no llega.
+
+5
+00:00:14,403 --> 00:00:18,705
+Tus pies y tu cabeza sienten casi exactamente la misma fuerza.
+
+6
+00:00:18,927 --> 00:00:23,442
+La diferencia es tan pequeña que ningún instrumento de tu traje la detecta.
+
+7
+00:00:24,320 --> 00:00:27,043
+Es una de las ideas más raras de la física.
+
+8
+00:00:27,743 --> 00:00:31,501
+Cuanto más grande es un agujero negro, más suave es su entrada.
+
+9
+00:00:31,701 --> 00:00:37,148
+Su borde está tan lejos del centro que la gravedad cambia muy despacio de un punto a otro.
+
+10
+00:00:37,650 --> 00:00:41,205
+Simulación guardada. Suscríbete para la siguiente caída.
+

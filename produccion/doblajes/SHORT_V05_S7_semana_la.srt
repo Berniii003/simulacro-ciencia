@@ -1,0 +1,36 @@
+1
+00:00:00,600 --> 00:00:02,575
+Tu reloj empieza a contar.
+
+2
+00:00:03,256 --> 00:00:07,298
+Como te soltaste casi parado, tienes el máximo tiempo posible.
+
+3
+00:00:07,498 --> 00:00:08,835
+Unos siete días.
+
+4
+00:00:09,535 --> 00:00:13,303
+Si hubieras caído desde lejos sin frenar, solo tendrías tres.
+
+5
+00:00:14,054 --> 00:00:15,366
+¿Y por qué tanto?
+
+6
+00:00:16,066 --> 00:00:19,561
+Porque el tiempo que te queda aquí dentro crece con la masa.
+
+7
+00:00:19,761 --> 00:00:22,996
+Diez soles te daban cero coma quince milisegundos.
+
+8
+00:00:23,281 --> 00:00:26,367
+Cuarenta mil millones de soles te dan una semana.
+
+9
+00:00:26,870 --> 00:00:30,425
+Simulación guardada. Suscríbete para la siguiente caída.
+

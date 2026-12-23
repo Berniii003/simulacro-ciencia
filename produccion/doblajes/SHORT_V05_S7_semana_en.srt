@@ -1,0 +1,36 @@
+1
+00:00:00,600 --> 00:00:02,469
+Your clock starts counting.
+
+2
+00:00:03,256 --> 00:00:07,344
+Because you let go almost at rest, you have the maximum time possible.
+
+3
+00:00:07,498 --> 00:00:08,881
+About seven days.
+
+4
+00:00:09,535 --> 00:00:13,832
+If you'd fallen from far away without braking, you'd only have three.
+
+5
+00:00:14,054 --> 00:00:15,119
+Why so long?
+
+6
+00:00:16,066 --> 00:00:19,661
+Because the time you have left in here grows with the mass.
+
+7
+00:00:19,761 --> 00:00:23,173
+Ten suns gave you zero point one five milliseconds.
+
+8
+00:00:23,281 --> 00:00:25,919
+Forty billion suns give you a week.
+
+9
+00:00:26,870 --> 00:00:30,468
+Simulation saved. Subscribe for the next fall.
+

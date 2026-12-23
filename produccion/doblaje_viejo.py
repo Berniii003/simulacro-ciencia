@@ -24,7 +24,10 @@ def separar(x):
     return out
 def env(x, n=SR // 20): x = np.abs(x).mean(1) if x.ndim > 1 else np.abs(x); return x[:len(x) // n * n].reshape(-1, n).mean(1)
 
-x = leer(SRC); a, b = separar(x); g = json.load(open(GUION))
+x = leer(SRC)
+if os.path.exists(SAL + "_fondo.wav"): b = sf.read(SAL + "_fondo.wav", dtype="float32")[0]; a = x - b          # ya separado antes: al retocar el texto no se repite
+else: a, b = separar(x)
+g = json.load(open(GUION))
 def casa(e, des):
     m = np.zeros(len(e)); [m.__setitem__(slice(max(0, int((i + des) * 20)), max(0, int((f + des) * 20))), 1) for i, f, *_ in g]; return np.corrcoef(m, e)[0, 1]
 ea, eb = env(a), env(b); r = np.arange(-15, 15, .05) if DES is None else [DES]

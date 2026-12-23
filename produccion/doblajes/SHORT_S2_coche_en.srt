@@ -1,40 +1,44 @@
 1
-00:00:00,060 --> 00:00:00,957
+00:00:00,060 --> 00:00:00,988
 And you're heavy.
 
 2
-00:00:01,042 --> 00:00:02,466
+00:00:01,092 --> 00:00:02,516
 You're incredibly heavy.
 
 3
-00:00:02,564 --> 00:00:05,944
+00:00:02,614 --> 00:00:05,994
 Gravity here is almost twenty-eight times Earth's.
 
 4
-00:00:06,341 --> 00:00:09,852
+00:00:06,391 --> 00:00:09,902
 Your seventy-five kilo body weighs as much as a car.
 
 5
-00:00:09,966 --> 00:00:11,976
+00:00:10,016 --> 00:00:12,026
 Your blood can't reach your head.
 
 6
-00:00:12,904 --> 00:00:15,520
+00:00:12,954 --> 00:00:15,570
 Beneath your feet, the plasma boils.
 
 7
-00:00:16,251 --> 00:00:20,374
+00:00:16,301 --> 00:00:20,424
 Bright cells rise, cool down, and sink along the dark edges.
 
 8
-00:00:20,817 --> 00:00:22,343
+00:00:20,867 --> 00:00:22,393
 They're called granules.
 
 9
-00:00:22,504 --> 00:00:25,597
+00:00:22,554 --> 00:00:25,647
 Each one is the size of Spain and Portugal…
 
 10
-00:00:26,234 --> 00:00:28,147
+00:00:26,284 --> 00:00:28,197
 and lasts only a few minutes.
+
+11
+00:00:28,670 --> 00:00:32,268
+Simulation saved. Subscribe for the next fall.
 
