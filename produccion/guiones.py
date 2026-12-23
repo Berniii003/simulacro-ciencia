@@ -1141,3 +1141,29 @@ ABUELOS = dict(   # GOLPE MAESTRO · Hatton Garden (Londres), Semana Santa de 20
     titles_yt="¿Por qué unos jubilados pudieron con la cámara acorazada de Londres? #shorts",
     text_tt="",
 )
+
+MAGNETAR = dict(   # SIMULACRO · Short Y12 · arranque: objeto en marcha (la brújula) · estructura: mito desmontado (no es el imán, es la gravedad) + caso real (27-12-2004)
+    name="Y12_magnetar", speed=1.0,
+    lines=[
+        ("brujula", "Abres la brújula del móvil… y la aguja se vuelve loca."),
+        ("cielo", "Esta noche, donde estaba la Luna, hay un magnetar."),
+        ("que", "Una estrella muerta del tamaño de una ciudad, con el imán más bestia del universo."),
+        ("veces", "Su imán es hasta mil billones de veces el de la Tierra."),
+        ("mil", "A mil kilómetros te deformaría los átomos: morirías enseguida."),
+        ("tarjeta", "Según la NASA, a medio camino de la Luna borraría las tarjetas del planeta."),
+        ("giro", "Pero no es el imán lo que acabaría contigo."),
+        ("peso", "Pesa casi un Sol y medio, en una bola de veinte kilómetros."),
+        ("tira", "Desde donde estaba la Luna, tiraría de ti cuatro veces más que la Tierra."),
+        ("arriba", "Si estás en la cara que lo mira, te despegas del suelo… y caes hacia arriba."),
+        ("mares", "Detrás, los mares, las rocas y tu casa."),
+        ("trizas", "La Tierra entera acabaría hecha trizas."),
+        ("aviso", "El veintisiete de diciembre de dos mil cuatro, un magnetar nos dio un aviso."),
+        ("lejos", "Estaba en la otra punta de la galaxia."),
+        ("flash", "En menos de un segundo soltó más energía que el Sol en ciento cincuenta mil años."),
+        ("aire", "Y aun así, sacudió lo alto de nuestra atmósfera."),
+        ("final", "Así que esta noche mira la Luna… y comprueba que tu brújula está quieta."),
+    ],
+    titles_yt="¿Y si un MAGNETAR ocupara el lugar de la Luna? 🧲 #shorts",
+    text_tt="¿Y si un magnetar ocupara el lugar de la Luna? 🧲 Lo peor no sería su imán. #ciencia #espacio #magnetar #astronomia #parati",
+    tags=["magnetar", "estrella de neutrones", "y si", "que pasaria si", "luna", "campo magnetico", "sgr 1806-20", "espacio", "astronomia", "ciencia", "simulacro"],
+)

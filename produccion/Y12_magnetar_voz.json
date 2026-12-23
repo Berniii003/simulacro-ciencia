@@ -1,0 +1,107 @@
+{
+ "duration": 64.58587301587302,
+ "cues": [
+  {
+   "scene": "brujula",
+   "text": "Abres la brújula del móvil… y la aguja se vuelve loca.",
+   "start": 0.15,
+   "end": 3.215
+  },
+  {
+   "scene": "cielo",
+   "text": "Esta noche, donde estaba la Luna, hay un magnetar.",
+   "start": 3.495,
+   "end": 6.26
+  },
+  {
+   "scene": "que",
+   "text": "Una estrella muerta del tamaño de una ciudad, con el imán más bestia del universo.",
+   "start": 6.54,
+   "end": 11.18
+  },
+  {
+   "scene": "veces",
+   "text": "Su imán es hasta mil billones de veces el de la Tierra.",
+   "start": 11.46,
+   "end": 14.546
+  },
+  {
+   "scene": "mil",
+   "text": "A mil kilómetros te deformaría los átomos: morirías enseguida.",
+   "start": 14.826,
+   "end": 18.637
+  },
+  {
+   "scene": "tarjeta",
+   "text": "Según la NASA, a medio camino de la Luna borraría las tarjetas del planeta.",
+   "start": 18.917,
+   "end": 23.155
+  },
+  {
+   "scene": "giro",
+   "text": "Pero no es el imán lo que acabaría contigo.",
+   "start": 23.435,
+   "end": 26.107
+  },
+  {
+   "scene": "peso",
+   "text": "Pesa casi un Sol y medio, en una bola de veinte kilómetros.",
+   "start": 26.387,
+   "end": 29.937
+  },
+  {
+   "scene": "tira",
+   "text": "Desde donde estaba la Luna, tiraría de ti cuatro veces más que la Tierra.",
+   "start": 30.217,
+   "end": 34.241
+  },
+  {
+   "scene": "arriba",
+   "text": "Si estás en la cara que lo mira, te despegas del suelo… y caes hacia arriba.",
+   "start": 34.521,
+   "end": 38.844
+  },
+  {
+   "scene": "mares",
+   "text": "Detrás, los mares, las rocas y tu casa.",
+   "start": 39.124,
+   "end": 41.634
+  },
+  {
+   "scene": "trizas",
+   "text": "La Tierra entera acabaría hecha trizas.",
+   "start": 41.914,
+   "end": 44.403
+  },
+  {
+   "scene": "aviso",
+   "text": "El veintisiete de diciembre de dos mil cuatro, un magnetar nos dio un aviso.",
+   "start": 44.683,
+   "end": 49.006
+  },
+  {
+   "scene": "lejos",
+   "text": "Estaba en la otra punta de la galaxia.",
+   "start": 49.286,
+   "end": 51.454
+  },
+  {
+   "scene": "flash",
+   "text": "En menos de un segundo soltó más energía que el Sol en ciento cincuenta mil años.",
+   "start": 51.734,
+   "end": 56.377
+  },
+  {
+   "scene": "aire",
+   "text": "Y aun así, sacudió lo alto de nuestra atmósfera.",
+   "start": 56.657,
+   "end": 59.359
+  },
+  {
+   "scene": "final",
+   "text": "Así que esta noche mira la Luna… y comprueba que tu brújula está quieta.",
+   "start": 59.639,
+   "end": 63.706
+  }
+ ]
+}
