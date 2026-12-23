@@ -1,0 +1,647 @@
+1
+00:00:00,760 --> 00:00:03,584
+In front of you is a hole in the universe.
+
+2
+00:00:04,284 --> 00:00:06,529
+Nothing that goes in ever comes back out.
+
+3
+00:00:06,729 --> 00:00:07,621
+Not even light.
+
+4
+00:00:08,321 --> 00:00:09,830
+And you… are going in.
+
+5
+00:00:10,580 --> 00:00:15,819
+It weighs ten times more than the Sun… yet it
+all fits in a sphere sixty kilometers across.
+
+6
+00:00:16,519 --> 00:00:19,264
+And the strangest thing isn't what you'll see
+outside.
+
+7
+00:00:19,964 --> 00:00:22,392
+It's that what's inside isn't a place.
+
+8
+00:00:23,142 --> 00:00:25,161
+You're one hundred thousand kilometers away.
+
+9
+00:00:25,861 --> 00:00:28,435
+Next to it is a giant blue star.
+
+10
+00:00:28,635 --> 00:00:32,806
+The black hole is tearing its gas away… and
+that gas falls in, spiraling.
+
+11
+00:00:33,556 --> 00:00:36,065
+That whirlpool is the accretion disk.
+
+12
+00:00:36,765 --> 00:00:42,283
+The gas spins so fast it rubs against itself
+and heats up to ten million degrees.
+
+13
+00:00:42,483 --> 00:00:44,844
+It's hotter than the core of the Sun.
+
+14
+00:00:45,044 --> 00:00:49,066
+It shines so brightly in X-rays that we see it
+from thousands of light-years away.
+
+15
+00:00:49,816 --> 00:00:52,027
+And it doesn't shine the same everywhere.
+
+16
+00:00:52,727 --> 00:00:57,413
+The side of the disk spinning toward you is
+much brighter than the side moving away.
+
+17
+00:00:57,613 --> 00:01:05,563
+The gas moves so fast, at a huge fraction of
+the speed of light, that its light is beamed
+forward like a car's headlight.
+
+18
+00:01:06,313 --> 00:01:08,291
+Your suit sounds an alarm.
+
+19
+00:01:08,991 --> 00:01:09,946
+Radiation.
+
+20
+00:01:10,146 --> 00:01:13,366
+X-rays from the disk are passing through your
+visor.
+
+21
+00:01:13,566 --> 00:01:16,374
+Without the simulation, you'd already be dead.
+
+22
+00:01:17,124 --> 00:01:18,568
+That's how we found it.
+
+23
+00:01:19,268 --> 00:01:26,168
+In the seventies, a telescope saw X-rays
+coming from a point in the sky where nothing
+was visible.
+
+24
+00:01:26,368 --> 00:01:27,725
+Cygnus X-1.
+
+25
+00:01:27,925 --> 00:01:31,266
+The first black hole ever identified.
+
+26
+00:01:31,966 --> 00:01:36,096
+Today we think our galaxy alone holds about a
+hundred million like it.
+
+27
+00:01:36,296 --> 00:01:40,682
+The closest one we know is one thousand five
+hundred sixty light-years away.
+
+28
+00:01:41,432 --> 00:01:43,898
+But you're not going to watch from afar.
+
+29
+00:01:44,598 --> 00:01:46,319
+The thrusters shut off.
+
+30
+00:01:47,019 --> 00:01:48,462
+You start to fall.
+
+31
+00:01:48,662 --> 00:01:50,340
+Slowly, at first.
+
+32
+00:01:50,540 --> 00:01:52,257
+As if nothing were pulling you.
+
+33
+00:01:52,457 --> 00:01:56,014
+But every second you fall a little faster than
+the one before.
+
+34
+00:01:56,764 --> 00:01:59,061
+As you get closer, you see something
+impossible.
+
+35
+00:01:59,761 --> 00:02:04,884
+The disk isn't only in front: it also appears
+above and below the black hole.
+
+36
+00:02:05,084 --> 00:02:09,151
+It's light from the far side, bent by gravity
+all the way to your eyes.
+
+37
+00:02:09,901 --> 00:02:11,323
+Something's wrong.
+
+38
+00:02:12,023 --> 00:02:14,468
+The disk is spinning… but so is space.
+
+39
+00:02:14,668 --> 00:02:21,451
+This black hole rotates, and as it rotates it
+drags space itself around it, like a spoon
+stirring honey.
+
+40
+00:02:21,651 --> 00:02:24,307
+Your path starts to twist on its own.
+
+41
+00:02:25,057 --> 00:02:29,572
+Closer in there's a zone, the ergosphere,
+where it's impossible to stand still.
+
+42
+00:02:30,272 --> 00:02:32,846
+Not even with every engine in the universe.
+
+43
+00:02:33,046 --> 00:02:36,676
+Everything that enters is forced to spin with
+the black hole.
+
+44
+00:02:36,876 --> 00:02:37,958
+Including you.
+
+45
+00:02:38,708 --> 00:02:40,216
+Ten thousand kilometers.
+
+46
+00:02:40,916 --> 00:02:44,529
+Your speed is already fifty thousand
+kilometers per second.
+
+47
+00:02:44,729 --> 00:02:46,008
+And still rising.
+
+48
+00:02:46,208 --> 00:02:50,552
+No spacecraft ever built by humans has gone
+even a tenth of this.
+
+49
+00:02:50,752 --> 00:02:55,205
+At this speed, you'd cross from Madrid to New
+York in a tenth of a second.
+
+50
+00:02:55,955 --> 00:02:57,526
+And then you feel it.
+
+51
+00:02:58,226 --> 00:02:59,819
+Something is pulling at your feet.
+
+52
+00:03:00,019 --> 00:03:01,493
+More than at your head.
+
+53
+00:03:01,693 --> 00:03:02,713
+Much more.
+
+54
+00:03:03,413 --> 00:03:05,588
+Your arms pull away from your body.
+
+55
+00:03:05,788 --> 00:03:07,200
+Your shoulders squeeze in.
+
+56
+00:03:07,400 --> 00:03:11,915
+It's as if two invisible hands were pulling
+you in opposite directions.
+
+57
+00:03:12,665 --> 00:03:18,375
+At a thousand kilometers, the difference
+between your feet and your head is five
+hundred times your weight.
+
+58
+00:03:19,075 --> 00:03:25,290
+In a small black hole like this one,
+spaghettification starts long before you reach
+the edge.
+
+59
+00:03:25,990 --> 00:03:27,969
+Your body stretches like a thread.
+
+60
+00:03:28,719 --> 00:03:31,485
+The simulation keeps your atoms together.
+
+61
+00:03:32,185 --> 00:03:36,018
+But it can no longer hide what's happening to
+time.
+
+62
+00:03:36,768 --> 00:03:39,960
+Imagine someone watching you from a distant
+ship.
+
+63
+00:03:40,660 --> 00:03:43,620
+They see you fall slower and slower… and
+redder.
+
+64
+00:03:43,820 --> 00:03:46,436
+And when you reach the edge, they see you
+stop.
+
+65
+00:03:46,636 --> 00:03:47,526
+Frozen.
+
+66
+00:03:47,726 --> 00:03:48,655
+Forever.
+
+67
+00:03:49,405 --> 00:03:51,453
+But you don't notice anything strange.
+
+68
+00:03:52,153 --> 00:03:54,301
+For you, time passes normally.
+
+69
+00:03:54,501 --> 00:03:56,710
+Your watch keeps ticking off seconds.
+
+70
+00:03:56,910 --> 00:03:58,100
+You keep falling.
+
+71
+00:03:58,800 --> 00:04:00,478
+You're both right.
+
+72
+00:04:00,678 --> 00:04:04,148
+Time isn't the same for everyone: it depends
+on where you are.
+
+73
+00:04:04,348 --> 00:04:07,647
+And here, near so much mass, it stretches to
+the limit.
+
+74
+00:04:08,397 --> 00:04:10,242
+One hundred thirty kilometers.
+
+75
+00:04:10,942 --> 00:04:13,750
+Here, light can no longer travel in a straight
+line.
+
+76
+00:04:13,950 --> 00:04:19,489
+Forty-five kilometers from the center, light
+circles around the black hole.
+
+77
+00:04:19,689 --> 00:04:22,412
+If you look to the side… you see your own
+back.
+
+78
+00:04:23,162 --> 00:04:25,011
+The whole sky shrinks.
+
+79
+00:04:25,711 --> 00:04:31,407
+Every star in the universe gathers into a
+smaller and smaller circle behind you.
+
+80
+00:04:31,607 --> 00:04:33,262
+Ahead, there's only black.
+
+81
+00:04:33,462 --> 00:04:36,910
+A black darker than anything you've ever seen.
+
+82
+00:04:37,110 --> 00:04:38,725
+It isn't a surface.
+
+83
+00:04:38,925 --> 00:04:40,965
+It's the total absence of light.
+
+84
+00:04:41,715 --> 00:04:43,087
+Thirty kilometers.
+
+85
+00:04:44,287 --> 00:04:46,028
+The event horizon.
+
+86
+00:04:46,778 --> 00:04:47,827
+And you cross it.
+
+87
+00:04:49,027 --> 00:04:49,957
+There's no wall.
+
+88
+00:04:50,157 --> 00:04:51,261
+There's no impact.
+
+89
+00:04:51,461 --> 00:04:52,679
+You feel nothing.
+
+90
+00:04:53,379 --> 00:04:58,310
+But you've just passed the one point in the
+universe from which there's no way back.
+
+91
+00:04:59,060 --> 00:05:00,525
+You look up.
+
+92
+00:05:01,225 --> 00:05:03,111
+You can still see the universe.
+
+93
+00:05:03,311 --> 00:05:06,162
+Light from outside keeps coming in and reaches
+you.
+
+94
+00:05:06,362 --> 00:05:08,830
+You can see everything you're leaving behind.
+
+95
+00:05:09,530 --> 00:05:12,465
+But no one, ever, will be able to see you
+again.
+
+96
+00:05:13,215 --> 00:05:15,185
+Your radio is still transmitting.
+
+97
+00:05:15,885 --> 00:05:19,133
+But your voice no longer gets out: it falls
+inward with you.
+
+98
+00:05:19,333 --> 00:05:27,880
+On the ship, the last signal they received
+from you arrived just before you crossed…
+slower and slower, deeper and deeper… until it
+faded out.
+
+99
+00:05:28,630 --> 00:05:32,312
+To escape now, you'd need to go faster than
+light.
+
+100
+00:05:33,012 --> 00:05:34,053
+And nothing can.
+
+101
+00:05:34,253 --> 00:05:37,973
+Not the light from your flashlight, not the
+signals from your radio.
+
+102
+00:05:38,173 --> 00:05:39,577
+Nothing gets out of here.
+
+103
+00:05:40,327 --> 00:05:45,138
+They say that as you cross, you'd see the
+whole future of the universe flash by in an
+instant.
+
+104
+00:05:45,838 --> 00:05:47,004
+It's not true.
+
+105
+00:05:47,204 --> 00:05:51,800
+As you fall, you see the outside universe
+slightly sped up and shifted to blue.
+
+106
+00:05:52,000 --> 00:05:52,913
+Nothing more.
+
+107
+00:05:53,663 --> 00:05:55,427
+And how much time do you have left?
+
+108
+00:05:56,627 --> 00:06:02,350
+In a black hole of ten solar masses, from the
+horizon to the center takes you at most…
+
+109
+00:06:03,050 --> 00:06:05,203
+fifteen hundred-thousandths of a second.
+
+110
+00:06:05,953 --> 00:06:07,908
+And here's the strangest part.
+
+111
+00:06:08,608 --> 00:06:12,248
+Inside the horizon, space and time swap
+places.
+
+112
+00:06:12,948 --> 00:06:15,479
+The center is no longer a place you go to.
+
+113
+00:06:15,679 --> 00:06:16,870
+It's a moment.
+
+114
+00:06:17,070 --> 00:06:19,494
+It's in your future… just like tomorrow.
+
+115
+00:06:20,244 --> 00:06:22,178
+That's why you can't avoid it.
+
+116
+00:06:22,878 --> 00:06:26,404
+You can fire the thrusters, turn, brake… it
+doesn't matter.
+
+117
+00:06:26,604 --> 00:06:29,690
+Fleeing the center is like trying to flee from
+Thursday.
+
+118
+00:06:30,440 --> 00:06:33,408
+What's at the center, we call the singularity.
+
+119
+00:06:34,108 --> 00:06:37,258
+A point where our equations give infinity.
+
+120
+00:06:37,458 --> 00:06:40,074
+And that means we don't know what's there.
+
+121
+00:06:40,274 --> 00:06:41,450
+Nobody knows.
+
+122
+00:06:42,150 --> 00:06:46,645
+To understand it, we'd have to unite
+relativity with quantum physics.
+
+123
+00:06:46,845 --> 00:06:49,546
+It's the biggest open problem in physics.
+
+124
+00:06:50,796 --> 00:06:53,710
+Until two thousand nineteen, nobody had ever
+seen one.
+
+125
+00:06:54,410 --> 00:07:03,304
+That year, eight radio telescopes spread
+across the Earth joined forces… and
+photographed the shadow of the black hole in
+the galaxy M87.
+
+126
+00:07:03,504 --> 00:07:09,916
+Three years later, they also photographed the
+one at the center of our own galaxy:
+Sagittarius A star.
+
+127
+00:07:10,666 --> 00:07:17,954
+And in two thousand fifteen, LIGO felt
+something incredible: two black holes
+colliding one point three billion light-years
+away.
+
+128
+00:07:18,654 --> 00:07:23,634
+In a fraction of a second, they turned three
+times the mass of the Sun into energy.
+
+129
+00:07:24,384 --> 00:07:27,077
+But black holes aren't eternal.
+
+130
+00:07:27,777 --> 00:07:29,980
+They lose energy very, very slowly.
+
+131
+00:07:30,180 --> 00:07:34,594
+One like this would take ten to the seventieth
+power years to evaporate.
+
+132
+00:07:35,344 --> 00:07:40,370
+By the way, if the Sun turned into a black
+hole of the same mass tomorrow…
+
+133
+00:07:41,070 --> 00:07:43,977
+the Earth would keep orbiting exactly the
+same.
+
+134
+00:07:44,177 --> 00:07:45,501
+It wouldn't swallow us.
+
+135
+00:07:46,201 --> 00:07:49,244
+But we'd be left in the dark, and frozen.
+
+136
+00:07:49,994 --> 00:07:51,522
+And this one isn't big.
+
+137
+00:07:52,222 --> 00:07:57,143
+At the center of almost every galaxy there's
+one millions of times heavier.
+
+138
+00:07:57,343 --> 00:08:00,812
+And there's one… that weighs sixty-six billion
+suns.
+
+139
+00:08:01,562 --> 00:08:04,328
+That's the last stop on this descent.
+
+140
+00:08:05,028 --> 00:08:08,199
+Its horizon is bigger than our solar system.
+
+141
+00:08:08,399 --> 00:08:11,101
+And there… falling will be completely
+different.
+
+142
+00:08:11,851 --> 00:08:14,086
+Simulation zero four… complete.
+
+143
+00:08:15,286 --> 00:08:17,198
+Loading simulation zero five.
+
+144
+00:08:18,398 --> 00:08:20,481
+The simulation continues… here.
