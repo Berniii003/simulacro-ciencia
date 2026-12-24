@@ -1587,6 +1587,7 @@ DESPIERTA = dict(   # SIMULACRO · Short Y13 · arranque: objeto (un despertador
     titles_yt="¿Y si el AGUJERO NEGRO de la galaxia despertara? ⏰ #shorts",
     text_tt="¿Y si el agujero negro del centro de la galaxia despertara? ⏰🕳️ Ya pasó una vez… y nadie se enteró. #ciencia #espacio #agujeronegro #vialactea #parati",
     tags=["agujero negro", "sagitario a", "via lactea", "centro de la galaxia", "y si", "que pasaria si", "nasa", "ixpe", "espacio", "astronomia", "ciencia", "simulacro"],
+)
 
 # C8 CUERPO EN JAQUE (24/12/2026). El título literal está quemado en YouTube: ángulo propio = el chile que tumbó a su creador, contado con reloj, y pago con el pájaro.
 # Promesa: qué te hace el chile que tumbó a su propio creador. Pago: no es un sabor, es un cartel de «tú no» que solo respetan los pájaros… al revés.
