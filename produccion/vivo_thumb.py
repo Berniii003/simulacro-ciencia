@@ -153,5 +153,20 @@ def simulacro_cinco_fines(cr):
     rotulo(cr, "SIM 09", 1740, 92, 74, "simulacro", .02)
     return "SIMULACRO_L2_cinco_fines_thumb"
 
-TODAS = [simulacro_cinco_fines, cuerpo_extremos, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+def billete_medusa(cr):
+    """BSI 03: la cuerda cortada; 147 suben a la balsa y salen 15, y el capitán se hace el loco desde su bote."""
+    import lg_medusa as m
+    capa(cr, m.f_tormenta, 470); halo(cr, 1180, 300, 620, (255, 190, 110), .75); m.ola(cr, 560, 1.2, "tormenta", 34, 0, 500); m.ola(cr, 660, 2.0, "tormenta", 34, 2, 460)
+    m.bote(cr, 1590, 560, .95, .4, 0, rema=False); cr.save(); cr.rectangle(1200, -100, 900, 690); cr.clip(); m.capitan(cr, 1600, 790, .92, "picaro", (-1, .1), md=(150, -250), mi=(-210, -400), gi="abierta"); cr.restore()
+    spr = m.spr; spr(cr, m._bote, ((226, 90, 60),), 1590, 575, 1.1, .02, 1, (760, 240, 380, 130), .9)
+    m.ola(cr, 640, .6, "tormenta", 26, 3, 420)
+    m.balsa(cr, 700, 930, 1.35, -.05, False)
+    m.masa(cr, 20, 460, 850, .78, .7, 5, ("panico", "susto"), ("alto", "abraza"), 3, 20); m.masa(cr, 800, 1090, 880, .74, .3, 3, ("susto", "panico"), ("abraza", "normal"), 6, 14)
+    tique(cr, 640, 985, 1.36, "panico", (.9, -.1), mi=(-190, -430), md=(235, -350), gd="agarra", incl=.1, sombra_=False); gotas(cr, 640, 130, n=3, e=1.3)
+    m.cabo(cr, (930, 512), (1190, 700), 60, 40); [linea(cr, [(1180, 700), (1200 + 60 * math.cos(a), 700 + 60 * math.sin(a))], 12, (236, 196, 120)) for a in (-.3, .3, .9, 1.5)]
+    m.ola(cr, 1000, 1.4, "tormenta", 26, 1, 520)
+    rotulo(cr, "147 ENTRAN", 1480, 790, 118, "billete", -.04, 1, 760); rotulo(cr, "15 SALEN", 1540, 950, 118, "billete", .03, 1, 640)
+    flecha(cr, 1130, 180, 1190, 610, .35, 50); return "BILLETE_L3_medusa_thumb"
+
+TODAS = [billete_medusa, simulacro_cinco_fines, cuerpo_extremos, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]
