@@ -578,3 +578,37 @@ def tienda_dentro(cr, y=None, c=(255, 130, 60)):
     poli(cr, [(X, 330), (X - 330, y), (X + 330, y)]); vol(cr, (30, 24, 110), 12, brillo=False); cr.save(); poli(cr, [(X, 336), (X - 326, y), (X + 326, y)]); cr.clip(); g = np.random.default_rng(4); grad(cr, 330, y, (24, 20, 100), (110, 60, 190)); [(elipse(cr, X + g.uniform(-300, 300), g.uniform(400, y), 4, 4), plano(cr, BLANCO)) for _ in range(50)]; pino(cr, X - 190, y + 10, .8); pino(cr, X + 220, y + 10, .7); cr.restore()
     for s in (-1, 1): suave(cr, [(X, 320), (X + s * 120, 700), (X + s * 330, y), (X + s * 440, y), (X + s * 250, 700)]); vol(cr, cla(c, .2), 9)
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (90, 60, 160), 10, som=0, brillo=False)
+
+# ---------- CUERPO EN JAQUE: Short C8 (chile) ----------
+def matachile(cr, x, y, e=1.0, c=(236, 190, 40), n=6, semilla=1):
+    """Planta de chiles con frutos colgando; (x, y) = donde sale de la tierra."""
+    g = np.random.default_rng(semilla)
+    with en(cr, x, y, e):
+        sombra(cr, 0, 4, 120); linea(cr, [(0, 0), (6, -110), (-4, -230)], 26, INK, curva=True); linea(cr, [(0, 0), (6, -110), (-4, -230)], 14, (90, 130, 50), curva=True)
+        for i in range(11):
+            a = TAU * i / 11 + g.random() * .4; q = 60 + 70 * g.random(); px, py = math.cos(a) * q, -210 + math.sin(a) * q * .9
+            with en(cr, px, py, .8 + .4 * g.random(), a): cr.move_to(-60, 0); cr.curve_to(-20, -44, 40, -34, 74, 0); cr.curve_to(40, 34, -20, 44, -60, 0); cr.close_path(); vol(cr, ((60, 170, 80), (80, 190, 90), (44, 148, 74))[i % 3], 7); linea(cr, [(-44, 0), (52, 0)], 4, (30, 110, 60))
+        for i in range(n):
+            px, py = -110 + 220 * (i + .5) / n, -170 + 60 * g.random() - 40 * (i % 2)
+            with en(cr, px, py, 1, .2 * (g.random() - .5)): linea(cr, [(0, -34), (0, -8)], 9, (50, 130, 60)); cr.move_to(-20, -8); cr.curve_to(-32, 20, -20, 44, 4, 74); cr.curve_to(18, 44, 34, 18, 20, -8); cr.close_path(); vol(cr, c, 6)
+def huerto(cr, y=None, semilla=21):
+    """Huerto de chiles a pleno sol: granero rojo, valla blanca y surcos con matas."""
+    y = y or H * .64; u = min(W, H) / 1080; grad(cr, 0, y, (30, 140, 245), (110, 210, 255), (255, 244, 200)); s = W * .9
+    rayos(cr, s, y * .34, BLANCO, .1, 18); halo(cr, s, y * .34, 380 * u, (255, 246, 170), 1); elipse(cr, s, y * .34, 90 * u, 90 * u); vol(cr, (255, 226, 70), 8); [nube(cr, W * a, y * b, e * u) for a, b, e in ((.14, .2, 1.0), (.6, .5, .9))]
+    suave(cr, [(-W, 2 * H), (-.2 * W, y - 150 * u), (W * .3, y - 240 * u), (W * .7, y - 170 * u), (W * 1.2, y - 260 * u), (2 * W, 2 * H)]); vol(cr, (120, 200, 90), 9, d=.03, som=.25)
+    with en(cr, W * .8, y - 60 * u, u):                                                    # granero
+        poli(cr, [(-170, 60), (-170, -200), (-110, -300), (0, -360), (110, -300), (170, -200), (170, 60)]); vol(cr, (226, 60, 54), 11); linea(cr, [(-190, -190), (-120, -308), (0, -372), (120, -308), (190, -190)], 34); linea(cr, [(-190, -190), (-120, -308), (0, -372), (120, -308), (190, -190)], 18, BLANCO)
+        caja(cr, -80, -130, 160, 190, 6); vol(cr, (190, 40, 46), 9); linea(cr, [(-74, -124), (74, 54)], 12, BLANCO); linea(cr, [(74, -124), (-74, 54)], 12, BLANCO); caja(cr, -34, -262, 68, 68, 8); vol(cr, (70, 40, 70), 8)
+    for i in range(-1, int(W / (90 * u)) + 2): caja(cr, i * 90 * u, y - 130 * u, 34 * u, 140 * u, 10); vol(cr, BLANCO, 6)
+    for q in (-100, -50): cr.rectangle(-W, y + q * u, 3 * W, 22 * u); vol(cr, BLANCO, 6, som=.2)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (176, 104, 62), 9, som=0, brillo=False)
+    for i in range(-8, 9): linea(cr, [(W / 2 + i * 130, y + 6), (W / 2 + i * 340, H * 1.2)], 16, osc((176, 104, 62), .3), .7)
+    for i, x in enumerate((.03, .24, .5, .74, .98)): matachile(cr, W * x, y + 40 * u, .8 * u, (236, 190, 40) if i % 2 else (226, 44, 40), 5, i + semilla)
+def lluvia_noche(cr, y=None):
+    """Jardín de noche con lluvia: cielo azul morado, nubarrones, farola y setos. Las gotas se animan en la escena."""
+    y = y or H * .64; u = min(W, H) / 1080; grad(cr, 0, y, (26, 24, 100), (60, 60, 170), (120, 110, 220))
+    for k, c in enumerate(((44, 110, 120), (40, 130, 110))): suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 9, y - (250 - 110 * k) * u - 70 * (i % 2) * u) for i in range(10)] + [(2 * W, 2 * H)]); vol(cr, c, 9, d=.03, som=.3)
+    [nube(cr, W * a, H * b, e * u, (130, 130, 210)) for a, b, e in ((.1, .1, 1.6), (.5, .06, 1.9), (.92, .11, 1.6), (.3, .17, 1.2), (.72, .18, 1.3))]
+    fx = W * .88; linea(cr, [(fx, y + 10), (fx, y - 520 * u)], 34); linea(cr, [(fx, y + 10), (fx, y - 520 * u)], 18, (90, 90, 130)); halo(cr, fx, y - 570 * u, 330 * u, (255, 226, 130), .9); caja(cr, fx - 44 * u, y - 630 * u, 88 * u, 110 * u, 20); vol(cr, (255, 232, 140), 9); caja(cr, fx - 60 * u, y - 656 * u, 120 * u, 34 * u, 12); vol(cr, (90, 90, 130), 8)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (80, 110, 170), 9, som=0, brillo=False); g = np.random.default_rng(4)
+    for i in range(16): f = g.random(); elipse(cr, g.random() * W, y + 40 + f * (H - y), 60 + 120 * f, 10 + 18 * f); plano(cr, (150, 180, 240), 0, .5)

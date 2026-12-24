@@ -1587,4 +1587,33 @@ DESPIERTA = dict(   # SIMULACRO · Short Y13 · arranque: objeto (un despertador
     titles_yt="¿Y si el AGUJERO NEGRO de la galaxia despertara? ⏰ #shorts",
     text_tt="¿Y si el agujero negro del centro de la galaxia despertara? ⏰🕳️ Ya pasó una vez… y nadie se enteró. #ciencia #espacio #agujeronegro #vialactea #parati",
     tags=["agujero negro", "sagitario a", "via lactea", "centro de la galaxia", "y si", "que pasaria si", "nasa", "ixpe", "espacio", "astronomia", "ciencia", "simulacro"],
+
+# C8 CUERPO EN JAQUE (24/12/2026). El título literal está quemado en YouTube: ángulo propio = el chile que tumbó a su creador, contado con reloj, y pago con el pájaro.
+# Promesa: qué te hace el chile que tumbó a su propio creador. Pago: no es un sabor, es un cartel de «tú no» que solo respetan los pájaros… al revés.
+CHILE = dict(
+    name="C8_chile",
+    speed=1.0,
+    hook="¿QUÉ PASA SI COMES EL CHILE QUE TUMBÓ A SU CREADOR?",
+    lines=[
+        ("muerde", "Muerdes el chile más picante del mundo: el que tumbó a su creador."),
+        ("numero", "Pica unas quinientas veces más que un jalapeño."),
+        ("fuego", "Segundo uno: tu boca está en llamas."),
+        ("termo", "Pero un termómetro diría que no ha subido ni un grado."),
+        ("alarma", "El picante no quema: enciende la alarma que salta a cuarenta y tres grados."),
+        ("alarma", "Y tu cerebro se la cree entera."),
+        ("sudor", "Minuto uno: sudas para apagar un incendio que no existe."),
+        ("nariz", "Y tu nariz gotea para echar fuera al intruso."),
+        ("leche", "¿Corres a por agua? En un experimento, la leche calmó más."),
+        ("horas", "Horas después, el chile sigue bajando."),
+        ("creador", "A su creador le ardió tres horas y media. Y entonces llegaron los calambres."),
+        ("muro", "Acabó una hora tumbado en un muro, bajo la lluvia."),
+        ("trueno", "Con otro chile récord, un hombre tuvo dolores de cabeza como truenos."),
+        ("arterias", "Se le habían estrechado varias arterias del cerebro."),
+        ("arterias", "En cinco semanas se recuperó. Los médicos sospechan del chile."),
+        ("pajaro", "¿Y quién se lo come sin enterarse? Un pájaro."),
+        ("semillas", "A él no le pica, y reparte las semillas enteras. Los ratones las destrozan."),
+        ("final", "El picante es un cartel que dice: tú no. Y tú… lo acabas de morder."),
+    ],
+    titles_yt="¿Qué pasa si comes el chile que tumbó a su creador? 🌶️ #shorts",
+    text_tt="¿Qué pasa si comes el chile que tumbó a su creador? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
 )
