@@ -1,0 +1,107 @@
+{
+ "duration": 67.92748299319727,
+ "cues": [
+  {
+   "scene": "partida0",
+   "text": "Estos ladrones están jugando al Monopoly… con billetes de verdad.",
+   "start": 0.12,
+   "end": 3.893
+  },
+  {
+   "scene": "tren",
+   "text": "Inglaterra, mil novecientos sesenta y tres. Acaban de asaltar un tren correo.",
+   "start": 4.193,
+   "end": 8.482
+  },
+  {
+   "scene": "guante",
+   "text": "¿Cómo lo pararon? Con un guante taparon la luz verde. Y con una batería, encendieron la roja.",
+   "start": 8.682,
+   "end": 14.046
+  },
+  {
+   "scene": "maquinista",
+   "text": "Al maquinista lo hirieron en la cabeza. Esa parte no tiene gracia.",
+   "start": 14.296,
+   "end": 17.926
+  },
+  {
+   "scene": "botin",
+   "text": "Se llevan dos millones seiscientas mil libras. En el tablero, compras Mayfair más de seis mil veces.",
+   "start": 18.226,
+   "end": 24.177
+  },
+  {
+   "scene": "granja",
+   "text": "Se esconden en una granja. Y para matar el rato… sacan el juego.",
+   "start": 24.427,
+   "end": 28.392
+  },
+  {
+   "scene": "plan",
+   "text": "¿El plan? Irse, y pagar a alguien para borrar las pruebas.",
+   "start": 28.642,
+   "end": 31.852
+  },
+  {
+   "scene": "sucio",
+   "text": "Se cuenta que cobró. Pero limpiar… no limpió.",
+   "start": 32.052,
+   "end": 34.981
+  },
+  {
+   "scene": "vaquero",
+   "text": "Un vaquero avisa a la policía. Y allí sigue todo: sacos, comida…",
+   "start": 35.431,
+   "end": 39.733
+  },
+  {
+   "scene": "huellas",
+   "text": "Y huellas. En el bote de kétchup. ¡Y en el Monopoly!",
+   "start": 39.933,
+   "end": 42.924
+  },
+  {
+   "scene": "giro",
+   "text": "Pero ese mismo Monopoly salvó a uno de ellos.",
+   "start": 43.424,
+   "end": 45.713
+  },
+  {
+   "scene": "daly",
+   "text": "Las huellas de John Daly solo estaban en el juego. En nada más.",
+   "start": 46.013,
+   "end": 49.423
+  },
+  {
+   "scene": "abogado",
+   "text": "Su abogado preguntó: ¿y si lo tocó antes, en otra casa?",
+   "start": 49.623,
+   "end": 52.525
+  },
+  {
+   "scene": "libre",
+   "text": "¡Absuelto! Es la tarjeta de salir de la cárcel… pero de verdad.",
+   "start": 52.825,
+   "end": 57.062
+  },
+  {
+   "scene": "treinta",
+   "text": "A otros siete les cayeron treinta años a cada uno.",
+   "start": 57.362,
+   "end": 59.965
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete: lo próximo, un banco rodeado… y sin ladrones dentro.",
+   "start": 60.215,
+   "end": 64.577
+  },
+  {
+   "scene": "bucle",
+   "text": "Y en tu próxima partida, mira los billetes. Porque…",
+   "start": 64.777,
+   "end": 67.827
+  }
+ ]
+}

@@ -485,3 +485,62 @@ def taladro(cr, x, y, s=1.0, rot=0.0, t=0.0):
     with at(cr, x, y, s, rot): rr(cr, -130, -66, 230, 130, 24); ink(cr, RED, 10); rr(cr, -60, 56, 56, 90, 10); ink(cr, INK, 6); cr.rectangle(-100, -44, 90, 30); ink(cr, BONE, 5); cr.rectangle(98, -40, 50, 78); ink(cr, GREY, 8); poly(cr, [(148, -26), (360, -20), (400, 0), (360, 20), (148, 24)]); ink(cr, light(GREY, .4), 8); [line(cr, [(170 + i * 46 + (t * 90) % 46, -22), (150 + i * 46 + (t * 90) % 46, 20)], 6) for i in range(4)]
 def joya(cr, x, y, s=1.0, rot=0.0, c=(140, 200, 210)):
     with at(cr, x, y, s, rot): poly(cr, [(-60, -14), (-32, -54), (32, -54), (60, -14), (0, 62)]); ink(cr, c, 8); line(cr, [(-58, -14), (58, -14)], 5); line(cr, [(-22, -52), (0, 56), (22, -52)], 4)
+
+# ---------- Shorts G5 y G6: juego de mesa, señales de tren, museo ----------
+def tablero(cr, x, y, s=1.0, rot=0.0, sy=1.0, casas=0, dentro=None):
+    """Tablero de juego de comprar calles (genérico), 600×600 centrado en (x,y). sy < 1 = tumbado en la mesa."""
+    CO = (BRICK, TEAL, (176, 96, 120), GOLD, RED, OLIVE, NAVY, (120, 160, 176))
+    with at(cr, x, y, sx=s, sy=s * sy, rot=rot):
+        cr.rectangle(-300, -300, 600, 600); ink(cr, (206, 214, 186), 11)
+        for lado in range(4):
+            cr.save(); cr.rotate(lado * math.pi / 2)
+            for i in range(7): cr.rectangle(-216 + i * 61.7, 216, 61.7, 84); ink(cr, BONE, 5); (cr.rectangle(-216 + i * 61.7, 216, 61.7, 26), ink(cr, CO[lado * 2 + i // 4], 4)) if i != 3 else (ell(cr, -216 + i * 61.7 + 31, 262, 15, 15), ink(cr, GREY, 4))
+            cr.rectangle(216, 216, 84, 84); ink(cr, (GOLD, TEAL, RED, BONE)[lado], 6); cr.restore()
+        for i in range(casas): a, b = -196 + (i * 97) % 400, -190 + (i * 61) % 380; casita(cr, a, b, .8, RED if i % 3 == 0 else (84, 128, 84))
+        if dentro: dentro(cr)
+def casita(cr, x, y, s=1.0, c=(84, 128, 84)):
+    with at(cr, x, y, s): poly(cr, [(-26, 20), (-26, -12), (0, -38), (26, -12), (26, 20)]); ink(cr, c, 6)
+def dado(cr, x, y, s=1.0, rot=0.0, n=5):
+    P = {1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)], 4: [(-1, -1), (1, 1), (-1, 1), (1, -1)], 5: [(-1, -1), (1, 1), (-1, 1), (1, -1), (0, 0)], 6: [(-1, -1), (1, 1), (-1, 1), (1, -1), (-1, 0), (1, 0)]}
+    with at(cr, x, y, s, rot): rr(cr, -40, -40, 80, 80, 14); ink(cr, WHITE, 8); [(ell(cr, a * 21, b * 21, 8, 8), col(cr, INK), cr.fill()) for a, b in P[n]]
+def ketchup(cr, x, y, s=1.0, rot=0.0):
+    """Bote de kétchup de cristal; (x,y) = base."""
+    with at(cr, x, y, s, rot):
+        cr.move_to(-80, 0); cr.line_to(-84, -210); cr.curve_to(-84, -290, -34, -300, -32, -380); cr.line_to(32, -380); cr.curve_to(34, -300, 84, -290, 84, -210); cr.line_to(80, 0); cr.close_path(); ink(cr, (176, 44, 40), 10)
+        rr(cr, -44, -440, 88, 66, 10); ink(cr, BONE, 8); cr.rectangle(-83, -200, 166, 130); ink(cr, BONE, 7); text(cr, "KÉTCHUP", 0, -135, 44, "Anton", RED, maxw=148); line(cr, [(-60, -225), (-54, -262)], 9, WHITE)
+def semaforo(cr, x, y, s=1.0, verde=True, rojo=False, guante=0.0, t=0.0):
+    """Señal ferroviaria de dos luces; (x,y) = base del poste."""
+    with at(cr, x, y, s):
+        cr.rectangle(-20, -900, 40, 900); ink(cr, GREY, 9); rr(cr, -110, -900, 220, 420, 40); ink(cr, (44, 46, 54), 11)
+        for yy, on, c in ((-790, rojo, (226, 62, 54)), (-590, verde, (92, 178, 108))):
+            if on: ell(cr, 0, yy, 150 + 8 * math.sin(t * 9), 150 + 8 * math.sin(t * 9)); col(cr, c, .3); cr.fill()
+            ell(cr, 0, yy, 74, 74); ink(cr, c if on else dark(c, .35), 9); cr.arc(0, yy - 6, 92, 3.3, 6.1); col(cr, INK); cr.set_line_width(16); cr.stroke()
+        if guante > 0:
+            with at(cr, lerp(420, 0, guante), -590, 1.0, -.1):
+                for i, q in enumerate((-66, -24, 20, 62)): rr(cr, q - 22, -150 + 14 * abs(i - 1.5), 44, 130, 22); ink(cr, WOOD, 8)
+                rr(cr, -96, -60, 188, 150, 46); ink(cr, WOOD, 9); limb(cr, (-70, 30), (-120, 0), (-128, -50), 40, WOOD); rr(cr, -74, 84, 150, 54, 12); ink(cr, dark(WOOD, .75), 8); [line(cr, [(q, -30), (q, 40)], 5, dark(WOOD, .7)) for q in (-40, 0, 40)]
+def vaca(cr, x, y, s=1.0, t=0.0, flip=False):
+    with at(cr, x, y, sx=-s if flip else s, sy=s):
+        for q in (-120, -70, 70, 120): cr.rectangle(q - 17, -110, 34, 110); ink(cr, WHITE, 7); cr.rectangle(q - 17, -22, 34, 22); ink(cr, INK, 5)
+        rr(cr, -170, -260, 340, 170, 70); ink(cr, WHITE, 10, True); cr.save(); cr.clip(); [(ell(cr, a, b, c, d), col(cr, INK), cr.fill()) for a, b, c, d in ((-90, -220, 60, 46), (50, -150, 66, 44), (140, -250, 40, 40))]; cr.restore(); cr.new_path(); line(cr, [(-168, -220), (-206, -150 + 14 * math.sin(t * 6)), (-196, -110)], 10)
+        cr.translate(190, -270 + 5 * math.sin(t * 5)); [(poly(cr, [(q * 46, -56), (q * 78, -100), (q * 24, -72)]), ink(cr, BONE, 6), ell(cr, q * 82, -30, 30, 17), ink(cr, INK, 6)) for q in (-1, 1)]; ell(cr, 0, 0, 68, 76); ink(cr, WHITE, 9); ell(cr, 0, 46, 56, 38); ink(cr, (220, 160, 150), 8); [(ell(cr, q * 20, 46, 7, 9), col(cr, INK), cr.fill(), ell(cr, q * 27, -18, 17, 21), ink(cr, WHITE, 6), ell(cr, q * 27 + 4, -16, 7, 9), col(cr, INK), cr.fill()) for q in (-1, 1)]
+def martillo(cr, x, y, s=1.0, rot=0.0):
+    with at(cr, x, y, s, rot): cr.rectangle(-14, 0, 28, 300); ink(cr, WOOD, 8); rr(cr, -120, -70, 240, 120, 16); ink(cr, dark(WOOD, .85), 10); [(cr.rectangle(q - 10, -72, 20, 124), ink(cr, GOLD, 5)) for q in (-86, 86)]
+def boton(cr, x, y, s=1.0, k=0.0, t=0.0):
+    """Botón rojo de alarma visto de frente; k = 0–1 hundido."""
+    with at(cr, x, y, s): rr(cr, -190, -190, 380, 380, 30); ink(cr, GOLD, 12); [(ell(cr, a * 156, b * 156, 13, 13), ink(cr, GREY, 5)) for a in (-1, 1) for b in (-1, 1)]; ell(cr, 0, 14, 140, 140); ink(cr, dark(RED, .6), 10); ell(cr, 0, -16 + 24 * k, 134, 134); ink(cr, RED, 10); cr.arc(0, -16 + 24 * k, 98, 3.5, 4.5); col(cr, WHITE, .8); cr.set_line_width(15); cr.stroke()
+def aguila(cr, x, y, s=1.0, rot=0.0, t=0.0):
+    """Remate de bandera con águila dorada; (x,y) = base."""
+    with at(cr, x, y, s, rot):
+        rr(cr, -90, -70, 180, 70, 10); ink(cr, dark(GOLD, .8), 9)
+        for q in (-1, 1): cr.move_to(q * 34, -230); cr.curve_to(q * 120, -390, q * 210, -380, q * 240, -330); [cr.line_to(q * (232 - 34 * i - (0 if i % 2 else 26)), -300 + 32 * i) for i in range(6)]; cr.line_to(q * 40, -110); cr.close_path(); ink(cr, GOLD, 9); [line(cr, [(q * 70, -200 + 26 * i), (q * (180 - 30 * i), -290 + 42 * i)], 5, dark(GOLD, .65)) for i in range(4)]
+        ell(cr, 0, -180, 66, 116); ink(cr, GOLD, 9); [line(cr, [(q, -210 + 40 * j), (q + 12, -192 + 40 * j), (q + 24, -210 + 40 * j)], 5, dark(GOLD, .65)) for j in range(3) for q in (-34, 8)]; [line(cr, [(q, -74), (q, -96)], 14, dark(GOLD, .7)) for q in (-30, 30)]
+        ell(cr, 0, -320, 48, 50); ink(cr, GOLD, 9); poly(cr, [(34, -334), (92, -306), (36, -296)]); ink(cr, dark(GOLD, .7), 7); ell(cr, 14, -332, 13, 15); ink(cr, WHITE, 5); ell(cr, 18, -331, 5, 7); col(cr, INK); cr.fill(); line(cr, [(-4, -354), (32, -346)], 8)
+def esposas(cr, x, y, s=1.0):
+    with at(cr, x, y, s):
+        for w, c in ((22, INK), (11, GREY)): [(cr.new_path(), cr.arc(q, 0, 40, 0, 6.2832), col(cr, c), cr.set_line_width(w), cr.stroke()) for q in (-52, 52)]
+        line(cr, [(-14, 0), (14, 0)], 16); line(cr, [(-14, 0), (14, 0)], 8, GREY)
+def ladrillos(cr, c, y0=-60, y1=1200, h=66):
+    """Pared de ladrillo."""
+    cr.rectangle(-W, y0, 3 * W, y1 - y0); col(cr, c); cr.fill(); j = 0; y = y0
+    while y < y1: line(cr, [(-60, y), (W + 60, y)], 4, dark(c, .8)); [line(cr, [(x + (j % 2) * 70, y), (x + (j % 2) * 70, min(y + h, y1))], 4, dark(c, .8)) for x in range(-40, W + 60, 140)]; y += h; j += 1

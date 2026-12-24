@@ -1,0 +1,107 @@
+{
+ "duration": 63.62637188208617,
+ "cues": [
+  {
+   "scene": "timbre0",
+   "text": "¡Policía! Abra, venimos por un alboroto. Es la una y veinticuatro de la madrugada.",
+   "start": 0.12,
+   "end": 5.384
+  },
+  {
+   "scene": "boston",
+   "text": "Boston, mil novecientos noventa. Un museo lleno de obras maestras.",
+   "start": 5.634,
+   "end": 9.336
+  },
+  {
+   "scene": "abre",
+   "text": "La norma era llamar antes para comprobarlo. Pero el vigilante abre.",
+   "start": 9.536,
+   "end": 13.379
+  },
+  {
+   "scene": "cara",
+   "text": "Su cara me suena. Salga de ahí. Y el chico sale del mostrador.",
+   "start": 13.679,
+   "end": 17.205
+  },
+  {
+   "scene": "boton",
+   "text": "¿Qué había en el mostrador? El único botón de alarma.",
+   "start": 17.405,
+   "end": 20.358
+  },
+  {
+   "scene": "atraco",
+   "text": "Esposan a los dos vigilantes. Caballeros, esto es un atraco.",
+   "start": 20.708,
+   "end": 24.206
+  },
+  {
+   "scene": "reloj",
+   "text": "Cualquiera saldría corriendo. Ellos se quedan ochenta y un minutos.",
+   "start": 24.506,
+   "end": 28.1
+  },
+  {
+   "scene": "obras",
+   "text": "Rembrandt, Vermeer, Manet, Degas… Trece piezas.",
+   "start": 28.3,
+   "end": 31.289
+  },
+  {
+   "scene": "tiziano",
+   "text": "Pero entonces hacen algo rarísimo. Dejan en la pared un Tiziano.",
+   "start": 31.489,
+   "end": 34.892
+  },
+  {
+   "scene": "aguila",
+   "text": "¿Y qué se llevan? ¡El adorno de una bandera de Napoleón!",
+   "start": 35.192,
+   "end": 38.01
+  },
+  {
+   "scene": "cuentas",
+   "text": "Aun así, se calculan quinientos millones de dólares. Seis millones por minuto.",
+   "start": 38.36,
+   "end": 42.896
+  },
+  {
+   "scene": "comodos",
+   "text": "Antes de irse, hasta preguntan a los vigilantes si están cómodos.",
+   "start": 43.196,
+   "end": 46.919
+  },
+  {
+   "scene": "manana",
+   "text": "La policía de verdad llega a las ocho y cuarto.",
+   "start": 47.169,
+   "end": 49.701
+  },
+  {
+   "scene": "fbi",
+   "text": "El FBI dijo que sabía quiénes fueron. Pero nunca dio los nombres.",
+   "start": 50.001,
+   "end": 53.573
+  },
+  {
+   "scene": "marcos",
+   "text": "Hay diez millones de recompensa. Y los marcos siguen colgados… vacíos.",
+   "start": 53.773,
+   "end": 58.183
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete: el próximo golpe, cien millones en diamantes.",
+   "start": 58.483,
+   "end": 61.687
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si suena el timbre de madrugada…",
+   "start": 61.887,
+   "end": 63.526
+  }
+ ]
+}

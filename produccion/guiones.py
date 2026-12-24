@@ -1387,3 +1387,55 @@ CINCOFINES = dict(   # SIMULACRO · largo L2 · 5 ESCENARIOS · arranque: escena
           "estrella de Scholz", "Gliese 710", "estallido de rayos gamma", "GRB 221009A", "BOAT", "decaimiento del vacío", "falso vacío",
           "bosón de Higgs", "tormenta solar", "evento Carrington", "auroras en España", "espacio", "ciencia", "simulacro", "divulgación científica"],
 )
+
+# GOLPE MAESTRO · Short G5. Arranque: escena en marcha. Estructura: mito que se da la vuelta (el Monopoly delató… y salvó a uno).
+MONOPOLY = dict(
+    name="G5_monopoly",
+    lines=[
+        ("partida0", "Estos ladrones están jugando al Monopoly… con billetes de verdad.", 0.3),
+        ("tren", "Inglaterra, mil novecientos sesenta y tres. Acaban de asaltar un tren correo."),
+        ("guante", "¿Cómo lo pararon? Con un guante taparon la luz verde. Y con una batería, encendieron la roja.", 0.25),
+        ("maquinista", "Al maquinista lo hirieron en la cabeza. Esa parte no tiene gracia.", 0.3),
+        ("botin", "Se llevan dos millones seiscientas mil libras. En el tablero, compras Mayfair más de seis mil veces.", 0.25),
+        ("granja", "Se esconden en una granja. Y para matar el rato… sacan el juego.", 0.25),
+        ("plan", "¿El plan? Irse, y pagar a alguien para borrar las pruebas.", 0.2),
+        ("sucio", "Se cuenta que cobró. Pero limpiar… no limpió.", 0.45),
+        ("vaquero", "Un vaquero avisa a la policía. Y allí sigue todo: sacos, comida…"),
+        ("huellas", "Y huellas. En el bote de kétchup. ¡Y en el Monopoly!", 0.5),
+        ("giro", "Pero ese mismo Monopoly salvó a uno de ellos.", 0.3),
+        ("daly", "Las huellas de John Daly solo estaban en el juego. En nada más.", 0.2),
+        ("abogado", "Su abogado preguntó: ¿y si lo tocó antes, en otra casa?", 0.3),
+        ("libre", "¡Absuelto! Es la tarjeta de salir de la cárcel… pero de verdad.", 0.3),
+        ("treinta", "A otros siete les cayeron treinta años a cada uno.", 0.25),
+        ("sigue", "Suscríbete: lo próximo, un banco rodeado… y sin ladrones dentro.", 0.2),
+        ("bucle", "Y en tu próxima partida, mira los billetes. Porque…", 0.1),
+    ],
+    titles_yt="¿Por qué el Monopoly delató al robo del siglo? #shorts",
+    text_tt="",
+)
+
+# GOLPE MAESTRO · Short G6. Arranque: diálogo en la puerta. Estructura: minuto a minuto y misterio que sigue abierto.
+GARDNER = dict(
+    name="G6_gardner",
+    lines=[
+        ("timbre0", "¡Policía! Abra, venimos por un alboroto. Es la una y veinticuatro de la madrugada.", 0.25),
+        ("boston", "Boston, mil novecientos noventa. Un museo lleno de obras maestras."),
+        ("abre", "La norma era llamar antes para comprobarlo. Pero el vigilante abre.", 0.3),
+        ("cara", "Su cara me suena. Salga de ahí. Y el chico sale del mostrador.", 0.2),
+        ("boton", "¿Qué había en el mostrador? El único botón de alarma.", 0.35),
+        ("atraco", "Esposan a los dos vigilantes. Caballeros, esto es un atraco.", 0.3),
+        ("reloj", "Cualquiera saldría corriendo. Ellos se quedan ochenta y un minutos."),
+        ("obras", "Rembrandt, Vermeer, Manet, Degas… Trece piezas.", 0.2),
+        ("tiziano", "Pero entonces hacen algo rarísimo. Dejan en la pared un Tiziano.", 0.3),
+        ("aguila", "¿Y qué se llevan? ¡El adorno de una bandera de Napoleón!", 0.35),
+        ("cuentas", "Aun así, se calculan quinientos millones de dólares. Seis millones por minuto.", 0.3),
+        ("comodos", "Antes de irse, hasta preguntan a los vigilantes si están cómodos.", 0.25),
+        ("manana", "La policía de verdad llega a las ocho y cuarto.", 0.3),
+        ("fbi", "El FBI dijo que sabía quiénes fueron. Pero nunca dio los nombres."),
+        ("marcos", "Hay diez millones de recompensa. Y los marcos siguen colgados… vacíos.", 0.3),
+        ("sigue", "Suscríbete: el próximo golpe, cien millones en diamantes.", 0.2),
+        ("bucle", "Y si suena el timbre de madrugada…", 0.1),
+    ],
+    titles_yt="¿Por qué los vigilantes abrieron la puerta a los ladrones? #shorts",
+    text_tt="",
+)
