@@ -36,6 +36,9 @@ for _i, (_, _t) in enumerate(_g.MEDUSA["lines"]):
     _n = _t
     for _a, _b in _CAMBIOS: _n = _n.replace(_a, _b)
     if _n != _t: LA[_i] = _n
+LA.update({15: "Delante hay una trampa que sale en todos los mapas: el banco de Arguin. Kilómetros de arena escondida bajo el agua.",
+ 23: "Tirarlos son cuarenta y dos toneladas menos. El capitán no quiere.",
+ 82: "Resulta que la Medusa no se hundió. Seguía ahí semanas después, tumbada en la arena."})
 EN = """See this rope? It's the only thing keeping you alive.
 At one end are the boats, with the captain and the governor. At the other end is you, on a raft, with a hundred and forty-six more people.
 In a little while, someone is going to let go of it.
@@ -88,7 +91,7 @@ Second night. Another storm, a worse one. Everyone wants to be in the center, be
 A group of soldiers thinks they're going to die, and opens a barrel of wine. On an empty stomach, with no sleep.
 Someone starts cutting the ropes that hold the raft together. The officers draw their sabers. And in the dark, waist-deep in water, a battle breaks out.
 In the middle of the fight, the only woman and her husband are thrown overboard.
-Corréard ties a rope around himself, jumps in, and pulls her out. A carpenter saves the husband.
+Corréard ties on a rope, jumps, and pulls her out. A carpenter saves the husband.
 Even on the worst night, someone risks their life for a stranger.
 The sun comes up. More than sixty people are missing.
 And the two water barrels are at the bottom of the sea. Only one of wine is left.
