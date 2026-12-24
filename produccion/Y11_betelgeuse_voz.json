@@ -1,119 +1,119 @@
 {
- "duration": 64.57301587301588,
+ "duration": 66.85566893424036,
  "cues": [
   {
    "scene": "orion",
    "text": "¿Y si Betelgeuse explotara esta noche?",
-   "start": 0.15,
-   "end": 2.489
+   "start": 0.174,
+   "end": 2.307
   },
   {
    "scene": "hombro",
    "text": "Es esa estrella roja, en el hombro de Orión.",
-   "start": 2.869,
-   "end": 5.418
+   "start": 2.902,
+   "end": 5.371
   },
   {
    "scene": "aviso",
    "text": "El primer aviso te llegaría horas antes. Y no lo verías.",
-   "start": 5.698,
-   "end": 9.061
+   "start": 5.911,
+   "end": 9.388
   },
   {
    "scene": "lluvia",
    "text": "Una lluvia de neutrinos te atravesaría sin que notaras nada.",
-   "start": 9.341,
-   "end": 12.741
+   "start": 9.989,
+   "end": 13.13
   },
   {
    "scene": "detector",
    "text": "Bajo tierra, los detectores se volverían locos medio día antes que la luz.",
-   "start": 13.021,
-   "end": 17.387
+   "start": 13.579,
+   "end": 17.781
   },
   {
    "scene": "balcon",
    "text": "Luego sales al balcón… y en Orión brilla una segunda media Luna.",
-   "start": 17.667,
-   "end": 21.456
+   "start": 18.334,
+   "end": 22.803
   },
   {
    "scene": "sombra",
    "text": "Tanto que tu perro haría sombra a medianoche.",
-   "start": 21.736,
-   "end": 24.325
+   "start": 23.226,
+   "end": 25.684
   },
   {
    "scene": "dia",
    "text": "Y durante casi un año, la verías también de día.",
-   "start": 24.605,
-   "end": 27.691
+   "start": 26.111,
+   "end": 28.828
   },
   {
    "scene": "corre",
    "text": "¿Corres a esconderte? No hace falta.",
-   "start": 27.971,
-   "end": 30.16
+   "start": 29.597,
+   "end": 31.795
   },
   {
    "scene": "lejos",
    "text": "Para hacernos daño tendría que estar a menos de ciento sesenta años luz.",
-   "start": 30.44,
-   "end": 34.771
+   "start": 32.232,
+   "end": 36.081
   },
   {
    "scene": "lejos",
    "text": "Está a más de quinientos.",
-   "start": 35.051,
-   "end": 36.699
+   "start": 36.583,
+   "end": 37.857
   },
   {
    "scene": "raro",
    "text": "Lo raro es otra cosa: no habría explotado esta noche.",
-   "start": 36.979,
-   "end": 40.278
+   "start": 38.415,
+   "end": 41.24
   },
   {
    "scene": "colon",
    "text": "Su luz tarda unos quinientos treinta años en llegar.",
-   "start": 40.558,
-   "end": 43.665
+   "start": 41.861,
+   "end": 44.477
   },
   {
    "scene": "colon2",
    "text": "Explotó más o menos cuando Colón llegó a América.",
-   "start": 43.945,
-   "end": 46.903
+   "start": 45.039,
+   "end": 47.598
   },
   {
    "scene": "polvo",
    "text": "¿Y el apagón de dos mil diecinueve, cuando parecía que iba a estallar?",
-   "start": 47.183,
-   "end": 51.1
+   "start": 48.127,
+   "end": 51.561
   },
   {
    "scene": "nube",
    "text": "Era una nube de polvo que la propia estrella escupió.",
-   "start": 51.48,
-   "end": 54.405
+   "start": 52.039,
+   "end": 55.088
   },
   {
    "scene": "cuando",
    "text": "Le pueden quedar cien mil años… o su luz ya viene de camino.",
-   "start": 54.685,
-   "end": 58.091
+   "start": 55.469,
+   "end": 59.174
   },
   {
    "scene": "proximo",
    "text": "Sígueme: el próximo, un magnetar donde está la Luna.",
-   "start": 58.371,
-   "end": 61.33
+   "start": 59.563,
+   "end": 63.092
   },
   {
    "scene": "final",
    "text": "Y esta noche, mira el hombro de Orión.",
-   "start": 61.61,
-   "end": 63.693
+   "start": 63.485,
+   "end": 65.803
   }
  ]
 }
