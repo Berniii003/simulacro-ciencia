@@ -1,336 +1,336 @@
 1
-00:00:00,150 --> 00:00:07,758
+00:00:00,213 --> 00:00:07,757
 Son las ocho de la mañana. Salta la tostada, humea el café… y ahí fuera, el universo tiene cinco formas de borrar la Tierra.
 
 2
-00:00:08,038 --> 00:00:12,169
+00:00:08,071 --> 00:00:12,050
 Una cae del cielo. Otra llega sin avisar, a la velocidad de la luz.
 
 3
-00:00:12,449 --> 00:00:17,434
+00:00:12,587 --> 00:00:16,886
 Hoy las vamos a probar una a una, contigo y con tu vecina Marga en primera fila.
 
 4
-00:00:17,714 --> 00:00:24,597
+00:00:17,224 --> 00:00:23,304
 Y ojo: no todas son igual de raras. Una de las cinco podría pasar mientras estás vivo. Al final te digo cuál.
 
 5
-00:00:24,877 --> 00:00:27,259
+00:00:23,627 --> 00:00:25,686
 Primera forma: una roca del espacio.
 
 6
-00:00:27,539 --> 00:00:32,560
+00:00:26,123 --> 00:00:30,809
 Chelyabinsk, Rusia. Quince de febrero de dos mil trece, nueve y veinte de la mañana.
 
 7
-00:00:32,840 --> 00:00:38,963
+00:00:31,130 --> 00:00:36,687
 Una piedra de unos veinte metros, como un edificio de seis plantas, entra en el cielo a toda velocidad.
 
 8
-00:00:39,243 --> 00:00:44,590
+00:00:37,098 --> 00:00:42,081
 Estalla a treinta kilómetros de altura con la energía de unas treinta bombas de Hiroshima.
 
 9
-00:00:44,870 --> 00:00:51,176
+00:00:42,391 --> 00:00:48,516
 Durante un instante brilla más que el Sol. Y la gente hace lo que harías tú: correr a la ventana para mirar.
 
 10
-00:00:51,456 --> 00:00:55,268
+00:00:48,962 --> 00:00:52,246
 Ese fue el error. La onda expansiva todavía no había llegado.
 
 11
-00:00:55,548 --> 00:01:01,898
+00:00:52,682 --> 00:00:58,848
 Hemos hecho la cuenta: el sonido tarda, como poco, casi un minuto y medio en bajar treinta kilómetros.
 
 12
-00:01:02,178 --> 00:01:06,408
+00:00:59,575 --> 00:01:03,154
 Cuando por fin llega, revienta los cristales en la cara de los curiosos.
 
 13
-00:01:06,688 --> 00:01:12,163
+00:01:03,713 --> 00:01:08,617
 Mil quinientas personas acaban en el médico. Siete mil doscientos edificios, dañados.
 
 14
-00:01:12,443 --> 00:01:18,686
+00:01:09,285 --> 00:01:15,097
 Y eso era una piedra de veinte metros. La que acabó con los dinosaurios medía unos diez kilómetros.
 
 15
-00:01:18,966 --> 00:01:23,111
+00:01:15,565 --> 00:01:19,525
 Pero aquí viene lo bueno: es la única de las cinco que podemos parar.
 
 16
-00:01:23,391 --> 00:01:30,082
+00:01:19,966 --> 00:01:27,606
 En septiembre de dos mil veintidós, la NASA estrelló a propósito una nave, DART, contra el asteroide Dimorfos.
 
 17
-00:01:30,362 --> 00:01:37,330
+00:01:27,942 --> 00:01:34,868
 Su órbita duraba once horas y cincuenta y cinco minutos. Después del golpe, treinta y dos minutos menos.
 
 18
-00:01:37,610 --> 00:01:43,829
+00:01:35,516 --> 00:01:40,832
 Por primera vez, movimos una roca del cielo. Si una viene a por nosotros con años de aviso, hay plan.
 
 19
-00:01:44,109 --> 00:01:47,166
+00:01:41,231 --> 00:01:43,701
 Contra lo que viene después, no hay nave que valga.
 
 20
-00:01:47,446 --> 00:01:50,660
+00:01:44,112 --> 00:01:46,883
 Segunda forma: una estrella que se cuela en casa.
 
 21
-00:01:50,940 --> 00:01:58,313
+00:01:47,362 --> 00:01:54,095
 Las estrellas no están quietas. El Sol y sus vecinas dan vueltas por la galaxia como coches en una rotonda gigante.
 
 22
-00:01:58,593 --> 00:02:01,039
+00:01:54,762 --> 00:01:57,014
 Y a veces, una pasa demasiado cerca.
 
 23
-00:02:01,319 --> 00:02:06,111
+00:01:57,447 --> 00:02:01,918
 Hace setenta mil años, cuando ya había humanos como tú en la Tierra, pasó una.
 
 24
-00:02:06,391 --> 00:02:12,471
+00:02:02,318 --> 00:02:08,226
 La estrella de Scholz, una enana roja pequeñita, cruzó a solo cero coma ocho años luz del Sol.
 
 25
-00:02:12,751 --> 00:02:18,312
+00:02:08,671 --> 00:02:13,712
 Atravesó el borde de la nube de Oort, la nube de cometas helados que rodea el sistema solar.
 
 26
-00:02:18,592 --> 00:02:25,688
+00:02:13,993 --> 00:02:21,201
 Nadie la vio. Era cincuenta veces más débil de lo que alcanza el ojo humano. Salvo, quizá, cuando lanzaba una llamarada.
 
 27
-00:02:25,968 --> 00:02:31,976
+00:02:21,664 --> 00:02:26,966
 Y aquí se cae un mito: una estrella errante no tiene que chocar contra nosotros para hacernos daño.
 
 28
-00:02:32,256 --> 00:02:37,285
+00:02:27,356 --> 00:02:31,827
 Le basta con atravesar esa nube y sacudirla, como quien da una patada a un nogal.
 
 29
-00:02:37,565 --> 00:02:41,782
+00:02:32,258 --> 00:02:35,895
 Algunos cometas saldrían despedidos hacia dentro, hacia nosotros.
 
 30
-00:02:42,062 --> 00:02:48,691
+00:02:36,314 --> 00:02:42,249
 Y ya sabemos quién viene. Gliese setecientos diez, una estrella con algo más de la mitad de la masa del Sol.
 
 31
-00:02:48,971 --> 00:02:57,284
+00:02:42,669 --> 00:02:50,082
 Dentro de un millón trescientos mil años pasará a unas dieciséis mil veces la distancia de la Tierra al Sol. En plena nube de cometas.
 
 32
-00:02:57,564 --> 00:03:01,476
+00:02:51,452 --> 00:02:54,972
 Esa noche será el objeto más brillante y más rápido del cielo.
 
 33
-00:03:01,756 --> 00:03:11,305
+00:02:55,445 --> 00:03:03,815
 Hay algo aún más inquietante. En dos mil veinticuatro, Nathan Kaib y Sean Raymond estudiaron otra estrella que pasó hace dos coma ocho millones de años.
 
 34
-00:03:11,585 --> 00:03:20,538
+00:03:04,493 --> 00:03:14,174
 Según sus cálculos, si pasó lo bastante cerca, pudo empujar a los planetas gigantes… y ellos, poco a poco, cambiar la forma de la órbita de la Tierra.
 
 35
-00:03:20,818 --> 00:03:26,629
+00:03:14,708 --> 00:03:21,043
 Para arrancarnos del Sol de golpe, haría falta una estrella casi rozándolo. Y eso es rarísimo.
 
 36
-00:03:26,909 --> 00:03:31,339
+00:03:21,523 --> 00:03:25,562
 El problema de la tercera forma es que no avisa ni con un millón de años.
 
 37
-00:03:31,619 --> 00:03:34,626
+00:03:26,140 --> 00:03:29,039
 Tercera forma: un disparo desde otra galaxia.
 
 38
-00:03:34,906 --> 00:03:40,850
+00:03:29,524 --> 00:03:34,453
 Nueve de octubre de dos mil veintidós. Los detectores de varios satélites se ciegan a la vez.
 
 39
-00:03:41,130 --> 00:03:48,973
+00:03:34,913 --> 00:03:42,630
 Es un estallido de rayos gamma: una estrella gigante que se hunde sobre sí misma y dispara dos chorros de energía, como un faro.
 
 40
-00:03:49,253 --> 00:03:52,851
+00:03:43,086 --> 00:03:46,104
 Lo bautizan BOAT: el más brillante de todos los tiempos.
 
 41
-00:03:53,131 --> 00:03:59,882
+00:03:46,560 --> 00:03:52,006
 Venía de casi dos mil millones de años luz. Salió cuando en la Tierra solo había seres de una sola célula.
 
 42
-00:04:00,162 --> 00:04:05,551
+00:03:52,452 --> 00:03:57,566
 Y aun así, desde tan lejos, alteró la parte alta de nuestra atmósfera durante horas.
 
 43
-00:04:05,831 --> 00:04:13,141
+00:03:58,298 --> 00:04:05,783
 Ahora acércalo. Según un estudio de la NASA, uno a menos de seis mil años luz, apuntando hacia aquí, sería devastador.
 
 44
-00:04:13,421 --> 00:04:19,280
+00:04:06,226 --> 00:04:12,169
 Diez segundos de rayos gamma. Y en pocas semanas, hasta la mitad de la capa de ozono, destruida.
 
 45
-00:04:19,560 --> 00:04:27,306
+00:04:12,748 --> 00:04:20,499
 Sales a la calle un día normal y el sol te quema como nunca. Las cosechas se queman. Y la vida de la superficie del mar sufre.
 
 46
-00:04:27,586 --> 00:04:31,801
+00:04:20,965 --> 00:04:24,721
 Para recuperarse, la capa de ozono tardaría al menos cinco años.
 
 47
-00:04:32,081 --> 00:04:41,951
+00:04:25,423 --> 00:04:34,135
 Hay científicos que creen que esto ya pasó. Hace unos cuatrocientos cincuenta millones de años, una extinción mató a seis de cada diez invertebrados del mar.
 
 48
-00:04:42,231 --> 00:04:49,234
+00:04:34,575 --> 00:04:41,879
 Pero ojo: no hay pruebas directas. Es una hipótesis, y la explicación más aceptada es una glaciación brutal.
 
 49
-00:04:49,514 --> 00:04:54,776
+00:04:42,367 --> 00:04:48,098
 Hasta aquí, cosas que destruyen planetas. La cuarta destruye algo mucho más grande.
 
 50
-00:04:55,056 --> 00:04:57,143
+00:04:48,581 --> 00:04:50,728
 Cuarta forma: el propio vacío.
 
 51
-00:04:57,423 --> 00:05:05,219
+00:04:51,235 --> 00:05:00,515
 Imagina el vacío como una pelota en un hoyo, en mitad de una ladera. Parece quieta. Pero quizá más abajo hay otro hoyo, más hondo.
 
 52
-00:05:05,499 --> 00:05:13,320
+00:05:00,950 --> 00:05:08,285
 La masa del bosón de Higgs, descubierto en el CERN en dos mil doce, sugiere que nuestro universo está justo así: en el hoyo de arriba.
 
 53
-00:05:13,600 --> 00:05:17,667
+00:05:08,707 --> 00:05:12,387
 Si en algún punto el vacío cae al hoyo de abajo, nace una burbuja.
 
 54
-00:05:17,947 --> 00:05:22,078
+00:05:12,840 --> 00:05:16,459
 Y esa burbuja crece a la velocidad de la luz, en todas direcciones.
 
 55
-00:05:22,358 --> 00:05:27,364
+00:05:16,947 --> 00:05:21,372
 Dentro, las partículas se vuelven mucho más pesadas, y los átomos se desmoronan.
 
 56
-00:05:27,644 --> 00:05:33,496
+00:05:21,805 --> 00:05:27,099
 Lo peor es que no la verías venir. La luz que te avisaría viaja igual de rápido que la burbuja.
 
 57
-00:05:33,776 --> 00:05:40,659
+00:05:27,523 --> 00:05:34,095
 Estás desayunando con Marga… y al instante siguiente no hay ni desayuno, ni Marga, ni física como la conocemos.
 
 58
-00:05:40,939 --> 00:05:43,492
+00:05:34,685 --> 00:05:37,230
 Sin dolor. Sin tiempo para darte cuenta.
 
 59
-00:05:43,772 --> 00:05:50,378
+00:05:37,673 --> 00:05:42,899
 Y aquí viene el giro de este vídeo. Hasta ahora te he ordenado las cinco formas de menos a más destructiva.
 
 60
-00:05:50,658 --> 00:05:54,192
+00:05:43,243 --> 00:05:46,057
 Si las ordenas por probabilidad, la lista se da la vuelta.
 
 61
-00:05:54,472 --> 00:06:04,064
+00:05:46,653 --> 00:05:55,852
 Los cálculos más recientes dicen que, en un trozo de universo enorme, esto pasaría de media una vez cada uno seguido de setecientos noventa ceros años.
 
 62
-00:06:04,344 --> 00:06:11,845
+00:05:56,375 --> 00:06:03,240
 El universo tiene unos catorce mil millones de años. Es como temer un examen que cae dentro de más tiempo del que existe.
 
 63
-00:06:12,125 --> 00:06:17,323
+00:06:03,774 --> 00:06:08,547
 Y aun eso depende de física que no conocemos. Puede que el hoyo de abajo ni exista.
 
 64
-00:06:17,603 --> 00:06:22,566
+00:06:08,973 --> 00:06:13,197
 Lo más destructivo es lo menos probable. Y la última forma es justo al revés.
 
 65
-00:06:22,846 --> 00:06:25,306
+00:06:13,669 --> 00:06:15,830
 Quinta forma: nuestra propia estrella.
 
 66
-00:06:25,586 --> 00:06:31,317
+00:06:16,169 --> 00:06:21,452
 No va a borrar la Tierra. Va a borrar algo que das por hecho: la luz cuando pulsas el interruptor.
 
 67
-00:06:31,597 --> 00:06:37,093
+00:06:21,921 --> 00:06:26,883
 Septiembre de mil ochocientos cincuenta y nueve. Una tormenta solar golpea la Tierra.
 
 68
-00:06:37,373 --> 00:06:44,064
+00:06:27,411 --> 00:06:33,890
 Hay auroras hasta en Cuba. Los cables del telégrafo echan chispas, y algunas oficinas llegan a arder.
 
 69
-00:06:44,344 --> 00:06:48,089
+00:06:34,335 --> 00:06:38,198
 Entonces lo único enchufado era el telégrafo. Hoy lo es todo.
 
 70
-00:06:48,369 --> 00:06:54,975
+00:06:38,802 --> 00:06:44,713
 En marzo de mil novecientos ochenta y nueve, una tormenta mucho más floja dejó a oscuras Quebec, en Canadá.
 
 71
-00:06:55,255 --> 00:06:58,920
+00:06:45,172 --> 00:06:48,407
 Seis millones de personas, entre nueve y doce horas sin luz.
 
 72
-00:06:59,200 --> 00:07:05,742
+00:06:48,978 --> 00:06:54,937
 Y en mayo de dos mil veinticuatro, a lo mejor la viste tú: aquella noche hubo auroras en el cielo de España.
 
 73
-00:07:06,022 --> 00:07:11,914
+00:06:55,414 --> 00:07:00,198
 Pero lo más cerca que hemos estado de otro Carrington fue el veintitrés de julio de dos mil doce.
 
 74
-00:07:12,194 --> 00:07:17,818
+00:07:00,620 --> 00:07:06,352
 El Sol lanzó una nube gigante de plasma justo por el camino que sigue la Tierra en su órbita.
 
 75
-00:07:18,098 --> 00:07:21,710
+00:07:06,792 --> 00:07:10,179
 Si hubiera salido una semana antes, nos habría dado de lleno.
 
 76
-00:07:21,990 --> 00:07:28,639
+00:07:10,618 --> 00:07:18,284
 Imagina que nos da. Transformadores quemados. Sin luz, sin cobertura, y el congelador goteando en la cocina.
 
 77
-00:07:28,919 --> 00:07:35,801
+00:07:18,862 --> 00:07:25,000
 La Academia Nacional de Ciencias de Estados Unidos calculó que el golpe podría superar los dos billones de dólares.
 
 78
-00:07:36,081 --> 00:07:40,864
+00:07:25,705 --> 00:07:29,650
 Y llegamos a la pregunta del principio: ¿cuál de las cinco podría pasar de verdad?
 
 79
-00:07:41,244 --> 00:07:48,404
+00:07:30,165 --> 00:07:36,221
 El físico Pete Riley calculó un doce por ciento de que una tormenta como la de Carrington nos golpee en una década.
 
 80
-00:07:48,684 --> 00:07:56,016
+00:07:36,613 --> 00:07:44,435
 Otros científicos, con otros métodos, creen que es bastante menos. Nosotros no nos atrevemos a dar una cifra exacta.
 
 81
-00:07:56,296 --> 00:08:01,054
+00:07:44,896 --> 00:07:49,501
 Pero de las cinco, es la única que se mide en décadas, y no en millones de años.
 
 82
-00:08:01,334 --> 00:08:06,894
+00:07:50,186 --> 00:07:55,448
 Y no te borraría a ti. Te dejaría a oscuras, mirando las auroras más bonitas de tu vida.
 
 83
-00:08:07,174 --> 00:08:14,996
+00:07:55,892 --> 00:08:03,663
 Así que, de las cinco formas de borrar la Tierra, la que hay que vigilar no viene de otra galaxia. Sale cada mañana por tu ventana.
 
 84
-00:08:15,276 --> 00:08:22,799
+00:08:04,125 --> 00:08:10,874
 Y si quieres algo extremo de verdad: el martes aterrizas en una estrella de neutrones, donde un terrón pesa como una montaña.
 

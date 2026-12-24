@@ -1,509 +1,509 @@
 {
- "duration": 503.6791156462585,
+ "duration": 491.9666439909297,
  "cues": [
   {
    "scene": "tostada",
    "text": "Son las ocho de la mañana. Salta la tostada, humea el café… y ahí fuera, el universo tiene cinco formas de borrar la Tierra.",
-   "start": 0.15,
-   "end": 7.758
+   "start": 0.213,
+   "end": 7.757
   },
   {
    "scene": "tostada",
    "text": "Una cae del cielo. Otra llega sin avisar, a la velocidad de la luz.",
-   "start": 8.038,
-   "end": 12.169
+   "start": 8.071,
+   "end": 12.05
   },
   {
    "scene": "lista",
    "text": "Hoy las vamos a probar una a una, contigo y con tu vecina Marga en primera fila.",
-   "start": 12.449,
-   "end": 17.434
+   "start": 12.587,
+   "end": 16.886
   },
   {
    "scene": "lista",
    "text": "Y ojo: no todas son igual de raras. Una de las cinco podría pasar mientras estás vivo. Al final te digo cuál.",
-   "start": 17.714,
-   "end": 24.597
+   "start": 17.224,
+   "end": 23.304
   },
   {
    "scene": "roca",
    "text": "Primera forma: una roca del espacio.",
-   "start": 24.877,
-   "end": 27.259
+   "start": 23.627,
+   "end": 25.686
   },
   {
    "scene": "roca",
    "text": "Chelyabinsk, Rusia. Quince de febrero de dos mil trece, nueve y veinte de la mañana.",
-   "start": 27.539,
-   "end": 32.56
+   "start": 26.123,
+   "end": 30.809
   },
   {
    "scene": "roca",
    "text": "Una piedra de unos veinte metros, como un edificio de seis plantas, entra en el cielo a toda velocidad.",
-   "start": 32.84,
-   "end": 38.963
+   "start": 31.13,
+   "end": 36.687
   },
   {
    "scene": "destello",
    "text": "Estalla a treinta kilómetros de altura con la energía de unas treinta bombas de Hiroshima.",
-   "start": 39.243,
-   "end": 44.59
+   "start": 37.098,
+   "end": 42.081
   },
   {
    "scene": "destello",
    "text": "Durante un instante brilla más que el Sol. Y la gente hace lo que harías tú: correr a la ventana para mirar.",
-   "start": 44.87,
-   "end": 51.176
+   "start": 42.391,
+   "end": 48.516
   },
   {
    "scene": "cristal",
    "text": "Ese fue el error. La onda expansiva todavía no había llegado.",
-   "start": 51.456,
-   "end": 55.268
+   "start": 48.962,
+   "end": 52.246
   },
   {
    "scene": "cristal",
    "text": "Hemos hecho la cuenta: el sonido tarda, como poco, casi un minuto y medio en bajar treinta kilómetros.",
-   "start": 55.548,
-   "end": 61.898
+   "start": 52.682,
+   "end": 58.848
   },
   {
    "scene": "cristal",
    "text": "Cuando por fin llega, revienta los cristales en la cara de los curiosos.",
-   "start": 62.178,
-   "end": 66.408
+   "start": 59.575,
+   "end": 63.154
   },
   {
    "scene": "cristal",
    "text": "Mil quinientas personas acaban en el médico. Siete mil doscientos edificios, dañados.",
-   "start": 66.688,
-   "end": 72.163
+   "start": 63.713,
+   "end": 68.617
   },
   {
    "scene": "dino",
    "text": "Y eso era una piedra de veinte metros. La que acabó con los dinosaurios medía unos diez kilómetros.",
-   "start": 72.443,
-   "end": 78.686
+   "start": 69.285,
+   "end": 75.097
   },
   {
    "scene": "dart",
    "text": "Pero aquí viene lo bueno: es la única de las cinco que podemos parar.",
-   "start": 78.966,
-   "end": 83.111
+   "start": 75.565,
+   "end": 79.525
   },
   {
    "scene": "dart",
    "text": "En septiembre de dos mil veintidós, la NASA estrelló a propósito una nave, DART, contra el asteroide Dimorfos.",
-   "start": 83.391,
-   "end": 90.082
+   "start": 79.966,
+   "end": 87.606
   },
   {
    "scene": "dart",
    "text": "Su órbita duraba once horas y cincuenta y cinco minutos. Después del golpe, treinta y dos minutos menos.",
-   "start": 90.362,
-   "end": 97.33
+   "start": 87.942,
+   "end": 94.868
   },
   {
    "scene": "dart",
    "text": "Por primera vez, movimos una roca del cielo. Si una viene a por nosotros con años de aviso, hay plan.",
-   "start": 97.61,
-   "end": 103.829
+   "start": 95.516,
+   "end": 100.832
   },
   {
    "scene": "dart",
    "text": "Contra lo que viene después, no hay nave que valga.",
-   "start": 104.109,
-   "end": 107.166
+   "start": 101.231,
+   "end": 103.701
   },
   {
    "scene": "rotonda",
    "text": "Segunda forma: una estrella que se cuela en casa.",
-   "start": 107.446,
-   "end": 110.66
+   "start": 104.112,
+   "end": 106.883
   },
   {
    "scene": "rotonda",
    "text": "Las estrellas no están quietas. El Sol y sus vecinas dan vueltas por la galaxia como coches en una rotonda gigante.",
-   "start": 110.94,
-   "end": 118.313
+   "start": 107.362,
+   "end": 114.095
   },
   {
    "scene": "rotonda",
    "text": "Y a veces, una pasa demasiado cerca.",
-   "start": 118.593,
-   "end": 121.039
+   "start": 114.762,
+   "end": 117.014
   },
   {
    "scene": "scholz",
    "text": "Hace setenta mil años, cuando ya había humanos como tú en la Tierra, pasó una.",
-   "start": 121.319,
-   "end": 126.111
+   "start": 117.447,
+   "end": 121.918
   },
   {
    "scene": "scholz",
    "text": "La estrella de Scholz, una enana roja pequeñita, cruzó a solo cero coma ocho años luz del Sol.",
-   "start": 126.391,
-   "end": 132.471
+   "start": 122.318,
+   "end": 128.226
   },
   {
    "scene": "scholz",
    "text": "Atravesó el borde de la nube de Oort, la nube de cometas helados que rodea el sistema solar.",
-   "start": 132.751,
-   "end": 138.312
+   "start": 128.671,
+   "end": 133.712
   },
   {
    "scene": "scholz",
    "text": "Nadie la vio. Era cincuenta veces más débil de lo que alcanza el ojo humano. Salvo, quizá, cuando lanzaba una llamarada.",
-   "start": 138.592,
-   "end": 145.688
+   "start": 133.993,
+   "end": 141.201
   },
   {
    "scene": "nueces",
    "text": "Y aquí se cae un mito: una estrella errante no tiene que chocar contra nosotros para hacernos daño.",
-   "start": 145.968,
-   "end": 151.976
+   "start": 141.664,
+   "end": 146.966
   },
   {
    "scene": "nueces",
    "text": "Le basta con atravesar esa nube y sacudirla, como quien da una patada a un nogal.",
-   "start": 152.256,
-   "end": 157.285
+   "start": 147.356,
+   "end": 151.827
   },
   {
    "scene": "nueces",
    "text": "Algunos cometas saldrían despedidos hacia dentro, hacia nosotros.",
-   "start": 157.565,
-   "end": 161.782
+   "start": 152.258,
+   "end": 155.895
   },
   {
    "scene": "gliese",
    "text": "Y ya sabemos quién viene. Gliese setecientos diez, una estrella con algo más de la mitad de la masa del Sol.",
-   "start": 162.062,
-   "end": 168.691
+   "start": 156.314,
+   "end": 162.249
   },
   {
    "scene": "gliese",
    "text": "Dentro de un millón trescientos mil años pasará a unas dieciséis mil veces la distancia de la Tierra al Sol. En plena nube de cometas.",
-   "start": 168.971,
-   "end": 177.284
+   "start": 162.669,
+   "end": 170.082
   },
   {
    "scene": "gliese",
    "text": "Esa noche será el objeto más brillante y más rápido del cielo.",
-   "start": 177.564,
-   "end": 181.476
+   "start": 171.452,
+   "end": 174.972
   },
   {
    "scene": "orbita",
    "text": "Hay algo aún más inquietante. En dos mil veinticuatro, Nathan Kaib y Sean Raymond estudiaron otra estrella que pasó hace dos coma ocho millones de años.",
-   "start": 181.756,
-   "end": 191.305
+   "start": 175.445,
+   "end": 183.815
   },
   {
    "scene": "orbita",
    "text": "Según sus cálculos, si pasó lo bastante cerca, pudo empujar a los planetas gigantes… y ellos, poco a poco, cambiar la forma de la órbita de la Tierra.",
-   "start": 191.585,
-   "end": 200.538
+   "start": 184.493,
+   "end": 194.174
   },
   {
    "scene": "orbita",
    "text": "Para arrancarnos del Sol de golpe, haría falta una estrella casi rozándolo. Y eso es rarísimo.",
-   "start": 200.818,
-   "end": 206.629
+   "start": 194.708,
+   "end": 201.043
   },
   {
    "scene": "orbita",
    "text": "El problema de la tercera forma es que no avisa ni con un millón de años.",
-   "start": 206.909,
-   "end": 211.339
+   "start": 201.523,
+   "end": 205.562
   },
   {
    "scene": "faro",
    "text": "Tercera forma: un disparo desde otra galaxia.",
-   "start": 211.619,
-   "end": 214.626
+   "start": 206.14,
+   "end": 209.039
   },
   {
    "scene": "faro",
    "text": "Nueve de octubre de dos mil veintidós. Los detectores de varios satélites se ciegan a la vez.",
-   "start": 214.906,
-   "end": 220.85
+   "start": 209.524,
+   "end": 214.453
   },
   {
    "scene": "faro",
    "text": "Es un estallido de rayos gamma: una estrella gigante que se hunde sobre sí misma y dispara dos chorros de energía, como un faro.",
-   "start": 221.13,
-   "end": 228.973
+   "start": 214.913,
+   "end": 222.63
   },
   {
    "scene": "boat",
    "text": "Lo bautizan BOAT: el más brillante de todos los tiempos.",
-   "start": 229.253,
-   "end": 232.851
+   "start": 223.086,
+   "end": 226.104
   },
   {
    "scene": "boat",
    "text": "Venía de casi dos mil millones de años luz. Salió cuando en la Tierra solo había seres de una sola célula.",
-   "start": 233.131,
-   "end": 239.882
+   "start": 226.56,
+   "end": 232.006
   },
   {
    "scene": "boat",
    "text": "Y aun así, desde tan lejos, alteró la parte alta de nuestra atmósfera durante horas.",
-   "start": 240.162,
-   "end": 245.551
+   "start": 232.452,
+   "end": 237.566
   },
   {
    "scene": "ozono",
    "text": "Ahora acércalo. Según un estudio de la NASA, uno a menos de seis mil años luz, apuntando hacia aquí, sería devastador.",
-   "start": 245.831,
-   "end": 253.141
+   "start": 238.298,
+   "end": 245.783
   },
   {
    "scene": "ozono",
    "text": "Diez segundos de rayos gamma. Y en pocas semanas, hasta la mitad de la capa de ozono, destruida.",
-   "start": 253.421,
-   "end": 259.28
+   "start": 246.226,
+   "end": 252.169
   },
   {
    "scene": "ozono",
    "text": "Sales a la calle un día normal y el sol te quema como nunca. Las cosechas se queman. Y la vida de la superficie del mar sufre.",
-   "start": 259.56,
-   "end": 267.306
+   "start": 252.748,
+   "end": 260.499
   },
   {
    "scene": "ozono",
    "text": "Para recuperarse, la capa de ozono tardaría al menos cinco años.",
-   "start": 267.586,
-   "end": 271.801
+   "start": 260.965,
+   "end": 264.721
   },
   {
    "scene": "hipotesis",
    "text": "Hay científicos que creen que esto ya pasó. Hace unos cuatrocientos cincuenta millones de años, una extinción mató a seis de cada diez invertebrados del mar.",
-   "start": 272.081,
-   "end": 281.951
+   "start": 265.423,
+   "end": 274.135
   },
   {
    "scene": "hipotesis",
    "text": "Pero ojo: no hay pruebas directas. Es una hipótesis, y la explicación más aceptada es una glaciación brutal.",
-   "start": 282.231,
-   "end": 289.234
+   "start": 274.575,
+   "end": 281.879
   },
   {
    "scene": "hipotesis",
    "text": "Hasta aquí, cosas que destruyen planetas. La cuarta destruye algo mucho más grande.",
-   "start": 289.514,
-   "end": 294.776
+   "start": 282.367,
+   "end": 288.098
   },
   {
    "scene": "pelota",
    "text": "Cuarta forma: el propio vacío.",
-   "start": 295.056,
-   "end": 297.143
+   "start": 288.581,
+   "end": 290.728
   },
   {
    "scene": "pelota",
    "text": "Imagina el vacío como una pelota en un hoyo, en mitad de una ladera. Parece quieta. Pero quizá más abajo hay otro hoyo, más hondo.",
-   "start": 297.423,
-   "end": 305.219
+   "start": 291.235,
+   "end": 300.515
   },
   {
    "scene": "pelota",
    "text": "La masa del bosón de Higgs, descubierto en el CERN en dos mil doce, sugiere que nuestro universo está justo así: en el hoyo de arriba.",
-   "start": 305.499,
-   "end": 313.32
+   "start": 300.95,
+   "end": 308.285
   },
   {
    "scene": "burbuja",
    "text": "Si en algún punto el vacío cae al hoyo de abajo, nace una burbuja.",
-   "start": 313.6,
-   "end": 317.667
+   "start": 308.707,
+   "end": 312.387
   },
   {
    "scene": "burbuja",
    "text": "Y esa burbuja crece a la velocidad de la luz, en todas direcciones.",
-   "start": 317.947,
-   "end": 322.078
+   "start": 312.84,
+   "end": 316.459
   },
   {
    "scene": "burbuja",
    "text": "Dentro, las partículas se vuelven mucho más pesadas, y los átomos se desmoronan.",
-   "start": 322.358,
-   "end": 327.364
+   "start": 316.947,
+   "end": 321.372
   },
   {
    "scene": "aviso",
    "text": "Lo peor es que no la verías venir. La luz que te avisaría viaja igual de rápido que la burbuja.",
-   "start": 327.644,
-   "end": 333.496
+   "start": 321.805,
+   "end": 327.099
   },
   {
    "scene": "aviso",
    "text": "Estás desayunando con Marga… y al instante siguiente no hay ni desayuno, ni Marga, ni física como la conocemos.",
-   "start": 333.776,
-   "end": 340.659
+   "start": 327.523,
+   "end": 334.095
   },
   {
    "scene": "aviso",
    "text": "Sin dolor. Sin tiempo para darte cuenta.",
-   "start": 340.939,
-   "end": 343.492
+   "start": 334.685,
+   "end": 337.23
   },
   {
    "scene": "vuelta",
    "text": "Y aquí viene el giro de este vídeo. Hasta ahora te he ordenado las cinco formas de menos a más destructiva.",
-   "start": 343.772,
-   "end": 350.378
+   "start": 337.673,
+   "end": 342.899
   },
   {
    "scene": "vuelta",
    "text": "Si las ordenas por probabilidad, la lista se da la vuelta.",
-   "start": 350.658,
-   "end": 354.192
+   "start": 343.243,
+   "end": 346.057
   },
   {
    "scene": "vuelta",
    "text": "Los cálculos más recientes dicen que, en un trozo de universo enorme, esto pasaría de media una vez cada uno seguido de setecientos noventa ceros años.",
-   "start": 354.472,
-   "end": 364.064
+   "start": 346.653,
+   "end": 355.852
   },
   {
    "scene": "vuelta",
    "text": "El universo tiene unos catorce mil millones de años. Es como temer un examen que cae dentro de más tiempo del que existe.",
-   "start": 364.344,
-   "end": 371.845
+   "start": 356.375,
+   "end": 363.24
   },
   {
    "scene": "vuelta",
    "text": "Y aun eso depende de física que no conocemos. Puede que el hoyo de abajo ni exista.",
-   "start": 372.125,
-   "end": 377.323
+   "start": 363.774,
+   "end": 368.547
   },
   {
    "scene": "vuelta",
    "text": "Lo más destructivo es lo menos probable. Y la última forma es justo al revés.",
-   "start": 377.603,
-   "end": 382.566
+   "start": 368.973,
+   "end": 373.197
   },
   {
    "scene": "interruptor",
    "text": "Quinta forma: nuestra propia estrella.",
-   "start": 382.846,
-   "end": 385.306
+   "start": 373.669,
+   "end": 375.83
   },
   {
    "scene": "interruptor",
    "text": "No va a borrar la Tierra. Va a borrar algo que das por hecho: la luz cuando pulsas el interruptor.",
-   "start": 385.586,
-   "end": 391.317
+   "start": 376.169,
+   "end": 381.452
   },
   {
    "scene": "telegrafo",
    "text": "Septiembre de mil ochocientos cincuenta y nueve. Una tormenta solar golpea la Tierra.",
-   "start": 391.597,
-   "end": 397.093
+   "start": 381.921,
+   "end": 386.883
   },
   {
    "scene": "telegrafo",
    "text": "Hay auroras hasta en Cuba. Los cables del telégrafo echan chispas, y algunas oficinas llegan a arder.",
-   "start": 397.373,
-   "end": 404.064
+   "start": 387.411,
+   "end": 393.89
   },
   {
    "scene": "telegrafo",
    "text": "Entonces lo único enchufado era el telégrafo. Hoy lo es todo.",
-   "start": 404.344,
-   "end": 408.089
+   "start": 394.335,
+   "end": 398.198
   },
   {
    "scene": "quebec",
    "text": "En marzo de mil novecientos ochenta y nueve, una tormenta mucho más floja dejó a oscuras Quebec, en Canadá.",
-   "start": 408.369,
-   "end": 414.975
+   "start": 398.802,
+   "end": 404.713
   },
   {
    "scene": "quebec",
    "text": "Seis millones de personas, entre nueve y doce horas sin luz.",
-   "start": 415.255,
-   "end": 418.92
+   "start": 405.172,
+   "end": 408.407
   },
   {
    "scene": "quebec",
    "text": "Y en mayo de dos mil veinticuatro, a lo mejor la viste tú: aquella noche hubo auroras en el cielo de España.",
-   "start": 419.2,
-   "end": 425.742
+   "start": 408.978,
+   "end": 414.937
   },
   {
    "scene": "julio",
    "text": "Pero lo más cerca que hemos estado de otro Carrington fue el veintitrés de julio de dos mil doce.",
-   "start": 426.022,
-   "end": 431.914
+   "start": 415.414,
+   "end": 420.198
   },
   {
    "scene": "julio",
    "text": "El Sol lanzó una nube gigante de plasma justo por el camino que sigue la Tierra en su órbita.",
-   "start": 432.194,
-   "end": 437.818
+   "start": 420.62,
+   "end": 426.352
   },
   {
    "scene": "julio",
    "text": "Si hubiera salido una semana antes, nos habría dado de lleno.",
-   "start": 438.098,
-   "end": 441.71
+   "start": 426.792,
+   "end": 430.179
   },
   {
    "scene": "apagon",
    "text": "Imagina que nos da. Transformadores quemados. Sin luz, sin cobertura, y el congelador goteando en la cocina.",
-   "start": 441.99,
-   "end": 448.639
+   "start": 430.618,
+   "end": 438.284
   },
   {
    "scene": "apagon",
    "text": "La Academia Nacional de Ciencias de Estados Unidos calculó que el golpe podría superar los dos billones de dólares.",
-   "start": 448.919,
-   "end": 455.801
+   "start": 438.862,
+   "end": 445.0
   },
   {
    "scene": "riesgo",
    "text": "Y llegamos a la pregunta del principio: ¿cuál de las cinco podría pasar de verdad?",
-   "start": 456.081,
-   "end": 460.864
+   "start": 445.705,
+   "end": 449.65
   },
   {
    "scene": "riesgo",
    "text": "El físico Pete Riley calculó un doce por ciento de que una tormenta como la de Carrington nos golpee en una década.",
-   "start": 461.244,
-   "end": 468.404
+   "start": 450.165,
+   "end": 456.221
   },
   {
    "scene": "riesgo",
    "text": "Otros científicos, con otros métodos, creen que es bastante menos. Nosotros no nos atrevemos a dar una cifra exacta.",
-   "start": 468.684,
-   "end": 476.016
+   "start": 456.613,
+   "end": 464.435
   },
   {
    "scene": "riesgo",
    "text": "Pero de las cinco, es la única que se mide en décadas, y no en millones de años.",
-   "start": 476.296,
-   "end": 481.054
+   "start": 464.896,
+   "end": 469.501
   },
   {
    "scene": "riesgo",
    "text": "Y no te borraría a ti. Te dejaría a oscuras, mirando las auroras más bonitas de tu vida.",
-   "start": 481.334,
-   "end": 486.894
+   "start": 470.186,
+   "end": 475.448
   },
   {
    "scene": "ventana",
    "text": "Así que, de las cinco formas de borrar la Tierra, la que hay que vigilar no viene de otra galaxia. Sale cada mañana por tu ventana.",
-   "start": 487.174,
-   "end": 494.996
+   "start": 475.892,
+   "end": 483.663
   },
   {
    "scene": "ventana",
    "text": "Y si quieres algo extremo de verdad: el martes aterrizas en una estrella de neutrones, donde un terrón pesa como una montaña.",
-   "start": 495.276,
-   "end": 502.799
+   "start": 484.125,
+   "end": 490.874
   }
  ]
 }

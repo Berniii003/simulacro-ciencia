@@ -21,12 +21,12 @@ Sources:
 
 Chapters:
 0:00 Intro
-0:24 A rock from space
-1:47 A star that sneaks in
-3:31 A gamma-ray shot
-4:54 The vacuum itself
-6:22 Our own star
-8:07 The one to watch
+0:23 A rock from space
+1:43 A star that sneaks in
+3:25 A gamma-ray shot
+4:48 The vacuum itself
+6:13 Our own star
+7:55 The one to watch
 
 #space #science #endoftheworld #asteroid #solarstorm #simulacro""")
 EN = """
