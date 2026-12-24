@@ -12,6 +12,20 @@ Sources:
 · French frigate Méduse (1810), Hugues Duroy de Chaumareys and The Raft of the Medusa (Wikipedia, with their references)
 · Royal Museums Greenwich: plan of the raft of the Medusa
 
+Chapters:
+0:00 Intro
+0:24 Four ships
+1:14 The trap
+2:05 Six boats
+2:55 The Machine
+3:50 The first night
+4:42 Doing the math
+5:02 Day four
+6:01 Fifteen
+6:24 A sail
+6:57 The seventeen
+7:55 The tiny dot
+
 #history #shipwreck #medusa #louvre""")
 LA = {}
 _CAMBIOS = [("No viajáis solos", "No viajan solos"), ("Haced cuentas", "Hagan cuentas"), ("remolcaros", "remolcarlos"), ("te dicen", "les dicen"), ("sois treinta", "son treinta"),
@@ -47,7 +61,7 @@ The worst part is the timing. She's run aground at the highest tide. The water w
 There's one solution: lighten the ship. She carries fourteen cannons, about three tons each.
 Throw them overboard, and that's forty-two tons gone. The captain won't lose them.
 And the ship sinks a little deeper into the mud.
-Do the math on the boats. There are six. They hold about two hundred and fifty people, out of four hundred.
+Now count the boats. There are only six. They hold about two hundred and fifty people, out of four hundred.
 The coast is about thirty miles away. So there's a sensible plan: there and back. Two trips, and everyone's ashore.
 For everything else, using masts and planks, the carpenters build a huge raft.
 Sixty-five feet long by twenty-three wide. The crew calls it the Machine.
@@ -59,7 +73,7 @@ Seventeen would rather stay on the ship. Everyone thinks they're crazy. Remember
 You put one foot on the raft, and the raft sinks.
 Not completely. It floats just below the surface, and the water is up to your waist.
 Fifteen hundred square feet, for a hundred and forty-seven people. About ten each, and no way to sit down.
-And the food? Twenty-five pounds of biscuit, which fell in the sea and is now a salty paste.
+And the food? A sack with twenty-five pounds of biscuit, which fell in the sea and is now a salty paste.
 Six barrels of wine. Two small barrels of water. No oars, no map, no anchor.
 Don't worry, they tell you. The boats will tow you to the coast.
 The six line up and start to pull. People shout: long live the king!

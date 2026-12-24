@@ -816,7 +816,7 @@ def cuadro(cr, t, i, u, k):
         z = (1.0, 2.6)[1] if i == 3 else lerp(1.02, 3.2, ease((u - 2.6) / 2.6))
         with camara(cr, z + (.1 * k if i == 3 else 0), 1440, 400):
             capa(cr, museo, 800, (150, 40, 60)); lienzo_g(cr, 960, 420, .92, t); tique(cr, 420 if i == 2 else 420, 1040, .85, "susto", (.8, -.6), t); per(cr, 8, 1650, 1040, .8, "feliz", "normal", -6)
-        if i == 2 and u > 5.0: flecha(cr, 1000, 780, 1340, 490, .3, 40, k=(u - 5.0) / .5)
+        if i == 2 and u > 4.4: flecha(cr, 1000, 780, 1340, 490, .3, 40, k=(u - 4.4) / .5)
         if i == 3: rot(cr, "¿NOS HAN VISTO?", u, .6, 960, 960, 92)
 
 @esc_

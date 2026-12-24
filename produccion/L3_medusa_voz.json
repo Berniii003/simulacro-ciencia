@@ -1,0 +1,599 @@
+{
+ "duration": 520.3504761904762,
+ "cues": [
+  {
+   "scene": "cuerda",
+   "text": "¿Ves esta cuerda? Es lo único que te une a la vida.",
+   "start": 0.172,
+   "end": 2.732
+  },
+  {
+   "scene": "cuerda",
+   "text": "En una punta van los botes, con el capitán y el gobernador. En la otra vas tú, sobre una balsa, con ciento cuarenta y seis personas más.",
+   "start": 3.221,
+   "end": 10.446
+  },
+  {
+   "scene": "cuerda",
+   "text": "Dentro de un rato, alguien la va a soltar.",
+   "start": 10.81,
+   "end": 12.752
+  },
+  {
+   "scene": "cifras",
+   "text": "Trece días después, un barco encuentra la balsa. Quedan quince.",
+   "start": 13.344,
+   "end": 16.673
+  },
+  {
+   "scene": "cifras",
+   "text": "Todo el mundo cree que a los demás los mataron el hambre y la sed.",
+   "start": 17.225,
+   "end": 20.05
+  },
+  {
+   "scene": "cifras",
+   "text": "Hoy vamos a contar los muertos noche a noche. Y las cuentas dicen otra cosa.",
+   "start": 20.413,
+   "end": 24.251
+  },
+  {
+   "scene": "puerto",
+   "text": "Francia, diecisiete de junio de mil ochocientos dieciséis. Embarcas en una fragata preciosa: la Medusa.",
+   "start": 24.741,
+   "end": 31.519
+  },
+  {
+   "scene": "puerto",
+   "text": "Va a Senegal, en África, con unas cuatrocientas personas a bordo. Soldados, marineros, familias y un gobernador con muchísima prisa.",
+   "start": 31.925,
+   "end": 40.041
+  },
+  {
+   "scene": "puerto",
+   "text": "No viajáis solos. Salen cuatro barcos juntos, para ayudarse si algo va mal.",
+   "start": 40.51,
+   "end": 45.033
+  },
+  {
+   "scene": "capitan",
+   "text": "Pero mira quién lleva el tuyo. Se llama Chaumareys.",
+   "start": 45.457,
+   "end": 48.974
+  },
+  {
+   "scene": "capitan",
+   "text": "Es noble, es fiel al rey, y lleva unos veinte años casi sin navegar.",
+   "start": 49.811,
+   "end": 54.462
+  },
+  {
+   "scene": "capitan",
+   "text": "El puesto no se lo dieron por saber llevar barcos. Se lo dieron por ser de los suyos.",
+   "start": 55.111,
+   "end": 59.897
+  },
+  {
+   "scene": "richefort",
+   "text": "Y encima se fía de un pasajero, un tal Richefort, que dice conocer estas costas.",
+   "start": 60.277,
+   "end": 65.281
+  },
+  {
+   "scene": "richefort",
+   "text": "Los oficiales protestan. El capitán le deja marcar el rumbo a él.",
+   "start": 65.592,
+   "end": 69.238
+  },
+  {
+   "scene": "richefort",
+   "text": "La Medusa es la más rápida, así que deja atrás a los otros tres. Adiós a la ayuda.",
+   "start": 69.656,
+   "end": 73.964
+  },
+  {
+   "scene": "nube",
+   "text": "Delante hay una trampa que sale en todos los mapas: el banco de Arguin. Kilómetros y kilómetros de arena escondida bajo el agua.",
+   "start": 74.305,
+   "end": 80.521
+  },
+  {
+   "scene": "nube",
+   "text": "Para esquivarlo hay que reconocer un cabo. Parece que lo que vieron, y dieron por bueno, era una nube.",
+   "start": 80.892,
+   "end": 86.171
+  },
+  {
+   "scene": "sonda",
+   "text": "Dos de julio. El agua cambia de color. Aparecen algas y peces de orilla.",
+   "start": 86.484,
+   "end": 90.782
+  },
+  {
+   "scene": "sonda",
+   "text": "Un oficial suelta la sonda, una cuerda con un peso para medir el fondo. Debería haber muchísima agua. Hay treinta y tres metros.",
+   "start": 91.162,
+   "end": 99.28
+  },
+  {
+   "scene": "sonda",
+   "text": "El capitán manda girar. Tarde.",
+   "start": 99.673,
+   "end": 101.769
+  },
+  {
+   "scene": "encalla",
+   "text": "Son más de las tres de la tarde, hace sol y el mar está tranquilo. Y la fragata se clava en la arena.",
+   "start": 102.175,
+   "end": 107.958
+  },
+  {
+   "scene": "encalla",
+   "text": "Lo peor es la hora. Ha encallado con la marea más alta. El agua ya no va a subir más para sacarla de ahí.",
+   "start": 108.302,
+   "end": 114.012
+  },
+  {
+   "scene": "canones",
+   "text": "Queda una solución: aligerar el barco. Lleva catorce cañones de unas tres toneladas cada uno.",
+   "start": 114.388,
+   "end": 118.982
+  },
+  {
+   "scene": "canones",
+   "text": "Tirarlos al mar son cuarenta y dos toneladas menos. El capitán no quiere perderlos.",
+   "start": 119.249,
+   "end": 122.991
+  },
+  {
+   "scene": "canones",
+   "text": "Y el barco se hunde un poco más en el fango.",
+   "start": 123.19,
+   "end": 124.989
+  },
+  {
+   "scene": "seis",
+   "text": "Ahora cuenta los botes. Solo hay seis. Y dentro caben unas doscientas cincuenta personas de cuatrocientas.",
+   "start": 125.387,
+   "end": 131.684
+  },
+  {
+   "scene": "seis",
+   "text": "La costa está a unos cincuenta kilómetros. Así que nace un plan sensato: ir y volver. Dos viajes, y todos a tierra.",
+   "start": 132.106,
+   "end": 139.63
+  },
+  {
+   "scene": "maquina",
+   "text": "Para lo demás, con mástiles y tablones, los carpinteros montan una balsa enorme.",
+   "start": 140.053,
+   "end": 144.628
+  },
+  {
+   "scene": "maquina",
+   "text": "Veinte metros de largo por siete de ancho. La tripulación la llama «la Máquina».",
+   "start": 145.117,
+   "end": 149.395
+  },
+  {
+   "scene": "temporal",
+   "text": "Pero la noche del cuatro al cinco llega un temporal, y el casco empieza a romperse.",
+   "start": 149.783,
+   "end": 153.938
+  },
+  {
+   "scene": "temporal",
+   "text": "Cunde el pánico. Se acabaron los dos viajes: hay que irse todos, y ya.",
+   "start": 154.503,
+   "end": 158.775
+  },
+  {
+   "scene": "reparto",
+   "text": "Se reparten los sitios. A los botes, los oficiales, el gobernador y su familia.",
+   "start": 159.191,
+   "end": 163.965
+  },
+  {
+   "scene": "reparto",
+   "text": "A la balsa, sobre todo soldados. Ciento cuarenta y seis hombres y una mujer.",
+   "start": 164.374,
+   "end": 168.897
+  },
+  {
+   "scene": "reparto",
+   "text": "Diecisiete prefieren no moverse del barco. Todos piensan que están locos. Acuérdate de ellos.",
+   "start": 169.303,
+   "end": 174.698
+  },
+  {
+   "scene": "metro",
+   "text": "Pones un pie en la balsa y la balsa se hunde.",
+   "start": 175.253,
+   "end": 177.426
+  },
+  {
+   "scene": "metro",
+   "text": "No del todo. Se queda flotando por debajo de la superficie, y a ti el agua te llega por la cintura.",
+   "start": 177.791,
+   "end": 182.783
+  },
+  {
+   "scene": "metro",
+   "text": "Ciento cuarenta metros cuadrados para ciento cuarenta y siete personas. Menos de un metro por cabeza, y sin poder sentarte.",
+   "start": 183.375,
+   "end": 189.71
+  },
+  {
+   "scene": "despensa",
+   "text": "¿Y la comida? Un saco con once kilos de galletas, que ha caído al mar y ya es una pasta salada.",
+   "start": 190.102,
+   "end": 195.015
+  },
+  {
+   "scene": "despensa",
+   "text": "Seis barriles de vino. Dos barriles pequeños de agua. Ni remos, ni mapa, ni ancla.",
+   "start": 195.381,
+   "end": 200.081
+  },
+  {
+   "scene": "remolque",
+   "text": "Da igual, te dicen. Los botes van a remolcaros hasta la costa.",
+   "start": 200.45,
+   "end": 203.482
+  },
+  {
+   "scene": "remolque",
+   "text": "Los seis se atan en fila y empiezan a tirar. La gente grita: ¡viva el rey!",
+   "start": 203.92,
+   "end": 207.632
+  },
+  {
+   "scene": "remolque",
+   "text": "Pero la balsa pesa demasiado, y la corriente la arrastra mar adentro. Los de los botes empiezan a mirarse.",
+   "start": 208.014,
+   "end": 213.43
+  },
+  {
+   "scene": "suelta",
+   "text": "Y entonces la cuerda cae al agua.",
+   "start": 213.945,
+   "end": 215.37
+  },
+  {
+   "scene": "suelta",
+   "text": "Al principio crees que se ha roto. Esperas que vuelvan. Los botes se hacen pequeños, y desaparecen.",
+   "start": 215.756,
+   "end": 222.536
+  },
+  {
+   "scene": "suelta",
+   "text": "Según dos supervivientes, Savigny y Corréard, la soltaron a propósito. En el bote del gobernador iban menos de cuarenta. Cabían cincuenta.",
+   "start": 222.938,
+   "end": 230.369
+  },
+  {
+   "scene": "noche1",
+   "text": "Primera noche. El mar se levanta, y nadie ve nada.",
+   "start": 230.918,
+   "end": 233.909
+  },
+  {
+   "scene": "noche1",
+   "text": "Los huecos entre los troncos se abren y se cierran con cada ola. Si metes ahí una pierna, no la sacas.",
+   "start": 234.277,
+   "end": 239.083
+  },
+  {
+   "scene": "noche1",
+   "text": "Al amanecer faltan veinte.",
+   "start": 239.435,
+   "end": 240.587
+  },
+  {
+   "scene": "noche2",
+   "text": "Segunda noche. Otra tormenta, peor. Todos quieren estar en el centro, porque en los bordes te lleva el mar.",
+   "start": 240.988,
+   "end": 247.655
+  },
+  {
+   "scene": "noche2",
+   "text": "Un grupo de soldados cree que va a morir y abre un barril de vino. Con el estómago vacío, y sin haber dormido.",
+   "start": 248.335,
+   "end": 254.282
+  },
+  {
+   "scene": "noche2",
+   "text": "Alguien empieza a cortar las cuerdas que sujetan la balsa. Los oficiales sacan los sables. Y a oscuras, con el agua por la cintura, estalla una batalla.",
+   "start": 254.688,
+   "end": 263.361
+  },
+  {
+   "scene": "mujer",
+   "text": "En mitad de la pelea tiran al agua a la única mujer y a su marido.",
+   "start": 264.11,
+   "end": 267.304
+  },
+  {
+   "scene": "mujer",
+   "text": "Corréard se ata una cuerda, salta y la saca. Un carpintero rescata al marido.",
+   "start": 267.705,
+   "end": 271.571
+  },
+  {
+   "scene": "mujer",
+   "text": "Hasta en la peor noche hay quien se juega la vida por una desconocida.",
+   "start": 271.923,
+   "end": 274.842
+  },
+  {
+   "scene": "sesenta",
+   "text": "Sale el sol. Faltan más de sesenta personas.",
+   "start": 275.184,
+   "end": 277.585
+  },
+  {
+   "scene": "sesenta",
+   "text": "Y los dos barriles de agua están en el fondo del mar. Solo queda uno de vino.",
+   "start": 277.962,
+   "end": 282.157
+  },
+  {
+   "scene": "cuentas",
+   "text": "Para un momento y haz la cuenta. Han pasado dos noches. Solo dos.",
+   "start": 282.695,
+   "end": 287.038
+  },
+  {
+   "scene": "cuentas",
+   "text": "Han desaparecido unas ochenta y cinco personas. En total morirán ciento treinta y dos.",
+   "start": 287.556,
+   "end": 292.656
+  },
+  {
+   "scene": "cuentas",
+   "text": "Casi dos de cada tres muertos son de las primeras cuarenta y ocho horas. En ese tiempo nadie se muere de hambre.",
+   "start": 293.043,
+   "end": 298.106
+  },
+  {
+   "scene": "cuentas",
+   "text": "Los mataron la falta de sitio, el miedo, el vino y la oscuridad.",
+   "start": 298.556,
+   "end": 302.035
+  },
+  {
+   "scene": "hambre",
+   "text": "El hambre llega después. Al cuarto día ya han masticado cinturones y correas.",
+   "start": 302.408,
+   "end": 306.778
+  },
+  {
+   "scene": "hambre",
+   "text": "Y algunos hacen lo que nadie quiere contar: comen de los muertos. Muchos oficiales se niegan al principio. Casi todos acaban cediendo.",
+   "start": 307.047,
+   "end": 314.758
+  },
+  {
+   "scene": "hambre",
+   "text": "No los juzgues muy rápido. Tú todavía no has pasado cuatro días ahí.",
+   "start": 315.126,
+   "end": 318.192
+  },
+  {
+   "scene": "peces",
+   "text": "Y de pronto, un regalo. Un banco de peces voladores se queda atrapado entre los troncos. Unos doscientos.",
+   "start": 318.579,
+   "end": 324.122
+  },
+  {
+   "scene": "peces",
+   "text": "Son pequeñísimos. Tocan a casi nada. Pero esa noche se cena, y hay quien da las gracias de rodillas.",
+   "start": 324.517,
+   "end": 331.077
+  },
+  {
+   "scene": "treinta",
+   "text": "Duró poco. Otra pelea. Al día siguiente sois treinta.",
+   "start": 331.505,
+   "end": 335.618
+  },
+  {
+   "scene": "treinta",
+   "text": "El agua salada os ha quemado la piel de las piernas. Casi nadie se tiene de pie.",
+   "start": 335.983,
+   "end": 340.34
+  },
+  {
+   "scene": "decision",
+   "text": "Quedan veintisiete. Y aquí llega la decisión más dura de esta historia.",
+   "start": 340.836,
+   "end": 344.529
+  },
+  {
+   "scene": "decision",
+   "text": "Hay doce muy graves. Los demás calculan el vino que hay y lo que tardarán en beberlo.",
+   "start": 344.935,
+   "end": 349.612
+  },
+  {
+   "scene": "decision",
+   "text": "Se reúnen, votan, y los dejan caer al mar. Entre ellos va la mujer a la que habían salvado.",
+   "start": 350.057,
+   "end": 355.055
+  },
+  {
+   "scene": "decision",
+   "text": "Los quince que quedan ganan seis días de vino. Después tiran las armas al agua, para no volver a usarlas. Solo guardan un sable.",
+   "start": 355.431,
+   "end": 361.66
+  },
+  {
+   "scene": "limon",
+   "text": "Desde ese día, el mundo se hace diminuto.",
+   "start": 362.14,
+   "end": 364.016
+  },
+  {
+   "scene": "limon",
+   "text": "Aparece un limón, uno solo, y casi se pelean por él. Encuentran unos dientes de ajo. Un frasquito de líquido para los dientes: una gota en la lengua, y parece un lujo.",
+   "start": 364.401,
+   "end": 373.681
+  },
+  {
+   "scene": "mariposa",
+   "text": "Y una mañana, una mariposa blanca se posa en la vela.",
+   "start": 373.981,
+   "end": 376.582
+  },
+  {
+   "scene": "mariposa",
+   "text": "Una mariposa. En alta mar. Alguno la mira con hambre. Los demás la defienden: si hay mariposas, hay tierra.",
+   "start": 376.97,
+   "end": 384.167
+  },
+  {
+   "scene": "argus",
+   "text": "Diecisiete de julio. Un oficial señala el horizonte. Allí hay un barco.",
+   "start": 384.688,
+   "end": 388.774
+  },
+  {
+   "scene": "argus",
+   "text": "Hacéis una torre humana para que uno agite un trapo desde lo más alto. Gritáis durante media hora.",
+   "start": 389.164,
+   "end": 394.748
+  },
+  {
+   "scene": "argus",
+   "text": "El barco se hace más pequeño. Y desaparece.",
+   "start": 395.212,
+   "end": 397.826
+  },
+  {
+   "scene": "vuelve",
+   "text": "Os tumbáis bajo la vela a esperar el final. Alguien propone grabar vuestros nombres en una tabla.",
+   "start": 398.204,
+   "end": 403.38
+  },
+  {
+   "scene": "vuelve",
+   "text": "Dos horas después, uno sale a la luz y se pone a temblar. No le salen las palabras. Lo tenéis casi encima.",
+   "start": 403.921,
+   "end": 410.357
+  },
+  {
+   "scene": "vuelve",
+   "text": "Es el Argus, uno de los tres barcos que dejasteis atrás. Suben a quince. Cinco morirán muy poco después.",
+   "start": 410.752,
+   "end": 417.183
+  },
+  {
+   "scene": "locos",
+   "text": "¿Y los diecisiete locos que se quedaron en la fragata?",
+   "start": 417.746,
+   "end": 420.061
+  },
+  {
+   "scene": "locos",
+   "text": "Resulta que la Medusa no se hundió. Seguía allí semanas después, medio tumbada en la arena.",
+   "start": 420.545,
+   "end": 424.591
+  },
+  {
+   "scene": "locos",
+   "text": "Cuando por fin fueron a mirar, habían pasado más de cincuenta días. Doce se habían ido en otra balsa, y nunca se supo de ellos. Tres seguían vivos.",
+   "start": 424.987,
+   "end": 434.543
+  },
+  {
+   "scene": "comparo",
+   "text": "Ponlo en una balanza. En la balsa volvieron a tierra quince de ciento cuarenta y siete: uno de cada diez.",
+   "start": 434.932,
+   "end": 440.785
+  },
+  {
+   "scene": "comparo",
+   "text": "En el barco condenado, tres de diecisiete: casi uno de cada cinco.",
+   "start": 441.353,
+   "end": 444.942
+  },
+  {
+   "scene": "comparo",
+   "text": "Y en los botes se salvó la gran mayoría. Por eso creo que el error que los mató no fue la arena. Fue romper el plan de los dos viajes.",
+   "start": 445.287,
+   "end": 452.072
+  },
+  {
+   "scene": "juicio",
+   "text": "Al capitán lo juzgaron en mil ochocientos diecisiete. Se jugaba la pena de muerte.",
+   "start": 452.543,
+   "end": 456.624
+  },
+  {
+   "scene": "juicio",
+   "text": "Lo condenaron por navegar mal y por irse antes que su gente. Del abandono de la balsa lo absolvieron. Tres años de cárcel.",
+   "start": 457.01,
+   "end": 464.739
+  },
+  {
+   "scene": "version",
+   "text": "Y un aviso: casi todo lo que sabemos de la balsa lo escribieron dos de los que ganaron las peleas.",
+   "start": 464.938,
+   "end": 470.48
+  },
+  {
+   "scene": "version",
+   "text": "Para ellos, los soldados eran los malos. Los soldados no pudieron contar su versión.",
+   "start": 470.859,
+   "end": 475.282
+  },
+  {
+   "scene": "cuadro",
+   "text": "Su libro fue un escándalo. Y un pintor de menos de treinta años, Géricault, se obsesionó con él.",
+   "start": 475.681,
+   "end": 480.979
+  },
+  {
+   "scene": "cuadro",
+   "text": "Habló con los supervivientes, mandó construir una maqueta de la balsa y pintó un cuadro de casi cinco metros por siete.",
+   "start": 481.353,
+   "end": 487.241
+  },
+  {
+   "scene": "cuadro",
+   "text": "Hoy cuelga en el Louvre. Y si te acercas mucho, en el horizonte hay un puntito. Es el Argus.",
+   "start": 487.756,
+   "end": 493.031
+  },
+  {
+   "scene": "cuadro",
+   "text": "Pintó justo ese momento: cuando todavía no saben si los han visto.",
+   "start": 493.417,
+   "end": 497.748
+  },
+  {
+   "scene": "respuesta",
+   "text": "¿Habrías salido de allí? Tu mejor carta no era ser fuerte. Era un sitio en el centro, no tocar el vino y tener a alguien que te sujetara de noche.",
+   "start": 498.305,
+   "end": 507.096
+  },
+  {
+   "scene": "respuesta",
+   "text": "O haberte quedado en el barco con los locos.",
+   "start": 507.47,
+   "end": 509.506
+  },
+  {
+   "scene": "final",
+   "text": "En el próximo viaje te doy a elegir: cinco momentos de la historia.",
+   "start": 509.898,
+   "end": 513.597
+  },
+  {
+   "scene": "final",
+   "text": "En ninguno durarías ni un día. Y en uno de ellos, lo que te mata es beberte un vaso de agua.",
+   "start": 514.048,
+   "end": 519.391
+  }
+ ]
+}
