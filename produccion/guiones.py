@@ -1559,3 +1559,32 @@ MEDUSA = dict(
     tags=["balsa de la medusa", "la balsa de la medusa", "naufragio de la medusa", "fragata medusa", "gericault", "museo del louvre", "1816", "naufragio", "supervivientes",
           "Savigny y Corréard", "Chaumareys", "historia", "historia en segunda persona", "billete solo ida", "divulgación histórica", "historias reales"],
 )
+
+DESPIERTA = dict(   # SIMULACRO · Short Y13 · arranque: objeto (un despertador en el centro de la galaxia) · estructura: expectativa que se pincha tres veces y al final «ya ha pasado» · desenlace: no pasa nada, y nadie se enteró
+    name="Y13_despierta", speed=1.0,
+    lines=[
+        ("despertador", "Suena un despertador en el centro de la galaxia."),
+        ("ojo", "Y el agujero negro que duerme allí abre un ojo."),
+        ("hambre", "Pesa como cuatro millones de soles. Y tiene hambre."),
+        ("brilla", "Se zampa una nube de gas, y se pone a brillar como cien mil millones de soles."),
+        ("vecino", "El de la tienda de al lado ya está debajo de la mesa."),
+        ("silla", "Tú sacas una silla, miras al cielo… y nada."),
+        ("viaje", "Esa luz tarda veintiséis mil años en llegar."),
+        ("futuro", "Vale, esperamos. Año veintiocho mil."),
+        ("polvo", "Sales otra vez… y tampoco lo ves."),
+        ("tapa", "Hay tanto polvo en medio que lo tapa entero."),
+        ("venus", "Sin ese polvo, brillaría más que Venus."),
+        ("traga", "¿Y no nos tragaría? No. Despierto pesa lo mismo que dormido."),
+        ("rayos", "¿Y los rayos equis? Se los queda la atmósfera."),
+        ("pasado", "Pero lo mejor es que esto ya ha pasado."),
+        ("goya", "Hace unos doscientos años nos llegó un fogonazo suyo de rayos equis."),
+        ("goya", "Puede que Goya aún estuviera pintando."),
+        ("nadie", "Duró más o menos un año. Y nadie se enteró."),
+        ("eco", "Lo sabemos porque la NASA pilló el eco, rebotado en unas nubes de gas."),
+        ("cuando", "¿Cuándo será el próximo? No lo sabe nadie."),
+        ("final", "Así que duerme tranquilo. Aunque… ¿eso que suena es tu despertador?"),
+    ],
+    titles_yt="¿Y si el AGUJERO NEGRO de la galaxia despertara? ⏰ #shorts",
+    text_tt="¿Y si el agujero negro del centro de la galaxia despertara? ⏰🕳️ Ya pasó una vez… y nadie se enteró. #ciencia #espacio #agujeronegro #vialactea #parati",
+    tags=["agujero negro", "sagitario a", "via lactea", "centro de la galaxia", "y si", "que pasaria si", "nasa", "ixpe", "espacio", "astronomia", "ciencia", "simulacro"],
+)

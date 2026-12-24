@@ -1,0 +1,125 @@
+{
+ "duration": 63.73199546485261,
+ "cues": [
+  {
+   "scene": "despertador",
+   "text": "Suena un despertador en el centro de la galaxia.",
+   "start": 0.209,
+   "end": 2.54
+  },
+  {
+   "scene": "ojo",
+   "text": "Y el agujero negro que duerme allí abre un ojo.",
+   "start": 2.872,
+   "end": 5.433
+  },
+  {
+   "scene": "hambre",
+   "text": "Pesa como cuatro millones de soles. Y tiene hambre.",
+   "start": 5.961,
+   "end": 8.748
+  },
+  {
+   "scene": "brilla",
+   "text": "Se zampa una nube de gas, y se pone a brillar como cien mil millones de soles.",
+   "start": 9.218,
+   "end": 12.971
+  },
+  {
+   "scene": "vecino",
+   "text": "El de la tienda de al lado ya está debajo de la mesa.",
+   "start": 13.63,
+   "end": 16.345
+  },
+  {
+   "scene": "silla",
+   "text": "Tú sacas una silla, miras al cielo… y nada.",
+   "start": 16.772,
+   "end": 19.644
+  },
+  {
+   "scene": "viaje",
+   "text": "Esa luz tarda veintiséis mil años en llegar.",
+   "start": 19.99,
+   "end": 22.543
+  },
+  {
+   "scene": "futuro",
+   "text": "Vale, esperamos. Año veintiocho mil.",
+   "start": 23.068,
+   "end": 25.516
+  },
+  {
+   "scene": "polvo",
+   "text": "Sales otra vez… y tampoco lo ves.",
+   "start": 26.11,
+   "end": 27.966
+  },
+  {
+   "scene": "tapa",
+   "text": "Hay tanto polvo en medio que lo tapa entero.",
+   "start": 28.545,
+   "end": 30.906
+  },
+  {
+   "scene": "venus",
+   "text": "Sin ese polvo, brillaría más que Venus.",
+   "start": 31.59,
+   "end": 33.999
+  },
+  {
+   "scene": "traga",
+   "text": "¿Y no nos tragaría? No. Despierto pesa lo mismo que dormido.",
+   "start": 34.259,
+   "end": 38.759
+  },
+  {
+   "scene": "rayos",
+   "text": "¿Y los rayos equis? Se los queda la atmósfera.",
+   "start": 39.039,
+   "end": 41.754
+  },
+  {
+   "scene": "pasado",
+   "text": "Pero lo mejor es que esto ya ha pasado.",
+   "start": 42.349,
+   "end": 44.064
+  },
+  {
+   "scene": "goya",
+   "text": "Hace unos doscientos años nos llegó un fogonazo suyo de rayos equis.",
+   "start": 44.549,
+   "end": 47.621
+  },
+  {
+   "scene": "goya",
+   "text": "Puede que Goya aún estuviera pintando.",
+   "start": 48.148,
+   "end": 49.977
+  },
+  {
+   "scene": "nadie",
+   "text": "Duró más o menos un año. Y nadie se enteró.",
+   "start": 50.415,
+   "end": 52.659
+  },
+  {
+   "scene": "eco",
+   "text": "Lo sabemos porque la NASA pilló el eco, rebotado en unas nubes de gas.",
+   "start": 53.126,
+   "end": 56.23
+  },
+  {
+   "scene": "cuando",
+   "text": "¿Cuándo será el próximo? No lo sabe nadie.",
+   "start": 56.713,
+   "end": 58.74
+  },
+  {
+   "scene": "final",
+   "text": "Así que duerme tranquilo. Aunque… ¿eso que suena es tu despertador?",
+   "start": 59.187,
+   "end": 62.67
+  }
+ ]
+}

@@ -526,3 +526,55 @@ def selva(cr, y=None, semilla=27):
             linea(cr, [(x, y + 20), (x + 20, y - h)], 26, osc(c, .3)); [linea(cr, [(x + 20, y - h), (x + 20 + 150 * math.cos(a) * u, y - h + 90 * math.sin(a) * u)], 30, c, curva=False) for a in (-2.8, -2.2, -1.6, -1.0, -.4)]
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (120, 170, 80), 9, som=0, brillo=False)
     for i in range(20): f = g.random(); x = g.uniform(-.05, 1.05) * W; yy = y + 20 + f * (H - y); linea(cr, [(x, yy), (x + 30, yy - 40 - 50 * f)], 12, (60, 150, 70))
+
+# ---------- SIMULACRO: Short Y13 (el agujero negro despierta) ----------
+def pino(cr, x, y, e=1.0, c=(40, 130, 110)):
+    with en(cr, x, y, e):
+        caja(cr, -16, -60, 32, 70, 4); vol(cr, (120, 70, 50), 6)
+        for i, w in enumerate((130, 104, 74)): poli(cr, [(-w, -50 - i * 100), (w, -50 - i * 100), (0, -210 - i * 100)]); vol(cr, c, 8)
+def tienda(cr, x, y, e=1.0, c=(255, 120, 60), luz=True):
+    """Tienda de campaña de dos aguas con la puerta abierta."""
+    with en(cr, x, y, e):
+        poli(cr, [(-210, 0), (-20, -270), (120, -270), (290, 0)]); vol(cr, osc(c, .25), 9); poli(cr, [(-210, 0), (-20, -270), (170, 0)]); vol(cr, c, 9)
+        poli(cr, [(-80, 0), (-20, -190), (45, 0)]); vol(cr, (255, 226, 130) if luz else (50, 30, 90), 7, brillo=False)
+        for s in (-1, 1): linea(cr, [(-20, -270), (-20 + s * 14, -300)], 9, METAL)
+        linea(cr, [(290, 0), (340, 14)], 5, BLANCO); linea(cr, [(-210, 0), (-260, 14)], 5, BLANCO)
+def camping(cr, y=None, semilla=31):
+    """SIMULACRO: camping de noche: Vía Láctea en diagonal, montañas violeta, pinos, tiendas de colores y guirnalda de bombillas."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); grad(cr, 0, y, (18, 20, 92), (50, 50, 170), (150, 90, 210))
+    for i in range(34): f = i / 33; halo(cr, W * (1.05 - 1.1 * f), y * (.02 + .72 * f) + 30 * math.sin(i), (120 + 60 * g.random()) * u, ((190, 170, 255), (255, 170, 220), (140, 210, 255))[i % 3], .3)
+    for i in range(260): f = g.random(); r = 1.3 + 4 * g.random() ** 4; dentro = i % 2; px, py = (W * (1.05 - 1.1 * f) + g.normal(0, 70), y * (.02 + .72 * f) + g.normal(0, 50)) if dentro else (g.random() * W, g.random() * y); elipse(cr, px, py, r, r); plano(cr, (255, 250, 225), 0, .5 + .5 * g.random())
+    for k, (c, h) in enumerate((((92, 70, 180), 330), ((66, 60, 150), 210))): poli(cr, [(-W, 2 * H)] + [(-.15 * W + i * W * 1.3 / 8, y - (h * (.55 + .6 * (i % 2)) + 50 * g.random()) * u) for i in range(9)] + [(2 * W, 2 * H)]); vol(cr, c, 9, d=.03, som=.25)
+    for i in range(9): pino(cr, (-30 + i * 145) * W / 1080, y + 6, (.62 + .3 * g.random()) * u, mez((40, 130, 110), (60, 70, 160), .4 * g.random()))
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (70, 150, 110), 10, som=0, brillo=False)
+    tienda(cr, W * .16, y + 40, .8 * u, (255, 110, 70)); tienda(cr, W * .8, y + 30, .7 * u, (60, 190, 230))
+    pts = [(W * i / 8, y - (420 - 60 * math.sin(math.pi * (i % 4) / 4)) * u) for i in range(-1, 10)]; linea(cr, pts, 6, INK, curva=True)
+    for i, (a, b) in enumerate(pts): halo(cr, a, b + 22, 60 * u, (255, 220, 120), .7); elipse(cr, a, b + 22, 14 * u, 18 * u); vol(cr, ((255, 230, 110), (255, 120, 120), (120, 230, 255))[i % 3], 4)
+    for i in range(26): f = g.random(); x = g.uniform(-.05, 1.05) * W; yy = y + 30 + f * (H - y); [linea(cr, [(x + q, yy), (x + q * 1.8, yy - 22 - 24 * f)], 7, (100, 190, 130)) for q in (-8, 0, 8)]
+def camping_futuro(cr, y=None, semilla=32):
+    """SIMULACRO: el mismo valle en el año 28.000: cúpulas de cristal, caravanas que flotan y torres turquesa."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); grad(cr, 0, y, (10, 40, 100), (20, 120, 160), (255, 150, 190))
+    for i in range(170): r = 1.3 + 4 * g.random() ** 4; elipse(cr, g.random() * W, g.random() * y * .8, r, r); plano(cr, (255, 250, 225), 0, .8)
+    poli(cr, [(-W, 2 * H)] + [(-.15 * W + i * W * 1.3 / 8, y - (300 * (.4 + .5 * (i % 2))) * u) for i in range(9)] + [(2 * W, 2 * H)]); vol(cr, (40, 100, 150), 9, d=.03, som=.25)
+    for i in range(6): x = W * (.04 + .19 * i); h = (300 + 280 * g.random()) * u; caja(cr, x - 30 * u, y - h, 60 * u, h + 20, 30 * u); vol(cr, ((60, 210, 200), (255, 140, 190), (150, 130, 255))[i % 3], 8); elipse(cr, x, y - h + 10, 74 * u, 26 * u); vol(cr, BLANCO, 7); [(elipse(cr, x, y - h + (70 + 60 * b) * u, 13 * u, 13 * u), plano(cr, (255, 240, 150), 4)) for b in range(int(h / (80 * u)))]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (110, 90, 200), 10, som=0, brillo=False)
+    for x, c in ((W * .14, (255, 170, 60)), (W * .86, (120, 230, 120))): elipse(cr, x, y + 30, 170 * u, 170 * u, TAU / 2, TAU); cr.close_path(); vol(cr, (130, 230, 240), 9); tienda(cr, x - 10, y + 26, .38 * u, c)
+    for i in range(12): f = i / 11; elipse(cr, W * (.05 + .9 * ((i * .37) % 1)), y + 60 + f * (H - y - 60), 60 + 60 * f, 12 + 12 * f); plano(cr, (150, 130, 240), 0, .7)
+def taller_pintor(cr, y=None):
+    """SIMULACRO: taller de un pintor hacia 1820: pared ocre, ventanal, lienzos, vigas y suelo de tarima."""
+    y = y or H * .64; u = min(W, H) / 1080; p = (226, 150, 70); grad(cr, 0, y, osc(p, .35), p, cla(p, .3))
+    for i in range(4): cr.rectangle(-W, 60 * u + i * 6, 3 * W, 1); plano(cr, p)
+    for x in (W * .08, W * .5, W * .92): caja(cr, x - 24 * u, -40, 48 * u, 300 * u, 6); vol(cr, (120, 66, 44), 8)
+    cr.rectangle(-W, 150 * u, 3 * W, 54 * u); vol(cr, (130, 72, 46), 9)
+    vx, vy, vw, vh = W * .7, y - 800 * u, 440 * u, 560 * u; caja(cr, vx - vw / 2 - 24, vy - 24, vw + 48, vh + 48, 14); vol(cr, (250, 226, 190), 10); caja(cr, vx - vw / 2, vy, vw, vh, 6); plano(cr, (120, 200, 255), 7)
+    cr.save(); caja(cr, vx - vw / 2, vy, vw, vh, 6); cr.clip(); grad(cr, vy, vy + vh, (70, 150, 250), (220, 240, 255)); nube(cr, vx - 60, vy + 330 * u, .7 * u); [(caja(cr, vx - vw / 2 + i * 120 * u, vy + vh - (90 + 40 * (i % 2)) * u, 110 * u, 300, 3), vol(cr, (250, 236, 214), 5), poli(cr, [(vx - vw / 2 + i * 120 * u - 8, vy + vh - (88 + 40 * (i % 2)) * u), (vx - vw / 2 + (i * 120 + 55) * u, vy + vh - (140 + 40 * (i % 2)) * u), (vx - vw / 2 + (i * 120 + 118) * u, vy + vh - (88 + 40 * (i % 2)) * u)]), vol(cr, (220, 90, 60), 5)) for i in range(4)]; cr.restore()
+    linea(cr, [(vx, vy), (vx, vy + vh)], 20); linea(cr, [(vx, vy), (vx, vy + vh)], 10, (250, 226, 190)); linea(cr, [(vx - vw / 2, vy + vh * .45), (vx + vw / 2, vy + vh * .45)], 20); linea(cr, [(vx - vw / 2, vy + vh * .45), (vx + vw / 2, vy + vh * .45)], 10, (250, 226, 190))
+    for i, (a, b, c) in enumerate(((.13, 700, (60, 150, 170)), (.3, 560, (190, 60, 80)))): caja(cr, W * a - 90 * u, y - b * u, 180 * u, 220 * u, 6); vol(cr, (240, 180, 50), 9); caja(cr, W * a - 66 * u, y - (b - 24) * u, 132 * u, 172 * u, 4); vol(cr, c, 6); elipse(cr, W * a, y - (b - 100) * u, 36 * u, 44 * u); vol(cr, PIEL, 6); ojos(cr, W * a, y - (b - 92) * u, 12 * u, "duda", (1, 0))
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (176, 104, 64), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 120, y + 4), (W / 2 + i * 310, H * 1.2)], 6, osc((176, 104, 64), .4), .8) for i in range(-9, 10)]
+def tienda_dentro(cr, y=None, c=(255, 130, 60)):
+    """SIMULACRO: interior de la tienda de campaña, con farolillo y la puerta abierta a la noche."""
+    y = y or H * .66; grad(cr, 0, H, osc(c, .45), c, osc(c, .2)); X = W / 2
+    for i in range(-6, 7): linea(cr, [(X, -200), (X + i * 260, y + 40)], 7, osc(c, .35), .6)
+    poli(cr, [(X, 330), (X - 330, y), (X + 330, y)]); vol(cr, (30, 24, 110), 12, brillo=False); cr.save(); poli(cr, [(X, 336), (X - 326, y), (X + 326, y)]); cr.clip(); g = np.random.default_rng(4); grad(cr, 330, y, (24, 20, 100), (110, 60, 190)); [(elipse(cr, X + g.uniform(-300, 300), g.uniform(400, y), 4, 4), plano(cr, BLANCO)) for _ in range(50)]; pino(cr, X - 190, y + 10, .8); pino(cr, X + 220, y + 10, .7); cr.restore()
+    for s in (-1, 1): suave(cr, [(X, 320), (X + s * 120, 700), (X + s * 330, y), (X + s * 440, y), (X + s * 250, 700)]); vol(cr, cla(c, .2), 9)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (90, 60, 160), 10, som=0, brillo=False)
