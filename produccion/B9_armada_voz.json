@@ -1,0 +1,107 @@
+{
+ "duration": 68.41712018140589,
+ "cues": [
+  {
+   "scene": "horca",
+   "text": "Te van a ahorcar. Y la orden la dan los tuyos.",
+   "start": 0.171,
+   "end": 3.2
+  },
+  {
+   "scene": "capitan",
+   "text": "Eres Francisco de Cuéllar, capitán de la Armada Invencible.",
+   "start": 3.576,
+   "end": 6.721
+  },
+  {
+   "scene": "fila",
+   "text": "¿Tu delito? Tu barco se salió de la formación.",
+   "start": 7.238,
+   "end": 9.811
+  },
+  {
+   "scene": "juez",
+   "text": "Un juez se apiada de ti y te salva. Ahora toca volver a casa… rodeando Escocia.",
+   "start": 10.171,
+   "end": 15.819
+  },
+  {
+   "scene": "anclas",
+   "text": "Pero casi todas las anclas se quedaron en Calais, huyendo de barcos en llamas.",
+   "start": 16.271,
+   "end": 20.655
+  },
+  {
+   "scene": "temporal",
+   "text": "En Irlanda, un temporal lanza tres barcos contra la playa.",
+   "start": 21.143,
+   "end": 24.62
+  },
+  {
+   "scene": "hora",
+   "text": "En una hora están hechos pedazos. Se ahogan más de mil hombres.",
+   "start": 25.022,
+   "end": 28.966
+  },
+  {
+   "scene": "escotilla",
+   "text": "Tú no sabes nadar. Flotas sobre la tapa de una escotilla.",
+   "start": 29.476,
+   "end": 32.914
+  },
+  {
+   "scene": "ola",
+   "text": "A tu lado va el juez que te salvó. Una ola se lo lleva.",
+   "start": 33.338,
+   "end": 36.719
+  },
+  {
+   "scene": "camisa",
+   "text": "Llegas a tierra… y te roban hasta la camisa.",
+   "start": 37.226,
+   "end": 39.814
+  },
+  {
+   "scene": "helechos",
+   "text": "Te vistes con helechos y comes moras y berros.",
+   "start": 40.19,
+   "end": 42.274
+  },
+  {
+   "scene": "castillo",
+   "text": "Y acabas defendiendo un castillo: nueve españoles contra mil ochocientos ingleses.",
+   "start": 42.481,
+   "end": 46.799
+  },
+  {
+   "scene": "nieve",
+   "text": "A los diecisiete días, los echa una nevada.",
+   "start": 47.121,
+   "end": 49.321
+  },
+  {
+   "scene": "fuente",
+   "text": "Ojo: esto lo cuentas tú, en una carta. Quizá exageras.",
+   "start": 49.601,
+   "end": 53.414
+  },
+  {
+   "scene": "cuenta",
+   "text": "Lo que sí sabemos: en la gran batalla cayeron unos cinco barcos. En la costa de Irlanda, hasta veinticuatro.",
+   "start": 53.789,
+   "end": 60.177
+  },
+  {
+   "scene": "flandes",
+   "text": "Un año después llegas a Flandes… y vuelves a naufragar.",
+   "start": 60.859,
+   "end": 63.626
+  },
+  {
+   "scene": "bucle",
+   "text": "Y también sobrevives. Todo por salirte de la fila.",
+   "start": 63.927,
+   "end": 67.489
+  }
+ ]
+}

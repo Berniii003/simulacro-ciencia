@@ -612,3 +612,97 @@ def lluvia_noche(cr, y=None):
     fx = W * .88; linea(cr, [(fx, y + 10), (fx, y - 520 * u)], 34); linea(cr, [(fx, y + 10), (fx, y - 520 * u)], 18, (90, 90, 130)); halo(cr, fx, y - 570 * u, 330 * u, (255, 226, 130), .9); caja(cr, fx - 44 * u, y - 630 * u, 88 * u, 110 * u, 20); vol(cr, (255, 232, 140), 9); caja(cr, fx - 60 * u, y - 656 * u, 120 * u, 34 * u, 12); vol(cr, (90, 90, 130), 8)
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (80, 110, 170), 9, som=0, brillo=False); g = np.random.default_rng(4)
     for i in range(16): f = g.random(); elipse(cr, g.random() * W, y + 40 + f * (H - y), 60 + 120 * f, 10 + 18 * f); plano(cr, (150, 180, 240), 0, .5)
+
+# ---------- BILLETE SOLO IDA · mar del siglo XVI (B8 y B9) ----------
+def bodega_nao(cr, y=None, semilla=31):
+    """Bodega de una nao: costillas curvas de madera, ventanuco con mar, hamacas, farol y toneles al fondo."""
+    y = y or H * .64; g = np.random.default_rng(semilla); u = min(W, H) / 1080; M1 = (150, 80, 62)
+    grad(cr, 0, y, (74, 34, 70), (150, 76, 66), (196, 108, 70))
+    for i in range(int(y / (92 * u)) + 1): cr.rectangle(-W, i * 92 * u, 3 * W, 88 * u); vol(cr, mez(M1, (190, 104, 70), g.random() * .5), 6, d=.05, som=.2, brillo=False)
+    vx, vy = W * .74, y - 640 * u; elipse(cr, vx, vy, 120 * u, 120 * u); vol(cr, (230, 170, 80), 11); elipse(cr, vx, vy, 90 * u, 90 * u); vol(cr, (110, 206, 255), 8, brillo=False); cr.save(); elipse(cr, vx, vy, 88 * u, 88 * u); cr.clip(); cr.rectangle(vx - 200, vy + 14 * u, 400, 300); plano(cr, (24, 130, 200), 6); cr.restore(); halo(cr, vx, vy, 330 * u, (220, 244, 255), .5)
+    for i in range(-1, int(W / (300 * u)) + 2): x = i * 300 * u + 60 * u; tubo(cr, [(x, -60), (x + 34 * u, y * .5), (x, y + 30)], 46 * u, (120, 62, 50), 8)
+    caja(cr, -W, y * .13, 3 * W, 60 * u, 8); vol(cr, (110, 56, 48), 9)
+    for x0, c in ((W * .1, (240, 220, 180)), (W * .42, (200, 220, 230))): suave(cr, [(x0, y - 520 * u), (x0 + 80 * u, y - 400 * u), (x0 + 200 * u, y - 400 * u), (x0 + 280 * u, y - 520 * u), (x0 + 200 * u, y - 440 * u), (x0 + 80 * u, y - 440 * u)]); vol(cr, c, 7)
+    lx = W * .5; linea(cr, [(lx, y * .16), (lx, y * .27)], 8); caja(cr, lx - 34 * u, y * .27, 68 * u, 92 * u, 14); vol(cr, (255, 214, 110), 9); halo(cr, lx, y * .27 + 46 * u, 420 * u, (255, 206, 120), .6)
+    for x, e in ((W * .04, .9), (W * .93, 1.0), (W * .8, .75)): barril(cr, x, y + 6, e * u)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (196, 116, 68), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 150, y + 5), (W / 2 + i * 380, H * 1.12)], 6, (124, 64, 50), .8) for i in range(-8, 9)]
+def playa_tropical(cr, y=None, semilla=32):
+    """Playa del trópico a pleno día: mar turquesa, islas verdes, palmeras, nubes y arena con conchas."""
+    y = y or H * .64; g = np.random.default_rng(semilla); u = min(W, H) / 1080
+    cielo_mar(cr, y - 330 * u, "dia")
+    for x, w, h, c in ((W * .2, 330, 190, (60, 160, 110)), (W * .66, 420, 130, (90, 190, 130))): suave(cr, [(x - w * u, y - 316 * u), (x - w * .5 * u, y - (330 + h) * u), (x + w * .2 * u, y - (330 + h * .7) * u), (x + w * u, y - 316 * u)]); vol(cr, c, 8)
+    suave(cr, [(-W, 2 * H), (-.2 * W, y - 60 * u), (W * .25, y - 20 * u), (W * .6, y - 70 * u), (W * 1.2, y - 20 * u), (2 * W, 2 * H)]); vol(cr, (190, 240, 240), 8, som=0); suave(cr, [(-W, 2 * H), (-.2 * W, y - 24 * u), (W * .25, y + 14 * u), (W * .6, y - 30 * u), (W * 1.2, y + 16 * u), (2 * W, 2 * H)]); vol(cr, (255, 220, 150), 9, som=0, brillo=False)
+    palmera(cr, W * .03, y + 20, 1.35 * u); palmera(cr, W * .97, y + 10, 1.2 * u)
+    for i in range(26): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 40 + f * (H - y), 20 + 70 * f, 5 + 10 * f); plano(cr, (236, 190, 120), 0, .7)
+    for i in range(8): x, yy = g.uniform(0, W), g.uniform(y + 60, H * .95); elipse(cr, x, yy, 16, 12); vol(cr, ((255, 150, 140), BLANCO, (255, 200, 90))[i % 3], 5)
+def puerto_sur(cr, y=None, semilla=33):
+    """Puerto andaluz del siglo XVI al atardecer: casas blancas, torre, río dorado y muelle de piedra."""
+    y = y or H * .64; g = np.random.default_rng(semilla); u = min(W, H) / 1080; cielo_mar(cr, y - 260 * u, "ocaso"); x = -60 * u; i = 0
+    while x < W * .52:
+        w = (120 + 70 * g.random()) * u; h = (150 + 130 * g.random()) * u; caja(cr, x, y - 250 * u - h, w, h + 20, 4); vol(cr, (255, 244, 224), 8, d=.05); poli(cr, [(x - 12, y - 246 * u - h), (x + w / 2, y - 300 * u - h), (x + w + 12, y - 246 * u - h)]); vol(cr, (220, 96, 60), 7); caja(cr, x + w * .35, y - 200 * u - h, 34 * u, 50 * u, 17); plano(cr, (70, 60, 120), 5); x += w + 6; i += 1
+    with en(cr, W * .28, y - 250 * u, u): caja(cr, -56, -560, 112, 570, 4); vol(cr, (250, 214, 160), 9); caja(cr, -30, -520, 60, 90, 30); plano(cr, (90, 60, 110), 6); poli(cr, [(-70, -556), (0, -690), (70, -556)]); vol(cr, (60, 140, 170), 8); linea(cr, [(0, -690), (0, -750)], 9); caja(cr, -46, -390, 92, 16, 4); vol(cr, (220, 120, 80), 5)
+    cr.rectangle(-W, y - 60 * u, 3 * W, 70 * u); vol(cr, (190, 150, 130), 9, som=.3); [linea(cr, [(q * 150 * u, y - 56 * u), (q * 150 * u, y)], 5, (120, 84, 90)) for q in range(-2, int(W / 150) + 3)]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (226, 180, 140), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 170, y + 5), (W / 2 + i * 400, H * 1.12)], 5, (170, 120, 104)) for i in range(-7, 8)]; [linea(cr, [(-W, y + 50 + k * k * 26), (2 * W, y + 50 + k * k * 26)], 5, (170, 120, 104)) for k in range(6)]
+    for q in (W * .62, W * .95): caja(cr, q - 24, y - 150 * u, 48, 110 * u, 14); vol(cr, (110, 80, 90), 8)
+def costa_irlanda(cr, y=None, tormenta=True, semilla=34):
+    """Playa del noroeste de Irlanda en 1588: montaña de cima plana, acantilados verdes, mar gris con espuma y arena mojada."""
+    y = y or H * .64; g = np.random.default_rng(semilla); u = min(W, H) / 1080
+    grad(cr, 0, y, *(((44, 34, 110), (96, 84, 170), (190, 160, 210)) if tormenta else ((90, 150, 230), (170, 210, 240), (250, 236, 210))))
+    for i in range(18): nube(cr, g.uniform(-.1, 1.1) * W, g.uniform(.02, .42) * y, g.uniform(1.1, 2.3) * u, mez((86, 72, 150), (160, 140, 210), g.random()) if tormenta else (236, 240, 252))
+    cr.rectangle(-W, y - 300 * u, 3 * W, 2 * H); vol(cr, (50, 100, 150) if tormenta else (60, 150, 190), 8, som=0, brillo=False)
+    poli(cr, [(W * .42, y - 290 * u), (W * .5, y - 560 * u), (W * .56, y - 610 * u), (W * 1.3, y - 640 * u), (W * 1.5, y - 290 * u)]); vol(cr, (70, 130, 110), 10, som=.35); [linea(cr, [(W * q, y - 596 * u), (W * (q - .03), y - 300 * u)], 7, (44, 90, 96), .8) for q in (.62, .7, .78, .87, .96)]
+    suave(cr, [(-W, y - 280 * u), (-.1 * W, y - 470 * u), (W * .16, y - 440 * u), (W * .3, y - 290 * u), (0, y - 270 * u)]); vol(cr, (80, 160, 90), 9)
+    for k in range(5): yy = y - (270 - 52 * k) * u; linea(cr, [(x, yy + 12 * math.sin(x / 70 + k * 2)) for x in range(-100, W + 140, 40)], (8 + 3 * k) * u, (220, 240, 250), .75, curva=True)
+    suave(cr, [(-W, 2 * H), (-.2 * W, y - 30 * u), (W * .3, y + 6 * u), (W * .7, y - 26 * u), (W * 1.2, y + 10 * u), (2 * W, 2 * H)]); vol(cr, (206, 176, 150) if tormenta else (236, 206, 160), 9, som=0, brillo=False)
+    for i in range(26): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 40 + f * (H - y), 20 + 80 * f, 5 + 10 * f); plano(cr, (170, 140, 140), 0, .55)
+def castillo_lago(cr, y=None, nevado=False, semilla=35, torre=True):
+    """Castillo irlandés en un lago: torre de piedra, colinas y orilla de hierba (o todo nevado). torre=False: solo el lago."""
+    y = y or H * .64; g = np.random.default_rng(semilla); u = min(W, H) / 1080
+    grad(cr, 0, y, *(((60, 70, 170), (140, 150, 230), (226, 226, 250)) if nevado else ((40, 120, 220), (130, 200, 245), (255, 236, 190)))); [nube(cr, W * a, y * b, e * u, (226, 230, 250) if nevado else BLANCO) for a, b, e in ((.14, .2, 1.4), (.8, .13, 1.2), (.9, .36, 1.0))]
+    for k, c in enumerate(((90, 150, 130), (70, 170, 90))): suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 7, y - (380 - 110 * k) * u - 80 * g.random() * u) for i in range(8)] + [(2 * W, 2 * H)]); vol(cr, mez(c, (236, 240, 255), .8) if nevado else c, 9, d=.03, som=.25)
+    cr.rectangle(-W, y - 180 * u, 3 * W, 2 * H); vol(cr, (150, 190, 240) if nevado else (50, 150, 210), 8, som=0, brillo=False)
+    if torre:
+        with en(cr, W * .5, y - 130 * u, u):
+            P = (196, 186, 200); suave(cr, [(-330, 30), (-240, -50), (240, -50), (330, 30), (0, 60)]); vol(cr, (240, 244, 255) if nevado else (90, 170, 80), 8)
+            for x, w, h in ((-190, 110, 330), (0, 270, 560), (190, 110, 390)):
+                caja(cr, x - w / 2, -h, w, h - 20, 4); vol(cr, P, 10, d=.06)
+                n = 3 if w < 200 else 5; [(caja(cr, x - w / 2 - 8 + j * (w + 16) / n, -h - 44, (w + 16) / n * .62, 52, 4), vol(cr, P, 7)) for j in range(n)]
+                if nevado: caja(cr, x - w / 2 - 10, -h - 8, w + 20, 22, 11); vol(cr, BLANCO, 5)
+                for j in range(int(h / 60)): q = x - w * .32 + (j * 67) % (w * .6); caja(cr, q, -h + 40 + j * 54, 38, 20, 4); plano(cr, osc(P, .22), 0, .8)
+            caja(cr, -44, -130, 88, 120, 44); vol(cr, (110, 62, 44), 8); [(caja(cr, q - 13, w_, 26, 66, 13), plano(cr, (255, 214, 110), 6)) for q, w_ in ((-60, -430), (60, -430), (0, -290), (-190, -240), (190, -290))]
+            ba = -640; linea(cr, [(0, -600), (0, ba - 90)], 10); poli(cr, [(4, ba - 90), (110, ba - 60), (4, ba - 24)]); vol(cr, (60, 170, 90), 7)
+    suave(cr, [(-W, 2 * H), (-.2 * W, y - 10 * u), (W * .3, y + 16 * u), (W * .7, y - 14 * u), (W * 1.2, y + 10 * u), (2 * W, 2 * H)]); vol(cr, (232, 238, 255) if nevado else (110, 190, 90), 9, som=0, brillo=False)
+    for i in range(24):
+        f = g.random(); x, yy = g.uniform(-.05, 1.05) * W, y + 40 + f * (H - y)
+        if nevado: elipse(cr, x, yy, 60 + 90 * f, 12 + 16 * f); plano(cr, (196, 208, 246), 0, .6)
+        else: [linea(cr, [(x + q, yy), (x + q * 1.8, yy - 26 - 20 * f)], 6, (60, 140, 70)) for q in (-12, 0, 12)]
+def nao(cr, x, y, e=1.0, r=0.0, t=0.0, c=(150, 84, 50), ex=1, velas=True, cruz=True):
+    """Nao o galeón del siglo XVI de lado, con castillos altos y cruces rojas en las velas. (x, y) = línea de flotación; proa a la derecha."""
+    with en(cr, x, y, e, r, ex):
+        h = 10 * math.sin(t * 2.2)
+        for mx, mh, w in ((-210, 400, 84), (0, 520, 128), (210, 420, 96)):
+            linea(cr, [(mx, -90), (mx, -90 - mh)], 26); linea(cr, [(mx, -90), (mx, -90 - mh)], 13, (170, 104, 60))
+            if velas:
+                for j in range(2):
+                    top = -70 - mh + j * mh * .42; hh = mh * .37; q = w * (.78 + .22 * j)
+                    cr.move_to(mx - q, top); cr.line_to(mx + q, top); cr.curve_to(mx + q * 1.25 + h, top + hh * .4, mx + q * 1.2 + h, top + hh * .8, mx + q, top + hh); cr.curve_to(mx + q * .4, top + hh * .84, mx - q * .4, top + hh * .84, mx - q, top + hh); cr.curve_to(mx - q * .8 + h, top + hh * .7, mx - q * .8 + h, top + hh * .3, mx - q, top); cr.close_path(); vol(cr, (255, 244, 214), 8)
+                    if cruz and j: linea(cr, [(mx + h * .5, top + hh * .16), (mx + h * .5, top + hh * .74)], 17, ROJO); linea(cr, [(mx - q * .5, top + hh * .44), (mx + q * .6, top + hh * .44)], 17, ROJO)
+            else: linea(cr, [(mx - w, -10 - mh), (mx + w, 10 - mh)], 14)
+            poli(cr, [(mx, -92 - mh), (mx - 70, -80 - mh + h), (mx, -62 - mh)]); vol(cr, ROJO, 5)
+        cr.move_to(-350, -230); cr.line_to(-190, -210); cr.line_to(-170, -104); cr.line_to(170, -104); cr.line_to(196, -176); cr.line_to(330, -190); cr.curve_to(320, -60, 250, 50, 170, 62); cr.line_to(-240, 62); cr.curve_to(-310, 30, -340, -90, -350, -230); cr.close_path(); vol(cr, c, 10)
+        linea(cr, [(-336, -140), (-170, -72), (180, -72), (312, -120)], 16, (255, 196, 80)); [(caja(cr, -230 + i * 80, -46, 36, 34, 5), vol(cr, (70, 34, 50), 5)) for i in range(6)]; linea(cr, [(320, -170), (450, -250)], 22); linea(cr, [(320, -170), (450, -250)], 11, (170, 104, 60))
+def oleaje(cr, y, t, c=(24, 130, 200), amp=18, f=0.0, larga=360, a=1.0):
+    """Banda de mar en movimiento que tapa lo que queda debajo de y."""
+    l = cla(c, .7); p = [(x, y + amp * math.sin(x / larga * TAU + t * 1.8 + f) + amp * .4 * math.sin(x / larga * 2.6 * TAU - t * 2.4 + f)) for x in range(-160, W + 200, 40)]
+    cr.move_to(-160, H * 1.3); [cr.line_to(*q) for q in p]; cr.line_to(W + 200, H * 1.3); cr.close_path(); g = cairo.LinearGradient(0, y - amp, 0, y + 420); A, B = mez(c, l, .2), osc(c, .32)
+    g.add_color_stop_rgba(0, *[z / 255 for z in A], a); g.add_color_stop_rgba(1, *[z / 255 for z in B], a); cr.set_source(g); cr.fill(); linea(cr, p, 10, l, .9); linea(cr, [(x, yy + 22) for x, yy in p], 5, l, .35)
+def rata(cr, x, y, e=1.0, t=0.0, expr="normal", mira=(0, 0), ex=1, corre=False, r=0.0):
+    """Rata gris con cara, de lado (hocico a la derecha), patas en y."""
+    with en(cr, x, y, e, r, ex):
+        s = 16 * math.sin(t * 22) if corre else 0; G = (150, 140, 170); sombra(cr, 0, 2, 130, .4)
+        tubo(cr, [(-110, -40), (-190, -30 + 14 * math.sin(t * 5)), (-230, -110 + 20 * math.sin(t * 5))], 14, ROSA, 6)
+        for q, sg in ((-60, 1), (-20, -1), (40, 1), (74, -1)): tubo(cr, [(q, -30), (q + s * sg * .5, -14), (q + s * sg, -4)], 18, ROSA, 6)
+        suave(cr, [(-130, -20), (-120, -110), (-30, -150), (70, -120), (110, -50), (60, -14)]); vol(cr, G, 9); elipse(cr, 20, -40, 60, 26); plano(cr, cla(G, .5), 0, .6)
+        for a in (54, 128): elipse(cr, a, -190, 34, 36); vol(cr, G, 8); elipse(cr, a + 2, -188, 18, 20); plano(cr, ROSA)
+        suave(cr, [(30, -110), (40, -180), (110, -190), (170, -130), (196, -96), (150, -70), (70, -64)]); vol(cr, G, 9); ojos(cr, 104, -134, 20, expr, mira, t, G); elipse(cr, 194, -98, 14, 12); vol(cr, ROSA, 5)
+        caja(cr, 146, -76, 18, 22, 4); plano(cr, BLANCO, 4); [linea(cr, [(170, -92 + q * 8), (226, -100 + q * 22)], 4, INK, .8) for q in (-1, 0, 1)]

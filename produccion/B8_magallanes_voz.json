@@ -1,0 +1,107 @@
+{
+ "duration": 66.33764172335601,
+ "cues": [
+  {
+   "scene": "rata",
+   "text": "Una rata cuesta medio ducado. Y te parece barata.",
+   "start": 0.164,
+   "end": 3.009
+  },
+  {
+   "scene": "sueldo",
+   "text": "Son casi cinco días de tu sueldo de marinero.",
+   "start": 3.475,
+   "end": 5.706
+  },
+  {
+   "scene": "hambre",
+   "text": "Llevas tres meses cruzando el Pacífico sin comida fresca.",
+   "start": 6.244,
+   "end": 9.141
+  },
+  {
+   "scene": "galleta",
+   "text": "La galleta ya es polvo con gusanos. Y huele a orina de rata.",
+   "start": 9.609,
+   "end": 13.008
+  },
+  {
+   "scene": "cuero",
+   "text": "Así que coméis serrín, y el cuero que protege el palo mayor.",
+   "start": 13.415,
+   "end": 16.68
+  },
+  {
+   "scene": "encias",
+   "text": "Luego se te hinchan las encías y no puedes masticar. Así mueren diecinueve.",
+   "start": 17.222,
+   "end": 21.199
+  },
+  {
+   "scene": "magallanes",
+   "text": "¿Y Magallanes? Muere en una playa de Filipinas, a mitad de camino.",
+   "start": 21.833,
+   "end": 25.405
+  },
+  {
+   "scene": "plan",
+   "text": "Ni siquiera quería dar la vuelta al mundo. Buscaba clavo, la especia.",
+   "start": 25.801,
+   "end": 30.261
+  },
+  {
+   "scene": "elcano",
+   "text": "Ahora manda Elcano. Salisteis en cinco barcos y volvéis en uno.",
+   "start": 30.835,
+   "end": 34.493
+  },
+  {
+   "scene": "bomba",
+   "text": "Está tan podrido que hay que sacar agua sin parar.",
+   "start": 34.938,
+   "end": 37.34
+  },
+  {
+   "scene": "caboverde",
+   "text": "En Cabo Verde bajáis a por arroz. Los portugueses apresan a trece.",
+   "start": 37.736,
+   "end": 41.299
+  },
+  {
+   "scene": "dia",
+   "text": "Y allí pasa algo raro: para ti es miércoles. Para ellos, jueves.",
+   "start": 41.873,
+   "end": 45.527
+  },
+  {
+   "scene": "oeste",
+   "text": "Nadie se ha equivocado. Dando la vuelta hacia el oeste, habéis perdido un día.",
+   "start": 45.966,
+   "end": 49.502
+  },
+  {
+   "scene": "dieciocho",
+   "text": "A Sanlúcar llegan dieciocho hombres, de más de doscientos cuarenta.",
+   "start": 49.909,
+   "end": 53.32
+  },
+  {
+   "scene": "cuenta",
+   "text": "Pero otros diecisiete volvieron más tarde. En total, uno de cada siete.",
+   "start": 53.941,
+   "end": 58.257
+  },
+  {
+   "scene": "clavo",
+   "text": "¿Y el clavo? Valía más que los cinco barcos juntos.",
+   "start": 58.678,
+   "end": 61.509
+  },
+  {
+   "scene": "bucle",
+   "text": "Pero eso tú aún no lo sabes. Tienes hambre. Y queda una rata.",
+   "start": 61.877,
+   "end": 65.359
+  }
+ ]
+}

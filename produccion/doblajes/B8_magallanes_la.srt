@@ -1,0 +1,68 @@
+1
+00:00:00,164 --> 00:00:03,221
+Una rata cuesta medio ducado. Y te parece barata.
+
+2
+00:00:03,475 --> 00:00:06,026
+Son casi cinco días de tu sueldo de marinero.
+
+3
+00:00:06,244 --> 00:00:09,342
+Llevas tres meses cruzando el Pacífico sin comida fresca.
+
+4
+00:00:09,609 --> 00:00:13,308
+La galleta ya es polvo con gusanos. Y huele a orina de rata.
+
+5
+00:00:13,415 --> 00:00:16,540
+Así que coméis serrín, y el cuero que protege el palo mayor.
+
+6
+00:00:17,222 --> 00:00:20,329
+Así que comen serrín, y el cuero que protege el palo mayor.
+
+7
+00:00:21,833 --> 00:00:25,699
+¿Y Magallanes? Muere en una playa de Filipinas, a mitad de camino.
+
+8
+00:00:25,801 --> 00:00:30,242
+Ni siquiera quería dar la vuelta al mundo. Buscaba clavo, la especia.
+
+9
+00:00:30,835 --> 00:00:34,855
+Ahora manda Elcano. Salisteis en cinco barcos y volvéis en uno.
+
+10
+00:00:34,938 --> 00:00:37,609
+Ahora manda Elcano. De cinco barcos, vuelve uno.
+
+11
+00:00:37,736 --> 00:00:41,670
+En Cabo Verde bajáis a por arroz. Los portugueses apresan a trece.
+
+12
+00:00:41,873 --> 00:00:45,812
+En Cabo Verde bajan por arroz. Los portugueses apresan a trece.
+
+13
+00:00:45,966 --> 00:00:49,695
+Nadie se ha equivocado. Dando la vuelta hacia el oeste, habéis perdido un día.
+
+14
+00:00:49,909 --> 00:00:53,768
+Nadie se equivocó. Dando la vuelta hacia el oeste, perdieron un día.
+
+15
+00:00:53,941 --> 00:00:58,479
+Pero otros diecisiete volvieron más tarde. En total, uno de cada siete.
+
+16
+00:00:58,678 --> 00:01:01,531
+¿Y el clavo? Valía más que los cinco barcos juntos.
+
+17
+00:01:01,877 --> 00:01:05,455
+Pero eso tú aún no lo sabes. Tienes hambre. Y queda una rata.
+

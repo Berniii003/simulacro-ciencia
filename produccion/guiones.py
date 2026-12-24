@@ -1618,3 +1618,51 @@ CHILE = dict(
     titles_yt="¿Qué pasa si comes el chile que tumbó a su creador? 🌶️ #shorts",
     text_tt="¿Qué pasa si comes el chile que tumbó a su creador? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
 )
+
+MAGALLANES = dict(   # BILLETE SOLO IDA · Short B8 · arranque: objeto con precio (B6 mito, B7 escena) · estructura: del precio de una rata a la cuenta de los que vuelven · desenlace: vuelve uno de cada siete
+    name="B8_magallanes", canal="billete", speed=0.97,
+    lines=[
+        ("rata", "Una rata cuesta medio ducado. Y te parece barata."),
+        ("sueldo", "Son casi cinco días de tu sueldo de marinero."),
+        ("hambre", "Llevas tres meses cruzando el Pacífico sin comida fresca."),
+        ("galleta", "La galleta ya es polvo con gusanos. Y huele a orina de rata."),
+        ("cuero", "Así que coméis serrín, y el cuero que protege el palo mayor."),
+        ("encias", "Luego se te hinchan las encías y no puedes masticar. Así mueren diecinueve."),
+        ("magallanes", "¿Y Magallanes? Muere en una playa de Filipinas, a mitad de camino."),
+        ("plan", "Ni siquiera quería dar la vuelta al mundo. Buscaba clavo, la especia."),
+        ("elcano", "Ahora manda Elcano. Salisteis en cinco barcos y volvéis en uno."),
+        ("bomba", "Está tan podrido que hay que sacar agua sin parar."),
+        ("caboverde", "En Cabo Verde bajáis a por arroz. Los portugueses apresan a trece."),
+        ("dia", "Y allí pasa algo raro: para ti es miércoles. Para ellos, jueves."),
+        ("oeste", "Nadie se ha equivocado. Dando la vuelta hacia el oeste, habéis perdido un día."),
+        ("dieciocho", "A Sanlúcar llegan dieciocho hombres, de más de doscientos cuarenta."),
+        ("cuenta", "Pero otros diecisiete volvieron más tarde. En total, uno de cada siete."),
+        ("clavo", "¿Y el clavo? Valía más que los cinco barcos juntos."),
+        ("bucle", "Pero eso tú aún no lo sabes. Tienes hambre. Y queda una rata."),
+    ],
+    titles_yt="¿Sobrevivirías a la vuelta al mundo de Magallanes? 🧭 #shorts", text_tt="",
+)
+
+ARMADA = dict(   # BILLETE SOLO IDA · Short B9 · arranque: personaje condenado (B8 objeto) · estructura: caso real de una persona, de desastre en desastre · desenlace: sobrevive a todo
+    name="B9_armada", canal="billete", speed=0.97,
+    lines=[
+        ("horca", "Te van a ahorcar. Y la orden la dan los tuyos."),
+        ("capitan", "Eres Francisco de Cuéllar, capitán de la Armada Invencible."),
+        ("fila", "¿Tu delito? Tu barco se salió de la formación."),
+        ("juez", "Un juez se apiada de ti y te salva. Ahora toca volver a casa… rodeando Escocia."),
+        ("anclas", "Pero casi todas las anclas se quedaron en Calais, huyendo de barcos en llamas."),
+        ("temporal", "En Irlanda, un temporal lanza tres barcos contra la playa."),
+        ("hora", "En una hora están hechos pedazos. Se ahogan más de mil hombres."),
+        ("escotilla", "Tú no sabes nadar. Flotas sobre la tapa de una escotilla."),
+        ("ola", "A tu lado va el juez que te salvó. Una ola se lo lleva."),
+        ("camisa", "Llegas a tierra… y te roban hasta la camisa."),
+        ("helechos", "Te vistes con helechos y comes moras y berros."),
+        ("castillo", "Y acabas defendiendo un castillo: nueve españoles contra mil ochocientos ingleses."),
+        ("nieve", "A los diecisiete días, los echa una nevada."),
+        ("fuente", "Ojo: esto lo cuentas tú, en una carta. Quizá exageras."),
+        ("cuenta", "Lo que sí sabemos: en la gran batalla cayeron unos cinco barcos. En la costa de Irlanda, hasta veinticuatro."),
+        ("flandes", "Un año después llegas a Flandes… y vuelves a naufragar."),
+        ("bucle", "Y también sobrevives. Todo por salirte de la fila."),
+    ],
+    titles_yt="¿Sobrevivirías en la Armada Invencible? ⛵ #shorts", text_tt="",
+)
