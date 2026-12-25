@@ -1,0 +1,107 @@
+{
+ "duration": 64.79503401360545,
+ "cues": [
+  {
+   "scene": "nota0",
+   "text": "¿Por qué estos ladrones dejaron un poema en el banco?",
+   "start": 0.12,
+   "end": 2.472
+  },
+  {
+   "scene": "cerco",
+   "text": "Argentina, dos mil seis. La policía rodea la sucursal. Entra… y no queda ni un ladrón.",
+   "start": 2.822,
+   "end": 8.458
+  },
+  {
+   "scene": "hallazgo",
+   "text": "Hay tres pistolas y una nota. Y no está escrita a mano: la letra no delata a nadie.",
+   "start": 8.708,
+   "end": 13.83
+  },
+  {
+   "scene": "examen",
+   "text": "Pero, ¿dice la verdad? Vamos verso a verso.",
+   "start": 14.08,
+   "end": 16.289
+  },
+  {
+   "scene": "barrio",
+   "text": "En barrio de ricachones. Correcto: es una zona muy rica.",
+   "start": 16.639,
+   "end": 20.108
+  },
+  {
+   "scene": "armas",
+   "text": "Sin armas. Las tres pistolas eran réplicas. Parece que cuela…",
+   "start": 20.408,
+   "end": 24.516
+  },
+  {
+   "scene": "giro",
+   "text": "Pero un policía y dos vigilantes juraron haber visto armas de verdad.",
+   "start": 24.966,
+   "end": 28.628
+  },
+  {
+   "scene": "rencores",
+   "text": "Ni rencores. Díselo a quien perdió las joyas de cuatro generaciones.",
+   "start": 28.928,
+   "end": 32.63
+  },
+  {
+   "scene": "plata",
+   "text": "Es solo plata. O sea, dinero. ¡Pues les encontraron ocho kilos de joyas!",
+   "start": 32.93,
+   "end": 37.411
+  },
+  {
+   "scene": "amores",
+   "text": "Y falta el final: y no amores.",
+   "start": 37.761,
+   "end": 39.322
+  },
+  {
+   "scene": "amante",
+   "text": "Un mes después, la mujer de un ladrón descubre que él tiene una amante.",
+   "start": 39.772,
+   "end": 43.435
+  },
+  {
+   "scene": "delata",
+   "text": "¿Y qué hace ella? Contárselo todo a la policía.",
+   "start": 43.685,
+   "end": 45.942
+  },
+  {
+   "scene": "cuaderno",
+   "text": "En un registro aparece un cuaderno. ¿Y qué pone en la tapa? ¡El poema!",
+   "start": 46.342,
+   "end": 50.134
+  },
+  {
+   "scene": "cuenta",
+   "text": "De cinco cosas que decía, solo una está clara.",
+   "start": 50.534,
+   "end": 53.065
+  },
+  {
+   "scene": "teoria",
+   "text": "¿Para qué lo dejaron? Nuestra teoría: para caer bien. Y les hicieron hasta una película.",
+   "start": 53.365,
+   "end": 58.659
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete: al próximo robo lo hundió un bocadillo.",
+   "start": 58.909,
+   "end": 61.875
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si alguien te dedica unos versos, pregúntate…",
+   "start": 62.075,
+   "end": 64.695
+  }
+ ]
+}

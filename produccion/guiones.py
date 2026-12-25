@@ -1666,3 +1666,30 @@ ARMADA = dict(   # BILLETE SOLO IDA · Short B9 · arranque: personaje condenado
     ],
     titles_yt="¿Sobrevivirías en la Armada Invencible? ⛵ #shorts", text_tt="",
 )
+
+# GOLPE MAESTRO · Short G7 · Acassuso (Argentina), 13 de enero de 2006. Arranque: la pregunta, con un objeto (la nota).
+# Estructura: la nota, verso a verso, sometida a examen. El largo L1 cuenta el robo; aquí solo se comprueba si el poema decía la verdad.
+POEMA = dict(
+    name="G7_poema",
+    lines=[
+        ("nota0", "¿Por qué estos ladrones dejaron un poema en el banco?", 0.35),
+        ("cerco", "Argentina, dos mil seis. La policía rodea la sucursal. Entra… y no queda ni un ladrón.", 0.25),
+        ("hallazgo", "Hay tres pistolas y una nota. Y no está escrita a mano: la letra no delata a nadie.", 0.25),
+        ("examen", "Pero, ¿dice la verdad? Vamos verso a verso.", 0.35),
+        ("barrio", "En barrio de ricachones. Correcto: es una zona muy rica.", 0.3),
+        ("armas", "Sin armas. Las tres pistolas eran réplicas. Parece que cuela…", 0.45),
+        ("giro", "Pero un policía y dos vigilantes juraron haber visto armas de verdad.", 0.3),
+        ("rencores", "Ni rencores. Díselo a quien perdió las joyas de cuatro generaciones.", 0.3),
+        ("plata", "Es solo plata. O sea, dinero. ¡Pues les encontraron ocho kilos de joyas!", 0.35),
+        ("amores", "Y falta el final: y no amores.", 0.45),
+        ("amante", "Un mes después, la mujer de un ladrón descubre que él tiene una amante.", 0.25),
+        ("delata", "¿Y qué hace ella? Contárselo todo a la policía.", 0.4),
+        ("cuaderno", "En un registro aparece un cuaderno. ¿Y qué pone en la tapa? ¡El poema!", 0.4),
+        ("cuenta", "De cinco cosas que decía, solo una está clara.", 0.3),
+        ("teoria", "¿Para qué lo dejaron? Nuestra teoría: para caer bien. Y les hicieron hasta una película.", 0.25),
+        ("sigue", "Suscríbete: al próximo robo lo hundió un bocadillo.", 0.2),
+        ("bucle", "Y si alguien te dedica unos versos, pregúntate…", 0.1),
+    ],
+    titles_yt="¿Por qué estos ladrones dejaron un poema en el banco? #shorts",
+    text_tt="",
+)
