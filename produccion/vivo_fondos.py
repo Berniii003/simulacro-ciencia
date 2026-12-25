@@ -743,3 +743,88 @@ def recibidor(cr, y=None, pared=(60, 180, 200)):
     cr.rectangle(-W, y - 40 * u, 3 * W, 42 * u); vol(cr, BLANCO, 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (216, 130, 80), 9, som=0, brillo=False)
     for i in range(-9, 10): linea(cr, [(W / 2 + i * 130, y + 4), (W / 2 + i * 330, H * 1.2)], 6, osc((216, 130, 80), .4), .8)
     elipse(cr, W * .56, y + 170 * u, 380 * u, 80 * u); vol(cr, (240, 80, 120), 9, d=.04); elipse(cr, W * .56, y + 170 * u, 320 * u, 60 * u); col(cr, AMARILLO); cr.set_line_width(9); cr.stroke()
+# ---------- GOLPE MAESTRO: largo L2 (Amberes, 2003) ----------
+def bosque(cr, y=None, noche=False, semilla=41):
+    """Bosque belga de invierno: troncos gruesos, niebla, barro y hojas secas."""
+    y = y or H * .66; g = np.random.default_rng(semilla); C = ((26, 22, 90), (70, 50, 150), (150, 90, 180)) if noche else ((120, 200, 235), (190, 230, 220), (255, 236, 180)); grad(cr, 0, y, *C)
+    halo(cr, W * .7, 260, 520, (255, 246, 190), .55); [(elipse(cr, g.uniform(0, W), g.uniform(0, 420), 4, 4), plano(cr, BLANCO)) for _ in range(30 if noche else 0)]
+    for f, c in ((.45, (90, 90, 170) if noche else (130, 190, 180)), (.7, (64, 60, 130) if noche else (80, 150, 130))):
+        for i in range(int(13 / f) - 6): x = -120 + i * 300 * f + g.uniform(-40, 40); w = 60 * f; tubo(cr, [(x, y + 20), (x + g.uniform(-20, 20), y - 400), (x + g.uniform(-40, 40), -60)], w, c, 6)
+        suave(cr, [(-W, y + 60)] + [(i * 150, y - 60 * f - 40 * ((i * 7) % 3)) for i in range(-1, 16)] + [(2 * W, y + 60)]); vol(cr, mez(c, (60, 170, 90), .45), 8, som=0, brillo=False)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (92, 64, 110) if noche else (150, 98, 62), 10, som=0, brillo=False, d=.02)
+    for i in range(9): elipse(cr, g.uniform(0, W), g.uniform(y + 60, H), g.uniform(70, 170), 18); plano(cr, (70, 46, 90) if noche else (118, 74, 52), 5)
+    for i in range(70): x, yy = g.uniform(-60, W + 60), g.uniform(y + 12, H * 1.08); c = ((230, 130, 40), (214, 80, 50), (240, 180, 60), (120, 150, 60))[i % 4]; suave(cr, [(x - 20, yy), (x, yy - 11), (x + 22, yy - 2), (x, yy + 10)]); plano(cr, osc(c, .4) if noche else c, 4)
+    for x, e in ((W * .02, 1.0), (W * .97, 1.15)):
+        tubo(cr, [(x, y + 190), (x + 14, y - 300), (x - 10, -160)], 130 * e, (110, 70, 110) if noche else (160, 100, 66), 10); [linea(cr, [(x - 30 + 24 * (i % 3), y + 100 - i * 90), (x - 26 + 24 * (i % 3), y + 50 - i * 90)], 7, (70, 40, 60), .7) for i in range(9)]; tubo(cr, [(x, y - 330), (x + (90 if x < W / 2 else -90), y - 420), (x + (190 if x < W / 2 else -190), y - 520)], 40, (110, 70, 110) if noche else (160, 100, 66), 8)
+def calle_amberes(cr, y=None, noche=False, semilla=42):
+    """Barrio de los diamantes: casas flamencas con fachada escalonada, letreros con una gema, la torre de la catedral y adoquines."""
+    y = y or H * .68; g = np.random.default_rng(semilla); grad(cr, 0, y, *(((20, 16, 86), (70, 50, 170), (210, 110, 200)) if noche else ((70, 170, 250), (150, 215, 255), (255, 240, 210))))
+    if noche: halo(cr, W * .16, 190, 300, (255, 250, 200), .8); elipse(cr, W * .16, 190, 70, 70); vol(cr, (255, 246, 196), 8); [(elipse(cr, g.uniform(0, W), g.uniform(0, 380), 4, 4), plano(cr, BLANCO)) for _ in range(40)]
+    else: [nube(cr, W * a, b, e) for a, b, e in ((.12, 150, .9), (.5, 90, .7), (.86, 170, .9))]
+    with en(cr, W * .63, y - 330): caja(cr, -58, -260, 116, 300, 6); vol(cr, (214, 190, 170), 8); caja(cr, -42, -360, 84, 110, 6); vol(cr, (226, 204, 180), 8); poli(cr, [(-46, -356), (0, -520), (46, -356)]); vol(cr, (110, 120, 170), 8); elipse(cr, 0, -190, 34, 34); vol(cr, AMARILLO, 6); linea(cr, [(0, -212), (0, -190), (16, -182)], 6)
+    x = -90; i = 0
+    while x < W + 60:
+        w = (230, 200, 260, 214)[i % 4]; h = (470, 400, 520, 440)[(i * 3) % 4]; c = ((226, 92, 76), (250, 190, 90), (90, 160, 190), (240, 150, 120), (150, 110, 190))[i % 5]; c = osc(c, .3) if noche else c; n = 4; p = [(x, y)]
+        for k in range(n): p += [(x + w * .13 * k, y - h - k * 44), (x + w * .13 * (k + 1), y - h - k * 44)] if k < n - 1 else [(x + w * .13 * k, y - h - k * 44)]
+        p += [(2 * x + w - a, b) for a, b in p[::-1]]; poli(cr, p); vol(cr, c, 9, d=.05); f = lambda q: (255, 226, 120) if noche and q % 3 else (110, 180, 220) if not noche else (50, 50, 120)
+        [(caja(cr, x + w * .16 + a * w * .38, y - h + 34 + b * 130, w * .28, 88, 6), vol(cr, f(a + b + i), 7), linea(cr, [(x + w * .30 + a * w * .38, y - h + 38 + b * 130), (x + w * .30 + a * w * .38, y - h + 118 + b * 130)], 5)) for a in range(2) for b in range(int((h - 200) / 130) + 1)]
+        caja(cr, x + 14, y - 150, w - 28, 150, 6); vol(cr, (250, 240, 214) if not noche else (150, 150, 200), 8); caja(cr, x + 6, y - 196, w - 12, 50, 8); vol(cr, ((40, 60, 150), (120, 30, 90), (20, 120, 110))[i % 3], 7)
+        with en(cr, x + w / 2, y - 171, .34): poli(cr, [(-50, -18), (-28, -48), (28, -48), (50, -18), (0, 48)]); vol(cr, (150, 240, 255), 12)
+        [linea(cr, [(x + 30 + q * (w - 60) / 4, y - 140), (x + 30 + q * (w - 60) / 4, y - 10)], 4, INK, .35) for q in range(5)]; x += w + 6; i += 1
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (110, 100, 160) if noche else (196, 184, 196), 10, som=0, brillo=False)
+    for j in range(7): yy = y + 26 + j * j * 8 + j * 22; [(caja(cr, q * (90 + j * 16) + (j % 2) * 50 - 100, yy, 74 + j * 14, 14 + j * 5, 8), plano(cr, osc((110, 100, 160), .25) if noche else (172, 158, 178), 0, .8)) for q in range(24)]
+def antesala(cr, y=None, pared=(120, 80, 200)):
+    """Pasillo blindado del sótano: paneles, luces de tira, rayas de peligro y suelo de rejilla."""
+    y = y or H * .72; grad(cr, 0, y, osc(pared, .55), pared, cla(pared, .15))
+    for i in range(-1, 9): caja(cr, i * 250 - 60, 60, 238, y - 90, 14); vol(cr, mez(pared, (150, 150, 220), .18 + .1 * (i % 2)), 7, som=.15, d=.03); [(elipse(cr, i * 250 - 60 + a, 60 + b, 7, 7), plano(cr, osc(pared, .5))) for a in (20, 218) for b in (22, y - 112)]
+    for x in (W * .2, W * .8): caja(cr, x - 170, 20, 340, 34, 16); vol(cr, (255, 250, 200), 7); poli(cr, [(x - 160, 54), (x + 160, 54), (x + 420, y), (x - 420, y)]); col(cr, (255, 246, 180), .13); cr.fill()
+    cr.rectangle(-W, y - 40, 3 * W, 44); vol(cr, AMARILLO, 7, som=0); [(poli(cr, [(i * 80, y - 38), (i * 80 + 40, y - 38), (i * 80 + 16, y + 2), (i * 80 - 24, y + 2)]), plano(cr, INK)) for i in range(-4, 30)]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (92, 84, 150), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 190, y + 6), (W / 2 + i * 430, H * 1.12)], 5, (60, 50, 110)) for i in range(-7, 8)]; [linea(cr, [(-W, y + 40 + k * k * 22), (2 * W, y + 40 + k * k * 22)], 5, (60, 50, 110)) for k in range(5)]
+def supermercado(cr, y=None):
+    """Tienda de barrio: estanterías llenas de botes, embutidos colgando y suelo claro."""
+    y = y or H * .7; grad(cr, 0, y, (30, 150, 120), (90, 210, 170), (180, 240, 200)); g = np.random.default_rng(43)
+    for s in range(3):
+        x0 = 60 + s * 640; caja(cr, x0, 130, 560, y - 130, 10); vol(cr, (255, 246, 220), 9)
+        for j in range(4):
+            yy = 250 + j * 135; q = x0 + 24
+            while q < x0 + 500: w = g.integers(38, 64); h = g.integers(60, 100); c = ((240, 80, 70), (255, 196, 50), (70, 150, 240), (150, 90, 210), (80, 190, 90), (255, 140, 60))[int(g.integers(6))]; caja(cr, q, yy - h, w, h, 8); vol(cr, c, 5); caja(cr, q + 6, yy - h * .62, w - 12, h * .3, 3); plano(cr, BLANCO); q += w + 8
+            caja(cr, x0 - 6, yy, 572, 18, 4); vol(cr, (200, 130, 80), 6)
+    cr.rectangle(-W, 34, 3 * W, 16); vol(cr, METAL, 6)
+    for i in range(12): x = 90 + i * 165; linea(cr, [(x, 48), (x, 70)], 6); caja(cr, x - 20, 66, 40, 120, 20); vol(cr, (196, 50, 60), 7); [linea(cr, [(x - 18, 90 + 26 * k), (x + 18, 98 + 26 * k)], 4, (255, 226, 200)) for k in range(4)]
+    damas(cr, y, (240, 250, 240), (150, 210, 190))
+def juzgado(cr, y=None, c=(150, 84, 50)):
+    """Sala de un tribunal: paneles de madera, balanza dorada y cortinas."""
+    y = y or H * .7; grad(cr, 0, y, osc(c, .3), c, cla(c, .2))
+    for i in range(-1, 9): caja(cr, i * 240 + 20, 90, 200, y - 190, 8); vol(cr, cla(c, .08), 8, d=.04); caja(cr, i * 240 + 50, 130, 140, y - 270, 6); vol(cr, osc(c, .12), 6, d=.04)
+    for sg, x in ((1, 0), (-1, W)): poli(cr, [(x, -40), (x + sg * 230, -40), (x + sg * 150, y * .5), (x + sg * 70, y), (x, y)]); vol(cr, (190, 30, 60), 10, d=.1); [linea(cr, [(x + sg * (60 + 50 * k), -20), (x + sg * (30 + 26 * k), y - 20)], 6, (130, 14, 46), .8) for k in range(3)]
+    with en(cr, W / 2, 210): linea(cr, [(0, -90), (0, 90)], 26); linea(cr, [(0, -90), (0, 90)], 13, AMARILLO); linea(cr, [(-130, -60), (130, -60)], 26); linea(cr, [(-130, -60), (130, -60)], 13, AMARILLO); [(linea(cr, [(sg * 130 - 44, 30), (sg * 130, -58), (sg * 130 + 44, 30)], 6), cr.new_sub_path(), cr.arc(sg * 130, 28, 54, 0, TAU / 2), cr.close_path(), vol(cr, AMARILLO, 7)) for sg in (-1, 1)]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (120, 40, 70), 9, som=0, brillo=False); cr.rectangle(-W, y - 24, 3 * W, 30); vol(cr, (244, 178, 30), 7, som=0); [linea(cr, [(W / 2 + i * 200, y + 8), (W / 2 + i * 440, H * 1.1)], 5, (90, 26, 56)) for i in range(-6, 7)]
+def aeropuerto(cr, y=None):
+    """Terminal: ventanal con pista, aviones y torre de control."""
+    y = y or H * .7; grad(cr, 0, y, (60, 150, 240), (140, 214, 255), (255, 226, 190)); [nube(cr, a, b, e) for a, b, e in ((260, 200, 1), (900, 150, .8), (1600, 230, 1.1))]; cr.rectangle(-W, y - 190, 3 * W, 260); vol(cr, (120, 190, 120), 7, som=0); cr.rectangle(-W, y - 130, 3 * W, 120); vol(cr, (110, 110, 150), 7, som=0); [(caja(cr, i * 200, y - 84, 110, 14, 4), plano(cr, BLANCO)) for i in range(11)]
+    caja(cr, 1500, y - 470, 60, 300, 6); vol(cr, (230, 226, 240), 8); poli(cr, [(1450, y - 560), (1610, y - 560), (1580, y - 460), (1480, y - 460)]); vol(cr, (70, 190, 230), 8)
+    with en(cr, 640, y - 150): suave(cr, [(-330, -60), (-250, -100), (200, -100), (320, -50), (240, -20), (-260, -20)]); vol(cr, BLANCO, 9); poli(cr, [(-320, -70), (-370, -210), (-290, -210), (-220, -92)]); vol(cr, ROJO, 8); poli(cr, [(-40, -50), (-150, 40), (-60, 40), (90, -50)]); vol(cr, (190, 200, 226), 8); [(elipse(cr, -180 + 46 * i, -66, 12, 12), vol(cr, (60, 120, 200), 4)) for i in range(9)]
+    for x in range(-60, W + 200, 380): caja(cr, x, -40, 34, y + 40, 4); vol(cr, (226, 230, 244), 8)
+    cr.rectangle(-W, y - 40, 3 * W, 44); vol(cr, (226, 230, 244), 8, som=0); damas(cr, y, (230, 236, 250), (190, 200, 230))
+def autopista(cr, y=None):
+    """Autopista de noche: quitamiedos, farolas y pinos."""
+    y = y or H * .68; grad(cr, 0, y, (18, 14, 80), (60, 40, 150), (190, 90, 180)); g = np.random.default_rng(44); [(elipse(cr, g.uniform(0, W), g.uniform(0, 420), 4, 4), plano(cr, BLANCO)) for _ in range(50)]; elipse(cr, 1500, 200, 80, 80); vol(cr, (255, 246, 196), 8)
+    [pino(cr, i * 150 - 30, y - 10 + 20 * (i % 2), .8 + .3 * ((i * 5) % 3) / 2, (50, 80, 130)) for i in range(15)]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (74, 66, 120), 9, som=0, brillo=False); cr.rectangle(-W, y - 54, 3 * W, 34); vol(cr, (200, 206, 230), 8, som=0); [(caja(cr, i * 210, y - 50, 24, 70, 4), vol(cr, METAL, 6)) for i in range(-1, 11)]
+    for x in (240, 1240): caja(cr, x, y - 520, 22, 500, 6); vol(cr, METAL, 7); caja(cr, x - 6, y - 534, 150, 26, 12); vol(cr, METAL, 7); halo(cr, x + 130, y - 490, 260, (255, 236, 150), .8); poli(cr, [(x + 90, y - 506), (x + 160, y - 506), (x + 400, y + 60), (x - 130, y + 60)]); col(cr, (255, 240, 160), .14); cr.fill()
+    cr.rectangle(-W, H * .985, 3 * W, 16); plano(cr, BLANCO)
+def comisaria(cr, y=None, pared=(40, 90, 180)):
+    """Sala de detectives: corcho con fotos e hilos, persianas y flexos."""
+    y = y or H * .7; grad(cr, 0, y, osc(pared, .4), pared, cla(pared, .15)); caja(cr, 90, 110, 330, 380, 8); vol(cr, (250, 214, 130), 9); [linea(cr, [(100, 140 + 32 * i), (410, 140 + 32 * i)], 12, BLANCO) for i in range(11)]
+    caja(cr, 560, 80, 1060, 520, 10); vol(cr, (214, 150, 90), 14, d=.03); g = np.random.default_rng(45); q = [(660 + 215 * i, 190 + 210 * j + g.uniform(-16, 16)) for j in range(2) for i in range(5)]
+    [linea(cr, [q[a], q[b]], 5, ROJO) for a, b in ((0, 6), (6, 2), (2, 8), (8, 4), (1, 7), (5, 1), (3, 9))]
+    for i, (x, yy) in enumerate(q):
+        with en(cr, x, yy, 1, g.uniform(-.1, .1)): caja(cr, -62, -68, 124, 140, 4); vol(cr, BLANCO, 6); caja(cr, -50, -56, 100, 90, 3); vol(cr, ((120, 200, 230), (255, 190, 120), (170, 220, 140))[i % 3], 4); elipse(cr, 0, 20, 34, 22); plano(cr, (90, 70, 130)); elipse(cr, 0, -14, 20, 23); plano(cr, PIEL, 3); elipse(cr, 0, -66, 9, 9); vol(cr, ROJO, 3)
+    cr.rectangle(-W, y - 24, 3 * W, 30); vol(cr, BLANCO, 7, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (70, 80, 140), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 190, y + 6), (W / 2 + i * 430, H * 1.1)], 5, (46, 50, 104)) for i in range(-6, 7)]
+def nave(cr, y=None):
+    """Nave industrial abandonada: cerchas, cristales rotos, bidones y telarañas."""
+    y = y or H * .7; grad(cr, 0, y, (60, 60, 110), (120, 120, 160), (220, 180, 150))
+    for i in range(6): x = 40 + i * 320; caja(cr, x, 150, 250, 270, 6); vol(cr, (255, 206, 130), 9); [linea(cr, [(x + 62 * k, 154), (x + 62 * k, 416)], 7) for k in (1, 2, 3)]; linea(cr, [(x, 285), (x + 250, 285)], 7); poli(cr, [(x + 70, 160), (x + 120, 200), (x + 90, 260), (x + 66, 230)]); plano(cr, (70, 60, 120))
+    for i in range(-1, 6): x = i * 400; [linea(cr, p, w, c) for w, c in ((34, INK), (20, (200, 90, 60))) for p in ([(x, 110), (x + 200, 20), (x + 400, 110)], [(x, 110), (x + 400, 110)], [(x + 200, 20), (x + 200, 110)])]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (140, 130, 150), 9, som=0, brillo=False); grietas(cr, 500, y + 130, 200, 7, 3); grietas(cr, 1500, y + 200, 240, 7, 5)
+    for x, c in ((90, (40, 130, 200)), (210, (230, 120, 40)), (1810, (90, 170, 90))): caja(cr, x - 56, y - 130, 112, 170, 14); vol(cr, c, 9); [linea(cr, [(x - 54, y - 90 + 60 * k), (x + 54, y - 90 + 60 * k)], 7) for k in range(2)]

@@ -728,6 +728,138 @@ BANCORIO = dict(   # GOLPE MAESTRO · largo L1 · Acassuso (Argentina), 13 de en
     tags=["robo del siglo", "banco río", "robo al banco río", "acassuso", "vitette sellanes", "fernando araujo", "robos famosos", "robos reales", "atracos perfectos", "historia de argentina", "true crime español", "golpe maestro"],
 )
 
+AMBERES = dict(   # GOLPE MAESTRO · largo L2 · Amberes (Bélgica), 15-16 de febrero de 2003
+    name="L2_amberes", speed=1.08,
+    lines=[
+        ("f1", "Un bosque junto a una autopista belga. Barro, hojas… y medio bocadillo de salami.", 0.3),
+        ("f2", "Al lado hay sobres vacíos, papeles rotos y unas piedrecitas que brillan.", 0.3),
+        ("f3", "El dueño del terreno está harto de que le tiren basura. Llama a la policía para quejarse.", 0.4),
+        ("f4", "Y la policía sale corriendo. Porque esa misma mañana, en Amberes, ha aparecido reventada una cámara acorazada con diez barreras de seguridad.", 0.4),
+        ("f5", "Faltan unos cien millones de dólares. En diamantes, en oro y en joyas.", 0.4),
+        ("f6", "Seguro que te han contado que a los ladrones los delató el bocadillo. Pues no es tan sencillo.", 0.35),
+        ("f7", "Vamos a abrir la bolsa de basura más cara de la historia. Dentro hay un chivato… del que casi nadie se acuerda.", 0.7),
+        # 1 · el inquilino
+        ("a1", "Amberes, Bélgica. Año dos mil.", 0.3),
+        ("a2", "Por un puñado de calles pasan ocho de cada diez diamantes del planeta.", 0.3),
+        ("a3", "Hay cámaras en cada esquina, bolardos que cierran el paso y hasta una comisaría dentro del barrio.", 0.3),
+        ("a4", "En medio está el Centro del Diamante. Trece plantas de oficinas. Y dos pisos bajo tierra… la cámara.", 0.4),
+        ("a5", "Ese año, un italiano alquila allí un despacho. Dice que comercia con joyas.", 0.3),
+        ("a6", "Se llama Leonardo Notarbartolo. En Turín, la policía ya lo conocía… por ladrón.", 0.4),
+        ("a7", "Nadie lo comprobó.", 0.5),
+        ("a8", "Con el despacho le dan acceso al edificio y su propia caja de seguridad. Abajo. En la cámara.", 0.35),
+        ("a9", "O sea, que el ladrón no tuvo que colarse. Le dieron la bienvenida.", 0.4),
+        ("a10", "Y se quedó más de dos años, saludando al guardia como uno más.", 0.7),
+        # 2 · las diez barreras
+        ("b1", "Baja con nosotros. Menos uno. Menos dos. Ahí está la puerta.", 0.35),
+        ("b2", "Tres toneladas de acero. Treinta centímetros de grosor: lo que mide tu regla del colegio.", 0.3),
+        ("b3", "Se abre con una llave larguísima y con una combinación de cuatro números, del cero al noventa y nueve.", 0.3),
+        ("b4", "Son cien millones de combinaciones. Probando una cada diez segundos, sin dormir, tardarías más de treinta años.", 0.4),
+        ("b5", "Después, un imán. Si la puerta se separa de él, alarma.", 0.25),
+        ("b6", "Un sensor que nota los golpes. Alarma. Y detrás, una reja cerrada.", 0.3),
+        ("b7", "¿Has llegado dentro? Enhorabuena. Hay un sensor de luz, otro de movimiento… y otro de calor.", 0.3),
+        ("b8", "Aunque entres a oscuras y de puntillas, te delata tu propio cuerpo.", 0.4),
+        ("b9", "Diez barreras, contando cámaras y teclados. Y a varias las vencieron con cosas que tienes tú en casa.", 0.7),
+        # 3 · la escuela de Turín
+        ("c1", "Notarbartolo no estaba solo. Venía de un grupo que la prensa italiana llamó la Escuela de Turín.", 0.3),
+        ("c2", "Trabajaban con apodos. El Genio era el de las alarmas. Según la policía, Elio D'Onorio.", 0.3),
+        ("c3", "El Monstruo lo mismo abría una cerradura que conducía. Ferdinando Finotto.", 0.3),
+        ("c4", "El Rápido era un amigo de toda la vida, Pietro Tavano. Quédate con su cara de nervios.", 0.35),
+        ("c5", "Y el Rey de las Llaves. De ese no hay nombre. Hoy, más de veinte años después, sigue sin identificar.", 0.4),
+        ("c6", "Notarbartolo contó que un comerciante les construyó una copia exacta de la cámara, en una nave abandonada, para ensayar.", 0.3),
+        ("c7", "Es su versión. La policía nunca encontró pruebas de ese comerciante.", 0.35),
+        ("c8", "Ve tomando nota. Este hombre abre muy bien las cajas… y cuenta todavía mejor los cuentos.", 0.7),
+        # 4 · la peluquería
+        ("d1", "Primer problema: la combinación solo la marca el guardia.", 0.3),
+        ("d2", "Él dice que escondió una cámara diminuta encima de la puerta, y que la grabación acababa dentro de un extintor trucado.", 0.35),
+        ("d3", "Scott Selby, que escribió el libro del caso, no se lo cree: aquellos números solo se leían pegando el ojo a una lupa.", 0.35),
+        ("d4", "Dos versiones para una misma puerta. Lo seguro es que se abrió.", 0.45),
+        ("d5", "Viernes, catorce de febrero. San Valentín. Notarbartolo baja a la cámara, como un cliente cualquiera.", 0.3),
+        ("d6", "Saca un bote de laca del pelo… y rocía el sensor de calor. Una capa finísima. Lo deja medio ciego.", 0.4),
+        ("d7", "Alta seguridad belga, cero. Peluquería, uno.", 0.5),
+        ("d8", "Al día siguiente es sábado. Oficinas vacías y menos vigilancia. Es la noche.", 0.7),
+        # 5 · la noche
+        ("e1", "Pasa de la medianoche. La banda ya está en el edificio.", 0.3),
+        ("e2", "¿Por dónde? Él habla de un balcón trasero. La policía apuesta por el garaje, con una llave copiada.", 0.35),
+        ("e3", "Tapan las cámaras y bajan. Primera barrera: el imán. Le ponen una placa de aluminio hecha a medida, y el sensor ni se entera de que la puerta se mueve.", 0.35),
+        ("e4", "La combinación ya la tienen. Falta la llave. Y aquí viene mi parte favorita.", 0.3),
+        ("e5", "Según él, no hizo falta fabricarla. La original estaba colgada en un cuartito, al lado.", 0.4),
+        ("e6", "Tres toneladas de puerta. Y la llave, en un gancho.", 0.6),
+        ("e7", "Apagan la luz. La puerta se abre. La reja cede con una palanca.", 0.35),
+        ("e8", "Uno avanza a ciegas, de memoria. Al sensor de calor le planta delante un palo de escoba con un corcho blanco, del que protege tu tele nueva.", 0.35),
+        ("e9", "Al de luz… cinta adhesiva.", 0.5),
+        ("e10", "Encienden. Esperan. Y no suena nada.", 0.6),
+        ("e11", "Si tú también dejas la llave al lado de la puerta, suscríbete: lo próximo es otra cámara acorazada… contra una banda de abuelos. Pero a esta noche le falta lo mejor.", 0.7),
+        # 6 · las cajas
+        ("g1", "Delante tienen ciento ochenta y nueve cajas. Cada una, con su llave y su clave de tres letras.", 0.3),
+        ("g2", "Sacan un aparato casero, con manivela. Lo encajan, giran… y la cerradura revienta. Unos tres minutos por caja.", 0.35),
+        ("g3", "Abren ciento nueve.", 0.4),
+        ("g4", "Calculadora. Ciento nueve por tres minutos son casi cinco horas y media. Él asegura que entraron pasadas las doce, y que a las cinco y media habían acabado.", 0.35),
+        ("g5", "Cuadra… si nadie paró ni para estornudar. O había más de una herramienta, o alguien nos está adornando el relato.", 0.45),
+        ("g6", "De las cajas sale de todo. Diamantes, lingotes, joyas, fajos de billetes.", 0.3),
+        ("g7", "¿Y cómo te llevas cien millones? Con diamantes de mil dólares el quilate, serían veinte kilos. Una maleta de vacaciones.", 0.35),
+        ("g8", "Aun así, no pueden con todo. Dejan el suelo sembrado de oro y piedras.", 0.35),
+        ("g9", "También se llevan las cintas de vigilancia. Y cuando amanece, ninguna alarma ha dicho ni pío.", 0.7),
+        # 7 · la basura
+        ("h1", "Era el golpe perfecto. Pero había que sacar la basura.", 0.7),
+        ("h2", "Domingo por la noche. Notarbartolo y el Rápido viajan con una bolsa llena de pruebas. El plan es quemarla en Francia.", 0.35),
+        ("h3", "Y al Rápido le puede el pánico. Suda. Le falta el aire. Dice que no aguanta ni un kilómetro más con eso en el coche.", 0.35),
+        ("h4", "Se desvían, se meten entre unos árboles… y la bolsa sale volando.", 0.35),
+        ("h5", "Papeles en el barro. Cinta de vídeo por todas partes. Y medio bocadillo.", 0.5),
+        ("h6", "Había muchos bosques en Bélgica. Eligieron el del vecino equivocado.", 0.4),
+        ("h7", "August Van Camp, tendero jubilado. Según la revista Wired, cazaba conejos con dos comadrejas. Mickey y Minnie.", 0.35),
+        ("h8", "Y no soportaba la basura. Llamaba a la policía cada dos por tres.", 0.35),
+        ("h9", "El lunes ve la bolsa rota, mira los sobres y lee: Centro del Diamante, Amberes.", 0.4),
+        ("h10", "Esta vez, a la policía le interesó muchísimo su basura.", 0.7),
+        # 8 · el chivato
+        ("i1", "Los detectives se llevan hasta el último papelito. Hora del interrogatorio.", 0.3),
+        ("i2", "Primer sospechoso: el bocadillo. Unos medios dicen que llevaba el ADN de Notarbartolo. Otros, que era el de Finotto.", 0.35),
+        ("i3", "Y el reportaje más famoso del caso ni lo menciona. Habla de otro ADN, en un trozo de cinta adhesiva. Y era de D'Onorio.", 0.35),
+        ("i4", "Es más: un tribunal de Roma dijo que esa muestra no valía. Y los jueces de Amberes respondieron que les sobraban pruebas.", 0.4),
+        ("i5", "Entonces… ¿quién cantó?", 0.6),
+        ("i6", "Un papel. La factura de un equipo de videovigilancia, a nombre de Leonardo Notarbartolo.", 0.5),
+        ("i7", "Compró una cámara para dar el golpe del siglo. Y pidió factura.", 0.6),
+        ("i8", "Al lado, otro papel llevaba a D'Onorio. Con su dirección y su teléfono.", 0.35),
+        ("i9", "¿Y el salami? En el piso de la banda apareció el tique de compra. La policía pidió el vídeo de la tienda… y allí estaba el que identificaron como Finotto. Comprando embutido.", 0.4),
+        ("i10", "Esquivaron las cámaras del edificio más vigilado de Amberes. Los grabó la del supermercado.", 0.5),
+        ("i11", "Así que el bocadillo no fue el chivato. Como mucho, fue cómplice.", 0.7),
+        # 9 · la vuelta
+        ("j1", "Y falta lo más increíble. El viernes, cinco días después del robo, Notarbartolo vuelve al edificio.", 0.35),
+        ("j2", "Quería parecer un inquilino normal. Saluda y recoge su correo.", 0.35),
+        ("j3", "La encargada lo reconoce y lo entretiene… hasta que llega la policía.", 0.5),
+        ("j4", "En dos mil cinco le caen diez años. A D'Onorio, Finotto y Tavano, cinco a cada uno.", 0.35),
+        ("j5", "Salió en dos mil nueve, con la condición de compensar a las víctimas. No lo hizo. En dos mil trece lo pararon en el aeropuerto de París, y vuelta a la celda.", 0.5),
+        ("k1", "Porque víctimas hubo. Muchos dueños de aquellas cajas no tenían seguro.", 0.45),
+        ("k2", "La justicia les reconoció cuatro millones y medio de euros. De unos cien.", 0.45),
+        ("k3", "Y algunos ni siquiera denunciaron todo lo que les faltaba, porque no lo habían declarado. Por eso nadie sabe la cifra exacta.", 0.7),
+        # 10 · el último cuento
+        ("m1", "Queda el último cuento. En dos mil nueve, él asegura que las cajas estaban casi vacías. Que solo sacaron unos veinte millones, y que todo era una estafa de los comerciantes al seguro.", 0.4),
+        ("m2", "Suena de película. Pero los expertos responden que aquella cámara no estaba asegurada, porque las aseguradoras conocían sus puntos débiles.", 0.35),
+        ("m3", "Nosotros tampoco le compramos el cuento. Quien jura que no había botín… es el mismo que tendría que devolverlo.", 0.5),
+        ("m4", "En su caja fuerte de Turín aparecieron diecisiete diamantes. De los demás, casi ni rastro.", 0.4),
+        ("m5", "Hoy vive en el campo, cerca de Turín, y vende combustible para estufas. El Rey de las Llaves sigue sin nombre. Y los diamantes, sin aparecer.", 0.5),
+        ("m6", "Diez barreras no pudieron con ellos. Los venció una bolsa de basura. Ningún plan se rompe por la parte que vigilas: se rompe por la que te da pereza.", 0.6),
+        ("m7", "Y si a estos profesionales los hundió un papelito… imagina a unos jubilados que se fueron a vaciar una cámara de Londres. Uno de ellos, en autobús.", 0.2),
+    ],
+    titles_yt="El robo de Amberes: 100 millones en diamantes y los delató su basura",
+    desc_yt=("Robo de diamantes de Amberes (Bélgica), febrero de 2003: una banda italiana supera diez barreras de seguridad, abre 109 cajas y se va sin que suene una sola alarma. Dos días después, un tendero jubilado encuentra su basura en un bosque. Todo el mundo culpa al bocadillo de salami. Nosotros hemos abierto la bolsa… y el chivato es otro.\n\n"
+             "QUÉ ESTÁ DOCUMENTADO: el despacho alquilado, el robo del fin de semana del 15 y 16 de febrero, la basura junto a la autopista E19, la detención del 21 de febrero y las condenas del tribunal de apelación de Amberes en 2005 (diez años para Notarbartolo y cinco para D'Onorio, Finotto y Tavano).\n"
+             "QUÉ ES VERSIÓN DE PARTE: lo que Notarbartolo contó a Wired en 2009, o sea, el comerciante que lo encargó, la cámara de ensayo, el extintor, la llave colgada en un cuartito, los horarios y las cajas casi vacías. La policía dice que no encontró pruebas de ese encargo.\n"
+             "EN QUÉ NO COINCIDEN LAS FUENTES: las cajas (109 de 189 es la cifra más repetida; las primeras noticias dijeron 123 de 160), la entrada (balcón o garaje), la combinación (cámara oculta, según él; Scott Selby lo duda), el botín (de 20 a más de 100 millones de dólares) y el bocadillo: National Geographic habla del ADN de Notarbartolo, BBC Mundo dice que era de Finotto y el reportaje de Wired no lo menciona. También la llave: colgada en un cuartito, según él; copiada, según otros.\n"
+             "NUESTRAS CUENTAS: 109 cajas por 3 minutos son 5 horas y 27 minutos. Cuatro números del 0 al 99 dan 100 millones de combinaciones; a una cada 10 segundos, casi 32 años. Y 100 millones de dólares a 1.000 dólares el quilate (precio supuesto para el cálculo) son 100.000 quilates: 20 kilos.\n\n"
+             "FUENTES\n"
+             "Wired (Joshua Davis, 2009), comentado por Bruce Schneier: https://www.schneier.com/blog/archives/2009/03/the_story_of_th.html\n"
+             "Time (2025): https://www.aol.com/stolen-heist-century-features-main-203454583.html\n"
+             "BBC Mundo: https://www.mdzol.com/mundo/los-diamantes-amberes-como-fueron-descubiertos-los-protagonistas-del-robo-del-siglo-gracias-un-palo-escoba-una-comadreja-y-un-sandwich-salami-n1407662\n"
+             "People (2025): https://www.aol.com/news/two-decades-ago-5-men-113000367.html\n"
+             "History of Safes (el juicio y los mitos): https://historyofsafes.com/antwerp-diamond-heist/\n"
+             "National Geographic: https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief\n"
+             "AP en The Seattle Times (marzo de 2003): https://archive.seattletimes.com/archive/20030304/heist04/4-held-in-incredible-diamond-heist\n"
+             "Flanders Today: https://www.flanderstoday.eu/content/flawless\n"
+             "Wikipedia: https://en.wikipedia.org/wiki/Antwerp_diamond_heist\n\n"
+             "Dibujos, guion y música hechos para este vídeo. Los personajes son caricaturas, no retratos.\n#historia #robos #diamantes"),
+    tags=["robo de diamantes de amberes", "robo de amberes", "amberes 2003", "leonardo notarbartolo", "escuela de turín", "robo del siglo", "robo de diamantes", "robos famosos", "robos reales", "cámara acorazada", "true crime español", "golpe maestro"],
+)
+
 SINTRAJE = dict(
     name="Y7_luna_sin_traje",
     lines=[

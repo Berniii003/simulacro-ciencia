@@ -168,5 +168,22 @@ def billete_medusa(cr):
     rotulo(cr, "147 ENTRAN", 1480, 790, 118, "billete", -.04, 1, 760); rotulo(cr, "15 SALEN", 1540, 950, 118, "billete", .03, 1, 640)
     flecha(cr, 1130, 180, 1190, 610, .35, 50); return "BILLETE_L3_medusa_thumb"
 
-TODAS = [billete_medusa, simulacro_cinco_fines, cuerpo_extremos, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+def golpe_amberes(cr):
+    """L2: la bolsa de basura de 100 millones, reventada de diamantes en el bosque, y Salami, el medio bocadillo al que todos culpan."""
+    import gl_amberes as a
+    capa(cr, bosque, 800); X, Y = 930, 950
+    rayos(cr, X, 520, AMARILLO, .34, 22, .1); halo(cr, X, 470, 640, (255, 240, 150), .75)
+    g = np.random.default_rng(11)
+    for i in range(30):                                           # el chorro de diamantes que sale por la boca de la bolsa
+        an = -TAU / 4 + g.uniform(-1.0, 1.0); r = g.uniform(120, 430); (a.lingote if i % 6 == 0 else lambda c, x, y, e, q, i=i: a.gema(c, x, y, e, a.GC[i % 5], q))(cr, X + math.cos(an) * r * 1.25, 470 + math.sin(an) * r, g.uniform(.9, 1.5), g.uniform(-.8, .8))
+    suave(cr, [(X - 215, 500), (X - 120, 440), (X, 470), (X + 130, 436), (X + 215, 500), (X + 330, 700), (X + 350, 880), (X + 240, 985), (X, 1005), (X - 240, 985), (X - 350, 880), (X - 330, 700)]); vol(cr, (70, 60, 120), 16, d=.09)
+    elipse(cr, X, 492, 196, 46); vol(cr, (34, 24, 60), 12, brillo=False); [a.gema(cr, X - 150 + 60 * i, 478 - 16 * (i % 2), 1.05, a.GC[i % 5], (-.3, .2, 0, -.2, .3, .1)[i]) for i in range(6)]
+    suave(cr, [(X - 206, 500), (X - 120, 536), (X, 520), (X + 120, 540), (X + 206, 500), (X + 190, 560), (X, 584), (X - 190, 560)]); vol(cr, (92, 80, 150), 11)
+    ojos(cr, X, 700, 66, "panico", (.9, .3), 0, (70, 60, 120)); boca(cr, X, 830, 56, "panico", 0)
+    a.maestro(cr, 330, 1010, 1.24, "susto", (1, .1), 0, mi=(-130, -510), md=(150, -500), sombra_=False)
+    a.salami(cr, 1580, 985, 1.55, "panico", (-.8, -.2), 0); gotas(cr, 1560, 560, n=4, e=1.7)
+    rotulo(cr, "¿FUE ÉL?", 1530, 200, 200, "golpe", .04, maxw=560)
+    flecha(cr, 1810, 330, 1680, 600, .3, 62, AMARILLO); return "GOLPE_L2_amberes_thumb"
+
+TODAS = [golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]

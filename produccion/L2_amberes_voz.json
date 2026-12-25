@@ -1,0 +1,593 @@
+{
+ "duration": 585.8688888888889,
+ "cues": [
+  {
+   "scene": "f1",
+   "text": "Un bosque junto a una autopista belga. Barro, hojas… y medio bocadillo de salami.",
+   "start": 0.12,
+   "end": 5.259
+  },
+  {
+   "scene": "f2",
+   "text": "Al lado hay sobres vacíos, papeles rotos y unas piedrecitas que brillan.",
+   "start": 5.559,
+   "end": 9.665
+  },
+  {
+   "scene": "f3",
+   "text": "El dueño del terreno está harto de que le tiren basura. Llama a la policía para quejarse.",
+   "start": 9.965,
+   "end": 15.066
+  },
+  {
+   "scene": "f4",
+   "text": "Y la policía sale corriendo. Porque esa misma mañana, en Amberes, ha aparecido reventada una cámara acorazada con diez barreras de seguridad.",
+   "start": 15.466,
+   "end": 24.514
+  },
+  {
+   "scene": "f5",
+   "text": "Faltan unos cien millones de dólares. En diamantes, en oro y en joyas.",
+   "start": 24.914,
+   "end": 29.086
+  },
+  {
+   "scene": "f6",
+   "text": "Seguro que te han contado que a los ladrones los delató el bocadillo. Pues no es tan sencillo.",
+   "start": 29.486,
+   "end": 34.701
+  },
+  {
+   "scene": "f7",
+   "text": "Vamos a abrir la bolsa de basura más cara de la historia. Dentro hay un chivato… del que casi nadie se acuerda.",
+   "start": 35.051,
+   "end": 42.088
+  },
+  {
+   "scene": "a1",
+   "text": "Amberes, Bélgica. Año dos mil.",
+   "start": 42.788,
+   "end": 44.633
+  },
+  {
+   "scene": "a2",
+   "text": "Por un puñado de calles pasan ocho de cada diez diamantes del planeta.",
+   "start": 44.933,
+   "end": 48.856
+  },
+  {
+   "scene": "a3",
+   "text": "Hay cámaras en cada esquina, bolardos que cierran el paso y hasta una comisaría dentro del barrio.",
+   "start": 49.156,
+   "end": 54.938
+  },
+  {
+   "scene": "a4",
+   "text": "En medio está el Centro del Diamante. Trece plantas de oficinas. Y dos pisos bajo tierra… la cámara.",
+   "start": 55.238,
+   "end": 61.998
+  },
+  {
+   "scene": "a5",
+   "text": "Ese año, un italiano alquila allí un despacho. Dice que comercia con joyas.",
+   "start": 62.398,
+   "end": 66.732
+  },
+  {
+   "scene": "a6",
+   "text": "Se llama Leonardo Notarbartolo. En Turín, la policía ya lo conocía… por ladrón.",
+   "start": 67.032,
+   "end": 72.664
+  },
+  {
+   "scene": "a7",
+   "text": "Nadie lo comprobó.",
+   "start": 73.064,
+   "end": 74.128
+  },
+  {
+   "scene": "a8",
+   "text": "Con el despacho le dan acceso al edificio y su propia caja de seguridad. Abajo. En la cámara.",
+   "start": 74.628,
+   "end": 80.647
+  },
+  {
+   "scene": "a9",
+   "text": "O sea, que el ladrón no tuvo que colarse. Le dieron la bienvenida.",
+   "start": 80.997,
+   "end": 84.602
+  },
+  {
+   "scene": "a10",
+   "text": "Y se quedó más de dos años, saludando al guardia como uno más.",
+   "start": 85.002,
+   "end": 88.596
+  },
+  {
+   "scene": "b1",
+   "text": "Baja con nosotros. Menos uno. Menos dos. Ahí está la puerta.",
+   "start": 89.296,
+   "end": 93.509
+  },
+  {
+   "scene": "b2",
+   "text": "Tres toneladas de acero. Treinta centímetros de grosor: lo que mide tu regla del colegio.",
+   "start": 93.859,
+   "end": 99.379
+  },
+  {
+   "scene": "b3",
+   "text": "Se abre con una llave larguísima y con una combinación de cuatro números, del cero al noventa y nueve.",
+   "start": 99.679,
+   "end": 105.781
+  },
+  {
+   "scene": "b4",
+   "text": "Son cien millones de combinaciones. Probando una cada diez segundos, sin dormir, tardarías más de treinta años.",
+   "start": 106.081,
+   "end": 113.224
+  },
+  {
+   "scene": "b5",
+   "text": "Después, un imán. Si la puerta se separa de él, alarma.",
+   "start": 113.624,
+   "end": 117.003
+  },
+  {
+   "scene": "b6",
+   "text": "Un sensor que nota los golpes. Alarma. Y detrás, una reja cerrada.",
+   "start": 117.253,
+   "end": 121.58
+  },
+  {
+   "scene": "b7",
+   "text": "¿Has llegado dentro? Enhorabuena. Hay un sensor de luz, otro de movimiento… y otro de calor.",
+   "start": 121.88,
+   "end": 127.769
+  },
+  {
+   "scene": "b8",
+   "text": "Aunque entres a oscuras y de puntillas, te delata tu propio cuerpo.",
+   "start": 128.069,
+   "end": 131.66
+  },
+  {
+   "scene": "b9",
+   "text": "Diez barreras, contando cámaras y teclados. Y a varias las vencieron con cosas que tienes tú en casa.",
+   "start": 132.06,
+   "end": 138.137
+  },
+  {
+   "scene": "c1",
+   "text": "Notarbartolo no estaba solo. Venía de un grupo que la prensa italiana llamó la Escuela de Turín.",
+   "start": 138.837,
+   "end": 144.761
+  },
+  {
+   "scene": "c2",
+   "text": "Trabajaban con apodos. El Genio era el de las alarmas. Según la policía, Elio D'Onorio.",
+   "start": 145.061,
+   "end": 150.838
+  },
+  {
+   "scene": "c3",
+   "text": "El Monstruo lo mismo abría una cerradura que conducía. Ferdinando Finotto.",
+   "start": 151.138,
+   "end": 155.52
+  },
+  {
+   "scene": "c4",
+   "text": "El Rápido era un amigo de toda la vida, Pietro Tavano. Quédate con su cara de nervios.",
+   "start": 155.82,
+   "end": 161.309
+  },
+  {
+   "scene": "c5",
+   "text": "Y el Rey de las Llaves. De ese no hay nombre. Hoy, más de veinte años después, sigue sin identificar.",
+   "start": 161.659,
+   "end": 167.665
+  },
+  {
+   "scene": "c6",
+   "text": "Notarbartolo contó que un comerciante les construyó una copia exacta de la cámara, en una nave abandonada, para ensayar.",
+   "start": 168.065,
+   "end": 175.468
+  },
+  {
+   "scene": "c7",
+   "text": "Es su versión. La policía nunca encontró pruebas de ese comerciante.",
+   "start": 175.768,
+   "end": 179.917
+  },
+  {
+   "scene": "c8",
+   "text": "Ve tomando nota. Este hombre abre muy bien las cajas… y cuenta todavía mejor los cuentos.",
+   "start": 180.267,
+   "end": 186.187
+  },
+  {
+   "scene": "d1",
+   "text": "Primer problema: la combinación solo la marca el guardia.",
+   "start": 186.887,
+   "end": 190.52
+  },
+  {
+   "scene": "d2",
+   "text": "Él dice que escondió una cámara diminuta encima de la puerta, y que la grabación acababa dentro de un extintor trucado.",
+   "start": 190.82,
+   "end": 197.875
+  },
+  {
+   "scene": "d3",
+   "text": "Scott Selby, que escribió el libro del caso, no se lo cree: aquellos números solo se leían pegando el ojo a una lupa.",
+   "start": 198.225,
+   "end": 205.608
+  },
+  {
+   "scene": "d4",
+   "text": "Dos versiones para una misma puerta. Lo seguro es que se abrió.",
+   "start": 205.958,
+   "end": 209.586
+  },
+  {
+   "scene": "d5",
+   "text": "Viernes, catorce de febrero. San Valentín. Notarbartolo baja a la cámara, como un cliente cualquiera.",
+   "start": 210.036,
+   "end": 216.454
+  },
+  {
+   "scene": "d6",
+   "text": "Saca un bote de laca del pelo… y rocía el sensor de calor. Una capa finísima. Lo deja medio ciego.",
+   "start": 216.754,
+   "end": 223.367
+  },
+  {
+   "scene": "d7",
+   "text": "Alta seguridad belga, cero. Peluquería, uno.",
+   "start": 223.767,
+   "end": 226.344
+  },
+  {
+   "scene": "d8",
+   "text": "Al día siguiente es sábado. Oficinas vacías y menos vigilancia. Es la noche.",
+   "start": 226.844,
+   "end": 231.717
+  },
+  {
+   "scene": "e1",
+   "text": "Pasa de la medianoche. La banda ya está en el edificio.",
+   "start": 232.417,
+   "end": 235.431
+  },
+  {
+   "scene": "e2",
+   "text": "¿Por dónde? Él habla de un balcón trasero. La policía apuesta por el garaje, con una llave copiada.",
+   "start": 235.731,
+   "end": 241.796
+  },
+  {
+   "scene": "e3",
+   "text": "Tapan las cámaras y bajan. Primera barrera: el imán. Le ponen una placa de aluminio hecha a medida, y el sensor ni se entera de que la puerta se mueve.",
+   "start": 242.146,
+   "end": 251.935
+  },
+  {
+   "scene": "e4",
+   "text": "La combinación ya la tienen. Falta la llave. Y aquí viene mi parte favorita.",
+   "start": 252.285,
+   "end": 256.933
+  },
+  {
+   "scene": "e5",
+   "text": "Según él, no hizo falta fabricarla. La original estaba colgada en un cuartito, al lado.",
+   "start": 257.233,
+   "end": 262.895
+  },
+  {
+   "scene": "e6",
+   "text": "Tres toneladas de puerta. Y la llave, en un gancho.",
+   "start": 263.295,
+   "end": 266.127
+  },
+  {
+   "scene": "e7",
+   "text": "Apagan la luz. La puerta se abre. La reja cede con una palanca.",
+   "start": 266.727,
+   "end": 270.73
+  },
+  {
+   "scene": "e8",
+   "text": "Uno avanza a ciegas, de memoria. Al sensor de calor le planta delante un palo de escoba con un corcho blanco, del que protege tu tele nueva.",
+   "start": 271.08,
+   "end": 279.308
+  },
+  {
+   "scene": "e9",
+   "text": "Al de luz… cinta adhesiva.",
+   "start": 279.658,
+   "end": 281.439
+  },
+  {
+   "scene": "e10",
+   "text": "Encienden. Esperan. Y no suena nada.",
+   "start": 281.939,
+   "end": 284.215
+  },
+  {
+   "scene": "e11",
+   "text": "Si tú también dejas la llave al lado de la puerta, suscríbete: lo próximo es otra cámara acorazada… contra una banda de abuelos. Pero a esta noche le falta lo mejor.",
+   "start": 284.815,
+   "end": 296.62
+  },
+  {
+   "scene": "g1",
+   "text": "Delante tienen ciento ochenta y nueve cajas. Cada una, con su llave y su clave de tres letras.",
+   "start": 297.32,
+   "end": 302.848
+  },
+  {
+   "scene": "g2",
+   "text": "Sacan un aparato casero, con manivela. Lo encajan, giran… y la cerradura revienta. Unos tres minutos por caja.",
+   "start": 303.148,
+   "end": 310.902
+  },
+  {
+   "scene": "g3",
+   "text": "Abren ciento nueve.",
+   "start": 311.252,
+   "end": 312.352
+  },
+  {
+   "scene": "g4",
+   "text": "Calculadora. Ciento nueve por tres minutos son casi cinco horas y media. Él asegura que entraron pasadas las doce, y que a las cinco y media habían acabado.",
+   "start": 312.752,
+   "end": 322.165
+  },
+  {
+   "scene": "g5",
+   "text": "Cuadra… si nadie paró ni para estornudar. O había más de una herramienta, o alguien nos está adornando el relato.",
+   "start": 322.515,
+   "end": 330.351
+  },
+  {
+   "scene": "g6",
+   "text": "De las cajas sale de todo. Diamantes, lingotes, joyas, fajos de billetes.",
+   "start": 330.801,
+   "end": 335.065
+  },
+  {
+   "scene": "g7",
+   "text": "¿Y cómo te llevas cien millones? Con diamantes de mil dólares el quilate, serían veinte kilos. Una maleta de vacaciones.",
+   "start": 335.365,
+   "end": 342.56
+  },
+  {
+   "scene": "g8",
+   "text": "Aun así, no pueden con todo. Dejan el suelo sembrado de oro y piedras.",
+   "start": 342.91,
+   "end": 346.949
+  },
+  {
+   "scene": "g9",
+   "text": "También se llevan las cintas de vigilancia. Y cuando amanece, ninguna alarma ha dicho ni pío.",
+   "start": 347.299,
+   "end": 352.737
+  },
+  {
+   "scene": "h1",
+   "text": "Era el golpe perfecto. Pero había que sacar la basura.",
+   "start": 353.437,
+   "end": 356.614
+  },
+  {
+   "scene": "h2",
+   "text": "Domingo por la noche. Notarbartolo y el Rápido viajan con una bolsa llena de pruebas. El plan es quemarla en Francia.",
+   "start": 357.314,
+   "end": 364.451
+  },
+  {
+   "scene": "h3",
+   "text": "Y al Rápido le puede el pánico. Suda. Le falta el aire. Dice que no aguanta ni un kilómetro más con eso en el coche.",
+   "start": 364.801,
+   "end": 371.729
+  },
+  {
+   "scene": "h4",
+   "text": "Se desvían, se meten entre unos árboles… y la bolsa sale volando.",
+   "start": 372.079,
+   "end": 376.187
+  },
+  {
+   "scene": "h5",
+   "text": "Papeles en el barro. Cinta de vídeo por todas partes. Y medio bocadillo.",
+   "start": 376.537,
+   "end": 380.917
+  },
+  {
+   "scene": "h6",
+   "text": "Había muchos bosques en Bélgica. Eligieron el del vecino equivocado.",
+   "start": 381.417,
+   "end": 385.436
+  },
+  {
+   "scene": "h7",
+   "text": "August Van Camp, tendero jubilado. Según la revista Wired, cazaba conejos con dos comadrejas. Mickey y Minnie.",
+   "start": 385.836,
+   "end": 392.96
+  },
+  {
+   "scene": "h8",
+   "text": "Y no soportaba la basura. Llamaba a la policía cada dos por tres.",
+   "start": 393.31,
+   "end": 397.22
+  },
+  {
+   "scene": "h9",
+   "text": "El lunes ve la bolsa rota, mira los sobres y lee: Centro del Diamante, Amberes.",
+   "start": 397.57,
+   "end": 402.232
+  },
+  {
+   "scene": "h10",
+   "text": "Esta vez, a la policía le interesó muchísimo su basura.",
+   "start": 402.632,
+   "end": 405.95
+  },
+  {
+   "scene": "i1",
+   "text": "Los detectives se llevan hasta el último papelito. Hora del interrogatorio.",
+   "start": 406.65,
+   "end": 410.929
+  },
+  {
+   "scene": "i2",
+   "text": "Primer sospechoso: el bocadillo. Unos medios dicen que llevaba el ADN de Notarbartolo. Otros, que era el de Finotto.",
+   "start": 411.229,
+   "end": 418.877
+  },
+  {
+   "scene": "i3",
+   "text": "Y el reportaje más famoso del caso ni lo menciona. Habla de otro ADN, en un trozo de cinta adhesiva. Y era de D'Onorio.",
+   "start": 419.227,
+   "end": 426.593
+  },
+  {
+   "scene": "i4",
+   "text": "Es más: un tribunal de Roma dijo que esa muestra no valía. Y los jueces de Amberes respondieron que les sobraban pruebas.",
+   "start": 426.943,
+   "end": 434.643
+  },
+  {
+   "scene": "i5",
+   "text": "Entonces… ¿quién cantó?",
+   "start": 435.043,
+   "end": 436.445
+  },
+  {
+   "scene": "i6",
+   "text": "Un papel. La factura de un equipo de videovigilancia, a nombre de Leonardo Notarbartolo.",
+   "start": 437.045,
+   "end": 442.291
+  },
+  {
+   "scene": "i7",
+   "text": "Compró una cámara para dar el golpe del siglo. Y pidió factura.",
+   "start": 442.791,
+   "end": 446.565
+  },
+  {
+   "scene": "i8",
+   "text": "Al lado, otro papel llevaba a D'Onorio. Con su dirección y su teléfono.",
+   "start": 447.165,
+   "end": 451.47
+  },
+  {
+   "scene": "i9",
+   "text": "¿Y el salami? En el piso de la banda apareció el tique de compra. La policía pidió el vídeo de la tienda… y allí estaba el que identificaron como Finotto. Comprando embutido.",
+   "start": 451.82,
+   "end": 463.027
+  },
+  {
+   "scene": "i10",
+   "text": "Esquivaron las cámaras del edificio más vigilado de Amberes. Los grabó la del supermercado.",
+   "start": 463.427,
+   "end": 469.04
+  },
+  {
+   "scene": "i11",
+   "text": "Así que el bocadillo no fue el chivato. Como mucho, fue cómplice.",
+   "start": 469.54,
+   "end": 473.148
+  },
+  {
+   "scene": "j1",
+   "text": "Y falta lo más increíble. El viernes, cinco días después del robo, Notarbartolo vuelve al edificio.",
+   "start": 473.848,
+   "end": 480.144
+  },
+  {
+   "scene": "j2",
+   "text": "Quería parecer un inquilino normal. Saluda y recoge su correo.",
+   "start": 480.494,
+   "end": 483.9
+  },
+  {
+   "scene": "j3",
+   "text": "La encargada lo reconoce y lo entretiene… hasta que llega la policía.",
+   "start": 484.25,
+   "end": 488.531
+  },
+  {
+   "scene": "j4",
+   "text": "En dos mil cinco le caen diez años. A D'Onorio, Finotto y Tavano, cinco a cada uno.",
+   "start": 489.031,
+   "end": 493.996
+  },
+  {
+   "scene": "j5",
+   "text": "Salió en dos mil nueve, con la condición de compensar a las víctimas. No lo hizo. En dos mil trece lo pararon en el aeropuerto de París, y vuelta a la celda.",
+   "start": 494.346,
+   "end": 504.144
+  },
+  {
+   "scene": "k1",
+   "text": "Porque víctimas hubo. Muchos dueños de aquellas cajas no tenían seguro.",
+   "start": 504.644,
+   "end": 508.695
+  },
+  {
+   "scene": "k2",
+   "text": "La justicia les reconoció cuatro millones y medio de euros. De unos cien.",
+   "start": 509.145,
+   "end": 513.649
+  },
+  {
+   "scene": "k3",
+   "text": "Y algunos ni siquiera denunciaron todo lo que les faltaba, porque no lo habían declarado. Por eso nadie sabe la cifra exacta.",
+   "start": 514.099,
+   "end": 521.236
+  },
+  {
+   "scene": "m1",
+   "text": "Queda el último cuento. En dos mil nueve, él asegura que las cajas estaban casi vacías. Que solo sacaron unos veinte millones, y que todo era una estafa de los comerciantes al seguro.",
+   "start": 521.936,
+   "end": 533.206
+  },
+  {
+   "scene": "m2",
+   "text": "Suena de película. Pero los expertos responden que aquella cámara no estaba asegurada, porque las aseguradoras conocían sus puntos débiles.",
+   "start": 533.606,
+   "end": 542.16
+  },
+  {
+   "scene": "m3",
+   "text": "Nosotros tampoco le compramos el cuento. Quien jura que no había botín… es el mismo que tendría que devolverlo.",
+   "start": 542.51,
+   "end": 549.261
+  },
+  {
+   "scene": "m4",
+   "text": "En su caja fuerte de Turín aparecieron diecisiete diamantes. De los demás, casi ni rastro.",
+   "start": 549.761,
+   "end": 555.45
+  },
+  {
+   "scene": "m5",
+   "text": "Hoy vive en el campo, cerca de Turín, y vende combustible para estufas. El Rey de las Llaves sigue sin nombre. Y los diamantes, sin aparecer.",
+   "start": 555.85,
+   "end": 564.841
+  },
+  {
+   "scene": "m6",
+   "text": "Diez barreras no pudieron con ellos. Los venció una bolsa de basura. Ningún plan se rompe por la parte que vigilas: se rompe por la que te da pereza.",
+   "start": 565.341,
+   "end": 575.319
+  },
+  {
+   "scene": "m7",
+   "text": "Y si a estos profesionales los hundió un papelito… imagina a unos jubilados que se fueron a vaciar una cámara de Londres. Uno de ellos, en autobús.",
+   "start": 575.919,
+   "end": 585.67
+  }
+ ]
+}
