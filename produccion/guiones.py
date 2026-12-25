@@ -1883,4 +1883,27 @@ LAGO = dict(   # CUERPO EN JAQUE · Short C9 · arranque: la pregunta + accident
     ],
     titles_yt="¿Qué le pasa a tu cuerpo si caes a un lago helado? 🧊 #shorts",
     text_tt="¿Qué le pasa a tu cuerpo si caes a un lago helado? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+
+NUMANCIA = dict(   # BILLETE SOLO IDA · Short B10 · arranque: misterio (B7 escena, B8 objeto, B9 personaje) · estructura: por qué no atacan → el cerco pieza a pieza → dos fuentes que se contradicen · desenlace: no se sabe quién quedó
+    name="B10_numancia", canal="billete", speed=0.97,
+    lines=[
+        ("cerco", "Sesenta mil romanos rodean tu ciudad. Y ninguno ataca."),
+        ("quince", "En Numancia lucháis unos cuatro mil. Son quince contra uno."),
+        ("esperan", "¿A qué esperan? A que os muráis de hambre."),
+        ("trato", "Es que pelear ya les salió mal. Años antes acorralasteis a veinte mil."),
+        ("trato", "Les perdonasteis la vida a cambio de la paz."),
+        ("general", "Roma rompió el trato y os mandó a su general, atado. Lo devolvisteis."),
+        ("escipion", "Ahora viene Escipión, el que arrasó Cartago."),
+        ("muro", "Y levanta un muro de nueve kilómetros a vuestro alrededor."),
+        ("metro", "Hicimos la cuenta: tres guardias por cada metro."),
+        ("rio", "¿Y escapar por el río? Hay troncos con cuchillas girando."),
+        ("puente", "Una noche nublada, Retógenes cruza el muro con cinco amigos."),
+        ("ayuda", "Pide ayuda. Solo un pueblo quiere dársela, y Escipión lo castiga."),
+        ("cuero", "Dentro ya no queda pan. Hervís cuero para comer. Después, algo peor."),
+        ("rendicion", "Tras unos once meses, la ciudad se rinde. Muchos prefieren morir a ser esclavos."),
+        ("versiones", "¿Quedó alguien? Floro dice que nadie. Apiano, que cincuenta desfilaron presos en Roma."),
+        ("polibio", "Nos fiamos más de Apiano: su fuente parece ser Polibio, amigo de Escipión."),
+        ("bucle", "¿Y por qué no atacaban? Porque os tenían miedo. Aun siendo sesenta mil."),
+    ],
+    titles_yt="¿Sobrevivirías al asedio de Numancia? 🏰 #shorts", text_tt="",
 )

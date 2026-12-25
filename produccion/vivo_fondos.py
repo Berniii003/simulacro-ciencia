@@ -858,3 +858,61 @@ def bajo_hielo(cr, semilla=42, techo=.2):
     while x < W + 200: h = 30 + 80 * g.random(); P += [(x, T - 10), (x + 34, T + h), (x + 66, T - 6)]; x += 78 + 60 * g.random()
     poli(cr, P + [(2 * W, T), (2 * W, -H)]); vol(cr, (206, 244, 255), 10, d=.02, som=.25)
     for i in range(9): a = g.random() * W; b = T * g.uniform(.3, .85); linea(cr, [(a, b), (a + 90, b - 26), (a + 170, b + 10)], 5, (120, 190, 236), .7)
+
+def meseta(cr, y=None, momento="dia", ciudad=0, semilla=51):
+    """Meseta soriana: trigo, encinas y cerros. momento: dia, ocaso, noche. ciudad = escala de Numancia en lo alto del cerro del fondo (0 = sin ella)."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); n = momento == "noche"
+    grad(cr, 0, y, *{"dia": ((36, 120, 230), (120, 200, 250), (255, 236, 180)), "ocaso": ((96, 50, 170), (250, 110, 110), (255, 206, 110)), "noche": ((18, 20, 80), (46, 48, 140), (110, 90, 180))}[momento])
+    if n: [(elipse(cr, g.random() * W, g.random() * y * .6, 4 * u, 4 * u), plano(cr, BLANCO, 0, .8)) for _ in range(50)]
+    else: halo(cr, W * .2, y * .3, 420 * u, (255, 244, 190), .9); elipse(cr, W * .2, y * .3, 74 * u, 74 * u); plano(cr, (255, 250, 214))
+    for a, b, e in ((.1, .16, 1.2), (.62, .1, 1.4), (.95, .3, 1.1)): nube(cr, W * a, y * b, e * u, {"dia": BLANCO, "ocaso": (255, 190, 170), "noche": (80, 76, 160)}[momento])
+    T = [mez(c, (40, 40, 120), .62) if n else mez(c, (230, 90, 70), .25) if momento == "ocaso" else c for c in ((150, 170, 120), (196, 190, 96), (240, 196, 96))]
+    suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 7, y - 230 * u - 90 * g.random() * u) for i in range(8)] + [(2 * W, 2 * H)]); vol(cr, T[0], 9, d=.03, som=.25)
+    if ciudad: numancia(cr, W * .5, y - 40 * u, ciudad * u, n)
+    suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 7, y - 60 * u - 50 * g.random() * u) for i in range(8)] + [(2 * W, 2 * H)]); vol(cr, T[1], 9, d=.03, som=.25)
+    for x in (.04, .2, .83, .97): elipse(cr, W * x, y - 70 * u, 70 * u, 52 * u); vol(cr, mez((60, 130, 60), (30, 30, 90), .5 if n else 0), 8); caja(cr, W * x - 8 * u, y - 30 * u, 16 * u, 40 * u, 4); vol(cr, (110, 70, 50), 5)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, T[2], 9, som=0, brillo=False)
+    for i in range(60):
+        f = g.random(); x, yy = g.uniform(-.05, 1.05) * W, y + 34 + f * (H - y); [linea(cr, [(x + q, yy), (x + q * 1.9, yy - (26 + 26 * f) * u)], 6 * u, osc(T[2], .22)) for q in (-12, 0, 12)]
+def numancia(cr, x, y, e=1.0, noche=False):
+    """La ciudad en su cerro, vista desde fuera: muralla de piedra y casas de adobe con techo de paja."""
+    q = lambda c: mez(c, (40, 40, 120), .55) if noche else c
+    with en(cr, x, y, e):
+        suave(cr, [(-520, 60), (-400, -90), (-250, -190), (250, -190), (400, -90), (520, 60), (0, 90)]); vol(cr, q((176, 150, 84)), 10, d=.05)
+        for i, (a, b) in enumerate(((-190, -290), (-70, -320), (60, -330), (190, -290), (-130, -240), (0, -250), (130, -240))):
+            caja(cr, a - 50, b, 100, 100, 4); vol(cr, q(((226, 170, 110), (240, 196, 140), (206, 150, 100))[i % 3]), 7); caja(cr, a - 14, b + 34, 28, 66, 6); plano(cr, (90, 50, 50) if not noche else (255, 206, 90), 4)
+            poli(cr, [(a - 70, b + 10), (a, b - 66), (a + 70, b + 10)]); vol(cr, q((222, 180, 70)), 7)
+        cr.move_to(-300, -100); cr.curve_to(-200, -60, 200, -60, 300, -100); cr.line_to(300, -180); cr.curve_to(200, -140, -200, -140, -300, -180); cr.close_path(); vol(cr, q((190, 180, 176)), 9)
+        for i in range(12): elipse(cr, -270 + i * 49, -128 + 22 * math.sin(math.pi * i / 11), 18, 13); plano(cr, q((160, 150, 150)), 3)
+def calle_numancia(cr, y=None, momento="dia", semilla=52):
+    """Dentro de Numancia: casas de piedra y adobe con techo de paja, tinajas y calle empedrada."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); n = momento == "noche"; q = lambda c: mez(c, (40, 40, 120), .5) if n else mez(c, (200, 70, 90), .2) if momento == "ocaso" else c
+    grad(cr, 0, y, *{"dia": ((36, 120, 230), (130, 204, 250), (255, 236, 180)), "ocaso": ((96, 50, 170), (250, 110, 110), (255, 206, 110)), "noche": ((18, 20, 80), (46, 48, 140), (110, 90, 180))}[momento]); [nube(cr, W * a, y * b, e * u, {"dia": BLANCO, "ocaso": (255, 190, 170), "noche": (80, 76, 160)}[momento]) for a, b, e in ((.16, .16, 1.3), (.8, .24, 1.2))]
+    def casa(x, yy, w, h, c):
+        caja(cr, x - w / 2, yy - h, w, h + 20, 6); vol(cr, q(c), 10, d=.05)
+        for i in range(int(w / 62 / u) + 1):
+            for j in range(3): elipse(cr, x - w / 2 + 34 * u + i * 62 * u + (j % 2) * 22 * u if x - w / 2 + 34 * u + i * 62 * u + (j % 2) * 22 * u < x + w / 2 - 26 * u else x, yy - 24 * u - j * 40 * u, 27 * u, 18 * u); vol(cr, q((176, 160, 156)), 4, som=.2)
+        caja(cr, x - 50 * u, yy - 220 * u, 100 * u, 226 * u, 10); vol(cr, q((116, 66, 46)), 9); caja(cr, x + w * .27, yy - h * .78, 54 * u, 54 * u, 6); plano(cr, (255, 200, 90) if momento != "dia" else (90, 50, 60), 7)
+        poli(cr, [(x - w * .62, yy - h + 24 * u), (x - w * .1, yy - h - 200 * u), (x + w * .1, yy - h - 200 * u), (x + w * .62, yy - h + 24 * u)]); vol(cr, q((232, 186, 74)), 11, d=.05)
+        for i in range(9): f = -.52 + i * .13; linea(cr, [(x + w * f * .2, yy - h - 180 * u), (x + w * f, yy - h + 10 * u)], 5 * u, q((190, 136, 50)), .8)
+    casa(W * .5, y - 60 * u, 330 * u, 330 * u, (226, 180, 130)); casa(W * .1, y, 420 * u, 430 * u, (240, 190, 130)); casa(W * .92, y, 420 * u, 460 * u, (214, 156, 110))
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, q((206, 160, 110)), 9, som=0, brillo=False)
+    for i in range(46): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 24 + f * (H - y), (24 + 44 * f) * u, (9 + 14 * f) * u); vol(cr, q((186, 150, 126)), 4, som=.2)
+    for x, e in ((.3, .9), (.7, 1.0)):
+        with en(cr, W * x, y + 20 * u, e * u): suave(cr, [(-60, 0), (-84, -90), (-40, -150), (40, -150), (84, -90), (60, 0)]); vol(cr, q((206, 100, 60)), 9); caja(cr, -44, -176, 88, 30, 12); vol(cr, q((206, 100, 60)), 7); linea(cr, [(-70, -84), (-24, -64), (24, -104), (70, -84)], 9, INK, .8)
+def cerco_romano(cr, y=None, alto=300, torres=(.12, .88), c=(196, 180, 170)):
+    """El muro de Escipión: piedra, empalizada encima y torres de madera con bandera."""
+    y = y or H * .64; u = min(W, H) / 1080; h = alto * u
+    for i in range(-3, int(W / (46 * u)) + 5): poli(cr, [(i * 46 * u, y - h + 30), (i * 46 * u, y - h - 60 * u), (i * 46 * u + 20 * u, y - h - 100 * u), (i * 46 * u + 40 * u, y - h - 60 * u), (i * 46 * u + 40 * u, y - h + 30)]); vol(cr, (176, 104, 58), 6)
+    cr.rectangle(-W, y - h, 3 * W, h + 30); vol(cr, c, 10, d=.04)
+    a, b = 104 * u, 52 * u
+    for j in range(int(h / b) + 1): [(caja(cr, i * a + (j % 2) * a / 2 + 6, y - h + j * b + 8, a - 12, b - 10, 8), plano(cr, mez(osc(c, .12), cla(c, .2), ((i * 7 + j * 3) % 5) / 4), 3)) for i in range(-2, int(W / a) + 3)]
+    for x in torres:
+        with en(cr, W * x, y + 10, u):
+            t = -alto - 330
+            for sg in (-1, 1): linea(cr, [(sg * 90, 0), (sg * 74, t)], 40); linea(cr, [(sg * 90, 0), (sg * 74, t)], 24, (150, 86, 50))
+            for q in range(0, alto + 300, 150): linea(cr, [(-84, -q), (80, -q - 140)], 26); linea(cr, [(-84, -q), (80, -q - 140)], 13, (190, 116, 62))
+            caja(cr, -124, t - 10, 248, 130, 8); vol(cr, (190, 116, 62), 10); [linea(cr, [(q, t - 4), (q, t + 114)], 6) for q in (-80, -40, 0, 40, 80)]; poli(cr, [(-146, t - 150), (0, t - 250), (146, t - 150)]); vol(cr, (206, 60, 50), 10); [linea(cr, [(sg * 104, t - 150), (sg * 104, t)], 16) for sg in (-1, 1)]
+def orilla_duero(cr, y=None, noche=True):
+    """El Duero de noche entre dos torres romanas; el agua va aparte con oleaje()."""
+    y = y or H * .5; meseta(cr, y, "noche" if noche else "dia", 0, 53); cerco_romano(cr, y, 150, (.13, .87), (120, 112, 160) if noche else (196, 180, 170))

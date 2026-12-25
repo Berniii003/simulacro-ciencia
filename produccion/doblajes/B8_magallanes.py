@@ -7,10 +7,10 @@ Our math: half a ducat (187.5 maravedís) out of a sailor's pay of 1,200 maraved
 Sources: Antonio Pigafetta, account of the voyage; Fundación Elkano, "Death and disease on the first circumnavigation"; Spanish Navy, Cuadernos del IHCN 82 (sailors' pay); National Geographic History.
 
 #history #shorts #magellan #elcano""")
-LA = {5: "Así que comen serrín, y el cuero que protege el palo mayor.",
-      9: "Ahora manda Elcano. De cinco barcos, vuelve uno.",
-      11: "En Cabo Verde bajan por arroz. Los portugueses apresan a trece.",
-      13: "Nadie se equivocó. Dando la vuelta hacia el oeste, perdieron un día."}
+LA = {4: "Así que comen serrín, y el cuero que protege el palo mayor.",
+      8: "Ahora manda Elcano. De cinco barcos, vuelve uno.",
+      10: "En Cabo Verde bajan por arroz. Los portugueses apresan a trece.",
+      12: "Nadie se equivocó. Dando la vuelta hacia el oeste, perdieron un día."}
 EN = """A rat costs half a ducat. And you think it's cheap.
 That's almost five days of your sailor's pay.
 You've been crossing the Pacific for three months with no fresh food.
