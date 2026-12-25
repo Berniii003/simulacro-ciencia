@@ -828,3 +828,33 @@ def nave(cr, y=None):
     for i in range(-1, 6): x = i * 400; [linea(cr, p, w, c) for w, c in ((34, INK), (20, (200, 90, 60))) for p in ([(x, 110), (x + 200, 20), (x + 400, 110)], [(x, 110), (x + 400, 110)], [(x + 200, 20), (x + 200, 110)])]
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (140, 130, 150), 9, som=0, brillo=False); grietas(cr, 500, y + 130, 200, 7, 3); grietas(cr, 1500, y + 200, 240, 7, 5)
     for x, c in ((90, (40, 130, 200)), (210, (230, 120, 40)), (1810, (90, 170, 90))): caja(cr, x - 56, y - 130, 112, 170, 14); vol(cr, c, 9); [linea(cr, [(x - 54, y - 90 + 60 * k), (x + 54, y - 90 + 60 * k)], 7) for k in range(2)]
+def lago_helado(cr, y=None, semilla=41):
+    """Lago helado una mañana de sol: cielo turquesa y rosa, picos nevados, bosque, cabaña con humo, orilla de nieve y placa de hielo con marcas de patines."""
+    y = y or H * .56; u = min(W, H) / 1080; g = np.random.default_rng(semilla)
+    grad(cr, 0, y, (40, 150, 240), (120, 214, 255), (255, 206, 214)); s = W * .2; halo(cr, s, y * .34, 420 * u, (255, 244, 200), .95); elipse(cr, s, y * .34, 74 * u, 74 * u); plano(cr, (255, 250, 220))
+    for q, r, e in ((.62, .22, 1.2), (.95, .4, 1.0), (.4, .48, .7)): nube(cr, W * q, y * r, e * u, (255, 250, 252))
+    for x, h, c in ((.02, 430, (130, 130, 214)), (.5, 380, (150, 150, 230)), (.92, 500, (120, 124, 206))):
+        a, b = W * x, y - h * u; poli(cr, [(a - 420 * u, y + 40), (a, b), (a + 430 * u, y + 40)]); vol(cr, c, 9, d=.04)
+        poli(cr, [(a - 118 * u, b + 128 * u), (a, b), (a + 122 * u, b + 128 * u), (a + 60 * u, b + 104 * u), (a + 20 * u, b + 150 * u), (a - 30 * u, b + 104 * u), (a - 66 * u, b + 150 * u)]); vol(cr, (250, 252, 255), 7, d=.05)
+    for i in range(12): pino(cr, (-40 + i * 106) * W / 1080, y + 4, (.44 + .26 * g.random()) * u, mez((30, 140, 120), (50, 90, 170), .5 * g.random()))
+    with en(cr, W * .77, y + 14, u):                                          # cabaña
+        caja(cr, -120, -150, 240, 160, 8); vol(cr, (214, 110, 60), 9); [linea(cr, [(-114, -110 + 38 * i), (114, -110 + 38 * i)], 5, (130, 60, 40), .7) for i in range(3)]
+        caja(cr, 50, -290, 44, 90, 6); vol(cr, (170, 70, 70), 8); poli(cr, [(-156, -138), (0, -262), (156, -138)]); vol(cr, (252, 253, 255), 9); caja(cr, -84, -104, 66, 58, 8); vol(cr, (255, 226, 120), 7); caja(cr, 20, -96, 64, 106, 8); vol(cr, (150, 70, 40), 7)
+        for i in range(4): elipse(cr, 74 + 26 * i, -320 - 46 * i, 24 + 10 * i, 20 + 8 * i); plano(cr, BLANCO, 0, .75 - .13 * i)
+    suave(cr, [(-W, 2 * H), (-.2 * W, y - 8), (W * .2, y - 26), (W * .55, y + 4), (W * .9, y - 18), (1.3 * W, y), (2 * W, 2 * H)]); vol(cr, (250, 252, 255), 9, d=.02, som=.2)
+    yy = y + 64 * u; suave(cr, [(-W, 2.2 * H), (-.3 * W, yy + 16), (W * .1, yy), (W * .5, yy + 14), (W * .9, yy - 4), (1.4 * W, yy + 14), (2 * W, 2.2 * H)]); vol(cr, (150, 220, 250), 9, d=.01, som=0, brillo=False)
+    for i in range(16): f = g.random() ** 1.3; a = g.uniform(-.1, 1) * W; b = yy + 40 + f * (H * 1.05 - yy); poli(cr, [(a, b), (a + 180 + 200 * f, b - 14 - 20 * f), (a + 250 + 240 * f, b - 8), (a + 70 + 60 * f, b + 14 + 14 * f)]); plano(cr, (226, 248, 255), 0, .55)
+    for i in range(11): f = g.random(); a = g.uniform(-.1, .9) * W; b = yy + 50 + f * (H - yy); linea(cr, [(a, b), (a + 130, b + 26 * (g.random() - .3)), (a + 300, b - 20)], 3 + 3 * f, (96, 170, 224), .55, curva=True)
+def bajo_hielo(cr, semilla=42, techo=.2):
+    """Debajo de la placa de hielo: techo de hielo con carámbanos, agujero de luz, agua turquesa que se oscurece, peces y piedras."""
+    g = np.random.default_rng(semilla); T = H * techo; grad(cr, 0, H, (120, 236, 255), (30, 150, 220), (30, 60, 170))
+    for x, w, a in ((.62, 200, .34), (.3, 90, .18), (.9, 70, .16)): poli(cr, [(W * x - w * .5, T), (W * x + w * .5, T), (W * x + w * 1.3, H * 1.1), (W * x - w * 1.7, H * 1.1)]); plano(cr, (225, 252, 255), 0, a)
+    for i in range(46): r = 4 + 11 * g.random() ** 2; elipse(cr, g.random() * W, T + g.random() * (H - T), r, r); col(cr, BLANCO, .4); cr.set_line_width(3); cr.stroke()
+    for x, y, e, c, k in ((.16, .5, 1, NARANJA, 1), (.88, .62, .8, ROSA, -1), (.1, .74, .7, AMARILLO, 1)):
+        with en(cr, W * x, H * y, e, 0, k): poli(cr, [(-44, 0), (-96, -36), (-88, 38)]); vol(cr, osc(c, .1), 7); elipse(cr, 0, 0, 62, 40); vol(cr, c, 8); ojos(cr, 28, -8, 12, "susto", (.4, 0), 0, c)
+    suave(cr, [(-W, 2 * H), (-.1 * W, H * .9), (W * .3, H * .87), (W * .7, H * .91), (W * 1.1, H * .87), (2 * W, 2 * H)]); vol(cr, (70, 90, 180), 9, d=.03)
+    for i in range(9): roca(cr, W * (.04 + .12 * i), H * (.9 + .05 * g.random()), 34 + 40 * g.random(), (100, 120, 210), i)
+    P = [(-W, -H), (-W, T)]; x = -140
+    while x < W + 200: h = 30 + 80 * g.random(); P += [(x, T - 10), (x + 34, T + h), (x + 66, T - 6)]; x += 78 + 60 * g.random()
+    poli(cr, P + [(2 * W, T), (2 * W, -H)]); vol(cr, (206, 244, 255), 10, d=.02, som=.25)
+    for i in range(9): a = g.random() * W; b = T * g.uniform(.3, .85); linea(cr, [(a, b), (a + 90, b - 26), (a + 170, b + 10)], 5, (120, 190, 236), .7)

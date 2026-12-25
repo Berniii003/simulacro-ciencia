@@ -1856,3 +1856,31 @@ POEMA = dict(
     titles_yt="¿Por qué estos ladrones dejaron un poema en el banco? #shorts",
     text_tt="",
 )
+
+LAGO = dict(   # CUERPO EN JAQUE · Short C9 · arranque: la pregunta + accidente cotidiano (C8 escena en marcha) · estructura: cuenta 1-10-1 + dos fuentes que se contradicen + caso real · desenlace: sobrevive y vuelve al hospital como médica
+    # Autoexamen: gancho 4 · bucle 5 (qué es lo último que llega / el balón) · escalada 5 · nada nuevo > 8 s: no · pago 5 (el frío que la paró la protegió) · enlace con el principio 5
+    name="C9_lago",
+    speed=1.0,
+    hook="¿QUÉ LE PASA A TU CUERPO SI CAES A UN LAGO HELADO?",
+    lines=[
+        ("pregunta", "¿Qué le pasa a tu cuerpo si caes a un lago helado?"),
+        ("crujido", "Ibas a por el balón. El hielo cruje… y ya no hay suelo."),
+        ("trago", "Coges aire de golpe, sin querer: dos o tres litros."),
+        ("trago", "Si tu boca está bajo el agua, eso es lo que tragas."),
+        ("jadeo", "Luego jadeas sin control: hasta cuarenta veces por minuto."),
+        ("giro", "Tienes miedo de congelarte. Pero eso es lo último que llega."),
+        ("reloj", "Los expertos lo resumen así: uno, diez, uno."),
+        ("minuto", "Un minuto para recuperar el aliento."),
+        ("manos", "Unos diez minutos hasta que tus manos dejan de obedecer."),
+        ("sangre", "Tu cuerpo se guarda el calor dentro, y tus dedos se quedan de madera."),
+        ("hora", "Y cerca de una hora hasta perder el conocimiento."),
+        ("duda", "Aunque otros expertos avisan: no es un cronómetro."),
+        ("anna", "En mil novecientos noventa y nueve, una esquiadora pasó ochenta minutos bajo el hielo."),
+        ("corazon", "Su corazón se paró. Su cuerpo bajó a trece coma siete grados."),
+        ("equipo", "Más de cien sanitarios se turnaron nueve horas. Y volvió."),
+        ("medica", "Acabó trabajando de médica en ese mismo hospital."),
+        ("final", "El frío que la paró ayudó a proteger su cerebro. Y tu balón… sigue en el lago."),
+    ],
+    titles_yt="¿Qué le pasa a tu cuerpo si caes a un lago helado? 🧊 #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si caes a un lago helado? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+)

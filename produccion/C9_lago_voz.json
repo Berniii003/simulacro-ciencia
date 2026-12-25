@@ -1,0 +1,107 @@
+{
+ "duration": 63.141065759637186,
+ "cues": [
+  {
+   "scene": "pregunta",
+   "text": "¿Qué le pasa a tu cuerpo si caes a un lago helado?",
+   "start": 0.171,
+   "end": 2.482
+  },
+  {
+   "scene": "crujido",
+   "text": "Ibas a por el balón. El hielo cruje… y ya no hay suelo.",
+   "start": 3.01,
+   "end": 6.418
+  },
+  {
+   "scene": "trago",
+   "text": "Coges aire de golpe, sin querer: dos o tres litros.",
+   "start": 6.831,
+   "end": 9.607
+  },
+  {
+   "scene": "trago",
+   "text": "Si tu boca está bajo el agua, eso es lo que tragas.",
+   "start": 9.993,
+   "end": 12.769
+  },
+  {
+   "scene": "jadeo",
+   "text": "Luego jadeas sin control: hasta cuarenta veces por minuto.",
+   "start": 13.181,
+   "end": 16.04
+  },
+  {
+   "scene": "giro",
+   "text": "Tienes miedo de congelarte. Pero eso es lo último que llega.",
+   "start": 16.697,
+   "end": 19.521
+  },
+  {
+   "scene": "reloj",
+   "text": "Los expertos lo resumen así: uno, diez, uno.",
+   "start": 19.882,
+   "end": 23.465
+  },
+  {
+   "scene": "minuto",
+   "text": "Un minuto para recuperar el aliento.",
+   "start": 23.719,
+   "end": 25.39
+  },
+  {
+   "scene": "manos",
+   "text": "Unos diez minutos hasta que tus manos dejan de obedecer.",
+   "start": 25.767,
+   "end": 28.402
+  },
+  {
+   "scene": "sangre",
+   "text": "Tu cuerpo se guarda el calor dentro, y tus dedos se quedan de madera.",
+   "start": 29.221,
+   "end": 32.908
+  },
+  {
+   "scene": "hora",
+   "text": "Y cerca de una hora hasta perder el conocimiento.",
+   "start": 33.177,
+   "end": 35.766
+  },
+  {
+   "scene": "duda",
+   "text": "Aunque otros expertos avisan: no es un cronómetro.",
+   "start": 36.626,
+   "end": 39.859
+  },
+  {
+   "scene": "anna",
+   "text": "En mil novecientos noventa y nueve, una esquiadora pasó ochenta minutos bajo el hielo.",
+   "start": 40.223,
+   "end": 45.444
+  },
+  {
+   "scene": "corazon",
+   "text": "Su corazón se paró. Su cuerpo bajó a trece coma siete grados.",
+   "start": 45.664,
+   "end": 50.451
+  },
+  {
+   "scene": "equipo",
+   "text": "Más de cien sanitarios se turnaron nueve horas. Y volvió.",
+   "start": 50.664,
+   "end": 54.067
+  },
+  {
+   "scene": "medica",
+   "text": "Acabó trabajando de médica en ese mismo hospital.",
+   "start": 54.421,
+   "end": 57.238
+  },
+  {
+   "scene": "final",
+   "text": "El frío que la paró ayudó a proteger su cerebro. Y tu balón… sigue en el lago.",
+   "start": 57.537,
+   "end": 62.217
+  }
+ ]
+}
