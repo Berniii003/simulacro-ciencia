@@ -858,7 +858,6 @@ def bajo_hielo(cr, semilla=42, techo=.2):
     while x < W + 200: h = 30 + 80 * g.random(); P += [(x, T - 10), (x + 34, T + h), (x + 66, T - 6)]; x += 78 + 60 * g.random()
     poli(cr, P + [(2 * W, T), (2 * W, -H)]); vol(cr, (206, 244, 255), 10, d=.02, som=.25)
     for i in range(9): a = g.random() * W; b = T * g.uniform(.3, .85); linea(cr, [(a, b), (a + 90, b - 26), (a + 170, b + 10)], 5, (120, 190, 236), .7)
-
 def meseta(cr, y=None, momento="dia", ciudad=0, semilla=51):
     """Meseta soriana: trigo, encinas y cerros. momento: dia, ocaso, noche. ciudad = escala de Numancia en lo alto del cerro del fondo (0 = sin ella)."""
     y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); n = momento == "noche"

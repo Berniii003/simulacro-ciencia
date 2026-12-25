@@ -1883,6 +1883,7 @@ LAGO = dict(   # CUERPO EN JAQUE · Short C9 · arranque: la pregunta + accident
     ],
     titles_yt="¿Qué le pasa a tu cuerpo si caes a un lago helado? 🧊 #shorts",
     text_tt="¿Qué le pasa a tu cuerpo si caes a un lago helado? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+)
 
 NUMANCIA = dict(   # BILLETE SOLO IDA · Short B10 · arranque: misterio (B7 escena, B8 objeto, B9 personaje) · estructura: por qué no atacan → el cerco pieza a pieza → dos fuentes que se contradicen · desenlace: no se sabe quién quedó
     name="B10_numancia", canal="billete", speed=0.97,
