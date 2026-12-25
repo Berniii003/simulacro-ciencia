@@ -1589,6 +1589,37 @@ DESPIERTA = dict(   # SIMULACRO · Short Y13 · arranque: objeto (un despertador
     tags=["agujero negro", "sagitario a", "via lactea", "centro de la galaxia", "y si", "que pasaria si", "nasa", "ixpe", "espacio", "astronomia", "ciencia", "simulacro"],
 )
 
+ANILLO = dict(   # SIMULACRO · Short Y14 · arranque: accidente doméstico (el anillo por el desagüe) · estructura: misión imposible contrarreloj (fabricar otro desde cero mientras tu pareja llega a casa) · desenlace: feliz y tonto, estaba en el sifón
+    # Tema quemado con «El oro de tu anillo vino de un choque de estrellas» (9 vídeos casi iguales en un mes): ángulo propio = intenta fabricarlo tú.
+    # Promesa: ¿qué haría falta para fabricar otro? Pago: dos estrellas muertas… y el tuyo, más viejo que la Tierra, estaba en el sifón.
+    # Cálculo propio: 200 Tierras de oro (Kasen y Quataert, Berkeley) = 1,19e27 kg; anillo de 5 g de oro de 18 quilates = 3,75 g de oro; entre 8.200 millones de personas = 3,9e19 anillos por persona.
+    name="Y14_anillo", speed=1.0,
+    lines=[
+        ("desague", "Se te cae el anillo de oro por el desagüe."),
+        ("coche", "Tu pareja viene de camino. Toca fabricar otro, desde cero."),
+        ("sol", "Le pides oro al Sol. Pero ahora mismo solo sabe hacer helio."),
+        ("gigante", "Una estrella gigante llega hasta el hierro, y ahí se atasca."),
+        ("muertas", "Necesitas dos estrellas muertas: más pesadas que el Sol, pequeñas como una ciudad."),
+        ("baile", "Las pones a dar vueltas durante millones de años…"),
+        ("aparca", "Tu pareja ya está aparcando."),
+        ("choque", "¡Y chocan!"),
+        ("nace", "En ese estallido sí que nace oro."),
+        ("tierras", "En dos mil diecisiete vimos uno, y dejó oro como para unas doscientas Tierras."),
+        ("reparto", "Si lo repartimos, te tocan casi cuarenta trillones de anillos."),
+        ("hunde", "¿Problema resuelto? No. Cuando la Tierra era lava, su oro se hundió hasta el núcleo."),
+        ("lluvia", "El de tu anillo llegó después, se cree, en una lluvia de meteoritos."),
+        ("duda", "¿De qué choque salió? No lo sabe nadie."),
+        ("duda", "Puede que ni fuera un choque."),
+        ("puerta", "Se abre la puerta. Le cuentas lo de las estrellas."),
+        ("sifon", "Tu pareja suspira, coge un cubo… y desmonta el sifón."),
+        ("viejo", "Ahí está tu anillo, con un oro más viejo que la Tierra."),
+        ("final", "Te lo pones, respiras… y abres el grifo."),
+    ],
+    titles_yt="¿Y si tuvieras que FABRICAR el oro de tu anillo? 💍 #shorts",
+    text_tt="¿Y si tuvieras que fabricar el oro de tu anillo? 💍💥 Ingredientes: dos estrellas muertas. #ciencia #espacio #oro #estrellas #parati",
+    tags=["oro", "anillo de oro", "de donde viene el oro", "estrella de neutrones", "kilonova", "gw170817", "y si", "que pasaria si", "espacio", "astronomia", "ciencia", "simulacro"],
+)
+
 # C8 CUERPO EN JAQUE (24/12/2026). El título literal está quemado en YouTube: ángulo propio = el chile que tumbó a su creador, contado con reloj, y pago con el pájaro.
 # Promesa: qué te hace el chile que tumbó a su propio creador. Pago: no es un sabor, es un cartel de «tú no» que solo respetan los pájaros… al revés.
 CHILE = dict(

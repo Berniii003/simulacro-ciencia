@@ -1,0 +1,119 @@
+{
+ "duration": 65.19789115646259,
+ "cues": [
+  {
+   "scene": "desague",
+   "text": "Se te cae el anillo de oro por el desagüe.",
+   "start": 0.212,
+   "end": 2.185
+  },
+  {
+   "scene": "coche",
+   "text": "Tu pareja viene de camino. Toca fabricar otro, desde cero.",
+   "start": 2.606,
+   "end": 6.0
+  },
+  {
+   "scene": "sol",
+   "text": "Le pides oro al Sol. Pero ahora mismo solo sabe hacer helio.",
+   "start": 6.323,
+   "end": 9.865
+  },
+  {
+   "scene": "gigante",
+   "text": "Una estrella gigante llega hasta el hierro, y ahí se atasca.",
+   "start": 10.281,
+   "end": 13.671
+  },
+  {
+   "scene": "muertas",
+   "text": "Necesitas dos estrellas muertas: más pesadas que el Sol, pequeñas como una ciudad.",
+   "start": 14.107,
+   "end": 18.707
+  },
+  {
+   "scene": "baile",
+   "text": "Las pones a dar vueltas durante millones de años…",
+   "start": 19.249,
+   "end": 21.598
+  },
+  {
+   "scene": "aparca",
+   "text": "Tu pareja ya está aparcando.",
+   "start": 22.06,
+   "end": 23.382
+  },
+  {
+   "scene": "choque",
+   "text": "¡Y chocan!",
+   "start": 23.796,
+   "end": 24.212
+  },
+  {
+   "scene": "nace",
+   "text": "En ese estallido sí que nace oro.",
+   "start": 24.647,
+   "end": 26.249
+  },
+  {
+   "scene": "tierras",
+   "text": "En dos mil diecisiete vimos uno, y dejó oro como para unas doscientas Tierras.",
+   "start": 26.702,
+   "end": 31.254
+  },
+  {
+   "scene": "reparto",
+   "text": "Si lo repartimos, te tocan casi cuarenta trillones de anillos.",
+   "start": 31.979,
+   "end": 35.409
+  },
+  {
+   "scene": "hunde",
+   "text": "¿Problema resuelto? No. Cuando la Tierra era lava, su oro se hundió hasta el núcleo.",
+   "start": 36.11,
+   "end": 41.511
+  },
+  {
+   "scene": "lluvia",
+   "text": "El de tu anillo llegó después, se cree, en una lluvia de meteoritos.",
+   "start": 42.019,
+   "end": 45.62
+  },
+  {
+   "scene": "duda",
+   "text": "¿De qué choque salió? No lo sabe nadie.",
+   "start": 46.377,
+   "end": 48.578
+  },
+  {
+   "scene": "duda",
+   "text": "Puede que ni fuera un choque.",
+   "start": 49.143,
+   "end": 50.306
+  },
+  {
+   "scene": "puerta",
+   "text": "Se abre la puerta. Le cuentas lo de las estrellas.",
+   "start": 50.735,
+   "end": 53.241
+  },
+  {
+   "scene": "sifon",
+   "text": "Tu pareja suspira, coge un cubo… y desmonta el sifón.",
+   "start": 53.855,
+   "end": 57.635
+  },
+  {
+   "scene": "viejo",
+   "text": "Ahí está tu anillo, con un oro más viejo que la Tierra.",
+   "start": 58.081,
+   "end": 61.006
+  },
+  {
+   "scene": "final",
+   "text": "Te lo pones, respiras… y abres el grifo.",
+   "start": 61.451,
+   "end": 64.169
+  }
+ ]
+}

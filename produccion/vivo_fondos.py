@@ -706,3 +706,40 @@ def rata(cr, x, y, e=1.0, t=0.0, expr="normal", mira=(0, 0), ex=1, corre=False, 
         for a in (54, 128): elipse(cr, a, -190, 34, 36); vol(cr, G, 8); elipse(cr, a + 2, -188, 18, 20); plano(cr, ROSA)
         suave(cr, [(30, -110), (40, -180), (110, -190), (170, -130), (196, -96), (150, -70), (70, -64)]); vol(cr, G, 9); ojos(cr, 104, -134, 20, expr, mira, t, G); elipse(cr, 194, -98, 14, 12); vol(cr, ROSA, 5)
         caja(cr, 146, -76, 18, 22, 4); plano(cr, BLANCO, 4); [linea(cr, [(170, -92 + q * 8), (226, -100 + q * 22)], 4, INK, .8) for q in (-1, 0, 1)]
+
+# ---------- SIMULACRO: Short Y14 (el anillo) ----------
+def aseo(cr, y=None, pared=(255, 120, 160)):
+    """SIMULACRO: cuarto de baño rosa: azulejos, espejo ovalado con bombillas, toallero, ventanuco y suelo de damas. El lavabo se dibuja en la escena."""
+    y = y or H * .68; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .3), pared, cla(pared, .35))
+    for i in range(-1, int(W / 120) + 2):
+        for j in range(-1, int(y / 84) + 1): caja(cr, i * 120 + (j % 2) * 60 - 60, j * 84 + 5, 110, 74, 10); plano(cr, BLANCO, 0, .20 if (i * 3 + j) % 4 else .36)
+    cr.rectangle(-W, y - 330 * u, 3 * W, 34 * u); vol(cr, (120, 60, 190), 8, som=0)
+    mx, my = W * .64, y - 660 * u; elipse(cr, mx, my, 214 * u, 250 * u); vol(cr, (255, 200, 50), 11); elipse(cr, mx, my, 180 * u, 216 * u); vol(cr, (150, 220, 255), 8, som=.15)
+    for q in (-60, 10): linea(cr, [(mx + (q - 60) * u, my + 60 * u), (mx + (q + 50) * u, my - 90 * u)], 20 * u, BLANCO, .55)
+    for i in range(7): a = TAU * (.56 + i * .063); elipse(cr, mx + math.cos(a) * 214 * u, my + math.sin(a) * 250 * u, 20 * u, 20 * u); vol(cr, (255, 250, 200), 6)
+    vx, vy = W * .16, y - 900 * u; caja(cr, vx - 120 * u, vy, 240 * u, 250 * u, 16); vol(cr, BLANCO, 10); caja(cr, vx - 94 * u, vy + 26 * u, 188 * u, 198 * u, 8); plano(cr, CIELO, 7); cr.save(); caja(cr, vx - 90 * u, vy + 30 * u, 180 * u, 190 * u, 6); cr.clip(); nube(cr, vx - 20 * u, vy + 130 * u, .5 * u); cr.restore(); linea(cr, [(vx, vy + 26 * u), (vx, vy + 224 * u)], 12, BLANCO)
+    linea(cr, [(-10, y - 500 * u), (W * .24, y - 500 * u)], 24); linea(cr, [(-10, y - 500 * u), (W * .24, y - 500 * u)], 12, METAL)
+    for x, w, c in ((W * .02, 100, (60, 200, 200)), (W * .13, 110, AMARILLO)): caja(cr, x, y - 506 * u, w * u, 260 * u, 10); vol(cr, c, 8); caja(cr, x, y - 310 * u, w * u, 22 * u, 2); plano(cr, BLANCO, 0, .7)
+    damas(cr, y, (255, 240, 246), (150, 110, 230))
+def magma(cr, y=None, semilla=41):
+    """SIMULACRO: la Tierra recién hecha: cielo rojo y morado, volcanes, ríos de lava y suelo de roca negra agrietada."""
+    y = y or H * .66; g = np.random.default_rng(semilla); grad(cr, 0, y, (60, 20, 100), (200, 50, 110), (255, 160, 70))
+    for i in range(80): r = 1.5 + 3 * g.random(); elipse(cr, g.random() * W, g.random() * y * .5, r, r); plano(cr, BLANCO, 0, .7)
+    for x, h, w in ((W * .16, 470, 330), (W * .84, 380, 300), (W * .52, 250, 260)):
+        halo(cr, x, y - h, 260, (255, 180, 60), .8); poli(cr, [(x - w, y + 40), (x - 66, y - h), (x + 66, y - h), (x + w, y + 40)]); vol(cr, (110, 50, 110), 10, d=.06)
+        suave(cr, [(x - 60, y - h - 8), (x + 60, y - h - 8), (x + 46, y - h * .6), (x + 70, y - h * .3), (x + 10, y - h * .42), (x - 20, y - h * .2), (x - 30, y - h * .6)]); vol(cr, (255, 120, 30), 8)
+        for k in range(4): elipse(cr, x + 40 * math.sin(k * 2) + 24 * k, y - h - 60 - 70 * k, 60 + 16 * k, 46 + 12 * k); vol(cr, (150, 90, 150), 7, som=.2)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (90, 46, 100), 10, som=0, brillo=False)
+    for i in range(9):
+        f = g.random(); x, yy = g.uniform(-.05, 1.05) * W, y + 50 + f * (H - y); s = 60 + 90 * f; p = [(x + (k - 2) * s, yy + g.uniform(-26, 26)) for k in range(5)]; linea(cr, p, 26 + 14 * f); linea(cr, p, 12 + 9 * f, (255, 130, 30))
+    for i in range(10): roca(cr, g.random() * W, y + 30 + g.random() * (H - y), 16 + 26 * g.random(), (130, 80, 140), i)
+def recibidor(cr, y=None, pared=(60, 180, 200)):
+    """SIMULACRO: entrada de casa: papel de rayas, perchero con abrigo, cuadro torcido, planta y felpudo. La puerta se dibuja en la escena (se abre)."""
+    y = y or H * .68; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .3), pared, cla(pared, .3))
+    for i in range(-1, int(W / 100) + 2): cr.rectangle(i * 100, -H, 46, y + H); plano(cr, BLANCO, 0, .13)
+    with en(cr, W * .2, y - 700 * u, u, -.07): caja(cr, -120, -100, 240, 200, 10); vol(cr, (255, 190, 50), 10); caja(cr, -94, -74, 188, 148, 4); plano(cr, (60, 40, 150), 6); planeta(cr, 0, 0, 40, (255, 130, 100), (255, 220, 120))
+    linea(cr, [(W * .06, y - 470 * u), (W * .34, y - 470 * u)], 34); linea(cr, [(W * .06, y - 470 * u), (W * .34, y - 470 * u)], 20, MADERA)
+    for x, c in ((W * .11, (255, 90, 110)), (W * .27, (150, 100, 230))): suave(cr, [(x - 30, y - 470 * u), (x + 30, y - 470 * u), (x + 66, y - 180 * u), (x, y - 160 * u), (x - 66, y - 180 * u)]); vol(cr, c, 9)
+    cr.rectangle(-W, y - 40 * u, 3 * W, 42 * u); vol(cr, BLANCO, 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (216, 130, 80), 9, som=0, brillo=False)
+    for i in range(-9, 10): linea(cr, [(W / 2 + i * 130, y + 4), (W / 2 + i * 330, H * 1.2)], 6, osc((216, 130, 80), .4), .8)
+    elipse(cr, W * .56, y + 170 * u, 380 * u, 80 * u); vol(cr, (240, 80, 120), 9, d=.04); elipse(cr, W * .56, y + 170 * u, 320 * u, 60 * u); col(cr, AMARILLO); cr.set_line_width(9); cr.stroke()
