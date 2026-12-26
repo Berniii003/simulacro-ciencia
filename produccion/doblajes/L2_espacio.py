@@ -123,7 +123,7 @@ LA = {
  28: "Y funciona bastante bien. Pero hay un músculo al que no puedes engañar con unas bandas.",
  33: "A muchos astronautas también les cambian los ojos: se cree que el líquido aprieta por detrás y aplasta un poco el globo. Y muchos necesitan lentes más fuertes para leer.",
  37: "En la punta de tus cromosomas hay unas tapitas, como el plástico del final de una agujeta. Se llaman telómeros.",
- 42: "Y ya que estamos, una noticia falsa. Se publicó que el siete por ciento de su ADN había cambiado, y que ya no eran gemelos.",
+ 42: "Y una noticia falsa. Se publicó que el siete por ciento de su ADN había cambiado, y que ya no eran gemelos.",
  49: "Llegas a casa, cruzas la puerta y te echas a la piscina con el traje puesto. Eso hizo él. Piensas: ya está, lo logré.",
  50: "Luego agarras un balón. Tiras a la canasta. Fallas. Tiras otra vez. Fallas todas.",
  58: "Y pensó algo tremendo: que en otra situación iría a emergencias. Pero ¿qué les dices? Hola, vengo del espacio.",
