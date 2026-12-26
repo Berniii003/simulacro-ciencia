@@ -1950,3 +1950,32 @@ Departamento de Justicia (2026): https://www.justice.gov/usao-sdny/pr/perpetrato
 
 #historia #robos #shorts""",
 )
+
+# ---------- SHORT Y15 · guardar un trozo de estrella de neutrones en la nevera ----------
+NEVERA = dict(
+    name="Y15_nevera", speed=1.0,
+    lines=[
+        ("nevera", "¿Y si guardaras un trozo de estrella de neutrones en la nevera?"),
+        ("terron", "Es como un terrón de azúcar, y pesa mil millones de toneladas."),
+        ("etiqueta", "Y en la etiqueta pone: caduca en diez minutos."),
+        ("crecer", "Olvídate del peso. Lo grave es que quiere crecer."),
+        ("aplasta", "En su estrella, la gravedad lo aplasta. Aquí, nadie."),
+        ("congela", "¿Y si lo congelas? Da igual."),
+        ("cero", "No empuja por calor, sino por estar apretujado."),
+        ("olla", "¿Una olla a presión? Ni se entera."),
+        ("mar", "¿El fondo del mar? Mil veces la presión del aire."),
+        ("nucleo", "¿El centro de la Tierra? Más de tres millones de veces."),
+        ("sol", "¿El centro del Sol? Más de doscientos mil millones."),
+        ("corto", "Y aún te falta: cien mil billones de veces más."),
+        ("puerta", "Tu vecino y tú os apoyáis en la puerta."),
+        ("revienta", "Y revienta. Lo de los dinosaurios fue un petardo."),
+        ("sueltos", "¿Y la etiqueta? Los neutrones sueltos caducan."),
+        ("mitad", "En unos diez minutos, la mitad se ha deshecho."),
+        ("tuyos", "Los de tu cuerpo no: los sujeta el núcleo de tus átomos."),
+        ("guardar", "Solo cabe en un sitio: otra estrella de neutrones."),
+        ("final", "Así que devuélvelo… y cierra, que se va el frío."),
+    ],
+    titles_yt="¿Y si guardaras una estrella de neutrones en la NEVERA? 🧊 #shorts",
+    text_tt="¿Y si guardaras un trozo de estrella de neutrones en la nevera? 🧊💥 Caduca en diez minutos. #ciencia #espacio #estrelladeneutrones #fisica #parati",
+    tags=["estrella de neutrones", "neutrones", "y si", "que pasaria si", "nevera", "presion", "fisica", "espacio", "astronomia", "ciencia", "simulacro"],
+)

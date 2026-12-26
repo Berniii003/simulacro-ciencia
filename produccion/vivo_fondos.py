@@ -915,3 +915,47 @@ def cerco_romano(cr, y=None, alto=300, torres=(.12, .88), c=(196, 180, 170)):
 def orilla_duero(cr, y=None, noche=True):
     """El Duero de noche entre dos torres romanas; el agua va aparte con oleaje()."""
     y = y or H * .5; meseta(cr, y, "noche" if noche else "dia", 0, 53); cerco_romano(cr, y, 150, (.13, .87), (120, 112, 160) if noche else (196, 180, 170))
+
+# ---------- SIMULACRO: la estrella en la nevera (Y15) ----------
+def cocina_menta(cr, y=None, pared=(40, 190, 170)):
+    """SIMULACRO: cocina menta con zócalo de azulejo en espiga, campana extractora, fogones y ventana redonda. Deja libre la derecha para la nevera."""
+    y = y or H * .68; grad(cr, 0, y, osc(pared, .3), pared, cla(pared, .35))
+    for i in range(-2, 16):
+        for j in range(12): cr.save(); cr.translate(i * 100, y - 60 - j * 100); cr.rotate(TAU / 8 * (1 if (i + j) % 2 else -1)); caja(cr, -58, -18, 116, 36, 6); plano(cr, BLANCO, 0, .11); cr.restore()
+    elipse(cr, 250, y - 700, 150, 150); vol(cr, (255, 236, 214), 11); elipse(cr, 250, y - 700, 118, 118); vol(cr, (255, 190, 110), 8, brillo=False); cr.save(); elipse(cr, 250, y - 700, 114, 114); cr.clip(); elipse(cr, 290, y - 730, 44, 44); plano(cr, (255, 246, 170)); nube(cr, 200, y - 670, .5); suave(cr, [(90, y - 560), (170, y - 640), (250, y - 610), (340, y - 660), (420, y - 560)]); plano(cr, (236, 90, 120)); cr.restore(); linea(cr, [(250, y - 818), (250, y - 582)], 12, (255, 236, 214))
+    caja(cr, -W, y - 250, W + 610, 250, 10); vol(cr, (255, 140, 80), 10); caja(cr, -W, y - 284, W + 630, 42, 10); vol(cr, (252, 244, 230), 8)
+    for i in range(3): caja(cr, 20 + i * 196, y - 212, 172, 176, 12); vol(cr, (255, 164, 100), 6); caja(cr, 76 + i * 196, y - 190, 60, 14, 7); vol(cr, BLANCO, 4)
+    for i, c in enumerate(((255, 90, 120), (255, 206, 60), (120, 90, 220))): caja(cr, 60 + i * 74, y - 366, 56, 84, 12); vol(cr, c, 7); caja(cr, 56 + i * 74, y - 384, 64, 24, 8); vol(cr, MADERA, 5)
+    caja(cr, 396, y - 330, 150, 48, 10); vol(cr, METAL, 7); linea(cr, [(546, y - 306), (640, y - 312)], 24); linea(cr, [(546, y - 306), (640, y - 312)], 12, (60, 50, 80))
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (250, 214, 160), 9, som=0, brillo=False); damas(cr, y, (255, 236, 200), (120, 200, 190))
+def huevo(cr, x, y, r=46, c=(255, 226, 190)): cr.move_to(x, y - r * 1.35); cr.curve_to(x + r * .9, y - r * 1.2, x + r * 1.25, y + r, x, y + r); cr.curve_to(x - r * 1.25, y + r, x - r * .9, y - r * 1.2, x, y - r * 1.35); cr.close_path(); vol(cr, c, 7)
+def balda(cr, y): caja(cr, -200, y, 1480, 40, 8); vol(cr, (190, 236, 255), 8); caja(cr, -200, y + 6, 1480, 10, 4); plano(cr, BLANCO, 0, .8)
+def dentro_nevera(cr, y=1240):
+    """Interior de una nevera a tamaño gigante: luz fría, baldas de cristal, leche, queso, lechuga y botes. Balda principal en y."""
+    grad(cr, 0, H, (150, 226, 255), (214, 246, 255), (120, 190, 250)); [(cr.rectangle(-W, k, 3 * W, 9), plano(cr, (90, 160, 230), 0, .35)) for k in range(-200, 2200, 120)]
+    halo(cr, 540, 120, 700, (255, 250, 200), .8); caja(cr, 380, 60, 320, 70, 30); vol(cr, (255, 250, 210), 9)
+    yy = y - 560; caja(cr, 100, yy - 260, 170, 260, 14); vol(cr, (60, 140, 250), 10); poli(cr, [(100, yy - 250), (130, yy - 330), (240, yy - 330), (270, yy - 250)]); vol(cr, BLANCO, 9); texto(cr, "LECHE", 185, yy - 130, 44, "simulacro", BLANCO, maxw=140)
+    [(elipse(cr, 390 + 64 * math.cos(a), yy - 90 + 50 * math.sin(a), 74, 62), vol(cr, c, 8)) for a, c in ((3.4, (90, 200, 80)), (5.6, (70, 180, 70)), (1.6, (140, 230, 110)))]
+    poli(cr, [(760, yy), (1040, yy), (1040, yy - 150)]); vol(cr, (255, 200, 60), 10); [(elipse(cr, a, b, 17, 15), vol(cr, (226, 150, 30), 5, som=0)) for a, b in ((930, yy - 30), (1000, yy - 70), (985, yy - 24))]
+    caja(cr, 540, yy - 150, 120, 150, 18); vol(cr, (230, 50, 90), 9); caja(cr, 532, yy - 184, 136, 44, 10); vol(cr, (255, 240, 220), 8); balda(cr, yy); balda(cr, y)
+    caja(cr, -100, y + 210, 1280, 500, 30); vol(cr, (130, 190, 246), 12); caja(cr, 380, y + 250, 320, 40, 20); vol(cr, BLANCO, 8)
+def congelador(cr, y=1260):
+    """Congelador: cueva de hielo azul con carámbanos, guisantes, un polo y escarcha."""
+    g = np.random.default_rng(77); grad(cr, 0, H, (40, 80, 200), (90, 170, 250), (200, 240, 255))
+    for i in range(14): x = i * 90 - 60; h = 160 + 260 * g.random(); poli(cr, [(x - 60, -300), (x + 60, -300), (x + 8, h), (x - 8, h)]); vol(cr, (190, 236, 255), 8)
+    for i in range(9): x = i * 140 - 40; h = 150 + 170 * g.random(); poli(cr, [(x - 110, y + 20), (x - 30, y - h), (x + 50, y - h * .7), (x + 110, y + 20)]); vol(cr, mez((110, 190, 255), (180, 130, 255), g.random()), 9)
+    caja(cr, 770, y - 330, 250, 300, 24); vol(cr, (70, 190, 90), 10); [(elipse(cr, 820 + 50 * (i % 4), y - 120 + 44 * (i // 4), 24, 24), vol(cr, (150, 240, 90), 5)) for i in range(8)]; texto(cr, "GUISANTES", 895, y - 240, 50, "simulacro", BLANCO, maxw=220)
+    suave(cr, [(-W, 2 * H), (-300, y), (200, y - 20), (540, y + 20), (900, y - 14), (1400, y + 10), (2 * W, 2 * H)]); vol(cr, (232, 248, 255), 11, d=.02)
+    for i in range(70): r = 3 + 8 * g.random(); elipse(cr, g.random() * W, g.random() * H, r, r); plano(cr, BLANCO, 0, .8)
+def centro_tierra(cr):
+    """El centro de la Tierra: capas concéntricas al rojo, con la bola del núcleo interno abajo."""
+    grad(cr, 0, H, (110, 20, 70), (200, 40, 60), (255, 120, 40)); g = np.random.default_rng(79)
+    for r, c in ((1500, (170, 36, 70)), (1240, (222, 66, 50)), (980, (255, 120, 40)), (720, (255, 176, 60))): elipse(cr, 540, 1900, r, r); vol(cr, c, 12, d=.02, som=.15)
+    for i in range(34): a = -g.uniform(.2, 2.94); r = g.uniform(760, 1450); b = 14 + 26 * g.random(); elipse(cr, 540 + math.cos(a) * r, 1900 + math.sin(a) * r, b, b * .8); vol(cr, (255, 214, 100), 5, som=0)
+    halo(cr, 540, 1900, 900, (255, 240, 150), .8); elipse(cr, 540, 1900, 580, 580); vol(cr, (255, 232, 130), 13, d=.05)
+def centro_sol(cr):
+    """El centro del Sol: burbujas de plasma amarillas y naranjas, sin un solo hueco."""
+    g = np.random.default_rng(80); grad(cr, 0, H, (255, 90, 40), (255, 170, 40), (255, 110, 40))
+    P = [(g.uniform(-100, 1180), g.uniform(-150, 2050), g.uniform(60, 190)) for _ in range(90)]
+    for x, y, r in sorted(P, key=lambda q: -q[2]): elipse(cr, x, y, r, r * .9); vol(cr, ((255, 206, 60), (255, 150, 40), (255, 236, 130), (255, 120, 50))[int(x) % 4], 8, d=.08)
+    halo(cr, 540, 960, 900, (255, 250, 190), .75)

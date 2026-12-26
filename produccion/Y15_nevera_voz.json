@@ -1,0 +1,119 @@
+{
+ "duration": 60.97031746031746,
+ "cues": [
+  {
+   "scene": "nevera",
+   "text": "¿Y si guardaras un trozo de estrella de neutrones en la nevera?",
+   "start": 0.174,
+   "end": 3.241
+  },
+  {
+   "scene": "terron",
+   "text": "Es como un terrón de azúcar, y pesa mil millones de toneladas.",
+   "start": 3.621,
+   "end": 6.836
+  },
+  {
+   "scene": "etiqueta",
+   "text": "Y en la etiqueta pone: caduca en diez minutos.",
+   "start": 7.492,
+   "end": 10.386
+  },
+  {
+   "scene": "crecer",
+   "text": "Olvídate del peso. Lo grave es que quiere crecer.",
+   "start": 10.919,
+   "end": 13.93
+  },
+  {
+   "scene": "aplasta",
+   "text": "En su estrella, la gravedad lo aplasta. Aquí, nadie.",
+   "start": 14.331,
+   "end": 17.574
+  },
+  {
+   "scene": "congela",
+   "text": "¿Y si lo congelas? Da igual.",
+   "start": 17.95,
+   "end": 19.506
+  },
+  {
+   "scene": "cero",
+   "text": "No empuja por calor, sino por estar apretujado.",
+   "start": 19.912,
+   "end": 22.429
+  },
+  {
+   "scene": "olla",
+   "text": "¿Una olla a presión? Ni se entera.",
+   "start": 22.793,
+   "end": 24.764
+  },
+  {
+   "scene": "mar",
+   "text": "¿El fondo del mar? Mil veces la presión del aire.",
+   "start": 25.117,
+   "end": 27.595
+  },
+  {
+   "scene": "nucleo",
+   "text": "¿El centro de la Tierra? Más de tres millones de veces.",
+   "start": 28.046,
+   "end": 31.548
+  },
+  {
+   "scene": "sol",
+   "text": "¿El centro del Sol? Más de doscientos mil millones.",
+   "start": 32.081,
+   "end": 35.306
+  },
+  {
+   "scene": "corto",
+   "text": "Y aún te falta: cien mil billones de veces más.",
+   "start": 35.754,
+   "end": 38.237
+  },
+  {
+   "scene": "puerta",
+   "text": "Tu vecino y tú os apoyáis en la puerta.",
+   "start": 38.624,
+   "end": 40.612
+  },
+  {
+   "scene": "revienta",
+   "text": "Y revienta. Lo de los dinosaurios fue un petardo.",
+   "start": 41.044,
+   "end": 43.719
+  },
+  {
+   "scene": "sueltos",
+   "text": "¿Y la etiqueta? Los neutrones sueltos caducan.",
+   "start": 44.243,
+   "end": 46.809
+  },
+  {
+   "scene": "mitad",
+   "text": "En unos diez minutos, la mitad se ha deshecho.",
+   "start": 47.17,
+   "end": 49.61
+  },
+  {
+   "scene": "tuyos",
+   "text": "Los de tu cuerpo no: los sujeta el núcleo de tus átomos.",
+   "start": 50.097,
+   "end": 52.945
+  },
+  {
+   "scene": "guardar",
+   "text": "Solo cabe en un sitio: otra estrella de neutrones.",
+   "start": 53.642,
+   "end": 56.274
+  },
+  {
+   "scene": "final",
+   "text": "Así que devuélvelo… y cierra, que se va el frío.",
+   "start": 56.85,
+   "end": 59.93
+  }
+ ]
+}
