@@ -1,0 +1,107 @@
+{
+ "duration": 63.98931972789116,
+ "cues": [
+  {
+   "scene": "casco",
+   "text": "¿Qué le pasa a tu cuerpo si te quitas el casco en el espacio?",
+   "start": 0.171,
+   "end": 2.965
+  },
+  {
+   "scene": "saliva",
+   "text": "Te burbujea la lengua. Es tu saliva: hierve sin estar caliente.",
+   "start": 3.365,
+   "end": 7.553
+  },
+  {
+   "scene": "altura",
+   "text": "Y no hace falta irse tan lejos. Basta con subir diecinueve kilómetros.",
+   "start": 7.953,
+   "end": 12.325
+  },
+  {
+   "scene": "altura",
+   "text": "Menos que una media maratón. Pero hacia arriba.",
+   "start": 12.688,
+   "end": 15.868
+  },
+  {
+   "scene": "tapa",
+   "text": "Allí casi no hay aire que apriete el agua. Y hierve a la temperatura de tu boca.",
+   "start": 16.268,
+   "end": 20.128
+  },
+  {
+   "scene": "sangre",
+   "text": "¿Y tu sangre? Tus vasos la mantienen a presión.",
+   "start": 20.528,
+   "end": 23.772
+  },
+  {
+   "scene": "pulmon",
+   "text": "Pero tus pulmones empiezan a trabajar al revés.",
+   "start": 24.171,
+   "end": 26.041
+  },
+  {
+   "scene": "robo",
+   "text": "En vez de darle oxígeno a la sangre… se lo quitan.",
+   "start": 26.436,
+   "end": 29.638
+  },
+  {
+   "scene": "viaje",
+   "text": "Esa sangre vacía llega a tu cerebro en unos diez segundos. Y te apagas.",
+   "start": 30.038,
+   "end": 33.963
+  },
+  {
+   "scene": "hincha",
+   "text": "Mientras tanto, te hinchas. ¿Hasta explotar?",
+   "start": 34.363,
+   "end": 37.568
+  },
+  {
+   "scene": "globo",
+   "text": "Pregúntaselo a Joe Kittinger. En mil novecientos sesenta subió en globo a treinta y un kilómetros.",
+   "start": 37.968,
+   "end": 42.907
+  },
+  {
+   "scene": "guante",
+   "text": "A medio camino, le falló un guante.",
+   "start": 43.307,
+   "end": 44.826
+  },
+  {
+   "scene": "mano",
+   "text": "Su mano se hinchó hasta el doble. Y se calló, para que no lo bajaran.",
+   "start": 45.226,
+   "end": 48.628
+  },
+  {
+   "scene": "salto",
+   "text": "Llegó arriba. Y saltó.",
+   "start": 48.933,
+   "end": 50.175
+  },
+  {
+   "scene": "normal",
+   "text": "Tres horas después de aterrizar, su mano volvía a ser normal.",
+   "start": 50.524,
+   "end": 53.762
+  },
+  {
+   "scene": "piel",
+   "text": "Porque tu piel es un traje muy duro: se estira, pero no revienta.",
+   "start": 54.159,
+   "end": 57.857
+  },
+  {
+   "scene": "final",
+   "text": "Así que no explotas. Te apagan tus propios pulmones. Y a él solo le falló un guante…",
+   "start": 58.207,
+   "end": 63.183
+  }
+ ]
+}

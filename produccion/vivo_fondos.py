@@ -959,3 +959,22 @@ def centro_sol(cr):
     P = [(g.uniform(-100, 1180), g.uniform(-150, 2050), g.uniform(60, 190)) for _ in range(90)]
     for x, y, r in sorted(P, key=lambda q: -q[2]): elipse(cr, x, y, r, r * .9); vol(cr, ((255, 206, 60), (255, 150, 40), (255, 236, 130), (255, 120, 50))[int(x) % 4], 8, d=.08)
     halo(cr, 540, 960, 900, (255, 250, 190), .75)
+def orbita(cr, y=None, semilla=61):
+    """CUERPO EN JAQUE: el espacio visto desde la órbita: azul tinta con estrellas, sol coral y la Tierra enorme y curva abajo, con nubes y halo. y = borde de la Tierra."""
+    y = y or H * .7; g = np.random.default_rng(semilla); grad(cr, 0, H, (8, 22, 92), (20, 60, 170), (40, 150, 220))
+    for i in range(5): halo(cr, g.random() * W, g.random() * y * .8, 260 + 300 * g.random(), ((40, 190, 220), (255, 120, 120), (80, 110, 255))[i % 3], .3)
+    for i in range(170): r = 1.5 + 6 * g.random() ** 4; elipse(cr, g.uniform(-.1, 1.1) * W, g.uniform(-.1, 1) * y, r, r); plano(cr, (255, 250, 220), 0, .5 + .5 * g.random())
+    halo(cr, W * .86, H * .15, 420, (255, 170, 110), .9); elipse(cr, W * .86, H * .15, 92, 92); vol(cr, (255, 150, 90), 9); R = W * 1.5; cy = y + R
+    for k, a in ((90, .18), (54, .28), (24, .5)): elipse(cr, W / 2, cy, R + k, R + k); plano(cr, (150, 236, 255), 0, a)
+    elipse(cr, W / 2, cy, R, R); vol(cr, (30, 130, 226), 10, d=.02); cr.save(); elipse(cr, W / 2, cy, R - 5, R - 5); cr.clip()
+    for x, yy, e in ((W * .14, y + 250, 1.0), (W * .74, y + 190, 1.25), (W * .45, y + 480, 1.3)): suave(cr, [(x + math.cos(TAU * i / 12) * 210 * e * g.uniform(.6, 1.15), yy + math.sin(TAU * i / 12) * 84 * e * g.uniform(.6, 1.2)) for i in range(12)]); vol(cr, (70, 196, 110), 8, som=.25)
+    for i in range(11): x, yy = g.uniform(0, 1) * W, y + 70 + 480 * g.random(); suave(cr, [(x - 130, yy), (x - 50, yy - 26), (x + 60, yy - 16), (x + 150, yy + 4), (x + 30, yy + 18)]); plano(cr, BLANCO, 0, .8)
+    cr.restore()
+def estratosfera(cr, y=None, semilla=62):
+    """CUERPO EN JAQUE: a 31 km de altura: arriba casi negro azulado con estrellas, una franja turquesa brillante, horizonte curvo y desierto con nubes muy abajo."""
+    y = y or H * .72; g = np.random.default_rng(semilla); grad(cr, 0, y + 40, (10, 14, 70), (16, 50, 160), (40, 150, 235), (190, 244, 255))
+    for i in range(110): r = 1.5 + 4 * g.random() ** 3; elipse(cr, g.uniform(-.1, 1.1) * W, g.random() * y * .5, r, r); plano(cr, BLANCO, 0, .85)
+    halo(cr, W * .14, H * .16, 380, (255, 240, 190), .9); elipse(cr, W * .14, H * .16, 74, 74); plano(cr, (255, 252, 226)); R = W * 2.2; elipse(cr, W / 2, y + R, R, R); vol(cr, (236, 164, 96), 9, d=.015); cr.save(); elipse(cr, W / 2, y + R, R - 5, R - 5); cr.clip()
+    for i in range(9): x, yy = g.uniform(-.1, 1.1) * W, y + 60 + 520 * g.random(); suave(cr, [(x - 220, yy), (x - 60, yy - 34), (x + 110, yy - 20), (x + 240, yy + 10), (x + 20, yy + 30)]); plano(cr, ((214, 128, 74), (250, 196, 130))[i % 2], 0, .8)
+    cr.restore()
+    for i in range(12): nube(cr, g.uniform(-.05, 1.05) * W, y + 60 + 440 * g.random(), .5 + .8 * g.random(), (250, 252, 255))

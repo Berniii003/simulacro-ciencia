@@ -1978,4 +1978,32 @@ NEVERA = dict(
     titles_yt="¿Y si guardaras una estrella de neutrones en la NEVERA? 🧊 #shorts",
     text_tt="¿Y si guardaras un trozo de estrella de neutrones en la nevera? 🧊💥 Caduca en diez minutos. #ciencia #espacio #estrelladeneutrones #fisica #parati",
     tags=["estrella de neutrones", "neutrones", "y si", "que pasaria si", "nevera", "presion", "fisica", "espacio", "astronomia", "ciencia", "simulacro"],
+
+CASCO = dict(   # CUERPO EN JAQUE · Short C10 · arranque: la pregunta (C9 igual, C8 escena) · estructura: por qué hierve → pulmones al revés → prueba real de un guante roto · desenlace: la mano se recupera
+    # Autoexamen: gancho 5 · bucle 5 (¿explotas?) · escalada 4 · nada nuevo > 8 s: no · pago 5 (respirar es lo que te apaga) · enlace con el principio 5
+    # Ángulo distinto del Short Y7 de SIMULACRO (casco en la Luna, accidente de 1966): aquí mandan los 19 km, los pulmones y la mano de Kittinger
+    name="C10_casco",
+    speed=1.0,
+    hook="¿QUÉ LE PASA A TU CUERPO SI TE QUITAS EL CASCO EN EL ESPACIO?",
+    lines=[
+        ("casco", "¿Qué le pasa a tu cuerpo si te quitas el casco en el espacio?"),
+        ("saliva", "Te burbujea la lengua. Es tu saliva: hierve sin estar caliente."),
+        ("altura", "Y no hace falta irse tan lejos. Basta con subir diecinueve kilómetros."),
+        ("altura", "Menos que una media maratón. Pero hacia arriba."),
+        ("tapa", "Allí casi no hay aire que apriete el agua. Y hierve a la temperatura de tu boca."),
+        ("sangre", "¿Y tu sangre? Tus vasos la mantienen a presión."),
+        ("pulmon", "Pero tus pulmones empiezan a trabajar al revés."),
+        ("robo", "En vez de darle oxígeno a la sangre… se lo quitan."),
+        ("viaje", "Esa sangre vacía llega a tu cerebro en unos diez segundos. Y te apagas."),
+        ("hincha", "Mientras tanto, te hinchas. ¿Hasta explotar?"),
+        ("globo", "Pregúntaselo a Joe Kittinger. En mil novecientos sesenta subió en globo a treinta y un kilómetros."),
+        ("guante", "A medio camino, le falló un guante."),
+        ("mano", "Su mano se hinchó hasta el doble. Y se calló, para que no lo bajaran."),
+        ("salto", "Llegó arriba. Y saltó."),
+        ("normal", "Tres horas después de aterrizar, su mano volvía a ser normal."),
+        ("piel", "Porque tu piel es un traje muy duro: se estira, pero no revienta."),
+        ("final", "Así que no explotas. Te apagan tus propios pulmones. Y a él solo le falló un guante…"),
+    ],
+    titles_yt="¿Qué le pasa a tu cuerpo si te quitas el casco en el espacio? 🧑‍🚀 #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si te quitas el casco en el espacio? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
 )
