@@ -1,0 +1,479 @@
+{
+ "duration": 501.1085941043084,
+ "cues": [
+  {
+   "scene": "silla",
+   "text": "Te sientas. Y la silla te quema.",
+   "start": 0.175,
+   "end": 1.904
+  },
+  {
+   "scene": "silla",
+   "text": "No está caliente. Es que tu piel lleva casi un año sin apoyarse en nada.",
+   "start": 2.748,
+   "end": 6.399
+  },
+  {
+   "scene": "alto",
+   "text": "Mides casi cuatro centímetros más que cuando te fuiste. Y en dos días, tus piernas se hincharán tanto que pensarás en ir a urgencias.",
+   "start": 6.776,
+   "end": 14.158
+  },
+  {
+   "scene": "alto",
+   "text": "Esto le pasó de verdad a un hombre: Scott Kelly. Trescientos cuarenta días seguidos en el espacio.",
+   "start": 14.531,
+   "end": 20.48
+  },
+  {
+   "scene": "gemelo",
+   "text": "¿Y cómo sabemos qué le hizo el espacio, y no la edad? Porque en la Tierra se quedó una copia suya: Mark, su hermano gemelo.",
+   "start": 20.811,
+   "end": 28.058
+  },
+  {
+   "scene": "gemelo",
+   "text": "Los midieron a los dos. Y algo dentro de Scott pareció hacerse más joven que su hermano.",
+   "start": 28.411,
+   "end": 33.459
+  },
+  {
+   "scene": "gemelo",
+   "text": "Pero lo más duro no fue irse. Fue volver. Y para entenderlo, hoy el cuerpo de Scott es el tuyo.",
+   "start": 33.564,
+   "end": 39.762
+  },
+  {
+   "scene": "despegue",
+   "text": "Día uno. Veintisiete de marzo de dos mil quince. Despegas, y a los pocos minutos todo flota. También tu estómago.",
+   "start": 40.132,
+   "end": 47.751
+  },
+  {
+   "scene": "mareo",
+   "text": "Dentro del oído llevas un nivel, como el de los albañiles. Te dice dónde está el suelo.",
+   "start": 47.825,
+   "end": 52.781
+  },
+  {
+   "scene": "mareo",
+   "text": "Aquí no hay suelo. Tus ojos dicen una cosa, tu oído dice otra, y tu cerebro llega a una conclusión: vomitar.",
+   "start": 53.141,
+   "end": 60.495
+  },
+  {
+   "scene": "mareo",
+   "text": "Según la NASA, en los primeros días le pasa hasta a siete de cada diez astronautas.",
+   "start": 60.901,
+   "end": 65.573
+  },
+  {
+   "scene": "cara",
+   "text": "Luego te miras al espejo. Tienes la cara hinchada como un globo, y las piernas finas como las de un pollo.",
+   "start": 65.901,
+   "end": 71.674
+  },
+  {
+   "scene": "cara",
+   "text": "En la Tierra, la gravedad tira de tu sangre hacia los pies. Aquí nadie tira. Y todo se te sube a la cabeza.",
+   "start": 71.925,
+   "end": 77.986
+  },
+  {
+   "scene": "pis",
+   "text": "Tu cuerpo cree que le sobra agua. Así que recorta: en un par de días, llevas alrededor de un quince por ciento menos de líquido en las venas.",
+   "start": 78.341,
+   "end": 85.533
+  },
+  {
+   "scene": "aire",
+   "text": "Y el aire tampoco ayuda. Dentro de la estación hay entre diez y treinta veces más dióxido de carbono que en tu calle.",
+   "start": 85.901,
+   "end": 92.521
+  },
+  {
+   "scene": "aire",
+   "text": "Te pican los ojos. Kelly acabó adivinando el nivel sin mirar el aparato. Su cabeza era el aparato.",
+   "start": 92.92,
+   "end": 98.856
+  },
+  {
+   "scene": "aire",
+   "text": "Aun así, a las pocas semanas te acostumbras. Y justo entonces, algo se para dentro de tu cuello.",
+   "start": 99.222,
+   "end": 105.732
+  },
+  {
+   "scene": "cuello",
+   "text": "Día cincuenta. En la Tierra, la sangre baja de tu cabeza por el cuello, como agua por una tubería. Aquí no hay abajo.",
+   "start": 105.921,
+   "end": 113.915
+  },
+  {
+   "scene": "cuello",
+   "text": "En dos mil diecinueve se publicó un estudio con once astronautas. En seis, la sangre de esa vena estaba casi quieta… o iba hacia atrás.",
+   "start": 114.31,
+   "end": 121.911
+  },
+  {
+   "scene": "coagulo",
+   "text": "Y en uno apareció un coágulo. No sentía nada. Lo vieron porque estaban haciendo el estudio.",
+   "start": 122.142,
+   "end": 126.696
+  },
+  {
+   "scene": "coagulo",
+   "text": "Le dieron tratamiento allí mismo, a cuatrocientos kilómetros del hospital más cercano. En vertical.",
+   "start": 127.06,
+   "end": 132.167
+  },
+  {
+   "scene": "coagulo",
+   "text": "Fíjate en el patrón: aquí arriba, las cosas serias no avisan.",
+   "start": 132.216,
+   "end": 136.229
+  },
+  {
+   "scene": "pies",
+   "text": "Día cien. Se te caen los pies. Bueno, los callos de los pies.",
+   "start": 136.295,
+   "end": 140.554
+  },
+  {
+   "scene": "pies",
+   "text": "Kelly contaba que sus plantas se quedaron suaves, como las de un recién nacido. No pisas nada desde hace meses.",
+   "start": 140.925,
+   "end": 146.708
+  },
+  {
+   "scene": "pies",
+   "text": "Y los callos te salen arriba, en el empeine, porque te sujetas a las barras con él. Tienes los pies del revés.",
+   "start": 146.983,
+   "end": 152.783
+  },
+  {
+   "scene": "huesos",
+   "text": "Con los huesos pasa algo parecido. Un hueso es como un músculo: si nadie lo usa, el cuerpo lo desmonta.",
+   "start": 153.14,
+   "end": 159.323
+  },
+  {
+   "scene": "huesos",
+   "text": "En las primeras estaciones se perdía en torno a un uno por ciento de hueso cada mes. Más rápido que con osteoporosis.",
+   "start": 159.774,
+   "end": 166.006
+  },
+  {
+   "scene": "gimnasio",
+   "text": "Por eso te atan a una cinta de correr con gomas. Casi dos horas de ejercicio, seis días a la semana. No es para estar en forma: es para poder volver.",
+   "start": 166.377,
+   "end": 176.323
+  },
+  {
+   "scene": "gimnasio",
+   "text": "Y funciona bastante bien. Pero hay un músculo al que no puedes engañar con unas gomas.",
+   "start": 176.689,
+   "end": 181.314
+  },
+  {
+   "scene": "encoge",
+   "text": "Medio año. Tu corazón se está encogiendo.",
+   "start": 181.687,
+   "end": 184.029
+  },
+  {
+   "scene": "encoge",
+   "text": "En casa, trabaja cuesta arriba: sube la sangre desde tus pies hasta tu cabeza. Aquí todo es cuesta abajo.",
+   "start": 184.4,
+   "end": 192.537
+  },
+  {
+   "scene": "encoge",
+   "text": "Al terminar la misión, la parte que más bombea del corazón de Kelly había perdido más de una cuarta parte de su masa.",
+   "start": 192.836,
+   "end": 198.793
+  },
+  {
+   "scene": "medida",
+   "text": "Suena a desastre. Pero los médicos que lo midieron dicen que seguía funcionando bien. No estaba roto: se había hecho un corazón a medida del espacio.",
+   "start": 199.075,
+   "end": 208.493
+  },
+  {
+   "scene": "vista",
+   "text": "A muchos astronautas también les cambian los ojos: se cree que el líquido aprieta por detrás y aplasta un poco el globo. Y muchos necesitan gafas más fuertes para leer.",
+   "start": 208.816,
+   "end": 217.682
+  },
+  {
+   "scene": "radiacion",
+   "text": "Y mientras duermes, te atraviesa radiación. En todo el viaje, Kelly recibió unos ciento cuarenta y seis milisieverts.",
+   "start": 218.032,
+   "end": 225.639
+  },
+  {
+   "scene": "radiacion",
+   "text": "Hicimos la cuenta: la que recibe una persona normal en la Tierra, de forma natural… en sesenta años.",
+   "start": 226.15,
+   "end": 232.079
+  },
+  {
+   "scene": "radiacion",
+   "text": "Con todo esto, los científicos esperaban una cosa: que Scott envejeciera más deprisa que Mark. Y miraron dentro de sus células.",
+   "start": 232.466,
+   "end": 239.631
+  },
+  {
+   "scene": "telomeros",
+   "text": "En la punta de tus cromosomas hay unos capuchones, como el plástico del final de un cordón. Se llaman telómeros.",
+   "start": 239.946,
+   "end": 245.585
+  },
+  {
+   "scene": "telomeros",
+   "text": "Con los años se van gastando. Son una de las marcas de la edad.",
+   "start": 245.692,
+   "end": 249.11
+  },
+  {
+   "scene": "joven",
+   "text": "Esperaban encontrar los de Scott más cortos. Y se habían alargado. Alrededor de un catorce por ciento.",
+   "start": 249.468,
+   "end": 255.306
+  },
+  {
+   "scene": "joven",
+   "text": "Los de Mark, en la Tierra, no.",
+   "start": 255.436,
+   "end": 257.407
+  },
+  {
+   "scene": "joven",
+   "text": "¿El espacio rejuvenece? Ojalá. Guarda esa pregunta, porque la respuesta llega cuando pisas el suelo.",
+   "start": 257.746,
+   "end": 264.263
+  },
+  {
+   "scene": "mito",
+   "text": "Y ya que estamos, un bulo. Se publicó que el siete por ciento de su ADN había cambiado, y que ya no eran gemelos.",
+   "start": 264.379,
+   "end": 270.367
+  },
+  {
+   "scene": "mito",
+   "text": "La NASA tuvo que aclararlo: su ADN era el mismo. Lo que cambió fue qué genes estaban encendidos y cuáles apagados.",
+   "start": 270.666,
+   "end": 279.263
+  },
+  {
+   "scene": "mito",
+   "text": "Piensa en un piano. El piano es el mismo. Lo que cambia es la canción.",
+   "start": 279.489,
+   "end": 284.696
+  },
+  {
+   "scene": "caida",
+   "text": "Día trescientos cuarenta. Has dado cinco mil cuatrocientas cuarenta vueltas a la Tierra. Y ahora caes sobre Kazajistán.",
+   "start": 285.026,
+   "end": 291.975
+  },
+  {
+   "scene": "caida",
+   "text": "Golpe. Silencio. Y de pronto, tu propia cabeza pesa.",
+   "start": 292.035,
+   "end": 296.244
+  },
+  {
+   "scene": "regla",
+   "text": "Te miden. Sin gravedad, tu columna se ha estirado como un muelle. Mucha prensa dijo cinco centímetros; la NASA habló de casi cuatro.",
+   "start": 296.611,
+   "end": 306.639
+  },
+  {
+   "scene": "regla",
+   "text": "Nos quedamos con la NASA, que es quien tenía el metro. Y te duran poco: en un día o así, vuelves a tu altura.",
+   "start": 306.965,
+   "end": 312.732
+  },
+  {
+   "scene": "piscina",
+   "text": "Llegas a casa, cruzas la puerta y te tiras a la piscina con el traje puesto. Eso hizo él. Piensas: ya está, lo he conseguido.",
+   "start": 313.092,
+   "end": 320.526
+  },
+  {
+   "scene": "canasta",
+   "text": "Luego coges un balón. Tiras a canasta. Fallas. Tiras otra vez. Fallas todas.",
+   "start": 320.562,
+   "end": 325.767
+  },
+  {
+   "scene": "canasta",
+   "text": "Tu cerebro lleva un año viviendo en un sitio donde las cosas no caen. Ahora calcula mal.",
+   "start": 326.172,
+   "end": 330.533
+  },
+  {
+   "scene": "canasta",
+   "text": "Y esto, por raro que parezca, es el rato bueno.",
+   "start": 330.987,
+   "end": 333.597
+  },
+  {
+   "scene": "cena",
+   "text": "Cuarenta y ocho horas después. Estás cenando con tu familia y quieres irte a la cama. Tienes que levantarte de la silla.",
+   "start": 333.952,
+   "end": 340.769
+  },
+  {
+   "scene": "cena",
+   "text": "Kelly lo cuenta en su libro. Le dolía todo. Cada articulación, cada músculo, peleando contra la gravedad.",
+   "start": 341.442,
+   "end": 347.719
+  },
+  {
+   "scene": "piernas",
+   "text": "Y al ponerse de pie, notó cómo la sangre le caía a las piernas. Cómo se hinchaban.",
+   "start": 348.11,
+   "end": 352.131
+  },
+  {
+   "scene": "piernas",
+   "text": "Con lo fácil que era antes: tus venas aprietan y la suben. Pero las suyas llevaban un año de vacaciones.",
+   "start": 352.723,
+   "end": 358.389
+  },
+  {
+   "scene": "sarpullido",
+   "text": "Allí donde la piel tocaba algo, le salían ronchas. En los codos, detrás de las piernas, donde se sentaba.",
+   "start": 358.783,
+   "end": 364.864
+  },
+  {
+   "scene": "urgencias",
+   "text": "Y pensó algo tremendo: que en otra situación iría a urgencias. Pero ¿qué les dices? Hola, vengo del espacio.",
+   "start": 365.52,
+   "end": 371.912
+  },
+  {
+   "scene": "urgencias",
+   "text": "Nadie allí habría visto nunca esos síntomas. Casi nadie en el mundo los había tenido.",
+   "start": 372.281,
+   "end": 376.726
+  },
+  {
+   "scene": "cenicienta",
+   "text": "¿Y los telómeros? ¿Esa juventud extra? Se fue en unas cuarenta y ocho horas.",
+   "start": 376.889,
+   "end": 381.265
+  },
+  {
+   "scene": "cenicienta",
+   "text": "Como la carroza de Cenicienta. Volvieron a su medida de siempre. Y meses después, tenía más telómeros demasiado cortos que antes de salir.",
+   "start": 381.629,
+   "end": 390.217
+  },
+  {
+   "scene": "cenicienta",
+   "text": "Por qué se alargaron, todavía no se sabe del todo. Pero no era la fuente de la eterna juventud.",
+   "start": 390.553,
+   "end": 396.95
+  },
+  {
+   "scene": "genes",
+   "text": "Seis meses después. Buenas noticias: más del noventa por ciento de los genes que habían cambiado de canción vuelven a la de siempre.",
+   "start": 397.414,
+   "end": 406.975
+  },
+  {
+   "scene": "mente",
+   "text": "Pero en las pruebas mentales, Scott era algo más lento y fallaba más que antes de irse. Y le duró hasta medio año.",
+   "start": 407.314,
+   "end": 414.314
+  },
+  {
+   "scene": "mente",
+   "text": "Aquí no se ponen de acuerdo. El estudio lo midió, y ahí está. Kelly dice que no era su cabeza: es que se encontraba fatal cuando hizo los exámenes.",
+   "start": 414.629,
+   "end": 422.048
+  },
+  {
+   "scene": "mente",
+   "text": "Con una sola persona, nadie puede asegurar quién tiene razón.",
+   "start": 422.118,
+   "end": 425.18
+  },
+  {
+   "scene": "diez",
+   "text": "Donde hay menos dudas es en los huesos. Siguieron a diecisiete astronautas durante un año, ya en casa.",
+   "start": 425.469,
+   "end": 430.416
+  },
+  {
+   "scene": "diez",
+   "text": "Nueve no habían recuperado del todo la tibia. Es como si esa pierna hubiera cumplido diez años de golpe.",
+   "start": 430.845,
+   "end": 436.133
+  },
+  {
+   "scene": "poliakov",
+   "text": "Entonces, ¿un cuerpo humano aguanta un viaje a Marte? Un médico ruso quiso comprobarlo con el suyo.",
+   "start": 436.469,
+   "end": 442.381
+  },
+  {
+   "scene": "poliakov",
+   "text": "Valeri Poliakov pasó cuatrocientos treinta y siete días seguidos en la estación Mir. Nadie ha superado ese viaje.",
+   "start": 442.5,
+   "end": 448.157
+  },
+  {
+   "scene": "anda",
+   "text": "Al aterrizar, en mil novecientos noventa y cinco, lo normal era que te sacaran en brazos. Él salió, y caminó hasta una silla.",
+   "start": 448.529,
+   "end": 456.525
+  },
+  {
+   "scene": "anda",
+   "text": "Unos pocos pasos. Pero en Marte no habrá nadie esperando con una silla.",
+   "start": 456.591,
+   "end": 460.35
+  },
+  {
+   "scene": "respuesta",
+   "text": "Y esta es la respuesta. El espacio no rompe tu cuerpo. Tu cuerpo hace algo mucho más listo: se convierte en un cuerpo de espacio.",
+   "start": 460.654,
+   "end": 468.016
+  },
+  {
+   "scene": "respuesta",
+   "text": "Suelta el hueso que no usa, encoge el corazón que le sobra, se olvida del suelo. Lo hace tan bien que el sitio peligroso pasa a ser tu casa.",
+   "start": 468.375,
+   "end": 476.713
+  },
+  {
+   "scene": "respuesta",
+   "text": "Por eso lo peor no fue el viaje. Fue la silla del comedor.",
+   "start": 476.862,
+   "end": 479.859
+  },
+  {
+   "scene": "cierre",
+   "text": "Meses después, Kelly se encontraba mucho mejor. Y dijo que a Marte iría… siempre que hubiera billete de vuelta.",
+   "start": 480.175,
+   "end": 487.355
+  },
+  {
+   "scene": "cierre",
+   "text": "Ahora ponte de pie. Eso que acabas de hacer sin pensar, tu corazón lo ha entrenado toda la vida.",
+   "start": 487.489,
+   "end": 493.183
+  },
+  {
+   "scene": "cierre",
+   "text": "En el próximo viaje de esta serie, el naufragio que te prometimos: agua por todas partes… ¿y si das un trago?",
+   "start": 493.582,
+   "end": 500.059
+  }
+ ]
+}

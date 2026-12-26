@@ -129,6 +129,17 @@ def cuerpo_extremos(cr):
     gota_t(cr, 1660, 760, 1.5, "picaro"); mano(cr, 1560, 760, TAU / 2 + .4, "señala", (90, 200, 255), 1.4, -1)
     flecha(cr, 1560, 420, 1200, 300, -.35, 54, AMARILLO)
     return "CUERPO_L1_extremos_thumb"
+def cuerpo_espacio(cr):
+    """CUERPO L2_espacio: la silla del comedor al rojo vivo, que espera al astronauta recién llegado; su gemelo Mark sabe algo."""
+    import lg_espacio as m
+    capa(cr, comedor, 800); X = 1010
+    rayos(cr, X, 640, AMARILLO, .3, 20, .1); halo(cr, X, 640, 620, (255, 110, 40), .95)
+    m.silla(cr, X - 20, 1010, 1.75, (255, 74, 44), None, 0); m.calor(cr, X + 20, 590, .4, 6, 78, (255, 150, 40))
+    ojos(cr, X, 640, 60, "picaro", (-.7, -.1), 0, (255, 74, 44)); boca(cr, X, 742, 58, "picaro", 0)
+    rey(cr, 400, 1010, 1.22, "panico", (.9, 0), 0, organo="panico", mi=(-215, -520), md=(215, -500), incl=-.1, **m.MONO); gotas(cr, 400, 120, n=4, e=1.5)
+    m.gemelo_(cr, 1620, 1010, 1.0, 0, "picaro", (-.9, .1), mi=(-215, -430), gi="señala", ai=TAU / 2)
+    rotulo(cr, "¿QUEMA?", X + 60, 170, 210, "cuerpo", -.04, maxw=900)
+    flecha(cr, 1420, 330, 1200, 590, .3, 60, AMARILLO); return "CUERPO_L2_espacio_thumb"
 def cubo_hielo_t(cr, x, y, e, g=0.0):
     with en(cr, x, y, e, g): caja(cr, -70, -70, 140, 140, 26); vol(cr, (190, 235, 255), 9); caja(cr, -50, -54, 40, 30, 12); plano(cr, BLANCO, 0, .7)
 def gota_t(cr, x, y, e, expr="picaro"):
@@ -185,5 +196,5 @@ def golpe_amberes(cr):
     rotulo(cr, "¿FUE ÉL?", 1530, 200, 200, "golpe", .04, maxw=560)
     flecha(cr, 1810, 330, 1680, 600, .3, 62, AMARILLO); return "GOLPE_L2_amberes_thumb"
 
-TODAS = [golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+TODAS = [golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]

@@ -2008,3 +2008,118 @@ CASCO = dict(   # CUERPO EN JAQUE · Short C10 · arranque: la pregunta (C9 igua
     titles_yt="¿Qué le pasa a tu cuerpo si te quitas el casco en el espacio? 🧑‍🚀 #shorts",
     text_tt="¿Qué le pasa a tu cuerpo si te quitas el casco en el espacio? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
 )
+
+ESPACIO = dict(   # CUERPO EN JAQUE · largo L2 · SERIE · arranque: sensación en marcha (la silla te quema) · estructura: caso real de una persona, día a día, con gemelo de control · desenlace: se recupera; lo duro no es irse, es volver
+    # Promesa: qué le hace un año en el espacio a un cuerpo. Pago: el cuerpo no se rompe, se adapta tan bien que lo peligroso es volver a casa.
+    # Autoexamen: gancho 5 · bucle 5 (volver es peor + el gemelo) · escalada 4 · nada nuevo > 60 s: no · pago 4 · honestidad 5 (altura: la NASA dice 3,8 cm, la prensa 5; Kelly sí podía andar)
+    name="L2_espacio", canal="cuerpo",
+    speed=0.9,
+    lines=[
+        ("silla", "Te sientas. Y la silla te quema."),
+        ("silla", "No está caliente. Es que tu piel lleva casi un año sin apoyarse en nada."),
+        ("alto", "Mides casi cuatro centímetros más que cuando te fuiste. Y en dos días, tus piernas se hincharán tanto que pensarás en ir a urgencias."),
+        ("alto", "Esto le pasó de verdad a un hombre: Scott Kelly. Trescientos cuarenta días seguidos en el espacio."),
+        ("gemelo", "¿Y cómo sabemos qué le hizo el espacio, y no la edad? Porque en la Tierra se quedó una copia suya: Mark, su hermano gemelo."),
+        ("gemelo", "Los midieron a los dos. Y algo dentro de Scott pareció hacerse más joven que su hermano."),
+        ("gemelo", "Pero lo más duro no fue irse. Fue volver. Y para entenderlo, hoy el cuerpo de Scott es el tuyo."),
+        # 1 · primeros días
+        ("despegue", "Día uno. Veintisiete de marzo de dos mil quince. Despegas, y a los pocos minutos todo flota. También tu estómago."),
+        ("mareo", "Dentro del oído llevas un nivel, como el de los albañiles. Te dice dónde está el suelo."),
+        ("mareo", "Aquí no hay suelo. Tus ojos dicen una cosa, tu oído dice otra, y tu cerebro llega a una conclusión: vomitar."),
+        ("mareo", "Según la NASA, en los primeros días le pasa hasta a siete de cada diez astronautas."),
+        ("cara", "Luego te miras al espejo. Tienes la cara hinchada como un globo, y las piernas finas como las de un pollo."),
+        ("cara", "En la Tierra, la gravedad tira de tu sangre hacia los pies. Aquí nadie tira. Y todo se te sube a la cabeza."),
+        ("pis", "Tu cuerpo cree que le sobra agua. Así que recorta: en un par de días, llevas alrededor de un quince por ciento menos de líquido en las venas."),
+        ("aire", "Y el aire tampoco ayuda. Dentro de la estación hay entre diez y treinta veces más dióxido de carbono que en tu calle."),
+        ("aire", "Te pican los ojos. Kelly acabó adivinando el nivel sin mirar el aparato. Su cabeza era el aparato."),
+        ("aire", "Aun así, a las pocas semanas te acostumbras. Y justo entonces, algo se para dentro de tu cuello."),
+        # 2 · día 50
+        ("cuello", "Día cincuenta. En la Tierra, la sangre baja de tu cabeza por el cuello, como agua por una tubería. Aquí no hay abajo."),
+        ("cuello", "En dos mil diecinueve se publicó un estudio con once astronautas. En seis, la sangre de esa vena estaba casi quieta… o iba hacia atrás."),
+        ("coagulo", "Y en uno apareció un coágulo. No sentía nada. Lo vieron porque estaban haciendo el estudio."),
+        ("coagulo", "Le dieron tratamiento allí mismo, a cuatrocientos kilómetros del hospital más cercano. En vertical."),
+        ("coagulo", "Fíjate en el patrón: aquí arriba, las cosas serias no avisan."),
+        # 3 · día 100
+        ("pies", "Día cien. Se te caen los pies. Bueno, los callos de los pies."),
+        ("pies", "Kelly contaba que sus plantas se quedaron suaves, como las de un recién nacido. No pisas nada desde hace meses."),
+        ("pies", "Y los callos te salen arriba, en el empeine, porque te sujetas a las barras con él. Tienes los pies del revés."),
+        ("huesos", "Con los huesos pasa algo parecido. Un hueso es como un músculo: si nadie lo usa, el cuerpo lo desmonta."),
+        ("huesos", "En las primeras estaciones se perdía en torno a un uno por ciento de hueso cada mes. Más rápido que con osteoporosis."),
+        ("gimnasio", "Por eso te atan a una cinta de correr con gomas. Casi dos horas de ejercicio, seis días a la semana. No es para estar en forma: es para poder volver."),
+        ("gimnasio", "Y funciona bastante bien. Pero hay un músculo al que no puedes engañar con unas gomas."),
+        # 4 · medio año
+        ("encoge", "Medio año. Tu corazón se está encogiendo."),
+        ("encoge", "En casa, trabaja cuesta arriba: sube la sangre desde tus pies hasta tu cabeza. Aquí todo es cuesta abajo."),
+        ("encoge", "Al terminar la misión, la parte que más bombea del corazón de Kelly había perdido más de una cuarta parte de su masa."),
+        ("medida", "Suena a desastre. Pero los médicos que lo midieron dicen que seguía funcionando bien. No estaba roto: se había hecho un corazón a medida del espacio."),
+        ("vista", "A muchos astronautas también les cambian los ojos: se cree que el líquido aprieta por detrás y aplasta un poco el globo. Y muchos necesitan gafas más fuertes para leer."),
+        ("radiacion", "Y mientras duermes, te atraviesa radiación. En todo el viaje, Kelly recibió unos ciento cuarenta y seis milisieverts."),
+        ("radiacion", "Hicimos la cuenta: la que recibe una persona normal en la Tierra, de forma natural… en sesenta años."),
+        ("radiacion", "Con todo esto, los científicos esperaban una cosa: que Scott envejeciera más deprisa que Mark. Y miraron dentro de sus células."),
+        # 5 · giro
+        ("telomeros", "En la punta de tus cromosomas hay unos capuchones, como el plástico del final de un cordón. Se llaman telómeros."),
+        ("telomeros", "Con los años se van gastando. Son una de las marcas de la edad."),
+        ("joven", "Esperaban encontrar los de Scott más cortos. Y se habían alargado. Alrededor de un catorce por ciento."),
+        ("joven", "Los de Mark, en la Tierra, no."),
+        ("joven", "¿El espacio rejuvenece? Ojalá. Guarda esa pregunta, porque la respuesta llega cuando pisas el suelo."),
+        ("mito", "Y ya que estamos, un bulo. Se publicó que el siete por ciento de su ADN había cambiado, y que ya no eran gemelos."),
+        ("mito", "La NASA tuvo que aclararlo: su ADN era el mismo. Lo que cambió fue qué genes estaban encendidos y cuáles apagados."),
+        ("mito", "Piensa en un piano. El piano es el mismo. Lo que cambia es la canción."),
+        # 6 · vuelta
+        ("caida", "Día trescientos cuarenta. Has dado cinco mil cuatrocientas cuarenta vueltas a la Tierra. Y ahora caes sobre Kazajistán."),
+        ("caida", "Golpe. Silencio. Y de pronto, tu propia cabeza pesa."),
+        ("regla", "Te miden. Sin gravedad, tu columna se ha estirado como un muelle. Mucha prensa dijo cinco centímetros; la NASA habló de casi cuatro."),
+        ("regla", "Nos quedamos con la NASA, que es quien tenía el metro. Y te duran poco: en un día o así, vuelves a tu altura."),
+        ("piscina", "Llegas a casa, cruzas la puerta y te tiras a la piscina con el traje puesto. Eso hizo él. Piensas: ya está, lo he conseguido."),
+        ("canasta", "Luego coges un balón. Tiras a canasta. Fallas. Tiras otra vez. Fallas todas."),
+        ("canasta", "Tu cerebro lleva un año viviendo en un sitio donde las cosas no caen. Ahora calcula mal."),
+        ("canasta", "Y esto, por raro que parezca, es el rato bueno."),
+        # 7 · 48 horas después
+        ("cena", "Cuarenta y ocho horas después. Estás cenando con tu familia y quieres irte a la cama. Tienes que levantarte de la silla."),
+        ("cena", "Kelly lo cuenta en su libro. Le dolía todo. Cada articulación, cada músculo, peleando contra la gravedad."),
+        ("piernas", "Y al ponerse de pie, notó cómo la sangre le caía a las piernas. Cómo se hinchaban."),
+        ("piernas", "Con lo fácil que era antes: tus venas aprietan y la suben. Pero las suyas llevaban un año de vacaciones."),
+        ("sarpullido", "Allí donde la piel tocaba algo, le salían ronchas. En los codos, detrás de las piernas, donde se sentaba."),
+        ("urgencias", "Y pensó algo tremendo: que en otra situación iría a urgencias. Pero ¿qué les dices? Hola, vengo del espacio."),
+        ("urgencias", "Nadie allí habría visto nunca esos síntomas. Casi nadie en el mundo los había tenido."),
+        ("cenicienta", "¿Y los telómeros? ¿Esa juventud extra? Se fue en unas cuarenta y ocho horas."),
+        ("cenicienta", "Como la carroza de Cenicienta. Volvieron a su medida de siempre. Y meses después, tenía más telómeros demasiado cortos que antes de salir."),
+        ("cenicienta", "Por qué se alargaron, todavía no se sabe del todo. Pero no era la fuente de la eterna juventud."),
+        # 8 · seis meses después
+        ("genes", "Seis meses después. Buenas noticias: más del noventa por ciento de los genes que habían cambiado de canción vuelven a la de siempre."),
+        ("mente", "Pero en las pruebas mentales, Scott era algo más lento y fallaba más que antes de irse. Y le duró hasta medio año."),
+        ("mente", "Aquí no se ponen de acuerdo. El estudio lo midió, y ahí está. Kelly dice que no era su cabeza: es que se encontraba fatal cuando hizo los exámenes."),
+        ("mente", "Con una sola persona, nadie puede asegurar quién tiene razón."),
+        ("diez", "Donde hay menos dudas es en los huesos. Siguieron a diecisiete astronautas durante un año, ya en casa."),
+        ("diez", "Nueve no habían recuperado del todo la tibia. Es como si esa pierna hubiera cumplido diez años de golpe."),
+        # 9 · pago
+        ("poliakov", "Entonces, ¿un cuerpo humano aguanta un viaje a Marte? Un médico ruso quiso comprobarlo con el suyo."),
+        ("poliakov", "Valeri Poliakov pasó cuatrocientos treinta y siete días seguidos en la estación Mir. Nadie ha superado ese viaje."),
+        ("anda", "Al aterrizar, en mil novecientos noventa y cinco, lo normal era que te sacaran en brazos. Él salió, y caminó hasta una silla."),
+        ("anda", "Unos pocos pasos. Pero en Marte no habrá nadie esperando con una silla."),
+        ("respuesta", "Y esta es la respuesta. El espacio no rompe tu cuerpo. Tu cuerpo hace algo mucho más listo: se convierte en un cuerpo de espacio."),
+        ("respuesta", "Suelta el hueso que no usa, encoge el corazón que le sobra, se olvida del suelo. Lo hace tan bien que el sitio peligroso pasa a ser tu casa."),
+        ("respuesta", "Por eso lo peor no fue el viaje. Fue la silla del comedor."),
+        ("cierre", "Meses después, Kelly se encontraba mucho mejor. Y dijo que a Marte iría… siempre que hubiera billete de vuelta."),
+        ("cierre", "Ahora ponte de pie. Eso que acabas de hacer sin pensar, tu corazón lo ha entrenado toda la vida."),
+        ("cierre", "En el próximo viaje de esta serie, el naufragio que te prometimos: agua por todas partes… ¿y si das un trago?"),
+    ],
+    titles_yt="Scott Kelly: 340 días en el espacio y lo peor fue volver",
+    desc_yt=("Scott Kelly, astronauta de la NASA, pasó 340 días seguidos en la Estación Espacial Internacional (2015-2016) mientras su gemelo Mark se quedaba en la Tierra. "
+             "Qué le pasa a tu cuerpo día a día en un año sin gravedad, y por qué lo más duro llega al volver a casa.\n\n"
+             "Cálculo propio: Kelly recibió 146,34 mSv (Science, 2019). La media mundial de radiación natural es de unos 2,4 mSv al año: 146,34 ÷ 2,4 ≈ 61 años.\n"
+             "Dos fuentes que no coinciden: parte de la prensa publicó que volvió 5 cm más alto; John Charles, de la NASA, habló de 1,5 pulgadas (3,8 cm). Usamos la de la NASA.\n\n"
+             "Fuentes:\n"
+             "· Garrett-Bakelman et al. (2019). The NASA Twins Study. Science (PMC7580864) y nota de la NASA sobre el estudio y sobre el bulo del ADN\n"
+             "· Marshall-Goebel et al. (2019). Jugular venous blood flow stasis and thrombosis during spaceflight. JAMA Network Open (PMC6902784)\n"
+             "· Gabel et al. (2022). Recuperación del hueso un año después de volver. Scientific Reports (PMC9247070)\n"
+             "· UT Southwestern y Smithsonian Magazine (2021): el corazón de Scott Kelly, estudio en Circulation\n"
+             "· Scott Kelly: Endurance (2017) y entrevistas en Scientific American, PBS y Gizmodo\n"
+             "· NASA: Fundamentals of Human Health; Orthostatic Intolerance Technical Brief; Vision Changes on Space Station\n"
+             "· Phys.org / AP (marzo de 2016): altura, piel y tiros a canasta · Space.com: la misión en números\n"
+             "· Astronomy (2022): Valeri Poliakov, 437 días en la Mir\n"
+             "· Ministerio de Medio Ambiente de Japón: radiación natural media\n\n"
+             "#cuerpohumano #espacio #scottkelly #cuerpoenjaque"),
+    tags=["Scott Kelly", "un año en el espacio", "gemelos NASA", "Mark Kelly", "qué le pasa a tu cuerpo", "cuerpo humano en el espacio", "astronauta",
+          "microgravedad", "Estación Espacial Internacional", "telómeros", "corazón", "huesos", "Valeri Poliakov", "viaje a Marte", "NASA", "divulgación científica", "cuerpo en jaque"],
+)

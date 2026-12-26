@@ -7,7 +7,7 @@ EN = {
     "-1 AÑO": "-1 YEAR", "SIN SUELO": "NO GROUND", "NO ES FUEGO": "NOT FIRE", "0,15 ms": "0.15 ms", "TON 618": "TON 618", "EL SOL": "THE SUN",
     "464 °C": "464 °C", "GRAVEDAD 14 %": "14% GRAVITY", "6 CAÍDAS": "6 FALLS", "11 DÍAS": "11 DAYS", "MEDIO VACÍO": "HALF EMPTY",
     "19 MILLONES": "19 MILLION", "19": "19", "MILLONES": "MILLION", "¿SOBREVIVIRÍAS?": "WOULD YOU SURVIVE?", "3ª": "3rd", "CLASE": "CLASS",
-    "¿CUÁL?": "WHICH ONE?", "147 ENTRAN": "147 GET ON", "15 SALEN": "15 GET OFF", "¿FUE ÉL?": "WAS IT HIM?",
+    "¿CUÁL?": "WHICH ONE?", "147 ENTRAN": "147 GET ON", "15 SALEN": "15 GET OFF", "¿FUE ÉL?": "WAS IT HIM?", "¿QUEMA?": "HOT?",
 }
 LA = {}
 def traduce(s, idioma):

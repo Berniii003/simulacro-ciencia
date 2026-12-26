@@ -978,3 +978,73 @@ def estratosfera(cr, y=None, semilla=62):
     for i in range(9): x, yy = g.uniform(-.1, 1.1) * W, y + 60 + 520 * g.random(); suave(cr, [(x - 220, yy), (x - 60, yy - 34), (x + 110, yy - 20), (x + 240, yy + 10), (x + 20, yy + 30)]); plano(cr, ((214, 128, 74), (250, 196, 130))[i % 2], 0, .8)
     cr.restore()
     for i in range(12): nube(cr, g.uniform(-.05, 1.05) * W, y + 60 + 440 * g.random(), .5 + .8 * g.random(), (250, 252, 255))
+
+# ---------- CUERPO EN JAQUE: largo L2 (un año en el espacio) ----------
+def estacion(cr, pared=(120, 190, 236), semilla=71, ventana=True):
+    """Dentro de la estación espacial: módulo en fuga con paneles blancos, armarios de colores, cables, asideros amarillos y ventanilla con la Tierra."""
+    g = np.random.default_rng(semilla); u = min(W, H) / 1080; X, Y = W * .5, H * .46; grad(cr, 0, H, cla(pared, .3), pared, osc(pared, .3))
+    a, b, c, d = 330 * u, 230 * u, W * .72, H * .74                    # boca del fondo y boca cercana
+    q = lambda k: (lerp(c, a, k), lerp(d, b, k)); K = (0, .34, .58, .76, .9, 1)
+    for i in range(5):
+        (x0, y0), (x1, y1) = q(K[i]), q(K[i + 1])
+        for lado, cc in enumerate(((238, 244, 252), osc(pared, .12), (226, 236, 248), osc(pared, .2))):
+            P4 = [[(-x0, -y0), (x0, -y0), (x1, -y1), (-x1, -y1)], [(x0, -y0), (x0, y0), (x1, y1), (x1, -y1)], [(-x0, y0), (x0, y0), (x1, y1), (-x1, y1)], [(-x0, -y0), (-x0, y0), (-x1, y1), (-x1, -y1)]][lado]
+            poli(cr, [(X + p, Y + r) for p, r in P4]); vol(cr, cc, 7, som=.12, brillo=False)
+        for sg in (-1, 1):                                               # armarios de las paredes
+            for j in range(3):
+                f0, f1 = -.86 + j * .6, -.34 + j * .6; m0, m1 = lerp(x0, x1, .12), lerp(x0, x1, .88); n0, n1 = lerp(y0, y1, .12), lerp(y0, y1, .88)
+                poli(cr, [(X + sg * m0, Y + f0 * n0), (X + sg * m1, Y + f0 * n1), (X + sg * m1, Y + f1 * n1), (X + sg * m0, Y + f1 * n0)]); vol(cr, ((250, 250, 255), (255, 170, 60), (90, 210, 200), (255, 120, 130), (150, 200, 255))[int(g.integers(0, 5))], 6, som=.2)
+                xm = lerp(m0, m1, .5); ym = lerp(n0, n1, .5); [(elipse(cr, X + sg * (xm + (k - 1) * 26 * (1 - K[i])), Y + (f0 + .16) * ym, 7 * (1.1 - K[i]), 7 * (1.1 - K[i])), plano(cr, ((90, 255, 140), ROJO, AMARILLO)[k], 0)) for k in range(3)]
+        cw = lerp(x0, x1, .5) * .34; yy = lerp(y0, y1, .5); poli(cr, [(X - x0 * .3, Y - y0 * .97), (X + x0 * .3, Y - y0 * .97), (X + x1 * .3, Y - y1 * .99), (X - x1 * .3, Y - y1 * .99)]); plano(cr, (255, 255, 230), 5)
+        for sg in (-1, 1): linea(cr, [(X + sg * x0 * .55, Y + y0 * .93), (X + sg * lerp(x0, x1, .8) * .55, Y + lerp(y0, y1, .8) * .95)], 24 * (1.1 - K[i])); linea(cr, [(X + sg * x0 * .55, Y + y0 * .93), (X + sg * lerp(x0, x1, .8) * .55, Y + lerp(y0, y1, .8) * .95)], 12 * (1.1 - K[i]), AMARILLO)
+    halo(cr, X, Y, 420 * u, (255, 255, 230), .7); caja(cr, X - a, Y - b, 2 * a, 2 * b, 40); vol(cr, osc(pared, .35), 9)
+    if ventana:
+        elipse(cr, X, Y, 190 * u, 190 * u); vol(cr, (240, 246, 255), 10); cr.save(); elipse(cr, X, Y, 156 * u, 156 * u); cr.clip(); cr.rectangle(X - 200, Y - 200, 400, 400); plano(cr, (14, 24, 90))
+        [(elipse(cr, X + g.uniform(-150, 150), Y + g.uniform(-150, 60), 3, 3), plano(cr, BLANCO)) for _ in range(16)]; elipse(cr, X, Y + 230 * u, 260 * u, 240 * u); vol(cr, (40, 150, 236), 6); suave(cr, [(X - 90, Y + 60), (X, Y + 30), (X + 60, Y + 70), (X - 10, Y + 110)]); plano(cr, (80, 200, 110)); cr.restore(); elipse(cr, X, Y, 156 * u, 156 * u); plano_borde(cr, 8)
+    for i in range(4): x = X + (-.6 + i * .4) * W * .9; linea(cr, [(x, -140), (x + 120, 60 + 30 * (i % 2)), (x + 260, -140)], 20, INK, curva=True); linea(cr, [(x, -140), (x + 120, 60 + 30 * (i % 2)), (x + 260, -140)], 10, ((255, 90, 90), (60, 200, 190), (255, 200, 40), (120, 110, 240))[i], curva=True)
+def estepa(cr, y=None, semilla=72, noche=False):
+    """Estepa de Kazajistán en marzo: cielo frío, lomas doradas, manchas de nieve y hierba seca."""
+    y = y or H * .72; g = np.random.default_rng(semilla); grad(cr, 0, y, *(((14, 20, 90), (60, 50, 170), (255, 150, 150)) if noche else ((40, 130, 230), (120, 200, 250), (255, 232, 200))))
+    if noche: [(elipse(cr, g.random() * W, g.random() * y * .7, 3, 3), plano(cr, BLANCO, 0, .8)) for _ in range(90)]
+    else: halo(cr, W * .82, y * .3, 380, (255, 244, 200), .9); elipse(cr, W * .82, y * .3, 66, 66); vol(cr, (255, 226, 120), 7); [nube(cr, W * q, y * r, e) for q, r, e in ((.12, .24, 1.2), (.46, .14, .9), (.7, .5, .8))]
+    for k, (cc, h) in enumerate((((150, 150, 200), 120), ((196, 170, 130), 70))): suave(cr, [(-300, y + 60)] + [(-200 + i * 260, y - h * g.uniform(.4, 1.2)) for i in range(int(W / 260) + 4)] + [(W + 400, y + 60)]); vol(cr, cc, 8, d=.05)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (222, 182, 96), 9, som=0, brillo=False)
+    for i in range(12): x, yy = g.uniform(-.1, 1.1) * W, y + 24 + (H - y) * g.random(); elipse(cr, x, yy, 130 * g.uniform(.5, 1.3), 18); plano(cr, (246, 250, 255), 0, .9)
+    for i in range(46): x, yy = g.uniform(-.1, 1.1) * W, y + 20 + (H - y) * g.random(); [linea(cr, [(x, yy), (x + k * 12, yy - 34)], 5, osc((222, 182, 96), .35)) for k in (-1, 0, 1)]
+def comedor(cr, y=None, pared=(30, 150, 170)):
+    """CUERPO: comedor de casa: papel turquesa con rombos, ventana de noche, lámpara, aparador con platos, cuadro y tarima."""
+    y = y or H * .72; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .25), pared, cla(pared, .3))
+    for i in range(-1, int(W / 120) + 2):
+        for j in range(int(y / 120) + 1): q, r = i * 120 + 60 * (j % 2), j * 120 + 40; poli(cr, [(q, r - 26), (q + 18, r), (q, r + 26), (q - 18, r)]); plano(cr, BLANCO, 0, .09)
+    vx, vy = W * .2, y - 560 * u; caja(cr, vx - 190 * u, vy - 20, 380 * u, 340 * u, 14); vol(cr, (255, 236, 214), 9); caja(cr, vx - 164 * u, vy + 4, 328 * u, 290 * u, 8); plano(cr, (30, 24, 104), 7); halo(cr, vx + 60, vy + 90, 160 * u, (255, 240, 180), .8); elipse(cr, vx + 60, vy + 90, 40 * u, 40 * u); vol(cr, (255, 240, 180), 5); [(elipse(cr, vx - 140 + (i * 67) % 280, vy + 20 + (i * 43) % 200, 4, 4), plano(cr, BLANCO)) for i in range(10)]; linea(cr, [(vx, vy + 6), (vx, vy + 290 * u)], 14, (255, 236, 214))
+    for sg in (-1, 1): poli(cr, [(vx + sg * 250 * u, vy - 50), (vx + sg * 90 * u, vy - 50), (vx + sg * 180 * u, vy + 340 * u), (vx + sg * 260 * u, vy + 340 * u)]); vol(cr, (255, 170, 50), 8)
+    with en(cr, W * .82, y, u):                                           # aparador
+        caja(cr, -210, -330, 420, 330, 16); vol(cr, (190, 100, 60), 9); caja(cr, -210, -350, 420, 36, 10); vol(cr, (220, 130, 80), 8); [(caja(cr, q, -280, 170, 240, 10), vol(cr, (206, 116, 70), 7), elipse(cr, q + (140 if q < 0 else 30), -160, 10, 10), vol(cr, AMARILLO, 4)) for q in (-190, 20)]
+        for i, cc in enumerate(((255, 120, 130), (255, 250, 240), (255, 200, 60))): elipse(cr, -130 + i * 130, -412, 56, 56); vol(cr, cc, 7); elipse(cr, -130 + i * 130, -412, 32, 32); plano(cr, cla(cc, .4), 4)
+    with en(cr, W * .56, y - 520 * u, u, .03): caja(cr, -120, -90, 240, 180, 10); vol(cr, AMARILLO, 9); caja(cr, -98, -68, 196, 136, 6); vol(cr, (90, 180, 250), 6); cr.save(); caja(cr, -98, -68, 196, 136, 6); cr.clip(); elipse(cr, 0, 80, 110, 70); vol(cr, VERDE, 5); cr.restore()
+    cr.rectangle(-W, y - 34 * u, 3 * W, 36 * u); vol(cr, (255, 236, 214), 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (196, 110, 70), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 150, y + 4), (W / 2 + i * 360, H * 1.2)], 6, osc((196, 110, 70), .4), .7) for i in range(-9, 10)]
+    elipse(cr, W * .5, y + (H - y) * .6, W * .4, (H - y) * .36); vol(cr, (110, 80, 200), 9, d=.03); elipse(cr, W * .5, y + (H - y) * .6, W * .34, (H - y) * .27); col(cr, (255, 200, 60)); cr.set_line_width(9); cr.stroke()
+def patio(cr, y=None):
+    """CUERPO: patio trasero con piscina: cielo de tarde, valla blanca, casa coral, tumbona y palmera. El agua ocupa la derecha, de y a abajo."""
+    y = y or H * .72; u = min(W, H) / 1080; grad(cr, 0, y, (40, 120, 230), (120, 190, 250), (255, 210, 170)); [nube(cr, W * q, y * r, 1.1) for q, r in ((.5, .2), (.86, .34))]
+    cr.rectangle(-W, y - 180 * u, 3 * W, 190 * u); vol(cr, (70, 170, 90), 8); [(poli(cr, [(i * 74, y), (i * 74, y - 150 * u), (i * 74 + 28, y - 186 * u), (i * 74 + 56, y - 150 * u), (i * 74 + 56, y)]), vol(cr, BLANCO, 6, som=.2)) for i in range(-3, int(W / 74) + 3)]
+    palmera(cr, W * .93, y + 20, 1.0 * u); caja(cr, -W * .2, y - 620 * u, W * .46, 630 * u, 10); vol(cr, (255, 150, 120), 10); poli(cr, [(-W * .3, y - 600 * u), (W * .3, y - 600 * u), (W * .2, y - 760 * u), (-W * .3, y - 760 * u)]); vol(cr, (120, 70, 160), 10); caja(cr, W * .06, y - 430 * u, 250 * u, 440 * u, 10); vol(cr, (255, 240, 214), 9); caja(cr, W * .06 + 24, y - 404 * u, 202 * u, 404 * u, 6); plano(cr, (255, 214, 130), 6)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (250, 214, 160), 9, som=0, brillo=False); [linea(cr, [(-W, y + 60 + i * 80), (W * 2, y + 60 + i * 80)], 5, osc((250, 214, 160), .3), .5) for i in range(5)]
+    poli(cr, [(W * .46, y + 50), (W * 1.3, y + 50), (W * 1.4, H * 1.3), (W * .34, H * 1.3)]); vol(cr, (255, 250, 240), 12); poli(cr, [(W * .49, y + 80), (W * 1.3, y + 80), (W * 1.4, H * 1.3), (W * .39, H * 1.3)]); vol(cr, (50, 200, 236), 9, d=.03)
+def cancha(cr, y=None):
+    """CUERPO: pabellón de baloncesto: gradas de colores, ventanales, focos y parqué con líneas. La canasta va en la escena."""
+    y = y or H * .72; u = min(W, H) / 1080; grad(cr, 0, y, (70, 50, 170), (120, 80, 220), (255, 150, 170)); [(caja(cr, W * (.06 + i * .19), 60, W * .14, 170 * u, 10), vol(cr, (170, 230, 255), 8)) for i in range(5)]
+    for k in range(5): cr.rectangle(-W, y - 380 * u + k * 76 * u, 3 * W, 80 * u); vol(cr, ((60, 190, 200), (255, 190, 60))[k % 2], 7, som=.2, brillo=False)
+    g = np.random.default_rng(73)
+    for k in range(4):
+        for i in range(int(W / 92) + 2):
+            if g.random() < .6: x, yy = i * 92 + 40 * (k % 2), y - 330 * u + k * 76 * u; cc = ((255, 110, 110), (90, 150, 255), (255, 220, 90), (160, 100, 220))[int(g.integers(0, 4))]; caja(cr, x - 26, yy, 52, 60, 18); vol(cr, cc, 5); elipse(cr, x, yy - 16, 23, 24); vol(cr, (PIEL, (190, 130, 90), (120, 80, 60))[int(g.integers(0, 3))], 5)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (236, 160, 84), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 120, y + 4), (W / 2 + i * 300, H * 1.2)], 5, osc((236, 160, 84), .3), .6) for i in range(-10, 11)]; elipse(cr, W * .5, y + (H - y) * .55, W * .3, (H - y) * .3); col(cr, BLANCO); cr.set_line_width(12); cr.stroke(); linea(cr, [(-W, y + 26), (2 * W, y + 26)], 12, BLANCO)
+def marte_suelo(cr, y=None, semilla=74):
+    """CUERPO: superficie de Marte: cielo salmón con la Tierra diminuta, mesetas rojas, rocas y huellas."""
+    y = y or H * .72; g = np.random.default_rng(semilla); grad(cr, 0, y, (150, 70, 110), (240, 140, 110), (255, 214, 160)); elipse(cr, W * .2, y * .24, 13, 13); vol(cr, (120, 210, 255), 4); halo(cr, W * .2, y * .24, 70, (170, 230, 255), .8); halo(cr, W * .75, y * .3, 260, (255, 250, 230), .8); elipse(cr, W * .75, y * .3, 40, 40); plano(cr, (255, 252, 236))
+    for x, w, h in ((W * .1, 420, 250), (W * .52, 330, 170), (W * .92, 460, 300)): poli(cr, [(x - w / 2, y + 30), (x - w * .36, y - h), (x + w * .3, y - h * 1.04), (x + w / 2, y + 30)]); vol(cr, (200, 80, 60), 9); [linea(cr, [(x - w * .36, y - h * q), (x + w * .38, y - h * (q + .03))], 7, osc((200, 80, 60), .35), .7) for q in (.3, .6, .84)]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (226, 100, 62), 9, som=0, brillo=False); [roca(cr, g.uniform(0, 1) * W, y + 30 + (H - y) * g.random(), g.uniform(16, 52), (176, 70, 56), i) for i in range(13)]
+def orilla_mar(cr, y=None):
+    """CUERPO: alta mar al amanecer, sin tierra a la vista: cielo coral, sol bajo y horizonte turquesa. El oleaje va en la escena con oleaje()."""
+    y = y or H * .6; grad(cr, 0, y, (60, 80, 190), (255, 130, 130), (255, 214, 140)); halo(cr, W * .7, y - 60, 520, (255, 240, 170), .9); elipse(cr, W * .7, y - 60, 100, 100); vol(cr, (255, 226, 110), 9); [nube(cr, W * q, y * r, e, (255, 226, 220)) for q, r, e in ((.14, .3, 1.3), (.44, .18, 1.0), (.9, .36, 1.2))]; cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (30, 160, 190), 8, som=0, brillo=False)
