@@ -1,0 +1,113 @@
+{
+ "duration": 68.02176870748299,
+ "cues": [
+  {
+   "scene": "anuncio0",
+   "text": "Se busca trabajador. Veintiocho dólares la hora. Uniforme: el mismo que el ladrón.",
+   "start": 0.12,
+   "end": 5.122
+  },
+  {
+   "scene": "mapa",
+   "text": "Monroe, Estados Unidos, dos mil ocho. Te citan delante de un banco.",
+   "start": 5.422,
+   "end": 9.262
+  },
+  {
+   "scene": "docena",
+   "text": "Camisa azul, chaleco amarillo y mascarilla. Llegas… y hay una docena como tú.",
+   "start": 9.462,
+   "end": 14.367
+  },
+  {
+   "scene": "jefe",
+   "text": "¿Y el jefe? No aparece. Pero os dijeron: no os vayáis.",
+   "start": 14.617,
+   "end": 17.739
+  },
+  {
+   "scene": "golpe",
+   "text": "Llega el furgón del dinero. Uno rocía al guardia con espray y agarra dos sacos.",
+   "start": 17.939,
+   "end": 22.558
+  },
+  {
+   "scene": "cuentas",
+   "text": "Unos treinta segundos. Cuatrocientos mil dólares. ¡Trece mil por segundo!",
+   "start": 22.808,
+   "end": 27.246
+  },
+  {
+   "scene": "quien",
+   "text": "¿A quién persigues? ¿Al de azul con mascarilla? ¡Hay doce!",
+   "start": 27.446,
+   "end": 30.423
+  },
+  {
+   "scene": "arroyo",
+   "text": "Él corre hasta un arroyo. Y allí le espera… ¡un flotador amarillo!",
+   "start": 30.723,
+   "end": 34.861
+  },
+  {
+   "scene": "cable",
+   "text": "Avanza por el agua tirando de un cable que había tendido.",
+   "start": 35.111,
+   "end": 38.015
+  },
+  {
+   "scene": "nada",
+   "text": "Lo buscan con helicóptero. Nada.",
+   "start": 38.215,
+   "end": 40.028
+  },
+  {
+   "scene": "giro",
+   "text": "Pero semanas antes había ensayado. Y dejó el disfraz tirado.",
+   "start": 40.448,
+   "end": 43.734
+  },
+  {
+   "scene": "testigo",
+   "text": "Un hombre sin hogar lo vio volver a por él. Y apuntó la matrícula.",
+   "start": 43.984,
+   "end": 47.614
+  },
+  {
+   "scene": "coche",
+   "text": "¡El coche era de la mujer del ladrón!",
+   "start": 47.914,
+   "end": 49.7
+  },
+  {
+   "scene": "botella",
+   "text": "Y el ADN de una botella lo remató.",
+   "start": 49.95,
+   "end": 51.746
+  },
+  {
+   "scene": "carcel",
+   "text": "Seis años de cárcel. Con el sueldo del anuncio, tardas casi siete en ganar lo que robó.",
+   "start": 51.946,
+   "end": 56.941
+  },
+  {
+   "scene": "ironia",
+   "text": "Se escondió entre doce iguales. Lo cazó el único en quien nadie se fijaba.",
+   "start": 57.241,
+   "end": 61.617
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete: el próximo ladrón se cree invisible por un limón.",
+   "start": 61.867,
+   "end": 65.543
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si un sueldo te parece demasiado bueno…",
+   "start": 65.743,
+   "end": 67.922
+  }
+ ]
+}

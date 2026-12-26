@@ -1908,3 +1908,45 @@ NUMANCIA = dict(   # BILLETE SOLO IDA · Short B10 · arranque: misterio (B7 esc
     ],
     titles_yt="¿Sobrevivirías al asedio de Numancia? 🏰 #shorts", text_tt="",
 )
+
+FLOTADOR = dict(  # GOLPE MAESTRO · Short G8 (robo del furgón de Monroe, EE. UU., 2008). Contado desde uno de los señuelos («tú»)
+    name="G8_flotador",
+    lines=[
+        ("anuncio0", "Se busca trabajador. Veintiocho dólares la hora. Uniforme: el mismo que el ladrón.", 0.3),
+        ("mapa", "Monroe, Estados Unidos, dos mil ocho. Te citan delante de un banco.", 0.2),
+        ("docena", "Camisa azul, chaleco amarillo y mascarilla. Llegas… y hay una docena como tú.", 0.25),
+        ("jefe", "¿Y el jefe? No aparece. Pero os dijeron: no os vayáis.", 0.2),
+        ("golpe", "Llega el furgón del dinero. Uno rocía al guardia con espray y agarra dos sacos.", 0.25),
+        ("cuentas", "Unos treinta segundos. Cuatrocientos mil dólares. ¡Trece mil por segundo!", 0.2),
+        ("quien", "¿A quién persigues? ¿Al de azul con mascarilla? ¡Hay doce!", 0.3),
+        ("arroyo", "Él corre hasta un arroyo. Y allí le espera… ¡un flotador amarillo!", 0.25),
+        ("cable", "Avanza por el agua tirando de un cable que había tendido.", 0.2),
+        ("nada", "Lo buscan con helicóptero. Nada.", 0.42),
+        ("giro", "Pero semanas antes había ensayado. Y dejó el disfraz tirado.", 0.25),
+        ("testigo", "Un hombre sin hogar lo vio volver a por él. Y apuntó la matrícula.", 0.3),
+        ("coche", "¡El coche era de la mujer del ladrón!", 0.25),
+        ("botella", "Y el ADN de una botella lo remató.", 0.2),
+        ("carcel", "Seis años de cárcel. Con el sueldo del anuncio, tardas casi siete en ganar lo que robó.", 0.3),
+        ("ironia", "Se escondió entre doce iguales. Lo cazó el único en quien nadie se fijaba.", 0.25),
+        ("sigue", "Suscríbete: el próximo ladrón se cree invisible por un limón.", 0.2),
+        ("bucle", "Y si un sueldo te parece demasiado bueno…", 0.1),
+    ],
+    titles_yt="¿Por qué el banco se llenó de hombres vestidos como el ladrón? #shorts", text_tt="",
+    desc_yt="""Una oferta de trabajo reúne a una docena de hombres delante de un banco, todos con la misma ropa: camisa azul, chaleco amarillo y mascarilla. El ladrón también la lleva. Monroe (estado de Washington, Estados Unidos), 30 de septiembre de 2008.
+
+Documentado: el anuncio en Craigslist (28,50 dólares la hora), la ropa igual, el espray, unos 400.000 dólares, el cable tendido en el arroyo, el flotador amarillo, el ensayo semanas antes, el hombre sin hogar que apuntó la matrícula, el ADN de una botella y la condena de Anthony Curcio: seis años de cárcel. El juez le reprochó haber puesto en peligro a los señuelos.
+Según una sola fuente (el reportaje de David Kushner): que el ataque duró unos 30 segundos y que a los aspirantes les pidieron que no se fueran.
+En qué no coinciden las fuentes: la Fiscalía habló de unos 220.000 dólares recuperados; otras fuentes, de casi todo. De los señuelos siempre se dice «una docena», más o menos. Los dibujos son caricaturas, no retratos.
+Nuestras cuentas: 400.000 dólares en 30 segundos son unos 13.300 por segundo. A 28,50 dólares la hora hacen falta 14.035 horas para ganarlos: 6,7 años de semanas de 40 horas, más que su condena.
+Después: en enero de 2026, un jurado de Nueva York lo declaró culpable en otro caso, un fraude con cromos coleccionables.
+
+Fuentes:
+FBI: https://www.fbi.gov/seattle/press-releases/2009/se072709.htm/
+Fiscalía federal: https://www.justice.gov/archive/usao/waw/press/2009/jul/curcio.html
+The Everett Herald: https://www.heraldnet.com/news/monroe-man-who-pulled-off-heist-through-craigslist-decoys-sentenced/
+ABC News (2008): https://abcnews.go.com/amp/US/wash-man-pulls-off-robbery-craigslist-pepper-spray/story?id=5930862
+David Kushner: https://www.davidkushner.com/article/the-all-american-bank-heist
+Departamento de Justicia (2026): https://www.justice.gov/usao-sdny/pr/perpetrator-nationwide-sports-and-pokemon-trading-card-fraud-convicted
+
+#historia #robos #shorts""",
+)

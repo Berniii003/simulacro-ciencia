@@ -544,3 +544,32 @@ def ladrillos(cr, c, y0=-60, y1=1200, h=66):
     """Pared de ladrillo."""
     cr.rectangle(-W, y0, 3 * W, y1 - y0); col(cr, c); cr.fill(); j = 0; y = y0
     while y < y1: line(cr, [(-60, y), (W + 60, y)], 4, dark(c, .8)); [line(cr, [(x + (j % 2) * 70, y), (x + (j % 2) * 70, min(y + h, y1))], 4, dark(c, .8)) for x in range(-40, W + 60, 140)]; y += h; j += 1
+
+# ---------- Short G8: señuelos, arroyo y contenedor ----------
+def mascarilla(cr, x, y, s=1.0, t=0.0, look=(0, 0), walk=None, tilt=0.0, flip=False, c=WHITE):
+    """Mascarilla sobre la cara de un toon dibujado con los mismos x, y, s, t, look, walk, tilt y flip."""
+    bob = abs(math.sin(walk)) * 14 if walk is not None else 4 * math.sin(t * 5 + x)
+    with at(cr, x, y, sx=(-s if flip else s), sy=s):
+        cr.translate(0, -bob - 300); cr.rotate(tilt); cr.translate(look[0] * 12, -112)
+        for q in (-1, 1): line(cr, [(q * 78, 42), (q * 116 - look[0] * 12, 6)], 9); line(cr, [(q * 74, 94), (q * 114 - look[0] * 12, 30)], 9)
+        cr.move_to(-84, 34); cr.curve_to(-50, 26, -24, 6, 0, 4); cr.curve_to(24, 6, 50, 26, 84, 34); cr.curve_to(88, 80, 60, 122, 0, 124); cr.curve_to(-60, 122, -88, 80, -84, 34); cr.close_path(); ink(cr, c, 8); [line(cr, [(-58, q), (0, q + 7), (58, q)], 5, dark(c, .72)) for q in (52, 76)]
+def flotador(cr, x, y, s=1.0, t=0.0, parte="todo", c=(228, 184, 60)):
+    """Flotador amarillo de lado; parte = todo | detras | delante (para meter a alguien en medio)."""
+    with at(cr, x, y + 7 * math.sin(t * 3.4), s, .03 * math.sin(t * 2.7)):
+        for p, a, b in (("detras", math.pi, 2 * math.pi), ("delante", 0, math.pi)):
+            if parte not in ("todo", p): continue
+            for w, cc in ((104, INK), (86, c)): cr.new_path(); ell(cr, 0, 0, 230, 74, a, b); cr.set_line_cap(cairo.LINE_CAP_ROUND); col(cr, cc); cr.set_line_width(w); cr.stroke()
+            for i in range(4): k = a + (i + .5) * math.pi / 4; cr.new_path(); ell(cr, 0, 0, 230, 74, k - .09, k + .09); cr.set_line_cap(cairo.LINE_CAP_BUTT); col(cr, INK); cr.set_line_width(86); cr.stroke()
+def contenedor(cr, x, y, s=1.0, c=(84, 112, 92)):
+    """Contenedor de basura grande; (x,y) = centro de la base."""
+    with at(cr, x, y, s):
+        [(ell(cr, q, -14, 26, 26), ink(cr, INK, 6)) for q in (-200, 200)]; poly(cr, [(-270, -330), (270, -330), (240, -30), (-240, -30)]); ink(cr, c, 11); [line(cr, [(q, -300), (q * .92, -56)], 8, dark(c, .7)) for q in (-160, -54, 54, 160)]; rr(cr, -300, -372, 600, 54, 14); ink(cr, dark(c, .8), 10); [(cr.rectangle(q - 20, -240, 40, 54), ink(cr, GREY, 7)) for q in (-262, 262)]
+def helicoptero(cr, x, y, s=1.0, t=0.0, c=NAVY):
+    with at(cr, x, y + 10 * math.sin(t * 5), s, -.05):
+        poly(cr, [(120, -40), (380, -70), (380, -40), (120, 40)]); ink(cr, c, 9); ell(cr, 384, -60, 14, 66 * abs(math.sin(t * 30)) + 8); ink(cr, GREY, 6); line(cr, [(0, -100), (0, -150)], 16); k = 330 * (.55 + .45 * abs(math.cos(t * 26))); line(cr, [(-k, -152), (k, -152)], 17); ell(cr, 0, 0, 180, 104); ink(cr, c, 11)
+        cr.move_to(-172, 6); cr.curve_to(-160, -70, -90, -92, -30, -88); cr.line_to(-30, 6); cr.close_path(); ink(cr, (168, 196, 200), 7); text(cr, "POLICÍA", 64, 24, 48, "Anton", WHITE); [line(cr, [(q, 96), (q, 136)], 10) for q in (-70, 70)]; line(cr, [(-140, 138), (140, 138)], 14)
+def botella(cr, x, y, s=1.0, rot=0.0, c=(206, 128, 62)):
+    """Botella de bebida deportiva; (x,y) = base."""
+    with at(cr, x, y, s, rot): cr.move_to(-62, 0); cr.line_to(-66, -190); cr.curve_to(-64, -240, -30, -240, -28, -276); cr.line_to(28, -276); cr.curve_to(30, -240, 64, -240, 66, -190); cr.line_to(62, 0); cr.close_path(); ink(cr, (196, 214, 210), 9, True); cr.save(); cr.clip(); cr.rectangle(-80, -96, 160, 100); col(cr, c); cr.fill(); cr.restore(); cr.new_path(); cr.rectangle(-65, -176, 130, 70); ink(cr, OLIVE, 7); rr(cr, -36, -314, 72, 44, 8); ink(cr, RED, 8)
+def limon(cr, x, y, s=1.0, rot=0.0):
+    with at(cr, x, y, s, rot): cr.move_to(-190, 0); cr.curve_to(-150, -20, -120, -120, 0, -120); cr.curve_to(120, -120, 150, -20, 190, 0); cr.curve_to(150, 20, 120, 120, 0, 120); cr.curve_to(-120, 120, -150, 20, -190, 0); cr.close_path(); ink(cr, (226, 200, 76), 11); [(ell(cr, a, b, 5, 5), col(cr, dark((226, 200, 76), .7)), cr.fill()) for a, b in ((-70, -40), (-20, -76), (50, -56), (80, 10), (30, 60), (-50, 50))]
