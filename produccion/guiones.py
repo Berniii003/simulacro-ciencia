@@ -1978,6 +1978,7 @@ NEVERA = dict(
     titles_yt="¿Y si guardaras una estrella de neutrones en la NEVERA? 🧊 #shorts",
     text_tt="¿Y si guardaras un trozo de estrella de neutrones en la nevera? 🧊💥 Caduca en diez minutos. #ciencia #espacio #estrelladeneutrones #fisica #parati",
     tags=["estrella de neutrones", "neutrones", "y si", "que pasaria si", "nevera", "presion", "fisica", "espacio", "astronomia", "ciencia", "simulacro"],
+)
 
 CASCO = dict(   # CUERPO EN JAQUE · Short C10 · arranque: la pregunta (C9 igual, C8 escena) · estructura: por qué hierve → pulmones al revés → prueba real de un guante roto · desenlace: la mano se recupera
     # Autoexamen: gancho 5 · bucle 5 (¿explotas?) · escalada 4 · nada nuevo > 8 s: no · pago 5 (respirar es lo que te apaga) · enlace con el principio 5
