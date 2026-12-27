@@ -2123,3 +2123,46 @@ ESPACIO = dict(   # CUERPO EN JAQUE · largo L2 · SERIE · arranque: sensación
     tags=["Scott Kelly", "un año en el espacio", "gemelos NASA", "Mark Kelly", "qué le pasa a tu cuerpo", "cuerpo humano en el espacio", "astronauta",
           "microgravedad", "Estación Espacial Internacional", "telómeros", "corazón", "huesos", "Valeri Poliakov", "viaje a Marte", "NASA", "divulgación científica", "cuerpo en jaque"],
 )
+
+LIMON = dict(  # GOLPE MAESTRO · Short G9 (Pittsburgh, EE. UU., 1995). Arranque: escena en marcha con dato imposible. Estructura: mito desmontado (no cayó esa noche: tardó 104 días)
+    name="G9_limon",
+    lines=[
+        ("camara0", "Este ladrón cree que las cámaras no pueden verlo. ¿Su truco? Zumo de limón.", 0.3),
+        ("mapa", "Pittsburgh, mil novecientos noventa y cinco. Dos hombres atracan un banco a cara descubierta.", 0.2),
+        ("tinta", "¿Por qué limón? Porque es tinta invisible: escribes y no se ve.", 0.2),
+        ("logica", "Si esconde las letras, esconderá mi cara.", 0.25),
+        ("prueba", "Y hasta hizo una prueba. Se empapa, se saca una foto… ¡y no sale!", 0.45),
+        ("carrete", "La policía cree que falló el carrete. O que apuntó mal.", 0.25),
+        ("escuece", "El día del atraco, el zumo le quema los ojos.", 0.2),
+        ("botin", "Salen con cinco mil doscientos dólares. Y con la cara grabada.", 0.38),
+        ("giro", "Pero la leyenda miente. No cayó esa misma noche.", 0.3),
+        ("dias", "Tardaron ciento cuatro días en cogerlo. ¡Casi parecía que el limón funcionaba!", 0.3),
+        ("tele", "Hasta que su foto sale en las noticias. En menos de una hora, está detenido.", 0.25),
+        ("frase", "Le enseñan las imágenes. Y él, alucinado: ¡Pero si me puse el zumo!", 0.3),
+        ("condena", "Veinticuatro años y medio. Cincuenta y ocho centavos de botín por día de condena.", 0.25),
+        ("estudio", "Un psicólogo lee el caso y piensa: ¿sabe un torpe que es torpe?", 0.2),
+        ("examen", "Pone exámenes. Y los peores se creían mejores que la media.", 0.3),
+        ("ironia", "Quería que nadie lo viera. Y acabó en los libros de psicología.", 0.25),
+        ("sigue", "Suscríbete: al próximo lo delata su propia basura.", 0.2),
+        ("bucle", "Y si estás segurísimo de algo, acuérdate…", 0.1),
+    ],
+    titles_yt="¿Por qué estos ladrones se echaron zumo de limón en la cara? #shorts", text_tt="",
+    desc_yt="""Dos hombres atracan un banco a cara descubierta, seguros de que las cámaras no pueden verlos. ¿El truco? Zumo de limón en la cara. Zona de Pittsburgh (Estados Unidos), 6 de enero de 1995.
+
+Documentado: el atraco a la sucursal de Mellon Bank en Swissvale (5.200 dólares), el zumo en la cara, la foto Polaroid en la que no salía, el escozor en los ojos, la emisión de su imagen en las noticias del 19 de abril, la detención de McArthur Wheeler a las 0:10 del día 20, menos de una hora después, y su condena a 24 años y medio. Su cómplice, Clifton Earl Johnson, cayó antes, el 12 de enero; se declaró culpable, testificó contra él y recibió cinco años.
+Leyenda: que Wheeler cayó la misma noche del atraco. Así se entiende en el artículo que lo hizo famoso (Kruger y Dunning, 1999), pero la prensa de Pittsburgh de 1995 da las fechas: pasaron 104 días.
+No se sabe: por qué no salió en la foto. Los detectives pensaron en un carrete defectuoso, una cámara mal ajustada o mal apuntada.
+En qué no coinciden las fuentes: la frase. El estudio dice «But I wore the juice»; el periódico, «But I wore the lemon juice». También los acusaron de otro atraco el mismo día, en Brighton Heights; ese cargo contra Wheeler se retiró.
+El estudio: quienes sacaban las peores notas estaban en el percentil 12 y se colocaban en el 62. Otros investigadores creen que parte del efecto es estadístico, y el propio Dunning dice que nos pasa a todos, no solo a «los tontos».
+Nuestras cuentas: 5.200 dólares entre 24,5 años de condena (unos 8.950 días) son 58 centavos al día. Los dibujos son caricaturas, no retratos.
+
+Fuentes:
+Pittsburgh Post-Gazette (archivo de ProQuest): https://www.proquest.com/docview/391817249
+Errol Morris, The New York Times (2010), con la noticia de 1995: https://neilgreenberg.com/ao-reading-the-anosognosics-dilemma-morris-2010/
+Kruger y Dunning (1999): https://pubmed.ncbi.nlm.nih.gov/10626367/
+Officer.com: https://officer.com/investigations/article/55252442/how-to-catch-a-criminal-when-life-gives-you-lemons
+Wikipedia: https://en.wikipedia.org/wiki/1995_Greater_Pittsburgh_bank_robberies
+Críticas al efecto (Universidad McGill): https://www.mcgill.ca/oss/article/critical-thinking/dunning-kruger-effect-probably-not-real
+
+#historia #robos #shorts""",
+)

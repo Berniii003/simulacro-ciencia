@@ -573,3 +573,41 @@ def botella(cr, x, y, s=1.0, rot=0.0, c=(206, 128, 62)):
     with at(cr, x, y, s, rot): cr.move_to(-62, 0); cr.line_to(-66, -190); cr.curve_to(-64, -240, -30, -240, -28, -276); cr.line_to(28, -276); cr.curve_to(30, -240, 64, -240, 66, -190); cr.line_to(62, 0); cr.close_path(); ink(cr, (196, 214, 210), 9, True); cr.save(); cr.clip(); cr.rectangle(-80, -96, 160, 100); col(cr, c); cr.fill(); cr.restore(); cr.new_path(); cr.rectangle(-65, -176, 130, 70); ink(cr, OLIVE, 7); rr(cr, -36, -314, 72, 44, 8); ink(cr, RED, 8)
 def limon(cr, x, y, s=1.0, rot=0.0):
     with at(cr, x, y, s, rot): cr.move_to(-190, 0); cr.curve_to(-150, -20, -120, -120, 0, -120); cr.curve_to(120, -120, 150, -20, 190, 0); cr.curve_to(150, 20, 120, 120, 0, 120); cr.curve_to(-120, 120, -150, 20, -190, 0); cr.close_path(); ink(cr, (226, 200, 76), 11); [(ell(cr, a, b, 5, 5), col(cr, dark((226, 200, 76), .7)), cr.fill()) for a, b in ((-70, -40), (-20, -76), (50, -56), (80, 10), (30, 60), (-50, 50))]
+
+# ---------- Short G9: cámaras, zumo y foto instantánea ----------
+AMARILLO = (226, 200, 76)
+def camara(cr, x, y, s=1.0, rot=0.0, t=0.0):
+    """Cámara de vigilancia que mira a la izquierda; (x,y) = centro del cuerpo. rot > 0 la inclina hacia arriba."""
+    with at(cr, x, y, s): cr.rectangle(60, -190, 34, 170); ink(cr, GREY, 9); rr(cr, 10, -214, 134, 36, 8); ink(cr, dark(GREY, .8), 9)
+    with at(cr, x, y, s, rot):
+        rr(cr, -130, -64, 280, 128, 20); ink(cr, BONE, 11); rr(cr, -160, -84, 320, 34, 12); ink(cr, dark(BONE, .82), 9); rr(cr, -190, -46, 74, 92, 12); ink(cr, (52, 56, 66), 9)
+        ell(cr, -192, 0, 22, 38); ink(cr, (120, 160, 176), 8); ell(cr, 104, 14, 15, 15); ink(cr, RED if t % .8 < .5 else dark(RED, .5), 6)
+def medio_limon(cr, x, y, s=1.0, rot=0.0):
+    """Medio limón con el corte hacia abajo."""
+    with at(cr, x, y, s, rot): cr.move_to(-92, 0); cr.curve_to(-92, -96, -30, -110, 0, -136); cr.curve_to(30, -110, 92, -96, 92, 0); cr.close_path(); ink(cr, AMARILLO, 9); ell(cr, 0, 0, 92, 26); ink(cr, light(AMARILLO, .55), 8); [line(cr, [(0, 0), (76 * math.cos(a), 20 * math.sin(a))], 4, dark(AMARILLO, .8)) for a in np.arange(0, 6.2, .785)]
+def gota(cr, x, y, r=13, c=(240, 224, 130)): cr.move_to(x, y - 2 * r); cr.curve_to(x + r * 1.3, y, x + r, y + r, x, y + r); cr.curve_to(x - r, y + r, x - r * 1.3, y, x, y - 2 * r); cr.close_path(); ink(cr, c, 5)
+def mojado(cr, x, y, s=1.0, t=0.0, look=(0, 0), walk=None, tilt=0.0):
+    """Gotas de zumo sobre la cara de un toon dibujado con los mismos x, y, s, t, look, walk y tilt."""
+    bob = abs(math.sin(walk)) * 14 if walk is not None else 4 * math.sin(t * 5 + x)
+    with at(cr, x, y, s):
+        cr.translate(0, -bob - 300); cr.rotate(tilt); cr.translate(0, -112)
+        for i, (a, b) in enumerate(((-92, 20), (-66, 74), (72, 66), (96, 16), (-34, 104), (44, 106))): gota(cr, a, b + 12 * ((t * .9 + i * .37) % 1), 10)
+def polaroid(cr, x, y, s=1.0, rot=0.0, dentro=None, c=(150, 176, 176)):
+    """Foto instantánea de 420×500; dentro(cr) dibuja la imagen con (0,0) en su centro (360×350)."""
+    with at(cr, x, y, s, rot):
+        cr.rectangle(-198, -236, 420, 500); col(cr, INK, .35); cr.fill(); cr.rectangle(-210, -250, 420, 500); ink(cr, WHITE, 10); cr.save(); cr.translate(0, -45); cr.rectangle(-180, -175, 360, 350); ink(cr, c, 8, True); cr.clip()
+        if dentro: dentro(cr)
+        cr.restore(); cr.new_path()
+def instantanea(cr, x, y, s=1.0, rot=0.0, flash=0.0):
+    """Cámara de fotos instantáneas de frente."""
+    with at(cr, x, y, s, rot):
+        poly(cr, [(-150, 90), (-130, -70), (130, -70), (150, 90)]); ink(cr, BONE, 10); rr(cr, -130, -140, 260, 76, 14); ink(cr, (52, 56, 66), 10); rr(cr, -112, -124, 90, 44, 8); ink(cr, light(GOLD, .5), 7); ell(cr, 66, -102, 20, 20); ink(cr, (120, 160, 176), 6)
+        ell(cr, 0, 10, 58, 58); ink(cr, INK, 8); ell(cr, 0, 10, 34, 34); ink(cr, (120, 160, 176), 7); [(cr.rectangle(-150 + i * 60, 90, 60, 22), col(cr, cc), cr.fill()) for i, cc in enumerate((RED, GOLD, OLIVE, TEAL, NAVY))]; cr.rectangle(-150, 90, 300, 22); ink(cr, None, 7)
+        if flash > 0: R = np.random.default_rng(3); poly(cr, [((-67 + (420 if i % 2 else 150) * flash * math.cos(i * .3927)), -102 + (420 if i % 2 else 150) * flash * math.sin(i * .3927)) for i in range(16)]); col(cr, WHITE, .85); cr.fill()
+def vigilancia(cr, t, rotulo="CÁM 01", hora="", a=.34):
+    """Convierte lo ya dibujado en imagen de cámara de seguridad: tinte verde, líneas, esquinas y REC."""
+    cr.rectangle(-W, -H, 3 * W, 3 * H); col(cr, (34, 120, 74), a); cr.fill(); col(cr, INK, .13); [cr.rectangle(-W, y, 3 * W, 5) for y in range(0, H, 16)]; cr.fill()
+    for q, r in ((-1, -1), (1, -1), (-1, 1), (1, 1)): X, Y = 540 + q * 455, 745 + r * 485; line(cr, [(X - q * 90, Y), (X, Y), (X, Y - r * 90)], 13, WHITE)
+    if t % 1 < .6: ell(cr, 158, 330, 20, 20); ink(cr, RED, 5)
+    text(cr, "REC", 195, 330, 66, "Anton", WHITE, 6, align=0); text(cr, rotulo, 930, 330, 60, "Anton", WHITE, 6, align=1)
+    if hora: text(cr, hora, 930, 1165, 60, "Anton", WHITE, 6, align=1)

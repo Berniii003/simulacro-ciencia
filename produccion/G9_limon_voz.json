@@ -1,0 +1,113 @@
+{
+ "duration": 67.98848072562359,
+ "cues": [
+  {
+   "scene": "camara0",
+   "text": "Este ladrón cree que las cámaras no pueden verlo. ¿Su truco? Zumo de limón.",
+   "start": 0.12,
+   "end": 4.36
+  },
+  {
+   "scene": "mapa",
+   "text": "Pittsburgh, mil novecientos noventa y cinco. Dos hombres atracan un banco a cara descubierta.",
+   "start": 4.66,
+   "end": 9.696
+  },
+  {
+   "scene": "tinta",
+   "text": "¿Por qué limón? Porque es tinta invisible: escribes y no se ve.",
+   "start": 9.896,
+   "end": 13.09
+  },
+  {
+   "scene": "logica",
+   "text": "Si esconde las letras, esconderá mi cara.",
+   "start": 13.29,
+   "end": 15.522
+  },
+  {
+   "scene": "prueba",
+   "text": "Y hasta hizo una prueba. Se empapa, se saca una foto… ¡y no sale!",
+   "start": 15.772,
+   "end": 19.749
+  },
+  {
+   "scene": "carrete",
+   "text": "La policía cree que falló el carrete. O que apuntó mal.",
+   "start": 20.199,
+   "end": 23.254
+  },
+  {
+   "scene": "escuece",
+   "text": "El día del atraco, el zumo le quema los ojos.",
+   "start": 23.504,
+   "end": 25.914
+  },
+  {
+   "scene": "botin",
+   "text": "Salen con cinco mil doscientos dólares. Y con la cara grabada.",
+   "start": 26.114,
+   "end": 29.756
+  },
+  {
+   "scene": "giro",
+   "text": "Pero la leyenda miente. No cayó esa misma noche.",
+   "start": 30.136,
+   "end": 32.903
+  },
+  {
+   "scene": "dias",
+   "text": "Tardaron ciento cuatro días en cogerlo. ¡Casi parecía que el limón funcionaba!",
+   "start": 33.203,
+   "end": 37.602
+  },
+  {
+   "scene": "tele",
+   "text": "Hasta que su foto sale en las noticias. En menos de una hora, está detenido.",
+   "start": 37.902,
+   "end": 42.143
+  },
+  {
+   "scene": "frase",
+   "text": "Le enseñan las imágenes. Y él, alucinado: ¡Pero si me puse el zumo!",
+   "start": 42.393,
+   "end": 46.402
+  },
+  {
+   "scene": "condena",
+   "text": "Veinticuatro años y medio. Cincuenta y ocho centavos de botín por día de condena.",
+   "start": 46.702,
+   "end": 51.373
+  },
+  {
+   "scene": "estudio",
+   "text": "Un psicólogo lee el caso y piensa: ¿sabe un torpe que es torpe?",
+   "start": 51.623,
+   "end": 54.901
+  },
+  {
+   "scene": "examen",
+   "text": "Pone exámenes. Y los peores se creían mejores que la media.",
+   "start": 55.101,
+   "end": 58.08
+  },
+  {
+   "scene": "ironia",
+   "text": "Quería que nadie lo viera. Y acabó en los libros de psicología.",
+   "start": 58.38,
+   "end": 61.744
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete: al próximo lo delata su propia basura.",
+   "start": 61.994,
+   "end": 65.174
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si estás segurísimo de algo, acuérdate…",
+   "start": 65.374,
+   "end": 67.888
+  }
+ ]
+}
