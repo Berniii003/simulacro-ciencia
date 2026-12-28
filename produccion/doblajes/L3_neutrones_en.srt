@@ -1,0 +1,340 @@
+1
+00:00:00,177 --> 00:00:02,416
+Today you're going to land on this T-shirt.
+
+2
+00:00:02,476 --> 00:00:10,461
+You've seen it a thousand times. White mountains on black: the cover of a Joy Division record from nineteen seventy-nine.
+
+3
+00:00:11,166 --> 00:00:17,276
+But they're not mountains. They're the heartbeats of a dead star. And you're about to set down on it.
+
+4
+00:00:17,705 --> 00:00:22,774
+You'll pick the wrong star twice. You'll weigh as much as fifteen hundred pyramids.
+
+5
+00:00:22,868 --> 00:00:26,066
+And you'll climb a peak that fits under your fingernail.
+
+6
+00:00:26,511 --> 00:00:33,543
+But the strangest part is at home: you may be wearing a piece of a star like this right now. I'll tell you where to look at the end.
+
+7
+00:00:33,705 --> 00:00:40,798
+To land somewhere, someone has to find it first. And this star was found by a twenty-four-year-old student.
+
+8
+00:00:42,104 --> 00:00:50,665
+Cambridge, nineteen sixty-seven. Jocelyn Bell has spent two years building a radio telescope by hand with a few colleagues.
+
+9
+00:00:51,329 --> 00:00:57,871
+It looks like a giant clothesline: posts and wires covering as much ground as fifty-seven tennis courts.
+
+10
+00:00:57,951 --> 00:01:02,808
+The machine spits out almost thirty meters of paper a day. And she checks it by eye.
+
+11
+00:01:02,955 --> 00:01:07,598
+In August she sees a scribble that doesn't fit. It's just over half a centimeter long.
+
+12
+00:01:07,658 --> 00:01:11,966
+Anyone else would have called it a smudge. She puts a question mark on it.
+
+13
+00:01:12,342 --> 00:01:19,886
+And in November she finally sees it enlarged. A beat… another beat… another beat. One every second and a third, always the same.
+
+14
+00:01:19,946 --> 00:01:25,955
+As far as anyone knew, no star did that. So they gave it a half-joking nickname: little green men.
+
+15
+00:01:26,036 --> 00:01:32,205
+Jocelyn wasn't amused. She wanted to finish her thesis, and some Martians had picked her antenna.
+
+16
+00:01:33,804 --> 00:01:38,734
+But before Christmas she found another signal like it, in a different part of the sky.
+
+17
+00:01:38,881 --> 00:01:45,885
+Two Martian villages calling at once, with the same trick? No. This was a kind of star nobody had ever seen.
+
+18
+00:01:46,394 --> 00:01:52,978
+A neutron star. What's left when a giant star blows up and its heart collapses in on itself.
+
+19
+00:01:53,430 --> 00:01:57,604
+More mass than the Sun, squeezed into a ball the size of Madrid.
+
+20
+00:01:57,749 --> 00:02:04,206
+It spins, and fires a beam of radio waves like a lighthouse. It doesn't really beat: it dazzles you once per turn.
+
+21
+00:02:04,266 --> 00:02:12,070
+In nineteen seventy, Harold Craft plotted eighty turns in a row, one above the other, for his thesis. That plot is your T-shirt.
+
+22
+00:02:12,196 --> 00:02:17,145
+Now you know where to go. But there are thousands like it… and you dive at the first one.
+
+23
+00:02:17,413 --> 00:02:19,454
+Mistake one: a magnetar.
+
+24
+00:02:19,573 --> 00:02:23,875
+Same size, but its magnetism is about a thousand times stronger.
+
+25
+00:02:24,134 --> 00:02:29,844
+A thousand kilometers away, your atoms stop being round. They stretch like noodles.
+
+26
+00:02:29,943 --> 00:02:36,165
+And with atoms like that, chemistry doesn't work. No chemistry means no blood, no nerves, no you.
+
+27
+00:02:36,394 --> 00:02:38,479
+Turn around. Not this one.
+
+28
+00:02:38,830 --> 00:02:44,966
+Second mistake. You've ended up at the fastest one known. Jason Hessels found it in two thousand four.
+
+29
+00:02:45,244 --> 00:02:51,210
+It spins seven hundred sixteen times a second. That's thirty times faster than your washing machine on spin.
+
+30
+00:02:51,612 --> 00:02:56,262
+The ground rushes under your feet at close to a fifth of the speed of light.
+
+31
+00:02:56,586 --> 00:03:01,616
+And you're thinking: if I land there, I'll be flung off. Well, no. We did the math.
+
+32
+00:03:02,331 --> 00:03:09,279
+Gravity grabs you about five times harder than the spin throws you. You don't fly off: you're stuck there forever.
+
+33
+00:03:09,809 --> 00:03:15,040
+Not this one either. The one on your T-shirt is the calm one: one turn every second and a bit.
+
+34
+00:03:15,187 --> 00:03:18,025
+Now, yes. There's yours, right ahead.
+
+35
+00:03:18,522 --> 00:03:24,028
+Your mothership passes behind the star. It should disappear… and you can still see it.
+
+36
+00:03:24,562 --> 00:03:30,367
+The star isn't transparent. Its gravity bends light and brings you what's on the other side.
+
+37
+00:03:30,862 --> 00:03:37,041
+Of a normal ball, you see half. Of this one, by our math, you see about three quarters at once.
+
+38
+00:03:38,214 --> 00:03:44,647
+Using that trick, in twenty nineteen, NASA published the first map of a neutron star's surface.
+
+39
+00:03:45,052 --> 00:03:48,266
+Enjoy the view, because now the pulling starts.
+
+40
+00:03:48,472 --> 00:03:56,480
+At two thousand kilometers, the star pulls your feet much harder than your head. The difference is eight times Earth's gravity.
+
+41
+00:03:56,878 --> 00:04:00,418
+At a thousand kilometers, it's already sixty-four.
+
+42
+00:04:00,833 --> 00:04:05,305
+No body can take that. In real life, your trip would end here.
+
+43
+00:04:05,531 --> 00:04:12,136
+But this is a simulation and you're a crash test dummy. So we put you back together… and you touch down.
+
+44
+00:04:12,310 --> 00:04:14,390
+The first thing you notice is the weight.
+
+45
+00:04:14,484 --> 00:04:22,327
+If you weigh seventy kilos at home, here you weigh as much as fifteen hundred Great Pyramids. All at once, and all on your shoes.
+
+46
+00:04:22,500 --> 00:04:27,719
+In an instant you stop being a body. You're a super-thin layer of crushed atoms.
+
+47
+00:04:27,816 --> 00:04:35,278
+You drop your phone from one meter. It hits the ground at sixteen hundred kilometers per second. And no, the case doesn't help.
+
+48
+00:04:35,390 --> 00:04:40,481
+With gravity like that, everything should be smooth as a mirror. Well, it isn't.
+
+49
+00:04:40,705 --> 00:04:46,159
+Because the ground isn't gas, and it isn't lava. It's a solid crust. And it has mountains.
+
+50
+00:04:46,241 --> 00:04:51,416
+In twenty twenty-one, Fabian Gittins's team calculated how tall the highest ones can be.
+
+51
+00:04:51,476 --> 00:04:52,688
+Less than a millimeter.
+
+52
+00:04:52,748 --> 00:04:55,375
+Here, a grain of sand would be the roof of the world.
+
+53
+00:04:55,618 --> 00:04:57,872
+You're laughing. Fine: climb it.
+
+54
+00:04:58,203 --> 00:05:05,790
+We did more math. Lifting your body a single millimeter takes as much energy as climbing Everest almost fifteen thousand times.
+
+55
+00:05:05,983 --> 00:05:11,371
+That's the secret of this place. Nothing is tall because nothing can pay for the climb.
+
+56
+00:05:11,605 --> 00:05:18,605
+And your watch runs slow, too. You play a ninety-minute match here, and on Earth a hundred and eleven have gone by.
+
+57
+00:05:18,761 --> 00:05:22,679
+Now that you're here, take a souvenir: one sugar cube.
+
+58
+00:05:23,097 --> 00:05:29,809
+But don't take it from the surface. The good stuff is inside, where atoms have broken and it's almost all neutrons.
+
+59
+00:05:29,936 --> 00:05:36,135
+According to NASA, a single cube would weigh a billion tons. A whole mountain in the palm of your hand.
+
+60
+00:05:36,307 --> 00:05:41,887
+On the way you run into dinner. Physicists call it, quite seriously, nuclear pasta.
+
+61
+00:05:42,092 --> 00:05:47,945
+There are layers shaped like gnocchi, layers shaped like spaghetti and layers shaped like lasagna.
+
+62
+00:05:48,057 --> 00:05:53,037
+And in twenty eighteen, simulations suggested it could be the strongest material in the universe.
+
+63
+00:05:53,337 --> 00:05:57,639
+You pull on the cube. You pull harder. And then, the ground moves.
+
+64
+00:05:58,098 --> 00:06:02,906
+It wasn't you. Sometimes a neutron star speeds up all by itself.
+
+65
+00:06:03,465 --> 00:06:08,366
+Jim Palfreyman, a student in Tasmania, set out to catch one live.
+
+66
+00:06:08,548 --> 00:06:14,407
+In twenty fourteen he pointed a huge antenna at the star Vela. Nineteen hours a day, for years.
+
+67
+00:06:14,467 --> 00:06:20,112
+December twelfth, twenty sixteen. It's past nine thirty at night, and his phone buzzes.
+
+68
+00:06:20,201 --> 00:06:25,653
+The star had skipped a beat. And the next ones came early: now it was spinning faster.
+
+69
+00:06:27,015 --> 00:06:34,021
+Why? Nobody's quite sure. The leading idea is that inside there's a liquid that spins without any friction.
+
+70
+00:06:34,377 --> 00:06:38,871
+That liquid moves faster than the ground. And every so often, it gives it a shove.
+
+71
+00:06:39,015 --> 00:06:42,144
+So the dead star… is still running on the inside.
+
+72
+00:06:42,325 --> 00:06:47,843
+And now, what I've owed you since the start. What are you wearing that could come from a place like this?
+
+73
+00:06:47,968 --> 00:06:55,208
+August seventeenth, twenty seventeen. Gravitational wave detectors notice a tremor in space itself.
+
+74
+00:06:55,477 --> 00:07:00,517
+A hundred and thirty million light years away, two neutron stars had collided.
+
+75
+00:07:00,711 --> 00:07:06,090
+And in the wreckage, telescopes saw freshly made heavy metals. The gold family.
+
+76
+00:07:07,052 --> 00:07:12,726
+Look at your hands. If you're wearing a gold ring, it may be a piece of a neutron star.
+
+77
+00:07:13,032 --> 00:07:22,087
+May. In twenty twenty-five, another team calculated that magnetars make these metals too: maybe one gram in ten, or more.
+
+78
+00:07:22,245 --> 00:07:25,666
+How much gold did each one make? Nobody knows yet.
+
+79
+00:07:25,818 --> 00:07:31,438
+But think about it: the place you could never land on may have been circling your finger for years.
+
+80
+00:07:32,113 --> 00:07:39,624
+That leaves Jocelyn. In nineteen seventy-four, that discovery won the Nobel. It went to her thesis supervisor.
+
+81
+00:07:40,481 --> 00:07:43,251
+She wasn't on the list. She was the student.
+
+82
+00:07:43,896 --> 00:07:53,126
+In twenty eighteen she got another prize, worth three million dollars. She gave it away, for scholarships for students who rarely get a place in physics.
+
+83
+00:07:53,287 --> 00:07:57,397
+And it all started because she wouldn't throw away half a centimeter of scribble.
+
+84
+00:07:57,511 --> 00:08:04,608
+So next time you run into that T-shirt, you'll know what you're looking at: a place where a millimeter is a mountain range.
+
+85
+00:08:04,875 --> 00:08:12,632
+And if you want something even smaller, subscribe, because on Friday it's this: what if a black hole appeared in your city?
+

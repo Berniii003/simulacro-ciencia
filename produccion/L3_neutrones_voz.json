@@ -1,0 +1,515 @@
+{
+ "duration": 492.99641723356007,
+ "cues": [
+  {
+   "scene": "camiseta",
+   "text": "Hoy vas a aterrizar en esta camiseta.",
+   "start": 0.177,
+   "end": 1.972
+  },
+  {
+   "scene": "camiseta",
+   "text": "La has visto mil veces. Montañas blancas sobre fondo negro: la portada de un disco de Joy Division, de mil novecientos setenta y nueve.",
+   "start": 2.281,
+   "end": 10.69
+  },
+  {
+   "scene": "camiseta",
+   "text": "Pero no son montañas. Son los latidos de una estrella muerta. Y tú vas a posarte encima.",
+   "start": 11.166,
+   "end": 17.127
+  },
+  {
+   "scene": "promesa",
+   "text": "Te vas a equivocar de estrella dos veces. Vas a pesar como mil quinientas pirámides.",
+   "start": 17.705,
+   "end": 22.487
+  },
+  {
+   "scene": "promesa",
+   "text": "Y vas a escalar una cima que cabe debajo de tu uña.",
+   "start": 22.868,
+   "end": 26.024
+  },
+  {
+   "scene": "promesa",
+   "text": "Pero lo más raro está en tu casa: puede que ahora mismo lleves puesto un trozo de una estrella así. Al final te digo dónde mirar.",
+   "start": 26.511,
+   "end": 33.311
+  },
+  {
+   "scene": "antena",
+   "text": "Para aterrizar en un sitio, alguien tiene que encontrarlo. Y a esta estrella la encontró una estudiante de veinticuatro años.",
+   "start": 33.705,
+   "end": 41.434
+  },
+  {
+   "scene": "antena",
+   "text": "Cambridge, mil novecientos sesenta y siete. Jocelyn Bell lleva dos años levantando un radiotelescopio con sus propias manos y un puñado de compañeros.",
+   "start": 42.104,
+   "end": 50.728
+  },
+  {
+   "scene": "antena",
+   "text": "Parece un tendedero gigante: postes y cables que ocupan lo mismo que cincuenta y siete pistas de tenis.",
+   "start": 51.329,
+   "end": 57.209
+  },
+  {
+   "scene": "papel",
+   "text": "El aparato escupe casi treinta metros de papel al día. Y ella los revisa a ojo.",
+   "start": 57.951,
+   "end": 62.502
+  },
+  {
+   "scene": "papel",
+   "text": "En agosto ve un garabato que no encaja. Mide poco más de medio centímetro.",
+   "start": 62.955,
+   "end": 67.216
+  },
+  {
+   "scene": "papel",
+   "text": "Cualquiera lo habría dado por una mancha. Ella le pone un signo de interrogación.",
+   "start": 67.591,
+   "end": 71.919
+  },
+  {
+   "scene": "papel",
+   "text": "Y en noviembre consigue verlo ampliado. Un golpe… otro golpe… otro golpe. Uno cada segundo y un tercio, siempre igual.",
+   "start": 72.342,
+   "end": 79.438
+  },
+  {
+   "scene": "marcianos",
+   "text": "Que se supiera, ninguna estrella hacía eso. Así que le pusieron un apodo medio en broma: hombrecillos verdes.",
+   "start": 79.938,
+   "end": 85.461
+  },
+  {
+   "scene": "marcianos",
+   "text": "A Jocelyn no le hizo ninguna gracia. Ella quería terminar su tesis, y unos marcianos habían elegido justo su antena.",
+   "start": 86.036,
+   "end": 93.298
+  },
+  {
+   "scene": "marcianos",
+   "text": "Pero antes de Navidad encontró otra señal parecida, en otra parte del cielo.",
+   "start": 93.804,
+   "end": 98.404
+  },
+  {
+   "scene": "marcianos",
+   "text": "¿Dos pueblos de marcianos llamando a la vez, y con el mismo truco? No. Aquello era un tipo de estrella que nadie había visto.",
+   "start": 98.881,
+   "end": 105.97
+  },
+  {
+   "scene": "faro",
+   "text": "Una estrella de neutrones. Lo que queda cuando una estrella gigante revienta y su corazón se hunde sobre sí mismo.",
+   "start": 106.394,
+   "end": 112.889
+  },
+  {
+   "scene": "faro",
+   "text": "Más masa que el Sol, apretada en una bola del tamaño de Madrid.",
+   "start": 113.43,
+   "end": 117.331
+  },
+  {
+   "scene": "faro",
+   "text": "Gira, y lanza un chorro de ondas de radio como la luz de un faro. En realidad no late: te deslumbra una vez por vuelta.",
+   "start": 117.749,
+   "end": 123.767
+  },
+  {
+   "scene": "faro",
+   "text": "En mil novecientos setenta, Harold Craft dibujó ochenta vueltas seguidas, una encima de otra, para su tesis. Ese dibujo es tu camiseta.",
+   "start": 124.222,
+   "end": 131.749
+  },
+  {
+   "scene": "faro",
+   "text": "Ya sabes adónde vas. El problema es que hay miles de estrellas así… y tú te lanzas a la primera que ves.",
+   "start": 132.196,
+   "end": 136.994
+  },
+  {
+   "scene": "magnetar",
+   "text": "Primer error. Esto es un magnetar.",
+   "start": 137.413,
+   "end": 139.254
+  },
+  {
+   "scene": "magnetar",
+   "text": "Es del mismo tamaño, pero su imán es unas mil veces más fuerte que el de sus hermanas.",
+   "start": 139.573,
+   "end": 143.554
+  },
+  {
+   "scene": "magnetar",
+   "text": "A mil kilómetros, tus átomos dejan de ser redondos. Se estiran, como fideos.",
+   "start": 144.134,
+   "end": 149.257
+  },
+  {
+   "scene": "magnetar",
+   "text": "Y con los átomos así no funciona la química. Sin química no hay sangre, ni nervios, ni tú.",
+   "start": 149.943,
+   "end": 155.975
+  },
+  {
+   "scene": "magnetar",
+   "text": "Media vuelta. Esta no es.",
+   "start": 156.394,
+   "end": 158.298
+  },
+  {
+   "scene": "lavadora",
+   "text": "Segundo error. Has ido a parar a la más rápida que se conoce. La encontró Jason Hessels en dos mil cuatro.",
+   "start": 158.83,
+   "end": 164.845
+  },
+  {
+   "scene": "lavadora",
+   "text": "Da setecientas dieciséis vueltas por segundo. Es treinta veces más de lo que gira tu lavadora cuando centrifuga.",
+   "start": 165.244,
+   "end": 171.151
+  },
+  {
+   "scene": "lavadora",
+   "text": "El suelo pasa por debajo de tus pies a cerca de una quinta parte de la velocidad de la luz.",
+   "start": 171.612,
+   "end": 176.243
+  },
+  {
+   "scene": "lavadora",
+   "text": "Y pensarás: si me poso ahí, salgo disparado. Pues no. Hemos hecho la cuenta.",
+   "start": 176.586,
+   "end": 181.888
+  },
+  {
+   "scene": "lavadora",
+   "text": "La gravedad te agarra unas cinco veces más fuerte de lo que el giro te empuja. No sales volando: te quedas pegado para siempre.",
+   "start": 182.331,
+   "end": 189.298
+  },
+  {
+   "scene": "lavadora",
+   "text": "Tampoco es esta. La de tu camiseta es la tranquila: una vuelta cada segundo y pico.",
+   "start": 189.809,
+   "end": 194.77
+  },
+  {
+   "scene": "detras",
+   "text": "Ahora sí. Ahí delante tienes la tuya.",
+   "start": 195.187,
+   "end": 197.924
+  },
+  {
+   "scene": "detras",
+   "text": "Tu nave nodriza pasa por detrás de la estrella. Debería desaparecer… y la sigues viendo.",
+   "start": 198.522,
+   "end": 204.145
+  },
+  {
+   "scene": "detras",
+   "text": "La estrella no es transparente. Su gravedad dobla la luz y te trae lo que hay al otro lado.",
+   "start": 204.562,
+   "end": 210.377
+  },
+  {
+   "scene": "detras",
+   "text": "De una pelota normal ves la mitad. De esta, según nuestra cuenta, ves unas tres cuartas partes a la vez.",
+   "start": 210.862,
+   "end": 217.792
+  },
+  {
+   "scene": "detras",
+   "text": "Con ese truco, en dos mil diecinueve, la NASA publicó el primer mapa del suelo de una estrella de neutrones.",
+   "start": 218.214,
+   "end": 224.426
+  },
+  {
+   "scene": "marea",
+   "text": "Disfruta de las vistas, porque ahora empiezan los tirones.",
+   "start": 225.052,
+   "end": 228.032
+  },
+  {
+   "scene": "marea",
+   "text": "A dos mil kilómetros, la estrella tira de tus pies mucho más que de tu cabeza. La diferencia es de ocho veces la gravedad de la Tierra.",
+   "start": 228.472,
+   "end": 236.441
+  },
+  {
+   "scene": "marea",
+   "text": "A mil kilómetros, la diferencia ya es de sesenta y cuatro.",
+   "start": 236.878,
+   "end": 240.368
+  },
+  {
+   "scene": "marea",
+   "text": "Ningún cuerpo aguanta eso. De verdad, tu viaje se acabaría aquí.",
+   "start": 240.833,
+   "end": 244.955
+  },
+  {
+   "scene": "marea",
+   "text": "Pero esto es una simulación y tú eres un muñeco de pruebas. Así que te recomponemos… y tocas suelo.",
+   "start": 245.531,
+   "end": 251.874
+  },
+  {
+   "scene": "peso",
+   "text": "Lo primero que notas es el peso.",
+   "start": 252.31,
+   "end": 253.735
+  },
+  {
+   "scene": "peso",
+   "text": "Si en casa pesas setenta kilos, aquí pesas lo mismo que mil quinientas pirámides de Keops. Todas a la vez, y todas sobre tus zapatos.",
+   "start": 254.484,
+   "end": 261.816
+  },
+  {
+   "scene": "peso",
+   "text": "En un instante dejas de ser un cuerpo. Eres una capa finísima de átomos aplastados.",
+   "start": 262.5,
+   "end": 267.049
+  },
+  {
+   "scene": "peso",
+   "text": "Se te cae el móvil desde un metro. Toca el suelo a mil seiscientos kilómetros por segundo. Y no, la funda no ayuda.",
+   "start": 267.816,
+   "end": 274.93
+  },
+  {
+   "scene": "montana",
+   "text": "Con una gravedad así, todo tendría que ser liso como un espejo. Pues tampoco.",
+   "start": 275.39,
+   "end": 280.293
+  },
+  {
+   "scene": "montana",
+   "text": "Porque el suelo no es gas ni es lava. Es una corteza sólida. Y tiene montañas.",
+   "start": 280.705,
+   "end": 285.592
+  },
+  {
+   "scene": "montana",
+   "text": "En dos mil veintiuno, el equipo de Fabian Gittins calculó cuánto pueden medir las más altas.",
+   "start": 286.241,
+   "end": 290.78
+  },
+  {
+   "scene": "montana",
+   "text": "Menos de un milímetro.",
+   "start": 291.256,
+   "end": 292.333
+  },
+  {
+   "scene": "montana",
+   "text": "Aquí, un grano de arena sería el techo del mundo.",
+   "start": 292.648,
+   "end": 295.247
+  },
+  {
+   "scene": "escalar",
+   "text": "Te estás riendo. Muy bien: sube.",
+   "start": 295.618,
+   "end": 297.73
+  },
+  {
+   "scene": "escalar",
+   "text": "Hemos hecho otra cuenta. Levantar tu cuerpo un solo milímetro cuesta tanta energía como subir el Everest casi quince mil veces.",
+   "start": 298.203,
+   "end": 305.392
+  },
+  {
+   "scene": "escalar",
+   "text": "Ese es el secreto de este sitio. No hay nada alto porque nada puede pagar la subida.",
+   "start": 305.983,
+   "end": 311.099
+  },
+  {
+   "scene": "escalar",
+   "text": "Y encima tu reloj se retrasa. Aquí juegas un partido de noventa minutos, y en la Tierra han pasado ciento once.",
+   "start": 311.605,
+   "end": 318.29
+  },
+  {
+   "scene": "terron",
+   "text": "Ya que has venido, llévate un recuerdo: un terrón como los del café.",
+   "start": 318.761,
+   "end": 322.686
+  },
+  {
+   "scene": "terron",
+   "text": "Pero no lo cojas de la superficie. El bueno está dentro, donde los átomos se han roto y casi todo son neutrones.",
+   "start": 323.097,
+   "end": 329.394
+  },
+  {
+   "scene": "terron",
+   "text": "Según la NASA, un solo terrón pesaría mil millones de toneladas. Una montaña entera en la palma de la mano.",
+   "start": 329.936,
+   "end": 335.815
+  },
+  {
+   "scene": "pasta",
+   "text": "Por el camino te encuentras la cena. Los físicos la llaman, muy en serio, pasta nuclear.",
+   "start": 336.307,
+   "end": 341.591
+  },
+  {
+   "scene": "pasta",
+   "text": "Hay capas con forma de ñoquis, capas con forma de espagueti y capas con forma de lasaña.",
+   "start": 342.092,
+   "end": 347.57
+  },
+  {
+   "scene": "pasta",
+   "text": "Y en dos mil dieciocho, unas simulaciones apuntaron a que podría ser el material más resistente del universo.",
+   "start": 348.057,
+   "end": 352.945
+  },
+  {
+   "scene": "pasta",
+   "text": "Tú tiras del terrón. Tiras más fuerte. Y entonces, el suelo se mueve.",
+   "start": 353.337,
+   "end": 357.695
+  },
+  {
+   "scene": "vela",
+   "text": "No has sido tú. A veces, una estrella de neutrones pega un acelerón ella sola.",
+   "start": 358.098,
+   "end": 363.152
+  },
+  {
+   "scene": "vela",
+   "text": "Jim Palfreyman, un estudiante de Tasmania, se empeñó en pillar uno en directo.",
+   "start": 363.465,
+   "end": 368.127
+  },
+  {
+   "scene": "vela",
+   "text": "En dos mil catorce apuntó una antena enorme a la estrella Vela. Diecinueve horas al día, durante años.",
+   "start": 368.548,
+   "end": 373.889
+  },
+  {
+   "scene": "vela",
+   "text": "Doce de diciembre de dos mil dieciséis. Son más de las nueve y media de la noche, y le vibra el móvil.",
+   "start": 374.377,
+   "end": 379.789
+  },
+  {
+   "scene": "tropezon",
+   "text": "La estrella se había saltado un latido. Y los siguientes llegaban antes de tiempo: ahora giraba más deprisa.",
+   "start": 380.201,
+   "end": 386.582
+  },
+  {
+   "scene": "tropezon",
+   "text": "¿Por qué? No se sabe del todo. La idea más aceptada es que, por dentro, lleva un líquido que gira sin rozar con nada.",
+   "start": 387.015,
+   "end": 393.908
+  },
+  {
+   "scene": "tropezon",
+   "text": "Ese líquido va más rápido que el suelo. Y de vez en cuando, le pega un empujón.",
+   "start": 394.377,
+   "end": 398.544
+  },
+  {
+   "scene": "tropezon",
+   "text": "O sea, que la estrella muerta… por dentro sigue en marcha.",
+   "start": 399.015,
+   "end": 401.851
+  },
+  {
+   "scene": "choque",
+   "text": "Y ahora, lo que te debo desde el principio. ¿Qué llevas puesto que pueda venir de un sitio así?",
+   "start": 402.325,
+   "end": 407.575
+  },
+  {
+   "scene": "choque",
+   "text": "Diecisiete de agosto de dos mil diecisiete. Los detectores de ondas gravitatorias notan un temblor en el propio espacio.",
+   "start": 407.968,
+   "end": 415.008
+  },
+  {
+   "scene": "choque",
+   "text": "A ciento treinta millones de años luz, dos estrellas de neutrones habían chocado.",
+   "start": 415.477,
+   "end": 420.093
+  },
+  {
+   "scene": "choque",
+   "text": "Y entre los restos, los telescopios vieron metales pesados recién hechos. De la familia del oro.",
+   "start": 420.711,
+   "end": 426.646
+  },
+  {
+   "scene": "anillo",
+   "text": "Mírate las manos. Si llevas un anillo de oro, puede que sea un trozo de estrella de neutrones.",
+   "start": 427.052,
+   "end": 432.425
+  },
+  {
+   "scene": "anillo",
+   "text": "Puede. En dos mil veinticinco, otro equipo calculó que los magnetares también fabrican estos metales: quizá uno de cada diez gramos, o más.",
+   "start": 433.032,
+   "end": 441.422
+  },
+  {
+   "scene": "anillo",
+   "text": "¿Cuánto oro puso cada uno? Todavía no lo sabe nadie.",
+   "start": 442.245,
+   "end": 445.34
+  },
+  {
+   "scene": "anillo",
+   "text": "Pero piénsalo: el lugar donde jamás podrías aterrizar quizá lleva años dando vueltas en tu dedo.",
+   "start": 445.818,
+   "end": 451.82
+  },
+  {
+   "scene": "nobel",
+   "text": "Nos falta Jocelyn. En mil novecientos setenta y cuatro, aquel descubrimiento ganó el Nobel. Se lo dieron a su director de tesis.",
+   "start": 452.113,
+   "end": 459.85
+  },
+  {
+   "scene": "nobel",
+   "text": "Ella no estaba en la lista. Era la estudiante.",
+   "start": 460.481,
+   "end": 463.348
+  },
+  {
+   "scene": "nobel",
+   "text": "En dos mil dieciocho le concedieron otro premio, de tres millones de dólares. Los donó para becas de estudiantes que casi nunca tienen sitio en la física.",
+   "start": 463.896,
+   "end": 472.785
+  },
+  {
+   "scene": "nobel",
+   "text": "Y todo empezó porque no quiso tirar a la basura medio centímetro de garabato.",
+   "start": 473.287,
+   "end": 477.245
+  },
+  {
+   "scene": "final",
+   "text": "Así que cuando vuelvas a cruzarte con esa camiseta, ya sabes qué estás mirando: un sitio donde un milímetro es una cordillera.",
+   "start": 477.511,
+   "end": 484.47
+  },
+  {
+   "scene": "final",
+   "text": "Y si quieres algo todavía más pequeño, suscríbete, porque el viernes toca este: ¿y si un agujero negro apareciera en tu ciudad?",
+   "start": 484.875,
+   "end": 491.93
+  }
+ ]
+}

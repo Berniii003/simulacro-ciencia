@@ -1048,3 +1048,43 @@ def marte_suelo(cr, y=None, semilla=74):
 def orilla_mar(cr, y=None):
     """CUERPO: alta mar al amanecer, sin tierra a la vista: cielo coral, sol bajo y horizonte turquesa. El oleaje va en la escena con oleaje()."""
     y = y or H * .6; grad(cr, 0, y, (60, 80, 190), (255, 130, 130), (255, 214, 140)); halo(cr, W * .7, y - 60, 520, (255, 240, 170), .9); elipse(cr, W * .7, y - 60, 100, 100); vol(cr, (255, 226, 110), 9); [nube(cr, W * q, y * r, e, (255, 226, 220)) for q, r, e in ((.14, .3, 1.3), (.44, .18, 1.0), (.9, .36, 1.2))]; cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (30, 160, 190), 8, som=0, brillo=False)
+
+# ---------- SIMULACRO: largo L3 (la estrella de la camiseta) ----------
+def suelo_neutrones(cr, y=None, semilla=81):
+    """Superficie de una estrella de neutrones: suelo liso como un cristal azul, con la red de núcleos marcada, y un cielo violeta con las estrellas estiradas en arcos por la gravedad."""
+    y = y or H * .74; g = np.random.default_rng(semilla); grad(cr, 0, y + 40, (24, 12, 96), (90, 40, 200), (90, 190, 255)); X = W * .5
+    for i in range(9): halo(cr, g.random() * W, g.random() * y, 200 + 300 * g.random(), ((255, 80, 200), (60, 200, 255), (130, 90, 255))[i % 3], .28)
+    for i in range(90):                                              # estrellas convertidas en arcos alrededor del horizonte
+        r = g.uniform(300, 1250); a = g.uniform(math.pi * 1.06, math.pi * 1.94); q = g.uniform(.015, .07); cr.new_path(); cr.save(); cr.translate(X, y + 160); cr.scale(1.15, .86); cr.arc(0, 0, r, a, a + q); cr.restore(); cr.set_line_cap(cairo.LINE_CAP_ROUND); col(cr, (255, 250, 226), g.uniform(.4, .95)); cr.set_line_width(g.uniform(3, 7)); cr.stroke()
+    halo(cr, X, y, W * .6, (150, 240, 255), .7); suave(cr, [(-W, 2.4 * H), (-.6 * W, y + 70), (0, y + 14), (X, y - 10), (W, y + 14), (1.6 * W, y + 70), (2 * W, 2.4 * H)]); vol(cr, (70, 176, 236), 11, d=.02, som=.2)
+    for j in range(8):                                               # la red de la corteza, en perspectiva
+        f = (j / 7) ** 1.7; yy = y + 26 + f * (H * 1.12 - y); s = 50 + 130 * f
+        for k in range(-int(W / s) - 1, int(W / s) + 2): x = X + (k + .5 * (j % 2)) * s * 1.5; elipse(cr, x, yy, s * .2, s * .075); plano(cr, (190, 246, 255), 0, .75); linea(cr, [(x + s * .3, yy), (x + s * 1.2, yy)], 2 + 3 * f, (30, 110, 200), .55)
+def campo_antena(cr, y=None, semilla=82):
+    """Prado de Cambridge en 1967: cielo de verano, seto, caseta del receptor y el prado vacío (los postes van en la escena)."""
+    y = y or H * .6; g = np.random.default_rng(semilla); grad(cr, 0, y, (50, 130, 240), (130, 205, 255), (255, 240, 205)); halo(cr, W * .16, y * .3, 380, (255, 246, 190), .9); elipse(cr, W * .16, y * .3, 74, 74); plano(cr, (255, 246, 200))
+    [nube(cr, W * a, y * b, e) for a, b, e in ((.36, .2, 1.0), (.63, .34, 1.3), (.9, .16, .9))]
+    for k, c in enumerate(((150, 200, 170), (80, 170, 110))): suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 10, y - (110 - 60 * k) - 60 * g.random()) for i in range(11)] + [(2 * W, 2 * H)]); vol(cr, c, 9, d=.03, som=.25)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (120, 200, 84), 9, som=0, brillo=False)
+    for i in range(90): f = g.random(); x = g.uniform(-.1, 1.1) * W; yy = y + 14 + f * (H * 1.08 - y); [linea(cr, [(x + q * 7, yy), (x + q * 13, yy - 16 - 16 * f)], 4, (70, 150, 60)) for q in (-1, 0, 1)]
+    with en(cr, W * .88, y + 60, 1.0): caja(cr, -150, -210, 300, 210, 6); vol(cr, (255, 170, 90), 9); poli(cr, [(-180, -200), (0, -310), (180, -200)]); vol(cr, (210, 70, 80), 9); caja(cr, -30, -140, 76, 140, 6); vol(cr, (110, 70, 160), 7); caja(cr, -120, -160, 66, 60, 6); plano(cr, (190, 236, 255), 6)
+def despacho67(cr, y=None, pared=(52, 170, 170)):
+    """Cuarto del radiotelescopio, 1967: panel de aparatos con agujas y luces, corcho con notas y suelo de madera."""
+    y = y or H * .7; grad(cr, 0, y, osc(pared, .35), pared, cla(pared, .25))
+    for i in range(0, W + 90, 90): cr.rectangle(i, -H, 44, y + H); plano(cr, BLANCO, 0, .06)
+    for i in range(3):                                               # armarios de aparatos
+        x = 1230 + i * 225; caja(cr, x, y - 560, 205, 560, 12); vol(cr, (236, 226, 206), 9)
+        for j in range(3): yy = y - 530 + j * 170; caja(cr, x + 18, yy, 169, 140, 8); vol(cr, ((90, 70, 170), (240, 110, 90), (70, 80, 130))[(i + j) % 3], 6, brillo=False); elipse(cr, x + 62, yy + 56, 36, 36); vol(cr, BLANCO, 5); linea(cr, [(x + 62, yy + 56), (x + 62 + 24 * math.cos(i * 2 + j - 2.4), yy + 56 + 24 * math.sin(i * 2 + j - 2.4))], 5, ROJO); [(elipse(cr, x + 126 + 30 * (k % 2), yy + 36 + 34 * (k // 2), 10, 10), vol(cr, (AMARILLO, VERDE, ROJO, CIELO)[(k + i + j) % 4], 4)) for k in range(4)]
+    caja(cr, 90, y - 600, 460, 300, 10); vol(cr, (214, 150, 90), 11); g = np.random.default_rng(4)
+    for i in range(6):
+        with en(cr, 170 + (i % 3) * 145, y - 525 + (i // 3) * 140, 1, g.uniform(-.12, .12)): caja(cr, -52, -48, 104, 96, 4); vol(cr, ((255, 250, 220), (255, 214, 110), (190, 236, 255))[i % 3], 5); [linea(cr, [(-34, -20 + 18 * k), (30 - 12 * k, -20 + 18 * k)], 4, (120, 100, 150)) for k in range(3)]; elipse(cr, 0, -42, 8, 8); plano(cr, ROJO, 3)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (206, 130, 74), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 130, y + 4), (W / 2 + i * 330, H * 1.2)], 6, osc((206, 130, 74), .4), .8) for i in range(-9, 10)]
+def tasmania(cr, y=None, semilla=83):
+    """Colina de Tasmania de noche: Vía Láctea, monte azul al fondo, eucaliptos y hierba (la antena va en la escena)."""
+    y = y or H * .72; g = np.random.default_rng(semilla); grad(cr, 0, y, (16, 12, 84), (50, 50, 170), (220, 110, 180))
+    for i in range(26): f = i / 25; halo(cr, lerp(-100, W * 1.05, f), lerp(y * .85, -40, f) + 40 * math.sin(i), 150 + 90 * g.random(), ((190, 150, 255), (255, 170, 220), (140, 200, 255))[i % 3], .22)
+    for i in range(260): r = 1.4 + 4 * g.random() ** 4; elipse(cr, g.random() * W, g.random() * y, r, r); plano(cr, (255, 250, 226), 0, .5 + .5 * g.random())
+    for k, c in enumerate(((90, 80, 190), (50, 90, 140))): suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 8, y - (200 - 120 * k) - 110 * g.random()) for i in range(9)] + [(2 * W, 2 * H)]); vol(cr, c, 9, d=.03, som=.25)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (56, 130, 110), 9, som=0, brillo=False)
+    for x, e in ((90, 1.1), (1840, 1.3)): tubo(cr, [(x, y + 60), (x + 14, y - 130 * e), (x - 6, y - 300 * e)], 34, (190, 150, 170), 7); [(elipse(cr, x + a * e, y - b * e, 92 * e, 62 * e), vol(cr, c, 7)) for a, b, c in ((-60, 320, (40, 120, 110)), (60, 360, (50, 140, 120)), (0, 430, (60, 160, 130)))]
+    for i in range(70): f = g.random(); x = g.uniform(-.1, 1.1) * W; yy = y + 14 + f * (H * 1.08 - y); [linea(cr, [(x + q * 7, yy), (x + q * 13, yy - 14 - 16 * f)], 4, (30, 90, 90)) for q in (-1, 0, 1)]

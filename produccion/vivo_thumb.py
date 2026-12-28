@@ -196,5 +196,18 @@ def golpe_amberes(cr):
     rotulo(cr, "¿FUE ÉL?", 1530, 200, 200, "golpe", .04, maxw=560)
     flecha(cr, 1810, 330, 1680, 600, .3, 62, AMARILLO); return "GOLPE_L2_amberes_thumb"
 
-TODAS = [golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+def simulacro_neutrones(cr):
+    """L3 (SIM 10): escalar una montaña de un milímetro, reventado, con la camiseta de Joy Division de bandera y la regla que delata lo que mide."""
+    import lg_neutrones as n
+    capa(cr, suelo_neutrones, 850); rayos(cr, 1010, 420, (255, 120, 220), .5, 22, .1); halo(cr, 1010, 470, 760, (150, 230, 255), .75)
+    n.pico(cr, 1010, 1010, 700); linea(cr, [(1010, 330), (1010, 60)], 20)
+    n.prenda(cr, 1175, 175, .52, 0, .07, 9)
+    caja(cr, 1590, 310, 110, 700, 12); vol(cr, AMARILLO, 13); [linea(cr, [(1594, 350 + 62 * i), (1594 + (62 if i % 5 == 0 else 38), 350 + 62 * i)], 9) for i in range(11)]
+    n.astro(cr, 440, 970, 1.22, "agotado", (.7, -.5), 0, mi=(-215, -190), md=(330, -470), gi="abierta", gd="agarra", ad=-.3, pd=(160, -130), incl=.12, sombra_=False); n.piolet(cr, 855, 400, 1.6, .3)
+    gotas(cr, 470, 270, n=4, e=1.8)
+    rotulo(cr, "1 MILÍMETRO", 1170, 800, 158, "simulacro", -.03, maxw=1000)
+    flecha(cr, 1810, 300, 1720, 560, .3, 62, ROJO); rotulo(cr, "SIM 10", 1740, 92, 74, "simulacro", .02)
+    return "SIMULACRO_L3_neutrones_thumb"
+
+TODAS = [simulacro_neutrones, golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]

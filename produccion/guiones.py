@@ -2166,3 +2166,118 @@ Críticas al efecto (Universidad McGill): https://www.mcgill.ca/oss/article/crit
 
 #historia #robos #shorts""",
 )
+
+ATERRIZAS = dict(   # SIMULACRO · largo L3 (SIM 10) · SERIE · arranque: objeto (la camiseta de Joy Division) · estructura: caso real de una persona + te equivocas de estrella dos veces + aterrizaje · desenlace: la llevas puesta (oro) y a quién le dieron el Nobel · distinto de SIM 03, que era una caída hasta el centro
+    name="L3_neutrones", canal="simulacro",
+    lines=[
+        ("camiseta", "Hoy vas a aterrizar en esta camiseta."),
+        ("camiseta", "La has visto mil veces. Montañas blancas sobre fondo negro: la portada de un disco de Joy Division, de mil novecientos setenta y nueve."),
+        ("camiseta", "Pero no son montañas. Son los latidos de una estrella muerta. Y tú vas a posarte encima."),
+        ("promesa", "Te vas a equivocar de estrella dos veces. Vas a pesar como mil quinientas pirámides."),
+        ("promesa", "Y vas a escalar una cima que cabe debajo de tu uña."),
+        ("promesa", "Pero lo más raro está en tu casa: puede que ahora mismo lleves puesto un trozo de una estrella así. Al final te digo dónde mirar."),
+        ("antena", "Para aterrizar en un sitio, alguien tiene que encontrarlo. Y a esta estrella la encontró una estudiante de veinticuatro años."),
+        ("antena", "Cambridge, mil novecientos sesenta y siete. Jocelyn Bell lleva dos años levantando un radiotelescopio con sus propias manos y un puñado de compañeros."),
+        ("antena", "Parece un tendedero gigante: postes y cables que ocupan lo mismo que cincuenta y siete pistas de tenis."),
+        ("papel", "El aparato escupe casi treinta metros de papel al día. Y ella los revisa a ojo."),
+        ("papel", "En agosto ve un garabato que no encaja. Mide poco más de medio centímetro."),
+        ("papel", "Cualquiera lo habría dado por una mancha. Ella le pone un signo de interrogación."),
+        ("papel", "Y en noviembre consigue verlo ampliado. Un golpe… otro golpe… otro golpe. Uno cada segundo y un tercio, siempre igual."),
+        ("marcianos", "Que se supiera, ninguna estrella hacía eso. Así que le pusieron un apodo medio en broma: hombrecillos verdes."),
+        ("marcianos", "A Jocelyn no le hizo ninguna gracia. Ella quería terminar su tesis, y unos marcianos habían elegido justo su antena."),
+        ("marcianos", "Pero antes de Navidad encontró otra señal parecida, en otra parte del cielo."),
+        ("marcianos", "¿Dos pueblos de marcianos llamando a la vez, y con el mismo truco? No. Aquello era un tipo de estrella que nadie había visto."),
+        ("faro", "Una estrella de neutrones. Lo que queda cuando una estrella gigante revienta y su corazón se hunde sobre sí mismo."),
+        ("faro", "Más masa que el Sol, apretada en una bola del tamaño de Madrid."),
+        ("faro", "Gira, y lanza un chorro de ondas de radio como la luz de un faro. En realidad no late: te deslumbra una vez por vuelta."),
+        ("faro", "En mil novecientos setenta, Harold Craft dibujó ochenta vueltas seguidas, una encima de otra, para su tesis. Ese dibujo es tu camiseta."),
+        ("faro", "Ya sabes adónde vas. El problema es que hay miles de estrellas así… y tú te lanzas a la primera que ves."),
+        ("magnetar", "Primer error. Esto es un magnetar."),
+        ("magnetar", "Es del mismo tamaño, pero su imán es unas mil veces más fuerte que el de sus hermanas."),
+        ("magnetar", "A mil kilómetros, tus átomos dejan de ser redondos. Se estiran, como fideos."),
+        ("magnetar", "Y con los átomos así no funciona la química. Sin química no hay sangre, ni nervios, ni tú."),
+        ("magnetar", "Media vuelta. Esta no es."),
+        ("lavadora", "Segundo error. Has ido a parar a la más rápida que se conoce. La encontró Jason Hessels en dos mil cuatro."),
+        ("lavadora", "Da setecientas dieciséis vueltas por segundo. Es treinta veces más de lo que gira tu lavadora cuando centrifuga."),
+        ("lavadora", "El suelo pasa por debajo de tus pies a cerca de una quinta parte de la velocidad de la luz."),
+        ("lavadora", "Y pensarás: si me poso ahí, salgo disparado. Pues no. Hemos hecho la cuenta."),
+        ("lavadora", "La gravedad te agarra unas cinco veces más fuerte de lo que el giro te empuja. No sales volando: te quedas pegado para siempre."),
+        ("lavadora", "Tampoco es esta. La de tu camiseta es la tranquila: una vuelta cada segundo y pico."),
+        ("detras", "Ahora sí. Ahí delante tienes la tuya."),
+        ("detras", "Tu nave nodriza pasa por detrás de la estrella. Debería desaparecer… y la sigues viendo."),
+        ("detras", "La estrella no es transparente. Su gravedad dobla la luz y te trae lo que hay al otro lado."),
+        ("detras", "De una pelota normal ves la mitad. De esta, según nuestra cuenta, ves unas tres cuartas partes a la vez."),
+        ("detras", "Con ese truco, en dos mil diecinueve, la NASA publicó el primer mapa del suelo de una estrella de neutrones."),
+        ("marea", "Disfruta de las vistas, porque ahora empiezan los tirones."),
+        ("marea", "A dos mil kilómetros, la estrella tira de tus pies mucho más que de tu cabeza. La diferencia es de ocho veces la gravedad de la Tierra."),
+        ("marea", "A mil kilómetros, la diferencia ya es de sesenta y cuatro."),
+        ("marea", "Ningún cuerpo aguanta eso. De verdad, tu viaje se acabaría aquí."),
+        ("marea", "Pero esto es una simulación y tú eres un muñeco de pruebas. Así que te recomponemos… y tocas suelo."),
+        ("peso", "Lo primero que notas es el peso."),
+        ("peso", "Si en casa pesas setenta kilos, aquí pesas lo mismo que mil quinientas pirámides de Keops. Todas a la vez, y todas sobre tus zapatos."),
+        ("peso", "En un instante dejas de ser un cuerpo. Eres una capa finísima de átomos aplastados."),
+        ("peso", "Se te cae el móvil desde un metro. Toca el suelo a mil seiscientos kilómetros por segundo. Y no, la funda no ayuda."),
+        ("montana", "Con una gravedad así, todo tendría que ser liso como un espejo. Pues tampoco."),
+        ("montana", "Porque el suelo no es gas ni es lava. Es una corteza sólida. Y tiene montañas."),
+        ("montana", "En dos mil veintiuno, el equipo de Fabian Gittins calculó cuánto pueden medir las más altas."),
+        ("montana", "Menos de un milímetro."),
+        ("montana", "Aquí, un grano de arena sería el techo del mundo."),
+        ("escalar", "Te estás riendo. Muy bien: sube."),
+        ("escalar", "Hemos hecho otra cuenta. Levantar tu cuerpo un solo milímetro cuesta tanta energía como subir el Everest casi quince mil veces."),
+        ("escalar", "Ese es el secreto de este sitio. No hay nada alto porque nada puede pagar la subida."),
+        ("escalar", "Y encima tu reloj se retrasa. Aquí juegas un partido de noventa minutos, y en la Tierra han pasado ciento once."),
+        ("terron", "Ya que has venido, llévate un recuerdo: un terrón como los del café."),
+        ("terron", "Pero no lo cojas de la superficie. El bueno está dentro, donde los átomos se han roto y casi todo son neutrones."),
+        ("terron", "Según la NASA, un solo terrón pesaría mil millones de toneladas. Una montaña entera en la palma de la mano."),
+        ("pasta", "Por el camino te encuentras la cena. Los físicos la llaman, muy en serio, pasta nuclear."),
+        ("pasta", "Hay capas con forma de ñoquis, capas con forma de espagueti y capas con forma de lasaña."),
+        ("pasta", "Y en dos mil dieciocho, unas simulaciones apuntaron a que podría ser el material más resistente del universo."),
+        ("pasta", "Tú tiras del terrón. Tiras más fuerte. Y entonces, el suelo se mueve."),
+        ("vela", "No has sido tú. A veces, una estrella de neutrones pega un acelerón ella sola."),
+        ("vela", "Jim Palfreyman, un estudiante de Tasmania, se empeñó en pillar uno en directo."),
+        ("vela", "En dos mil catorce apuntó una antena enorme a la estrella Vela. Diecinueve horas al día, durante años."),
+        ("vela", "Doce de diciembre de dos mil dieciséis. Son más de las nueve y media de la noche, y le vibra el móvil."),
+        ("tropezon", "La estrella se había saltado un latido. Y los siguientes llegaban antes de tiempo: ahora giraba más deprisa."),
+        ("tropezon", "¿Por qué? No se sabe del todo. La idea más aceptada es que, por dentro, lleva un líquido que gira sin rozar con nada."),
+        ("tropezon", "Ese líquido va más rápido que el suelo. Y de vez en cuando, le pega un empujón."),
+        ("tropezon", "O sea, que la estrella muerta… por dentro sigue en marcha."),
+        ("choque", "Y ahora, lo que te debo desde el principio. ¿Qué llevas puesto que pueda venir de un sitio así?"),
+        ("choque", "Diecisiete de agosto de dos mil diecisiete. Los detectores de ondas gravitatorias notan un temblor en el propio espacio."),
+        ("choque", "A ciento treinta millones de años luz, dos estrellas de neutrones habían chocado."),
+        ("choque", "Y entre los restos, los telescopios vieron metales pesados recién hechos. De la familia del oro."),
+        ("anillo", "Mírate las manos. Si llevas un anillo de oro, puede que sea un trozo de estrella de neutrones."),
+        ("anillo", "Puede. En dos mil veinticinco, otro equipo calculó que los magnetares también fabrican estos metales: quizá uno de cada diez gramos, o más."),
+        ("anillo", "¿Cuánto oro puso cada uno? Todavía no lo sabe nadie."),
+        ("anillo", "Pero piénsalo: el lugar donde jamás podrías aterrizar quizá lleva años dando vueltas en tu dedo."),
+        ("nobel", "Nos falta Jocelyn. En mil novecientos setenta y cuatro, aquel descubrimiento ganó el Nobel. Se lo dieron a su director de tesis."),
+        ("nobel", "Ella no estaba en la lista. Era la estudiante."),
+        ("nobel", "En dos mil dieciocho le concedieron otro premio, de tres millones de dólares. Los donó para becas de estudiantes que casi nunca tienen sitio en la física."),
+        ("nobel", "Y todo empezó porque no quiso tirar a la basura medio centímetro de garabato."),
+        ("final", "Así que cuando vuelvas a cruzarte con esa camiseta, ya sabes qué estás mirando: un sitio donde un milímetro es una cordillera."),
+        ("final", "Y si quieres algo todavía más pequeño, suscríbete, porque el viernes toca este: ¿y si un agujero negro apareciera en tu ciudad?"),
+    ],
+    titles_yt="Estrella de neutrones: aterrizas en la de Joy Division",
+    desc_yt="""El púlsar CP 1919 (PSR B1919+21), descubierto en Cambridge en 1967 por Jocelyn Bell, es la estrella de neutrones que sale en la portada de «Unknown Pleasures», de Joy Division. Hoy intentas aterrizar en ella: te equivocas de estrella dos veces, pesas como 1.500 pirámides y descubres que su montaña más alta no llega a un milímetro.
+
+Cálculos propios (estrella de 1,4 masas solares y 12 km de radio, gravedad de Newton g = GM/R² ≈ 1,3 billones de m/s²): una persona de 70 kg pesaría unos 9.000 millones de toneladas, unas 1.500 pirámides de Keops (6 millones de toneladas cada una); subir 1 mm cuesta como subir el Everest unas 14.900 veces; un objeto que cae 1 m llega a unos 1.600 km/s. Con la curvatura de la luz (Beloborodov, 2002) se ve alrededor del 76 % de la superficie, y 90 minutos allí son 111 en la Tierra. En la estrella más rápida, el giro solo contrarresta un 19 % de la gravedad. Lavadora: 1.400 vueltas por minuto.
+
+Lo que no se sabe: qué provoca exactamente los acelerones (glitches) y cuánto oro viene de choques y cuánto de magnetares.
+
+Fuentes:
+· Universidad de Cambridge: Journeys of discovery, pulsars; y Jocelyn Bell Burnell (1977): Little green men, white dwarfs or pulsars?
+· Scientific American: Pop culture pulsar (Harold Craft, tesis de 1970, 80 pulsos) · Universidad de Mánchester: Joy Division, 40 años después
+· NASA: Neutron stars are weird! (terrón de mil millones de toneladas, imán de los magnetares, 43.000 vueltas por minuto)
+· Hessels et al. (2006), Science: A radio pulsar spinning at 716 Hz
+· Kouveliotou, Duncan y Thompson (2003), Scientific American: Magnetars
+· NASA (2019): NICER, primer mapa de la superficie de un púlsar
+· Royal Astronomical Society (2021): Millimetre-tall mountains on neutron stars (Gittins et al.)
+· Caplan, Schneider y Horowitz (2018), Physical Review Letters: Elasticity of nuclear pasta
+· Palfreyman et al. (2018), Nature: Alteration of the magnetosphere of the Vela pulsar during a glitch
+· LIGO y Virgo (2017): GW170817 · Patel et al. (2025) y Universidad de Columbia: oro en la llamarada del magnetar SGR 1806-20
+· NPR (2018): premio Breakthrough a Jocelyn Bell Burnell
+
+La camiseta y las gráficas del vídeo son dibujos propios, no la portada original.
+
+#estrelladeneutrones #joydivision #pulsar #espacio #ciencia #simulacro""",
+    tags=["estrella de neutrones", "púlsar", "Joy Division", "Unknown Pleasures", "CP 1919", "Jocelyn Bell", "Jocelyn Bell Burnell", "magnetar", "qué pasaría si", "pulsar", "pasta nuclear", "púlsar Vela", "GW170817", "origen del oro", "gravedad", "espacio", "astronomía", "ciencia", "simulacro", "divulgación científica"],
+)
