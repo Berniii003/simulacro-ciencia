@@ -1,0 +1,575 @@
+{
+ "duration": 587.2670294784581,
+ "cues": [
+  {
+   "scene": "f1",
+   "text": "Una banda de abuelos acaba de colarse en el sótano de los joyeros de Londres. Y salta la alarma.",
+   "start": 0.12,
+   "end": 5.927
+  },
+  {
+   "scene": "f2",
+   "text": "La alarma funciona de maravilla. Avisa a su empresa. Y la empresa, a la policía.",
+   "start": 6.277,
+   "end": 11.417
+  },
+  {
+   "scene": "f3",
+   "text": "Son las doce y veintiuno de la noche. La policía apunta el aviso, le pone una nota… y decide que no hace falta ir.",
+   "start": 11.717,
+   "end": 18.904
+  },
+  {
+   "scene": "f4",
+   "text": "Los ladrones siguen a lo suyo. Taladran medio metro de hormigón para llegar al oro y a los diamantes.",
+   "start": 19.404,
+   "end": 25.403
+  },
+  {
+   "scene": "f5",
+   "text": "Y entonces el golpe fracasa. La herramienta se parte. Se marchan a casa sin una sola joya.",
+   "start": 25.753,
+   "end": 31.251
+  },
+  {
+   "scene": "f6",
+   "text": "Eso sí: dejan un agujero en la pared de una cámara acorazada, en pleno centro de Londres.",
+   "start": 31.651,
+   "end": 37.187
+  },
+  {
+   "scene": "f7",
+   "text": "Y durante treinta y ocho horas… nadie lo ve.",
+   "start": 37.537,
+   "end": 40.161
+  },
+  {
+   "scene": "f8",
+   "text": "¿Cómo pudo salir bien un robo que ya había salido mal? La respuesta es la misma que los llevó a la cárcel.",
+   "start": 40.661,
+   "end": 46.347
+  },
+  {
+   "scene": "a1",
+   "text": "Primero, la pandilla. Entre los cuatro jefes suman doscientos setenta y siete años.",
+   "start": 47.047,
+   "end": 51.805
+  },
+  {
+   "scene": "a2",
+   "text": "Brian Reader, setenta y seis. Lo llaman el Maestro. Con el nuestro no tiene nada que ver.",
+   "start": 52.155,
+   "end": 57.438
+  },
+  {
+   "scene": "a3",
+   "text": "Terry Perkins, sesenta y seis. Diabético. Cumplirá años en mitad del robo.",
+   "start": 57.738,
+   "end": 62.542
+  },
+  {
+   "scene": "a4",
+   "text": "Kenny Collins, setenta y cuatro. Conductor y vigía. Tiene un Mercedes blanco con el techo negro. Guárdate ese dato.",
+   "start": 62.792,
+   "end": 69.821
+  },
+  {
+   "scene": "a5",
+   "text": "Y Danny Jones, sesenta. Un amigo declaró en el juicio que dormía con la bata de su madre y un gorro turco.",
+   "start": 70.171,
+   "end": 76.349
+  },
+  {
+   "scene": "a6",
+   "text": "Parece el reparto de una comedia. Pero a Perkins ya lo habían condenado a veintidós años por un atraco a mano armada.",
+   "start": 76.749,
+   "end": 84.019
+  },
+  {
+   "scene": "a7",
+   "text": "No eran abuelos que se hicieron ladrones. Eran ladrones que se hicieron abuelos.",
+   "start": 84.369,
+   "end": 88.935
+  },
+  {
+   "scene": "a8",
+   "text": "Durante meses se reúnen los viernes, en un pub. Y eligen fecha: Semana Santa. Cuatro días con todo cerrado.",
+   "start": 89.535,
+   "end": 96.181
+  },
+  {
+   "scene": "a9",
+   "text": "El objetivo está en Hatton Garden, la calle de las joyerías. Un sótano con casi mil cajas de seguridad.",
+   "start": 96.481,
+   "end": 102.954
+  },
+  {
+   "scene": "a11",
+   "text": "Para seguirles el ritmo hemos traído un pastillero. Cada día, una casilla. Abrimos la primera.",
+   "start": 103.254,
+   "end": 109.262
+  },
+  {
+   "scene": "b1",
+   "text": "Jueves, dos de abril. A las seis, los guardias echan la llave y se van de puente.",
+   "start": 109.962,
+   "end": 114.62
+  },
+  {
+   "scene": "b2",
+   "text": "El Maestro va de camino en transporte público. Gratis, con un abono de mayores a nombre de otro señor.",
+   "start": 114.92,
+   "end": 121.148
+  },
+  {
+   "scene": "b3",
+   "text": "Pasadas las nueve se marcha el último joyero. Y al momento, alguien abre la salida de incendios… desde dentro.",
+   "start": 121.498,
+   "end": 128.435
+  },
+  {
+   "scene": "b4",
+   "text": "Lleva peluca pelirroja y tiene llaves. Los demás lo llaman Basil. La policía tardará tres años en ponerle nombre.",
+   "start": 128.785,
+   "end": 136.09
+  },
+  {
+   "scene": "b5",
+   "text": "Los demás entran vestidos de obreros, con cubos de basura. Collins se queda enfrente, en una oficina, vigilando.",
+   "start": 136.49,
+   "end": 143.269
+  },
+  {
+   "scene": "b7",
+   "text": "El resto bloquea el ascensor en una planta de arriba… y se descuelga por el hueco hasta el sótano.",
+   "start": 143.619,
+   "end": 149.734
+  },
+  {
+   "scene": "b8",
+   "text": "Cortan el teléfono. Rompen la antena de la alarma. Silencio.",
+   "start": 150.084,
+   "end": 154.108
+  },
+  {
+   "scene": "b9",
+   "text": "Pero a la alarma le queda un hilito de señal. Y con ese hilito… pide socorro.",
+   "start": 154.508,
+   "end": 159.124
+  },
+  {
+   "scene": "c1",
+   "text": "Viernes Santo. Segunda casilla. Aquí llega la llamada de las doce y veintiuno.",
+   "start": 159.824,
+   "end": 164.797
+  },
+  {
+   "scene": "c3",
+   "text": "A la una y cuarto aparece un hombre solo. El vigilante.",
+   "start": 165.097,
+   "end": 168.48
+  },
+  {
+   "scene": "c4",
+   "text": "Mira la puerta principal: cerrada. La salida de incendios: cerrada. Y tiene orden de no entrar sin la policía. Falsa alarma. A dormir.",
+   "start": 168.78,
+   "end": 178.972
+  },
+  {
+   "scene": "c5",
+   "text": "La policía creyó que miraba el vigilante. Y el vigilante creyó que miraba la policía.",
+   "start": 179.422,
+   "end": 184.418
+  },
+  {
+   "scene": "c6",
+   "text": "Abajo, los abuelos ni tocan la puerta de la cámara. Es una fortaleza. La pared de al lado… es solo una pared.",
+   "start": 184.918,
+   "end": 192.239
+  },
+  {
+   "scene": "c7",
+   "text": "Hacen tres agujeros pegados, con una corona de diamante. Queda un hueco de veinticinco centímetros por cuarenta y cinco.",
+   "start": 192.589,
+   "end": 200.042
+  },
+  {
+   "scene": "c8",
+   "text": "Coge una regla y compruébalo. Por ahí cabe una maleta de cabina. O un ladrón, sin respirar.",
+   "start": 200.392,
+   "end": 206.141
+  },
+  {
+   "scene": "c9",
+   "text": "Perkins se ha traído insulina para tres días. Sin ella, bromeó después, lo habrían tenido que sacar en un cubo de basura.",
+   "start": 206.541,
+   "end": 213.902
+  },
+  {
+   "scene": "c10",
+   "text": "Meten la mano… y tocan metal. Un armario de acero, atornillado al suelo, les tapa el paso.",
+   "start": 214.302,
+   "end": 220.133
+  },
+  {
+   "scene": "c11",
+   "text": "Sacan una bomba hidráulica para tumbarlo. Aprieta. Aprieta más. Y…",
+   "start": 220.483,
+   "end": 225.388
+  },
+  {
+   "scene": "c12",
+   "text": "La bomba se rompe. El armario ni se entera.",
+   "start": 225.988,
+   "end": 228.537
+  },
+  {
+   "scene": "c13",
+   "text": "A las ocho de la mañana salen a la calle, agotados. El Maestro cree que volver es dejarse coger, y se retira. El golpe ha fracasado.",
+   "start": 229.037,
+   "end": 237.28
+  },
+  {
+   "scene": "d1",
+   "text": "Pero alguien se ha quedado dentro. Él. El agujero.",
+   "start": 238.18,
+   "end": 241.027
+  },
+  {
+   "scene": "d2",
+   "text": "Ponte en su piel. Acabas de nacer en la pared de una cámara acorazada. Lo normal es que te descubran enseguida.",
+   "start": 241.527,
+   "end": 248.183
+  },
+  {
+   "scene": "d3",
+   "text": "Pasa la mañana. Pasa la tarde. Pasa la noche entera.",
+   "start": 248.533,
+   "end": 251.846
+  },
+  {
+   "scene": "d4",
+   "text": "Hemos echado la cuenta. Desde la mañana del viernes hasta la noche del sábado van treinta y ocho horas. Y no bajó nadie.",
+   "start": 252.446,
+   "end": 259.622
+  },
+  {
+   "scene": "d6",
+   "text": "Mientras, Jones y Collins se van de tiendas. Compran otra bomba. Noventa y seis libras.",
+   "start": 259.972,
+   "end": 265.264
+  },
+  {
+   "scene": "d7",
+   "text": "En caja le piden un nombre para el recibo. Y el ladrón profesional, que se apellida Jones, contesta…",
+   "start": 265.614,
+   "end": 271.834
+  },
+  {
+   "scene": "d8",
+   "text": "Jones. Y da la dirección de su casa.",
+   "start": 272.184,
+   "end": 274.352
+  },
+  {
+   "scene": "d9",
+   "text": "Sábado. Tercera casilla. Perkins cumple sesenta y siete, y lo celebra volviendo al sótano.",
+   "start": 275.052,
+   "end": 280.543
+  },
+  {
+   "scene": "d10",
+   "text": "Pero la salida de incendios, que habían dejado abierta… está cerrada.",
+   "start": 280.893,
+   "end": 285.376
+  },
+  {
+   "scene": "d11",
+   "text": "Carl Wood, uno de los ayudantes, se huele una trampa. Da media vuelta y se larga.",
+   "start": 285.776,
+   "end": 290.82
+  },
+  {
+   "scene": "d12",
+   "text": "No había trampa. Los demás entran, bajan… y el agujero sigue allí, esperándolos.",
+   "start": 291.17,
+   "end": 296.647
+  },
+  {
+   "scene": "e1",
+   "text": "Bomba nueva. El mismo armario.",
+   "start": 297.347,
+   "end": 299.046
+  },
+  {
+   "scene": "e2",
+   "text": "Cruje. Se inclina. Y cae. ¡Estamos dentro!, grita Perkins.",
+   "start": 299.446,
+   "end": 303.585
+  },
+  {
+   "scene": "e3",
+   "text": "Por el hueco se cuelan Jones y Basil. Los demás recogen desde el pasillo.",
+   "start": 304.035,
+   "end": 308.202
+  },
+  {
+   "scene": "e4",
+   "text": "Revientan setenta y tres cajas. Muchas no guardan nada. Pero en cuarenta y cuatro hay premio.",
+   "start": 308.502,
+   "end": 314.102
+  },
+  {
+   "scene": "e5",
+   "text": "Diamantes, relojes, lingotes, fajos de medio mundo. En una sola caja, según Jones, había oro por un millón seiscientas mil libras.",
+   "start": 314.452,
+   "end": 322.703
+  },
+  {
+   "scene": "e6",
+   "text": "¿Y el vigía? Sus compañeros contaron que se quedó dormido. Él lo negó en el periódico. Despierto o roncando, dio lo mismo: no vino nadie.",
+   "start": 323.103,
+   "end": 331.757
+  },
+  {
+   "scene": "e8",
+   "text": "Domingo. Cuarta casilla. Antes de las siete, los cubos de basura vuelven a la calle. Con casi catorce millones de libras dentro.",
+   "start": 332.157,
+   "end": 340.046
+  },
+  {
+   "scene": "e10",
+   "text": "Si tú también compruebas dos veces la puerta antes de un puente, suscríbete: tenemos en el horno una tienda falsa con un túnel debajo. Pero a estos abuelos les falta lo más difícil. Callarse.",
+   "start": 340.496,
+   "end": 353.403
+  },
+  {
+   "scene": "g1",
+   "text": "Martes. Ocho de la mañana. Los guardias vuelven del puente, bajan al sótano… y conocen al agujero.",
+   "start": 354.203,
+   "end": 361.012
+  },
+  {
+   "scene": "g3",
+   "text": "La policía admite que probablemente tenía que haber ido.",
+   "start": 361.462,
+   "end": 364.284
+  },
+  {
+   "scene": "g4",
+   "text": "Y en la cámara no hay ni una huella. Ni vídeo, ni llamadas que rastrear. Un trabajo a la antigua, impecable.",
+   "start": 364.634,
+   "end": 371.232
+  },
+  {
+   "scene": "g6",
+   "text": "Salvo por una tontería. Una tontería de cuatro ruedas.",
+   "start": 371.532,
+   "end": 374.865
+  },
+  {
+   "scene": "h1",
+   "text": "Los detectives se sientan a ver la tele. Ciento cincuenta cámaras de calles vacías.",
+   "start": 375.665,
+   "end": 380.358
+  },
+  {
+   "scene": "h2",
+   "text": "Hasta que el sábado por la noche, a la vuelta de la esquina, pasa un coche. Blanco. Con el techo negro.",
+   "start": 380.708,
+   "end": 386.723
+  },
+  {
+   "scene": "h3",
+   "text": "Sí. Collins había ido al golpe de su vida… en su propio coche.",
+   "start": 387.323,
+   "end": 391.255
+  },
+  {
+   "scene": "h4",
+   "text": "En Londres hay cámaras que leen matrículas. Teclean la suya y sale el mapa de sus paseos. Hatton Garden. Hatton Garden otra vez.",
+   "start": 391.855,
+   "end": 399.885
+  },
+  {
+   "scene": "h5",
+   "text": "Y una tienda de herramientas. Con un recibo a nombre de Jones.",
+   "start": 400.235,
+   "end": 403.592
+  },
+  {
+   "scene": "h6",
+   "text": "Un antiguo jefe de la policía lo resumió así: eran delincuentes analógicos en un mundo digital.",
+   "start": 404.092,
+   "end": 410.25
+  },
+  {
+   "scene": "i1",
+   "text": "Podían detenerlos ya. Pero faltaban las joyas. Así que la policía hizo algo más cruel: dejarlos hablar.",
+   "start": 410.95,
+   "end": 417.406
+  },
+  {
+   "scene": "i2",
+   "text": "Un micrófono en el Mercedes de Collins. Otro en el Citroën de Perkins.",
+   "start": 417.806,
+   "end": 421.77
+  },
+  {
+   "scene": "i4",
+   "text": "Que ha sido el robo más grande del mundo. Que la bomba silbaba y… ¡bang! Que el vigía se durmió.",
+   "start": 422.12,
+   "end": 428.432
+  },
+  {
+   "scene": "i6",
+   "text": "En el pub los filma un agente con cámara oculta, y les leen los labios. Perkins está explicando cómo cayó la pared. Bum.",
+   "start": 428.832,
+   "end": 436.456
+  },
+  {
+   "scene": "i7",
+   "text": "Nadie los traicionó. Hicieron su propio pódcast.",
+   "start": 436.906,
+   "end": 439.852
+  },
+  {
+   "scene": "j1",
+   "text": "Diecinueve de mayo. En el aparcamiento de un pub, tres bolsas de deporte pasan de un taxi al famoso Mercedes.",
+   "start": 440.652,
+   "end": 447.34
+  },
+  {
+   "scene": "j2",
+   "text": "Las llevan a casa de la hija de Perkins. En la mesa del comedor hay un horno para fundir oro.",
+   "start": 447.69,
+   "end": 453.3
+  },
+  {
+   "scene": "j3",
+   "text": "Y entonces, más de doscientos policías entran en doce casas a la vez. Esta vez sí hacía falta ir.",
+   "start": 453.65,
+   "end": 459.518
+  },
+  {
+   "scene": "j5",
+   "text": "Desde la cárcel, Jones escribe una carta. Está arrepentido. Quiere devolver su parte, que enterró en un cementerio.",
+   "start": 459.968,
+   "end": 467.098
+  },
+  {
+   "scene": "j6",
+   "text": "Lo llevan allí con escolta armada. Señala una tumba. Cavan, y aparece una bolsa con oro y joyas.",
+   "start": 467.448,
+   "end": 473.762
+  },
+  {
+   "scene": "j7",
+   "text": "Qué detalle. Lástima que la policía ya hubiera estado allí. Bajo otra lápida, la del abuelo de sus hijos, había dos bolsas más grandes.",
+   "start": 474.112,
+   "end": 482.416
+  },
+  {
+   "scene": "j8",
+   "text": "De esas no había dicho ni palabra. Según el fiscal, se las guardaba para más adelante.",
+   "start": 482.866,
+   "end": 488.141
+  },
+  {
+   "scene": "k1",
+   "text": "Hasta aquí, la parte divertida.",
+   "start": 488.941,
+   "end": 490.535
+  },
+  {
+   "scene": "k2",
+   "text": "Casi todas esas cajas eran de joyeros pequeños. Algunos no tenían seguro.",
+   "start": 491.135,
+   "end": 495.614
+  },
+  {
+   "scene": "k3",
+   "text": "Uno, con más de treinta años de oficio, perdió treinta mil libras en efectivo, su oro y sus joyas.",
+   "start": 496.014,
+   "end": 501.836
+  },
+  {
+   "scene": "k4",
+   "text": "Otro guardaba allí su género para cuando se retirase.",
+   "start": 502.236,
+   "end": 505.22
+  },
+  {
+   "scene": "k5",
+   "text": "Piénsalo. Unos jubilados le robaron la jubilación a otro.",
+   "start": 505.72,
+   "end": 509.088
+  },
+  {
+   "scene": "m1",
+   "text": "Llegan las condenas. Siete años para Perkins, Collins y Jones. Seis y pico para el Maestro. Y después, la cuenta.",
+   "start": 509.888,
+   "end": 517.178
+  },
+  {
+   "scene": "m2",
+   "text": "Habían robado casi catorce millones. El juez les reclama a los cuatro… veintisiete y medio.",
+   "start": 517.528,
+   "end": 523.599
+  },
+  {
+   "scene": "m3",
+   "text": "¿El doble? Sí. Porque le pone una factura a cada uno. Y el que no paga vuelve a la celda.",
+   "start": 523.999,
+   "end": 529.0
+  },
+  {
+   "scene": "m4",
+   "text": "Perkins murió en prisión días después de recibir la suya. Reader, el Maestro, murió en dos mil veintitrés.",
+   "start": 529.4,
+   "end": 536.158
+  },
+  {
+   "scene": "m5",
+   "text": "¿Y Basil? Cayó en dos mil dieciocho, con oro y joyas en su piso. Se llamaba Michael Seed.",
+   "start": 536.608,
+   "end": 541.556
+  },
+  {
+   "scene": "m6",
+   "text": "En dos mil veinticinco lo soltaron por error. Tardaron casi seis meses en devolverlo a prisión.",
+   "start": 541.906,
+   "end": 547.671
+  },
+  {
+   "scene": "m7",
+   "text": "Según la prensa británica, su salida de verdad tocaba esta misma Navidad. Era el último que quedaba dentro.",
+   "start": 548.071,
+   "end": 554.584
+  },
+  {
+   "scene": "m8",
+   "text": "Del botín se recuperó un tercio. Lo demás, unos nueve millones de libras, sigue sin aparecer.",
+   "start": 555.034,
+   "end": 560.792
+  },
+  {
+   "scene": "m10",
+   "text": "¿Unos genios? Nosotros vemos una alarma que sonó, una puerta que nadie abrió y un agujero de treinta y ocho horas. Les salió bien porque todos pensaron que ya estaría mirando otro.",
+   "start": 561.292,
+   "end": 572.402
+  },
+  {
+   "scene": "m11",
+   "text": "Y cayeron por lo mismo. En toda la banda, nadie miró en qué coche venía Collins.",
+   "start": 572.902,
+   "end": 577.494
+  },
+  {
+   "scene": "m12",
+   "text": "Y si medio metro de pared te parece mucho cavar… imagina a los que montaron una tienda de césped en Brasil para llegar por debajo a un banco.",
+   "start": 578.194,
+   "end": 587.068
+  }
+ ]
+}

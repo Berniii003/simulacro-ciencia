@@ -179,6 +179,21 @@ def billete_medusa(cr):
     rotulo(cr, "147 ENTRAN", 1480, 790, 118, "billete", -.04, 1, 760); rotulo(cr, "15 SALEN", 1540, 950, 118, "billete", .03, 1, 640)
     flecha(cr, 1130, 180, 1190, 610, .35, 50); return "BILLETE_L3_medusa_thumb"
 
+def golpe_hatton(cr):
+    """L3: dos abuelos salen por el agujero de la cámara acorazada cargados de joyas y el vigilante, al lado, duerme."""
+    import gl_hatton as a
+    capa(cr, muro_camara); X, Y = 940, 640
+    rayos(cr, X, Y, AMARILLO, .34, 22, .1); halo(cr, X, Y, 760, (255, 240, 150), .75)
+    a.agujero(cr, X, Y, 1.85, cara=False, luz=.9)
+    cr.save(); [cr.arc(X + q * 1.85, Y, 206, 0, TAU) or cr.close_path() for q in (-118, 0, 118)]; cr.rectangle(0, -200, 1920, Y + 200); cr.clip()          # asoman del hueco: por debajo los tapa el borde
+    a.collins(cr, X + 150, Y + 520, 1.18, "feliz", (.5, 0), 0, mi=(-60, -330), md=(190, -560), sombra_=False)
+    a.perkins(cr, X - 150, Y + 520, 1.18, "feliz", (-.5, 0), 0, mi=(-190, -560), md=(60, -330), sombra_=False); cr.restore()
+    g = np.random.default_rng(5)
+    for i in range(20): q = -300 + 32 * i; (a.lingote if i % 5 == 2 else lambda c, x, y, e, r, i=i: a.gema(c, x, y, e, a.GC[i % 5], r))(cr, X + q, Y + 170 + 46 * (i % 2) - 30 * math.cos(q / 200), g.uniform(1.0, 1.35), g.uniform(-.6, .6))
+    a.maestro(cr, 270, 1030, 1.24, "susto", (1, .1), 0, mi=(-130, -510), md=(150, -500), sombra_=False)
+    a.vigil(cr, 1640, 1030, 1.24, "feliz", (0, 0), 0, gorro=None, sombra_=False); a.gorra_dormir(cr, 1645, 340, 1.35); [texto(cr, "Z", 1590 + 100 * i, 190 - 45 * i, 90 + 36 * i, "golpe", BLANCO) for i in range(3)]
+    rotulo(cr, "277 AÑOS", X, 150, 190, "golpe", -.03, maxw=760); return "GOLPE_L3_hatton_thumb"
+
 def golpe_amberes(cr):
     """L2: la bolsa de basura de 100 millones, reventada de diamantes en el bosque, y Salami, el medio bocadillo al que todos culpan."""
     import gl_amberes as a
@@ -209,5 +224,5 @@ def simulacro_neutrones(cr):
     flecha(cr, 1810, 300, 1720, 560, .3, 62, ROJO); rotulo(cr, "SIM 10", 1740, 92, 74, "simulacro", .02)
     return "SIMULACRO_L3_neutrones_thumb"
 
-TODAS = [simulacro_neutrones, golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+TODAS = [simulacro_neutrones, golpe_hatton, golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]
