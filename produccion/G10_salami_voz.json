@@ -1,0 +1,113 @@
+{
+ "duration": 67.09077097505669,
+ "cues": [
+  {
+   "scene": "juicio0",
+   "text": "Se acusa a este bocadillo de hundir el robo de diamantes del siglo.",
+   "start": 0.12,
+   "end": 3.718
+  },
+  {
+   "scene": "mapa",
+   "text": "Amberes, Bélgica, dos mil tres. Una banda revienta ciento nueve cajas de seguridad.",
+   "start": 4.018,
+   "end": 9.072
+  },
+  {
+   "scene": "millones",
+   "text": "Botín: cien millones de dólares. Casi un millón por caja.",
+   "start": 9.272,
+   "end": 12.877
+  },
+  {
+   "scene": "alarma",
+   "text": "¿Y las alarmas? Ni una.",
+   "start": 13.127,
+   "end": 14.366
+  },
+  {
+   "scene": "basura",
+   "text": "¿El error? Tirar la basura en un bosque. Con el bocadillo a medias.",
+   "start": 14.766,
+   "end": 18.558
+  },
+  {
+   "scene": "tendero",
+   "text": "El dueño del bosque odia la basura. Y llama a la policía.",
+   "start": 18.808,
+   "end": 22.229
+  },
+  {
+   "scene": "fiscal",
+   "text": "La acusación dice: su ADN delató al ladrón.",
+   "start": 22.529,
+   "end": 25.308
+  },
+  {
+   "scene": "cual",
+   "text": "¿A cuál? Unos dicen que al jefe. Otros, que al forzudo.",
+   "start": 25.608,
+   "end": 28.879
+  },
+  {
+   "scene": "giro",
+   "text": "Pero en las crónicas del juicio, el bocadillo no sale.",
+   "start": 29.279,
+   "end": 32.001
+  },
+  {
+   "scene": "tique",
+   "text": "¿Qué hay entonces? En el piso de la banda aparece… ¡el tique del salami!",
+   "start": 32.351,
+   "end": 36.655
+  },
+  {
+   "scene": "hora",
+   "text": "Jueves, doce y cincuenta y seis. Dos días antes del robo.",
+   "start": 37.005,
+   "end": 40.245
+  },
+  {
+   "scene": "super",
+   "text": "La tienda tiene cámara. Y ahí está el forzudo, comprando embutido.",
+   "start": 40.445,
+   "end": 44.144
+  },
+  {
+   "scene": "ironia",
+   "text": "Pudo con diez barreras de seguridad. Y cayó en la charcutería.",
+   "start": 44.444,
+   "end": 47.846
+  },
+  {
+   "scene": "condena",
+   "text": "Cinco años de cárcel. Y diez para el jefe: en la basura había papeles con su nombre.",
+   "start": 48.146,
+   "end": 53.019
+  },
+  {
+   "scene": "veredicto",
+   "text": "¿Veredicto? El bocadillo, libre por falta de pruebas. El tique… ¡culpable!",
+   "start": 53.319,
+   "end": 57.978
+  },
+  {
+   "scene": "botin",
+   "text": "¿Y los diamantes? Casi todos siguen sin aparecer.",
+   "start": 58.378,
+   "end": 60.913
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete: el próximo botín son toneladas de sirope.",
+   "start": 61.113,
+   "end": 64.367
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si te dan el tique, piénsatelo. Que luego…",
+   "start": 64.567,
+   "end": 66.991
+  }
+ ]
+}

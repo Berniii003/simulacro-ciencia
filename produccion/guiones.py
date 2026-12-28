@@ -2281,3 +2281,46 @@ La camiseta y las gráficas del vídeo son dibujos propios, no la portada origin
 #estrelladeneutrones #joydivision #pulsar #espacio #ciencia #simulacro""",
     tags=["estrella de neutrones", "púlsar", "Joy Division", "Unknown Pleasures", "CP 1919", "Jocelyn Bell", "Jocelyn Bell Burnell", "magnetar", "qué pasaría si", "pulsar", "pasta nuclear", "púlsar Vela", "GW170817", "origen del oro", "gravedad", "espacio", "astronomía", "ciencia", "simulacro", "divulgación científica"],
 )
+
+# ---------- GOLPE MAESTRO · SHORT G10 · el bocadillo de Amberes ----------
+SALAMI = dict(  # GOLPE MAESTRO · Short G10 (Amberes, Bélgica, 2003). Arranque: objeto acusado. Estructura: juicio a un bocadillo (acusación, contradicción, prueba, veredicto). Desenlace: absuelto; el culpable es el tique
+    name="G10_salami",
+    lines=[
+        ("juicio0", "Se acusa a este bocadillo de hundir el robo de diamantes del siglo.", 0.3),
+        ("mapa", "Amberes, Bélgica, dos mil tres. Una banda revienta ciento nueve cajas de seguridad.", 0.2),
+        ("millones", "Botín: cien millones de dólares. Casi un millón por caja.", 0.25),
+        ("alarma", "¿Y las alarmas? Ni una.", 0.4),
+        ("basura", "¿El error? Tirar la basura en un bosque. Con el bocadillo a medias.", 0.25),
+        ("tendero", "El dueño del bosque odia la basura. Y llama a la policía.", 0.3),
+        ("fiscal", "La acusación dice: su ADN delató al ladrón.", 0.3),
+        ("cual", "¿A cuál? Unos dicen que al jefe. Otros, que al forzudo.", 0.4),
+        ("giro", "Pero en las crónicas del juicio, el bocadillo no sale.", 0.35),
+        ("tique", "¿Qué hay entonces? En el piso de la banda aparece… ¡el tique del salami!", 0.35),
+        ("hora", "Jueves, doce y cincuenta y seis. Dos días antes del robo.", 0.2),
+        ("super", "La tienda tiene cámara. Y ahí está el forzudo, comprando embutido.", 0.3),
+        ("ironia", "Pudo con diez barreras de seguridad. Y cayó en la charcutería.", 0.3),
+        ("condena", "Cinco años de cárcel. Y diez para el jefe: en la basura había papeles con su nombre.", 0.3),
+        ("veredicto", "¿Veredicto? El bocadillo, libre por falta de pruebas. El tique… ¡culpable!", 0.4),
+        ("botin", "¿Y los diamantes? Casi todos siguen sin aparecer.", 0.2),
+        ("sigue", "Suscríbete: el próximo botín son toneladas de sirope.", 0.2),
+        ("bucle", "Y si te dan el tique, piénsatelo. Que luego…", 0.1),
+    ],
+    titles_yt="¿Por qué culpan a un bocadillo del robo de diamantes del siglo? #shorts", text_tt="",
+    desc_yt="""Medio bocadillo de salami, acusado de hundir el robo de diamantes del siglo. Lo llevamos a juicio. Amberes (Bélgica), 15 y 16 de febrero de 2003.
+
+Documentado: las 109 cajas abiertas, ninguna alarma, la basura tirada en un bosque junto a la autopista E19, la llamada del dueño del terreno, los papeles con el nombre del jefe y las condenas de 2005: diez años para Leonardo Notarbartolo y cinco para Ferdinando Finotto, entre otros.
+El tique: según Wired (2009), el recibo del salami estaba en un armario del piso de la banda, y el vídeo de la tienda del jueves 13 de febrero a las 12:56 enseñaba al hombre identificado como Finotto. Time coloca ese tique en la basura, no en el piso.
+En qué no coinciden las fuentes: National Geographic dice que el ADN del bocadillo era de Notarbartolo; BBC Mundo, que era de Finotto. History of Safes revisó las crónicas de prensa del juicio y no encontró ningún bocadillo. Puede que existiera: nosotros no hemos leído la sentencia completa.
+Lo que ponemos nosotros: el juicio y el veredicto son una broma y nuestra conclusión. Y las cuentas: 100 millones de dólares (la estimación más repetida) entre 109 cajas son unos 917.000 por caja. Los dibujos son caricaturas, no retratos.
+
+Fuentes:
+History of Safes (el juicio y los mitos): https://historyofsafes.com/antwerp-diamond-heist/
+Wired (Joshua Davis, 2009), comentado por Bruce Schneier: https://www.schneier.com/blog/archives/2009/03/the_story_of_th.html
+True Crime Atlas: https://truecrimeatlas.net/cases/antwerp-diamond-heist/people/
+Time (2025): https://www.aol.com/stolen-heist-century-features-main-203454583.html
+BBC Mundo: https://www.mdzol.com/mundo/los-diamantes-amberes-como-fueron-descubiertos-los-protagonistas-del-robo-del-siglo-gracias-un-palo-escoba-una-comadreja-y-un-sandwich-salami-n1407662
+National Geographic: https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief
+Wikipedia: https://en.wikipedia.org/wiki/Antwerp_diamond_heist
+
+#historia #robos #shorts""",
+)

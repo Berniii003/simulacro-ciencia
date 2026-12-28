@@ -611,3 +611,65 @@ def vigilancia(cr, t, rotulo="CÁM 01", hora="", a=.34):
     if t % 1 < .6: ell(cr, 158, 330, 20, 20); ink(cr, RED, 5)
     text(cr, "REC", 195, 330, 66, "Anton", WHITE, 6, align=0); text(cr, rotulo, 930, 330, 60, "Anton", WHITE, 6, align=1)
     if hora: text(cr, hora, 930, 1165, 60, "Anton", WHITE, 6, align=1)
+
+# ---------- Short G10: juicio al bocadillo ----------
+PAN = (206, 150, 84)
+def bocata(cr, x, y, s=1.0, rot=0.0, expr="normal", look=(0, 0), t=0.0, brazos=None, cara=True, mord=True):
+    """Medio bocadillo de salami con cara, 420×330; (x,y) = base. expr: normal susto triste feliz enfado. brazos = ((xi,yi),(xd,yd)) desde la base."""
+    b = 4 * math.sin(t * 5)
+    with at(cr, x, y, s, rot):
+        ell(cr, 0, 2, 210, 18); col(cr, INK, .25); cr.fill()
+        if brazos: [(limb(cr, (q * 180, -110), ((q * 180 + h[0]) / 2 + q * 26, (h[1] - 110) / 2 + 26), h, 26, PAN), ell(cr, h[0], h[1], 25, 25), ink(cr, WHITE, 7)) for q, h in zip((-1, 1), brazos)]
+        rr(cr, -200, -66, 392, 66, 30); ink(cr, PAN, 10)
+        poly(cr, [(-212, -68)] + [(-212 + 35 * i, -48 if i % 2 else -70) for i in range(13)] + [(204, -92), (-204, -92)]); ink(cr, OLIVE, 7)
+        for i in range(5): ell(cr, -152 + 76 * i, -92, 50, 22); ink(cr, (164, 62, 58), 7); [(ell(cr, -152 + 76 * i + q, -92 + p, 6, 4), col(cr, BONE), cr.fill()) for q, p in ((-22, -3), (4, 7), (24, -4))]
+        cr.save(); cr.translate(0, b); cr.move_to(-206, -104); cr.curve_to(-222, -330, 180, -330, 196, -214)
+        if mord: cr.curve_to(150, -224, 138, -186, 168, -174); cr.curve_to(126, -164, 134, -122, 176, -104)
+        else: cr.curve_to(206, -170, 204, -130, 198, -104)
+        cr.close_path(); ink(cr, PAN, 10); [line(cr, [(q, p), (q + 34, p - 14)], 8, dark(PAN, .72)) for q, p in ((-150, -222), (-86, -246), (54, -252), (106, -240))]
+        if cara:
+            big = 1.25 if expr == "susto" else 1
+            for q in (-1, 1):
+                ex = -26 + q * 40
+                if (int(t * 30 + x) % 97) < 4: line(cr, [(ex - 22, -186), (ex, -178), (ex + 22, -186)], 8); continue
+                ell(cr, ex, -186, 28 * big, 32 * big); ink(cr, WHITE, 7); ell(cr, ex + look[0] * 13, -186 + look[1] * 14, 10, 12); col(cr, INK); cr.fill()
+                if expr in ("triste", "enfado"): k = -1 if expr == "triste" else 1; line(cr, [(ex - q * 26, -228 + 12 * k), (ex + q * 24, -228 - 12 * k)], 10, dark(PAN, .45))
+            cr.new_path()
+            if expr == "susto": ell(cr, -26, -128, 15, 18); ink(cr, (120, 36, 36), 6)
+            elif expr == "feliz": cr.arc(-26, -146, 32, .05, 3.09); cr.close_path(); ink(cr, (120, 36, 36), 7)
+            elif expr == "triste": cr.arc(-26, -112, 26, 3.6, 5.8); col(cr, INK); cr.set_line_width(9); cr.stroke()
+            else: line(cr, [(-48, -132), (-4, -132)], 8)
+        cr.restore()
+def tique(cr, x, y, s=1.0, rot=0.0, cara=False, t=0.0, hora="12:56", expr="susto"):
+    """Tique de compra de 300×520 centrado en (x,y)."""
+    with at(cr, x, y, s, rot):
+        B = [(150 - 30 * i, 260 if i % 2 else 236) for i in range(11)]
+        cr.save(); cr.translate(12, 14); poly(cr, [(-150, -260), (150, -260)] + B); col(cr, INK, .35); cr.fill(); cr.restore(); poly(cr, [(-150, -260), (150, -260)] + B); ink(cr, WHITE, 9)
+        text(cr, "TIENDA", 0, -212, 56, "Anton", INK); line(cr, [(-124, -168), (124, -168)], 5, INK, [14, 12])
+        if cara:
+            for q in (-1, 1): ell(cr, q * 46, -80, 30, 36); ink(cr, WHITE, 7); ell(cr, q * 46 + 8 * math.sin(t * 5), -80, 9, 11); col(cr, INK); cr.fill()
+            cr.new_path(); ell(cr, 0, 2, 17, 22); ink(cr, (120, 36, 36), 6)
+        else: text(cr, "SALAMI", -30, -112, 64, "Anton", RED, maxw=190); [line(cr, [(-120, -50 + 40 * i), (40 - 30 * (i % 2), -50 + 40 * i)], 7, (170, 164, 150)) for i in range(3)]; [line(cr, [(84, -112 + 40 * i), (124, -112 + 40 * i)], 7, GREY) for i in range(5) if i]
+        line(cr, [(-124, 74), (124, 74)], 5, INK, [14, 12]); text(cr, hora, 0, 136, 88, "Anton", INK); [(cr.rectangle(-110 + 22 * i, 192, 6 + 6 * (i * 5 % 3), 30), col(cr, INK), cr.fill()) for i in range(11)]
+def arbol(cr, x, y, s=1.0, c=(88, 104, 72)):
+    """Árbol de copa redonda; (x,y) = base."""
+    with at(cr, x, y, s): poly(cr, [(-30, 0), (-20, -330), (20, -330), (30, 0)]); ink(cr, (98, 72, 54), 9); ell(cr, 0, -430, 150, 190); ink(cr, c, 10); [(cr.new_path(), cr.arc(a, b, 34, 3.4, 5.6), col(cr, dark(c, .7)), cr.set_line_width(7), cr.stroke()) for a, b in ((-60, -480), (30, -540), (60, -400), (-30, -360))]
+def bosque(cr, c=(150, 170, 156), y=1090):
+    """Claro de un bosque; y = línea del suelo."""
+    bg(cr, c); [(cr.rectangle(q, -60, 34, y + 60), col(cr, dark(c, .78)), cr.fill()) for q in (20, 190, 330, 480, 650, 800, 1000)]
+    [arbol(cr, q, y + 20, e, k) for q, e, k in ((60, 1.45, (88, 104, 72)), (1030, 1.55, (78, 96, 70)), (330, 1.05, (104, 118, 80)), (770, 1.1, (96, 110, 78)))]; cr.rectangle(-W, y, 3 * W, H); ink(cr, (118, 104, 72), 10); [line(cr, [(q, y + 60 + (q * 7) % 150), (q + 26, y + 44 + (q * 7) % 150)], 8, (156, 104, 58)) for q in range(30, 1080, 95)]
+def estrado(cr, x, y, w=560, h=420, c=WOOD):
+    """Tribuna de madera del juzgado; (x,y) = centro del borde superior."""
+    cr.rectangle(x - w / 2, y, w, h); ink(cr, c, 11); n = max(2, int(w / 190)); q = w / n; [(rr(cr, x - w / 2 + q * i + 24, y + 62, q - 48, h - 110, 8), ink(cr, dark(c, .82), 7)) for i in range(n)]; rr(cr, x - w / 2 - 26, y - 22, w + 52, 50, 10); ink(cr, light(c, .15), 10)
+def sala(cr, c=(116, 92, 86)):
+    """Sala de juicios: paneles, balanza y suelo."""
+    room(cr, c, (92, 66, 50), 1190, False); [(rr(cr, 40 + 260 * i, 330, 210, 760, 10), ink(cr, dark(c, .86), 7)) for i in range(4)]
+def balanza(cr, x, y, s=1.0, k=0.0):
+    with at(cr, x, y, s):
+        line(cr, [(0, -150), (0, 130)], 24); line(cr, [(0, -150), (0, 130)], 11, GOLD); rr(cr, -80, 120, 160, 30, 10); ink(cr, GOLD, 8); a = (-170, -120 + 40 * k); b = (170, -120 - 40 * k); line(cr, [a, b], 22); line(cr, [a, b], 10, GOLD)
+        for q in (a, b): line(cr, [q, (q[0] - 64, q[1] + 120)], 6); line(cr, [q, (q[0] + 64, q[1] + 120)], 6); cr.arc(q[0], q[1] + 118, 74, 0, math.pi); cr.close_path(); ink(cr, GOLD, 8)
+def adn(cr, x, y, h=600, w=90, t=0.0, c=(RED, TEAL)):
+    """Doble hélice vertical centrada en (x,y)."""
+    N = 40; P = [[(x + w * math.sin(i / N * 9 + t * 3 + f), y - h / 2 + h * i / N) for i in range(N + 1)] for f in (0, math.pi)]
+    for i in range(1, N, 3): line(cr, [P[0][i], P[1][i]], 18); line(cr, [P[0][i], P[1][i]], 8, BONE)
+    for p, k in zip(P, c): line(cr, p, 34); line(cr, p, 20, k)
