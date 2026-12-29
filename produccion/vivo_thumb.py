@@ -179,6 +179,15 @@ def billete_medusa(cr):
     rotulo(cr, "147 ENTRAN", 1480, 790, 118, "billete", -.04, 1, 760); rotulo(cr, "15 SALEN", 1540, 950, 118, "billete", .03, 1, 640)
     flecha(cr, 1130, 180, 1190, 610, .35, 50); return "BILLETE_L3_medusa_thumb"
 
+def billete_cinco_dias(cr):
+    """BSI 04: el que mata no es el fuego ni el cañón, es un vaso de agua. Tenochtitlan al atardecer y Cortés con el acueducto roto detrás."""
+    import lg_cinco_dias as m
+    capa(cr, tenochtitlan, 600, "ocaso"); capa(cr, chinampa, 850); rayos(cr, 1010, 520, (170, 255, 210), .3, 22, .1); halo(cr, 1010, 560, 640, (190, 255, 200), .7)
+    m.cortes(cr, 1640, 1080, 1.22, "chulo", 0, (-.9, 0), mi=(-230, -330), md=(130, -250), gi="señala", ai=math.pi, sombra_=False)
+    sombra(cr, 1010, 1040, 400); m.vaso(cr, 1010, 1030, 1.86, "picaro", .4, (-.8, .1))
+    tique(cr, 380, 1090, 1.42, "panico", (.9, .1), mi=(-190, -430), md=(210, -430), sombra_=False); m.granos(cr, 380, 1090, 1.42)
+    flecha(cr, 1470, 190, 1290, 330, -.3, 50); rotulo(cr, "ESTO TE MATA", 1010, 962, 150, "billete", -.03, 1, 1000); return "BILLETE_L4_cinco_dias_thumb"
+
 def golpe_hatton(cr):
     """L3: dos abuelos salen por el agujero de la cámara acorazada cargados de joyas y el vigilante, al lado, duerme."""
     import gl_hatton as a
@@ -224,5 +233,5 @@ def simulacro_neutrones(cr):
     flecha(cr, 1810, 300, 1720, 560, .3, 62, ROJO); rotulo(cr, "SIM 10", 1740, 92, 74, "simulacro", .02)
     return "SIMULACRO_L3_neutrones_thumb"
 
-TODAS = [simulacro_neutrones, golpe_hatton, golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+TODAS = [billete_cinco_dias, simulacro_neutrones, golpe_hatton, golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]

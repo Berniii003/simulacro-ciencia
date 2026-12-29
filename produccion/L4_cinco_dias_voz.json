@@ -1,0 +1,461 @@
+{
+ "duration": 488.8489795918367,
+ "cues": [
+  {
+   "scene": "panel",
+   "text": "Cinco billetes, cinco días de la historia. Coge uno, que el tren sale ya.",
+   "start": 0.174,
+   "end": 5.353
+  },
+  {
+   "scene": "panel",
+   "text": "Se suele decir que en ninguno aguantarías hasta la noche. Hemos hecho las cuentas, y es mentira.",
+   "start": 6.044,
+   "end": 11.656
+  },
+  {
+   "scene": "puertas",
+   "text": "En uno vuelves vivo casi seguro, y es una ciudad entera en llamas. En otro, lo que te mata es un vaso de agua.",
+   "start": 12.856,
+   "end": 19.5
+  },
+  {
+   "scene": "puertas",
+   "text": "Y solo en uno la muerte tiene hora: las siete y media de la mañana.",
+   "start": 20.308,
+   "end": 24.254
+  },
+  {
+   "scene": "puertas",
+   "text": "Elige antes de saber cuál es cuál. ¿Ya? Pues vamos a ver qué te ha tocado.",
+   "start": 24.879,
+   "end": 28.98
+  },
+  {
+   "scene": "pudding",
+   "text": "Billete uno. Londres, dos de septiembre de mil seiscientos sesenta y seis. Es la una de la madrugada y huele a quemado.",
+   "start": 30.432,
+   "end": 37.602
+  },
+  {
+   "scene": "pudding",
+   "text": "Arde una panadería en Pudding Lane. La familia escapa por una ventana de arriba. La criada no se atreve a salir, y es la primera víctima.",
+   "start": 38.268,
+   "end": 45.906
+  },
+  {
+   "scene": "alcalde",
+   "text": "Despiertan al alcalde. Mira las llamas y suelta que eso lo apaga una mujer haciendo pis. Y se vuelve a la cama.",
+   "start": 47.105,
+   "end": 53.155
+  },
+  {
+   "scene": "alcalde",
+   "text": "Cuando por fin se apaga, han ardido trece mil doscientas casas y ochenta y siete iglesias.",
+   "start": 53.99,
+   "end": 58.06
+  },
+  {
+   "scene": "carro",
+   "text": "Todo el mundo huye con sus muebles, y las calles son un atasco.",
+   "start": 59.277,
+   "end": 62.737
+  },
+  {
+   "scene": "carro",
+   "text": "Alquilar un carro costaba un par de chelines. Ahora te piden hasta cuarenta libras. Cuatrocientas veces más.",
+   "start": 63.457,
+   "end": 69.452
+  },
+  {
+   "scene": "plomo",
+   "text": "El tejado de la catedral de San Pablo es de plomo. Se derrite, y el metal baja por la calle como un arroyo.",
+   "start": 70.65,
+   "end": 76.348
+  },
+  {
+   "scene": "diez",
+   "text": "Así que aquí te mueres, ¿no? Pues mira la lista oficial de muertos. No llega a diez.",
+   "start": 77.477,
+   "end": 81.636
+  },
+  {
+   "scene": "diez",
+   "text": "¿Por qué? El fuego tardó cuatro días en comerse la ciudad. Tú la cruzas andando en media hora.",
+   "start": 82.302,
+   "end": 87.621
+  },
+  {
+   "scene": "diez",
+   "text": "Hay un historiador que cree que fueron cientos, quizá miles, y que nadie los contó. Pero en la City vivían unas ochenta mil personas.",
+   "start": 88.356,
+   "end": 95.122
+  },
+  {
+   "scene": "diez",
+   "text": "Vuelves sin casa y oliendo a humo. Pero vuelves. El siguiente también es un incendio, y no se parece en nada.",
+   "start": 95.774,
+   "end": 102.146
+  },
+  {
+   "scene": "circo",
+   "text": "Billete dos. Roma, julio del año sesenta y cuatro. El fuego salta de las tiendas del Circo Máximo, y sopla viento.",
+   "start": 103.327,
+   "end": 109.812
+  },
+  {
+   "scene": "circo",
+   "text": "Tú vives de alquiler, en calles estrechas y torcidas. Bajas las escaleras a oscuras, con medio barrio delante.",
+   "start": 110.468,
+   "end": 116.881
+  },
+  {
+   "scene": "multitud",
+   "text": "Aquí no puedes salir andando. Tácito cuenta que la gente miraba atrás, y las llamas ya la habían rodeado por los lados.",
+   "start": 118.283,
+   "end": 124.36
+  },
+  {
+   "scene": "multitud",
+   "text": "Otro historiador, Dion Casio, habla de aplastados y asfixiados por la propia multitud.",
+   "start": 125.015,
+   "end": 130.249
+  },
+  {
+   "scene": "antorchas",
+   "text": "Y entonces ves algo peor. Alguien intenta apagar el fuego, y unos hombres se lo prohíben.",
+   "start": 131.352,
+   "end": 136.449
+  },
+  {
+   "scene": "antorchas",
+   "text": "Otros tiran antorchas y gritan que tienen permiso. ¿Permiso de quién? Tácito no lo sabe. Quizá solo querían robar tranquilos.",
+   "start": 137.086,
+   "end": 144.571
+  },
+  {
+   "scene": "neron",
+   "text": "Ya, ya: Nerón, tocando la lira mientras arde Roma. Pues cuando empezó, Nerón ni siquiera estaba allí.",
+   "start": 145.677,
+   "end": 151.989
+  },
+  {
+   "scene": "neron",
+   "text": "Volvió, y abrió sus jardines a los que se habían quedado en la calle. Lo de cantar, Tácito lo cuenta como un rumor.",
+   "start": 152.619,
+   "end": 158.313
+  },
+  {
+   "scene": "catorce",
+   "text": "El fuego dura seis días, parece muerto, y vuelve a empezar. De los catorce barrios de Roma se salvan cuatro.",
+   "start": 159.343,
+   "end": 165.015
+  },
+  {
+   "scene": "catorce",
+   "text": "¿Y cuántos murieron? Ningún autor da una cifra. Es el único billete sin número.",
+   "start": 165.684,
+   "end": 170.576
+  },
+  {
+   "scene": "catorce",
+   "text": "El siguiente sí lo tiene. Y al principio parece una buena noticia.",
+   "start": 171.292,
+   "end": 174.864
+  },
+  {
+   "scene": "pan",
+   "text": "Billete tres. Leningrado, diciembre de mil novecientos cuarenta y uno. Esto es lo que comes hoy: ciento veinticinco gramos de pan.",
+   "start": 176.083,
+   "end": 184.816
+  },
+  {
+   "scene": "pan",
+   "text": "Y ni siquiera es todo pan. Lleva serrín para que parezca más.",
+   "start": 185.832,
+   "end": 189.237
+  },
+  {
+   "scene": "cerco",
+   "text": "El ejército alemán ha rodeado la ciudad. Dentro quedan unos dos millones y medio de personas, y cientos de miles son niños.",
+   "start": 190.427,
+   "end": 197.216
+  },
+  {
+   "scene": "neva",
+   "text": "Fuera hay treinta grados bajo cero. No hay calefacción, y casi no hay luz.",
+   "start": 198.529,
+   "end": 202.775
+  },
+  {
+   "scene": "neva",
+   "text": "Del grifo no sale nada. El agua la traes tú, desde el río helado, en un trineo.",
+   "start": 203.431,
+   "end": 208.464
+  },
+  {
+   "scene": "dado",
+   "text": "Y aun así, hoy no te mueres. Mañana, seguramente, tampoco.",
+   "start": 209.842,
+   "end": 214.075
+  },
+  {
+   "scene": "dado",
+   "text": "En enero y febrero mueren unas cien mil personas cada mes. Repártelas por días: uno de cada setecientos cincuenta.",
+   "start": 214.727,
+   "end": 222.728
+  },
+  {
+   "scene": "dado",
+   "text": "Parece poco. Pero mañana vuelves a tirar ese dado. Y pasado. El cerco dura ochocientos setenta y dos días.",
+   "start": 223.801,
+   "end": 232.059
+  },
+  {
+   "scene": "semillas",
+   "text": "En un instituto guardan una de las mayores colecciones de semillas del mundo. Arroz, trigo, maíz.",
+   "start": 233.213,
+   "end": 240.056
+  },
+  {
+   "scene": "semillas",
+   "text": "Los científicos que la cuidan se están muriendo de hambre. Y no la tocan. Nueve mueren allí, al lado de la comida.",
+   "start": 240.757,
+   "end": 247.522
+  },
+  {
+   "scene": "ladoga",
+   "text": "La única salida es un lago helado, con camiones cruzando sobre el hielo. Por ahí escapa medio millón de personas.",
+   "start": 248.722,
+   "end": 254.738
+  },
+  {
+   "scene": "ladoga",
+   "text": "En el siguiente billete también hay un lago. Pero ese está para que no salgas.",
+   "start": 255.57,
+   "end": 259.212
+  },
+  {
+   "scene": "lago",
+   "text": "Billete cuatro. Tenochtitlan, la capital de los mexicas, otoño de mil quinientos veinte.",
+   "start": 260.393,
+   "end": 265.829
+  },
+  {
+   "scene": "lago",
+   "text": "Unas doscientas mil personas viven sobre un lago, entre canales y mercados. Es la ciudad más grande de América.",
+   "start": 266.67,
+   "end": 272.785
+  },
+  {
+   "scene": "viruela",
+   "text": "Un día te salen granos por todo el cuerpo. Es viruela. Ha llegado con los españoles, y aquí nadie la había tenido nunca.",
+   "start": 274.018,
+   "end": 280.842
+  },
+  {
+   "scene": "viruela",
+   "text": "No puedes andar. Ni siquiera puedes darte la vuelta en la estera.",
+   "start": 281.571,
+   "end": 284.686
+  },
+  {
+   "scene": "sesenta",
+   "text": "Los propios mexicas lo dejaron contado: duró sesenta días. Y a muchos no los mataron los granos. Los mató el hambre.",
+   "start": 285.894,
+   "end": 291.881
+  },
+  {
+   "scene": "sesenta",
+   "text": "No quedaba nadie en pie para darles de comer.",
+   "start": 292.311,
+   "end": 294.212
+  },
+  {
+   "scene": "cuitlahuac",
+   "text": "Muere hasta el que manda, Cuitláhuac, después de ochenta días en el trono.",
+   "start": 295.45,
+   "end": 299.342
+  },
+  {
+   "scene": "cuitlahuac",
+   "text": "Se calcula que cayeron cuatro de cada diez. Si fue en esos sesenta días, es uno de cada ciento cincuenta, cada día. Cinco veces peor que Leningrado.",
+   "start": 300.08,
+   "end": 308.666
+  },
+  {
+   "scene": "acueducto",
+   "text": "Pongamos que te curas. Llega mayo, y con él Hernán Cortés, con decenas de miles de aliados indígenas.",
+   "start": 309.864,
+   "end": 315.663
+  },
+  {
+   "scene": "acueducto",
+   "text": "Lo primero que rompen no es una muralla. Es el acueducto.",
+   "start": 316.268,
+   "end": 319.607
+  },
+  {
+   "scene": "vaso",
+   "text": "Y ahora piénsalo: vives en mitad de un lago, y no tienes qué beber. El agua que te rodea es salada.",
+   "start": 320.996,
+   "end": 326.886
+  },
+  {
+   "scene": "vaso",
+   "text": "Aguantas un día, dos. Al tercero bebes.",
+   "start": 327.531,
+   "end": 330.398
+  },
+  {
+   "scene": "vaso",
+   "text": "El relato mexica lo dice muy claro: muchos murieron de beberla. Ahí tienes tu vaso de agua.",
+   "start": 331.048,
+   "end": 336.319
+  },
+  {
+   "scene": "caida",
+   "text": "Comieron lagartijas, hierba y cuero. Resistieron casi tres meses, hasta el trece de agosto.",
+   "start": 337.498,
+   "end": 342.824
+  },
+  {
+   "scene": "caida",
+   "text": "Llevamos cuatro billetes, y en ninguno sabemos que lo normal fuera morirse el primer día. Queda uno.",
+   "start": 343.466,
+   "end": 348.55
+  },
+  {
+   "scene": "amanecer",
+   "text": "Billete cinco. Norte de Francia, uno de julio de mil novecientos dieciséis. Hace una mañana preciosa.",
+   "start": 349.513,
+   "end": 354.997
+  },
+  {
+   "scene": "amanecer",
+   "text": "Eres un soldado británico, y estás metido en una trinchera. A las siete y media toca salir.",
+   "start": 355.697,
+   "end": 360.912
+  },
+  {
+   "scene": "bombas",
+   "text": "Vuestros cañones llevan una semana disparando. Un millón y medio de proyectiles. Al otro lado no puede quedar nadie.",
+   "start": 362.232,
+   "end": 368.972
+  },
+  {
+   "scene": "bombas",
+   "text": "Pero se calcula que hasta tres de cada diez no explotaron. Y los alemanes están debajo, en refugios profundos, esperando.",
+   "start": 369.638,
+   "end": 375.944
+  },
+  {
+   "scene": "silbato",
+   "text": "Suena el silbato. Subes la escalera con unos veintisiete kilos encima. Con eso no se corre.",
+   "start": 377.25,
+   "end": 382.349
+  },
+  {
+   "scene": "silbato",
+   "text": "Vuestros cañones apuntan ya más lejos. Y los de abajo tienen el tiempo justo de subir sus ametralladoras.",
+   "start": 383.011,
+   "end": 389.993
+  },
+  {
+   "scene": "terranova",
+   "text": "Un regimiento de Terranova ataca con unos ochocientos hombres. En menos de media hora caen setecientos diez, entre muertos, heridos y desaparecidos.",
+   "start": 391.184,
+   "end": 400.151
+  },
+  {
+   "scene": "terranova",
+   "text": "Al pasar lista contestan sesenta y ocho.",
+   "start": 400.767,
+   "end": 402.913
+  },
+  {
+   "scene": "seis",
+   "text": "Ese día salieron unos ciento veinte mil británicos. Murieron diecinueve mil doscientos cuarenta.",
+   "start": 404.118,
+   "end": 409.135
+  },
+  {
+   "scene": "seis",
+   "text": "Uno de cada seis. Es un dado normal, de los del parchís. Y tiras una sola vez.",
+   "start": 409.783,
+   "end": 414.564
+  },
+  {
+   "scene": "franceses",
+   "text": "Un poco más al sur atacaron los franceses, el mismo día. Tuvieron unas mil seiscientas bajas, contando heridos.",
+   "start": 415.753,
+   "end": 423.286
+  },
+  {
+   "scene": "franceses",
+   "text": "Tenían más artillería y mejores tácticas. Por eso creo que a los británicos no los mató solo la ametralladora.",
+   "start": 424.109,
+   "end": 430.154
+  },
+  {
+   "scene": "franceses",
+   "text": "Los mató un plan que daba por hecho que enfrente ya no quedaba nadie.",
+   "start": 430.808,
+   "end": 433.939
+  },
+  {
+   "scene": "cuentas",
+   "text": "Vuelve al panel y mira los números, ahora todos juntos.",
+   "start": 435.099,
+   "end": 437.904
+  },
+  {
+   "scene": "cuentas",
+   "text": "Londres, menos de diez muertos apuntados en toda la City. Leningrado, uno de cada setecientos cincuenta al día. Tenochtitlan, uno de cada ciento cincuenta.",
+   "start": 438.552,
+   "end": 447.637
+  },
+  {
+   "scene": "cuentas",
+   "text": "El Somme, uno de cada seis. Y Roma, en blanco, porque nadie contó a sus muertos.",
+   "start": 448.299,
+   "end": 453.835
+  },
+  {
+   "scene": "salida",
+   "text": "Lo que separa esos números no es el fuego, ni el frío. Es la puerta.",
+   "start": 455.164,
+   "end": 458.833
+  },
+  {
+   "scene": "salida",
+   "text": "En Londres podías irte andando. En Leningrado había un lago helado, y no para todos. En Tenochtitlan, ni eso.",
+   "start": 459.49,
+   "end": 465.693
+  },
+  {
+   "scene": "salida",
+   "text": "Y en el Somme la única salida era una escalera, y subía hacia las balas.",
+   "start": 466.382,
+   "end": 469.48
+  },
+  {
+   "scene": "respuesta",
+   "text": "Así que el billete bueno era el del infierno en llamas. ¿Era el tuyo? Cuéntamelo abajo.",
+   "start": 470.729,
+   "end": 475.607
+  },
+  {
+   "scene": "final",
+   "text": "El próximo billete viene con contrato: cinco trabajos de la historia, una semana en cada uno.",
+   "start": 477.038,
+   "end": 481.738
+  },
+  {
+   "scene": "final",
+   "text": "Uno se hace dentro de una chimenea. Y buscan a alguien que quepa. ¿Cuántos años dirías que tiene?",
+   "start": 482.397,
+   "end": 487.774
+  }
+ ]
+}

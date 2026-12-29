@@ -2442,3 +2442,108 @@ HATTON = dict(   # GOLPE MAESTRO · largo L3 (Hatton Garden, Londres, 2015) · a
              "Las facturas del juez (ITV News, 2018): https://www.itv.com/news/london/2018-01-30/hatton-garden-ringleaders-ordered-to-pay-back-27-5m\n"
              "Basil (ITV News, 2019, y Mirror, 2026): https://itv.com/news/2019-03-15/alarm-man-basils-journey-to-join-hatton-garden-gang y https://www.aol.co.uk/articles/final-member-diamond-wheezer-hatton-075840000.html\n\n"
              "Dibujos, guion y música hechos para este vídeo. Los personajes son caricaturas, no retratos.\n#historia #robos #londres"))
+
+CINCO_DIAS = dict(
+    name="L4_cinco_dias", canal="billete",
+    lines=[
+        ("panel", "Cinco billetes, cinco días de la historia. Coge uno, que el tren sale ya."),
+        ("panel", "Se suele decir que en ninguno aguantarías hasta la noche. Hemos hecho las cuentas, y es mentira."),
+        ("puertas", "En uno vuelves vivo casi seguro, y es una ciudad entera en llamas. En otro, lo que te mata es un vaso de agua."),
+        ("puertas", "Y solo en uno la muerte tiene hora: las siete y media de la mañana."),
+        ("puertas", "Elige antes de saber cuál es cuál. ¿Ya? Pues vamos a ver qué te ha tocado."),
+        # 1 · Londres
+        ("pudding", "Billete uno. Londres, dos de septiembre de mil seiscientos sesenta y seis. Es la una de la madrugada y huele a quemado."),
+        ("pudding", "Arde una panadería en Pudding Lane. La familia escapa por una ventana de arriba. La criada no se atreve a salir, y es la primera víctima."),
+        ("alcalde", "Despiertan al alcalde. Mira las llamas y suelta que eso lo apaga una mujer haciendo pis. Y se vuelve a la cama."),
+        ("alcalde", "Cuando por fin se apaga, han ardido trece mil doscientas casas y ochenta y siete iglesias."),
+        ("carro", "Todo el mundo huye con sus muebles, y las calles son un atasco."),
+        ("carro", "Alquilar un carro costaba un par de chelines. Ahora te piden hasta cuarenta libras. Cuatrocientas veces más."),
+        ("plomo", "El tejado de la catedral de San Pablo es de plomo. Se derrite, y el metal baja por la calle como un arroyo."),
+        ("diez", "Así que aquí te mueres, ¿no? Pues mira la lista oficial de muertos. No llega a diez."),
+        ("diez", "¿Por qué? El fuego tardó cuatro días en comerse la ciudad. Tú la cruzas andando en media hora."),
+        ("diez", "Hay un historiador que cree que fueron cientos, quizá miles, y que nadie los contó. Pero en la City vivían unas ochenta mil personas."),
+        ("diez", "Vuelves sin casa y oliendo a humo. Pero vuelves. El siguiente también es un incendio, y no se parece en nada."),
+        # 2 · Roma
+        ("circo", "Billete dos. Roma, julio del año sesenta y cuatro. El fuego salta de las tiendas del Circo Máximo, y sopla viento."),
+        ("circo", "Tú vives de alquiler, en calles estrechas y torcidas. Bajas las escaleras a oscuras, con medio barrio delante."),
+        ("multitud", "Aquí no puedes salir andando. Tácito cuenta que la gente miraba atrás, y las llamas ya la habían rodeado por los lados."),
+        ("multitud", "Otro historiador, Dion Casio, habla de aplastados y asfixiados por la propia multitud."),
+        ("antorchas", "Y entonces ves algo peor. Alguien intenta apagar el fuego, y unos hombres se lo prohíben."),
+        ("antorchas", "Otros tiran antorchas y gritan que tienen permiso. ¿Permiso de quién? Tácito no lo sabe. Quizá solo querían robar tranquilos."),
+        ("neron", "Ya, ya: Nerón, tocando la lira mientras arde Roma. Pues cuando empezó, Nerón ni siquiera estaba allí."),
+        ("neron", "Volvió, y abrió sus jardines a los que se habían quedado en la calle. Lo de cantar, Tácito lo cuenta como un rumor."),
+        ("catorce", "El fuego dura seis días, parece muerto, y vuelve a empezar. De los catorce barrios de Roma se salvan cuatro."),
+        ("catorce", "¿Y cuántos murieron? Ningún autor da una cifra. Es el único billete sin número."),
+        ("catorce", "El siguiente sí lo tiene. Y al principio parece una buena noticia."),
+        # 3 · Leningrado
+        ("pan", "Billete tres. Leningrado, diciembre de mil novecientos cuarenta y uno. Esto es lo que comes hoy: ciento veinticinco gramos de pan."),
+        ("pan", "Y ni siquiera es todo pan. Lleva serrín para que parezca más."),
+        ("cerco", "El ejército alemán ha rodeado la ciudad. Dentro quedan unos dos millones y medio de personas, y cientos de miles son niños."),
+        ("neva", "Fuera hay treinta grados bajo cero. No hay calefacción, y casi no hay luz."),
+        ("neva", "Del grifo no sale nada. El agua la traes tú, desde el río helado, en un trineo."),
+        ("dado", "Y aun así, hoy no te mueres. Mañana, seguramente, tampoco."),
+        ("dado", "En enero y febrero mueren unas cien mil personas cada mes. Repártelas por días: uno de cada setecientos cincuenta."),
+        ("dado", "Parece poco. Pero mañana vuelves a tirar ese dado. Y pasado. El cerco dura ochocientos setenta y dos días."),
+        ("semillas", "En un instituto guardan una de las mayores colecciones de semillas del mundo. Arroz, trigo, maíz."),
+        ("semillas", "Los científicos que la cuidan se están muriendo de hambre. Y no la tocan. Nueve mueren allí, al lado de la comida."),
+        ("ladoga", "La única salida es un lago helado, con camiones cruzando sobre el hielo. Por ahí escapa medio millón de personas."),
+        ("ladoga", "En el siguiente billete también hay un lago. Pero ese está para que no salgas."),
+        # 4 · Tenochtitlan
+        ("lago", "Billete cuatro. Tenochtitlan, la capital de los mexicas, otoño de mil quinientos veinte."),
+        ("lago", "Unas doscientas mil personas viven sobre un lago, entre canales y mercados. Es la ciudad más grande de América."),
+        ("viruela", "Un día te salen granos por todo el cuerpo. Es viruela. Ha llegado con los españoles, y aquí nadie la había tenido nunca."),
+        ("viruela", "No puedes andar. Ni siquiera puedes darte la vuelta en la estera."),
+        ("sesenta", "Los propios mexicas lo dejaron contado: duró sesenta días. Y a muchos no los mataron los granos. Los mató el hambre."),
+        ("sesenta", "No quedaba nadie en pie para darles de comer."),
+        ("cuitlahuac", "Muere hasta el que manda, Cuitláhuac, después de ochenta días en el trono."),
+        ("cuitlahuac", "Se calcula que cayeron cuatro de cada diez. Si fue en esos sesenta días, es uno de cada ciento cincuenta, cada día. Cinco veces peor que Leningrado."),
+        ("acueducto", "Pongamos que te curas. Llega mayo, y con él Hernán Cortés, con decenas de miles de aliados indígenas."),
+        ("acueducto", "Lo primero que rompen no es una muralla. Es el acueducto."),
+        ("vaso", "Y ahora piénsalo: vives en mitad de un lago, y no tienes qué beber. El agua que te rodea es salada."),
+        ("vaso", "Aguantas un día, dos. Al tercero bebes."),
+        ("vaso", "El relato mexica lo dice muy claro: muchos murieron de beberla. Ahí tienes tu vaso de agua."),
+        ("caida", "Comieron lagartijas, hierba y cuero. Resistieron casi tres meses, hasta el trece de agosto."),
+        ("caida", "Llevamos cuatro billetes, y en ninguno sabemos que lo normal fuera morirse el primer día. Queda uno."),
+        # 5 · Somme
+        ("amanecer", "Billete cinco. Norte de Francia, uno de julio de mil novecientos dieciséis. Hace una mañana preciosa."),
+        ("amanecer", "Eres un soldado británico, y estás metido en una trinchera. A las siete y media toca salir."),
+        ("bombas", "Vuestros cañones llevan una semana disparando. Un millón y medio de proyectiles. Al otro lado no puede quedar nadie."),
+        ("bombas", "Pero se calcula que hasta tres de cada diez no explotaron. Y los alemanes están debajo, en refugios profundos, esperando."),
+        ("silbato", "Suena el silbato. Subes la escalera con unos veintisiete kilos encima. Con eso no se corre."),
+        ("silbato", "Vuestros cañones apuntan ya más lejos. Y los de abajo tienen el tiempo justo de subir sus ametralladoras."),
+        ("terranova", "Un regimiento de Terranova ataca con unos ochocientos hombres. En menos de media hora caen setecientos diez, entre muertos, heridos y desaparecidos."),
+        ("terranova", "Al pasar lista contestan sesenta y ocho."),
+        ("seis", "Ese día salieron unos ciento veinte mil británicos. Murieron diecinueve mil doscientos cuarenta."),
+        ("seis", "Uno de cada seis. Es un dado normal, de los del parchís. Y tiras una sola vez."),
+        ("franceses", "Un poco más al sur atacaron los franceses, el mismo día. Tuvieron unas mil seiscientas bajas, contando heridos."),
+        ("franceses", "Tenían más artillería y mejores tácticas. Por eso creo que a los británicos no los mató solo la ametralladora."),
+        ("franceses", "Los mató un plan que daba por hecho que enfrente ya no quedaba nadie."),
+        # pago
+        ("cuentas", "Vuelve al panel y mira los números, ahora todos juntos."),
+        ("cuentas", "Londres, menos de diez muertos apuntados en toda la City. Leningrado, uno de cada setecientos cincuenta al día. Tenochtitlan, uno de cada ciento cincuenta."),
+        ("cuentas", "El Somme, uno de cada seis. Y Roma, en blanco, porque nadie contó a sus muertos."),
+        ("salida", "Lo que separa esos números no es el fuego, ni el frío. Es la puerta."),
+        ("salida", "En Londres podías irte andando. En Leningrado había un lago helado, y no para todos. En Tenochtitlan, ni eso."),
+        ("salida", "Y en el Somme la única salida era una escalera, y subía hacia las balas."),
+        ("respuesta", "Así que el billete bueno era el del infierno en llamas. ¿Era el tuyo? Cuéntamelo abajo."),
+        ("final", "El próximo billete viene con contrato: cinco trabajos de la historia, una semana en cada uno."),
+        ("final", "Uno se hace dentro de una chimenea. Y buscan a alguien que quepa. ¿Cuántos años dirías que tiene?"),
+    ],
+    titles_yt="5 momentos de la historia: ¿en cuál no durarías ni un día?",
+    desc_yt=("Londres 1666, Roma 64, Leningrado 1941, Tenochtitlan 1520 y el Somme 1916: cinco días de la historia y una pregunta, ¿en cuál morirías de verdad antes de la noche? Hemos hecho las cuentas, y el que parece peor es el único del que vuelves casi seguro.\n\n"
+             "Cómo hemos hecho las cuentas:\n"
+             "· Londres: menos de 10 muertes registradas en una City de unas 80.000 personas. Es una cifra discutida: Neil Hanson cree que pudieron ser cientos o miles. Carro: de 2 chelines a 40 libras (800 chelines) = 400 veces más.\n"
+             "· Leningrado: unas 100.000 muertes al mes en enero y febrero de 1942, entre 2,5 millones de habitantes = 1 de cada 750 al día.\n"
+             "· Tenochtitlan: si murió el 40 % en los 60 días que cuenta el Códice Florentino = 1 de cada 150 al día. Es una estimación gruesa: ese 40 % se calcula para la zona y para un año entero, así que el riesgo diario real pudo ser menor.\n"
+             "· Somme: 19.240 muertos entre unos 120.000 británicos que atacaron el 1 de julio = 1 de cada 6.\n"
+             "· Roma: ningún autor antiguo da una cifra de muertos.\n\n"
+             "Fuentes:\n"
+             "· Londres: London Museum (londonmuseum.org.uk), Londonist («Is it true that only six people died in the Great Fire?»), diario de John Evelyn (The National Archives), Great Fire of London (Wikipedia, con bibliografía)\n"
+             "· Roma: Tácito, Anales XV, 38-43 (LacusCurtius); Dion Casio, Historia romana LXII (Fordham)\n"
+             "· Leningrado: The History Reader, Encyclopedia.com, World History Encyclopedia, TheCollector; las semillas, en Amusing Planet\n"
+             "· Tenochtitlan: Códice Florentino, libro XII, capítulos 29 y 35 (Wired Humanities, Universidad de Oregón); World History Encyclopedia; Fall of Tenochtitlan (Wikipedia)\n"
+             "· Somme: National Army Museum, History.com, City Journal, The Canadian Encyclopedia (Beaumont-Hamel), First day on the Somme (Wikipedia, con bibliografía)\n\n"
+             "Dibujos, guion y música hechos para este vídeo.\n\n#historia #supervivencia #billetesoloida #leningrado #somme"),
+    tags=["momentos de la historia", "gran incendio de londres", "incendio de roma", "nerón", "asedio de leningrado", "tenochtitlan", "viruela", "batalla del somme", "primera guerra mundial",
+          "historia", "sobrevivirías", "historia en segunda persona", "curiosidades de la historia", "billete solo ida", "divulgación histórica"],
+)
