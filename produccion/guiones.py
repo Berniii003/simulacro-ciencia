@@ -2325,6 +2325,51 @@ Wikipedia: https://en.wikipedia.org/wiki/Antwerp_diamond_heist
 #historia #robos #shorts""",
 )
 
+SIROPE = dict(  # GOLPE MAESTRO · Short G11 (Quebec, Canadá, 2011-2012). Arranque: escena en marcha con un dato absurdo (agua en barriles carísimos). Estructura: el truco y por qué falla cada relleno (agua, vacío). Desenlace: la multa es nueve veces lo que dice haber ganado
+    name="G11_sirope",
+    lines=[
+        ("relleno0", "Alguien está llenando de agua barriles de mil ochocientos dólares.", 0.3),
+        ("antes", "¿Qué llevaban antes? Sirope de arce. El de las tortitas.", 0.25),
+        ("mapa", "Canadá, dos mil once. Allí guardan una reserva gigante de sirope.", 0.2),
+        ("precio", "Y vale trece veces más que el petróleo.", 0.3),
+        ("seguridad", "¿La seguridad? Sin cámaras. Y un recuento al año.", 0.3),
+        ("metodo", "Una banda se lleva los barriles, los vacía y los devuelve llenos de agua.", 0.2),
+        ("arroyo", "¿Y el agua? De un arroyo. ¡Gratis!", 0.45),
+        ("giro", "Pero llega el invierno… ¡y el arroyo se congela!", 0.35),
+        ("directo", "Se mudan. Y al final, ni agua: los vacían allí mismo.", 0.25),
+        ("cuentas", "Más de nueve mil barriles. Con eso llenas tres piscinas de tu barrio.", 0.3),
+        ("inspector", "Julio de dos mil doce. El inspector se sube a la pila… ¡y casi se cae!", 0.35),
+        ("vacio", "Un barril lleno pesa como un piano. Ese está vacío.", 0.3),
+        ("oxido", "Y otros están oxidados. El sirope no los oxida. El agua, sí.", 0.3),
+        ("ironia", "Vacíos, se tambalean. Con agua, se oxidan. Solo colaba un relleno: ¡sirope!", 0.35),
+        ("destino", "¿Y lo robado? La mayor parte no apareció. Alguien se lo desayunó.", 0.3),
+        ("condena", "El cabecilla dice que ganó un millón. ¿Su multa? ¡Más de nueve!", 0.35),
+        ("carcel", "Y ocho años de cárcel. Si no paga, seis más.", 0.25),
+        ("sigue", "Suscríbete: el próximo roba una corona… y el rey lo premia.", 0.2),
+        ("bucle", "Y si mañana tu sirope sabe a poco…", 0.1),
+    ],
+    titles_yt="¿Por qué alguien llenó de agua los barriles de sirope? #shorts", text_tt="",
+    desc_yt="""Alguien está llenando de agua barriles de 1.800 dólares. Antes llevaban sirope de arce, y venían de la reserva estratégica de Quebec (Canadá). Saint-Louis-de-Blandford, 2011-2012.
+
+Documentado: 9.571 barriles vaciados, valorados en más de 18 millones de dólares canadienses; el almacén sin cámaras y con un inventario al año; los barriles rellenados con agua de un arroyo hasta que se heló; el traslado a Montreal y el vaciado final en el propio almacén (lo contó la acusación en el juicio de 2016). Richard Vallières, considerado el cabecilla, fue declarado culpable de robo, fraude y tráfico: ocho años de cárcel (algo menos por el tiempo ya cumplido) y una multa de unos 9,1 millones que el Tribunal Supremo confirmó en 2022. Tiene diez años para pagarla; si no, seis años más de prisión.
+Versión de parte: que ganó un millón lo dice él. También declaró que lo amenazaron de muerte para que participara; el jurado lo condenó.
+En qué no coinciden las fuentes: cómo se descubrió. La versión más repetida es la del inspector que se sube a un barril vacío y casi se cae; en el juicio se habló además de barriles sucios, oxidados y que sonaban a hueco. Tampoco coinciden en lo recuperado: The Canadian Encyclopedia da 450 toneladas de 2.700 (una de cada seis) y la policía dio una cifra parecida en 2013, pero otros medios hablan de una cuarta parte o de dos tercios. Nos quedamos con la primera. No hemos encontrado cuántos barriles llevaban agua y cuántos estaban vacíos.
+Nuestras cuentas: 9.571 barriles de unos 205 litros son casi 2 millones de litros, unas tres piscinas de 25 × 12,5 metros y 2 de fondo (625.000 litros cada una). Un barril lleno pesa unos 280 kilos, como un piano vertical grande. Lo de «trece veces más que el petróleo» es de Bloomberg, con precios de entonces.
+Conclusión nuestra: vacíos se tambaleaban y con agua se oxidaban; ningún relleno barato podía durar. Los dibujos son caricaturas, no retratos.
+
+Fuentes:
+Sentencia del Tribunal Supremo de Canadá (resumen, 2022): https://scc-csc.ca/judgments-jugements/cb/2022/39162/
+The Canadian Encyclopedia: https://thecanadianencyclopedia.ca/en/article/great-canadian-maple-syrup-heist
+National Post (juicio, 2016): https://www.pressreader.com/canada/national-post-latest-edition/20161114/281582355209872
+Vancouver Sun (juicio, 2016): https://www.pressreader.com/canada/vancouver-sun/20161021/281844348169373
+CBC (2022): https://amp.cbc.ca/lite/story/1.6403757
+Toronto Star (2013): https://www.pressreader.com/canada/toronto-star/20131006/281509338901276
+Bloomberg Businessweek (2013): https://prod.cm.bloomberg.com/news/articles/2013-01-02/the-great-canadian-maple-syrup-heist
+Wikipedia: https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist
+
+#historia #robos #shorts""",
+)
+
 HATTON = dict(   # GOLPE MAESTRO · largo L3 (Hatton Garden, Londres, 2015) · arranque: alarma que funciona y nadie atiende (L1 asedio, L2 objeto) · estructura: día a día en un pastillero, con un fracaso en medio · desenlace: la conclusión une el éxito y la caída («nadie miró») · secundario: el agujero de la pared
     name="L3_hatton", speed=1.08,
     lines=[

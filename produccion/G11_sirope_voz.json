@@ -1,0 +1,119 @@
+{
+ "duration": 67.67732426303854,
+ "cues": [
+  {
+   "scene": "relleno0",
+   "text": "Alguien está llenando de agua barriles de mil ochocientos dólares.",
+   "start": 0.12,
+   "end": 3.724
+  },
+  {
+   "scene": "antes",
+   "text": "¿Qué llevaban antes? Sirope de arce. El de las tortitas.",
+   "start": 4.024,
+   "end": 7.119
+  },
+  {
+   "scene": "mapa",
+   "text": "Canadá, dos mil once. Allí guardan una reserva gigante de sirope.",
+   "start": 7.369,
+   "end": 11.246
+  },
+  {
+   "scene": "precio",
+   "text": "Y vale trece veces más que el petróleo.",
+   "start": 11.446,
+   "end": 13.348
+  },
+  {
+   "scene": "seguridad",
+   "text": "¿La seguridad? Sin cámaras. Y un recuento al año.",
+   "start": 13.648,
+   "end": 16.499
+  },
+  {
+   "scene": "metodo",
+   "text": "Una banda se lleva los barriles, los vacía y los devuelve llenos de agua.",
+   "start": 16.799,
+   "end": 20.784
+  },
+  {
+   "scene": "arroyo",
+   "text": "¿Y el agua? De un arroyo. ¡Gratis!",
+   "start": 20.984,
+   "end": 22.621
+  },
+  {
+   "scene": "giro",
+   "text": "Pero llega el invierno… ¡y el arroyo se congela!",
+   "start": 23.071,
+   "end": 25.782
+  },
+  {
+   "scene": "directo",
+   "text": "Se mudan. Y al final, ni agua: los vacían allí mismo.",
+   "start": 26.132,
+   "end": 29.289
+  },
+  {
+   "scene": "cuentas",
+   "text": "Más de nueve mil barriles. Con eso llenas tres piscinas de tu barrio.",
+   "start": 29.539,
+   "end": 33.476
+  },
+  {
+   "scene": "inspector",
+   "text": "Julio de dos mil doce. El inspector se sube a la pila… ¡y casi se cae!",
+   "start": 33.776,
+   "end": 37.964
+  },
+  {
+   "scene": "vacio",
+   "text": "Un barril lleno pesa como un piano. Ese está vacío.",
+   "start": 38.314,
+   "end": 41.372
+  },
+  {
+   "scene": "oxido",
+   "text": "Y otros están oxidados. El sirope no los oxida. El agua, sí.",
+   "start": 41.672,
+   "end": 45.671
+  },
+  {
+   "scene": "ironia",
+   "text": "Vacíos, se tambalean. Con agua, se oxidan. Solo colaba un relleno: ¡sirope!",
+   "start": 45.971,
+   "end": 50.965
+  },
+  {
+   "scene": "destino",
+   "text": "¿Y lo robado? La mayor parte no apareció. Alguien se lo desayunó.",
+   "start": 51.315,
+   "end": 54.846
+  },
+  {
+   "scene": "condena",
+   "text": "El cabecilla dice que ganó un millón. ¿Su multa? ¡Más de nueve!",
+   "start": 55.146,
+   "end": 58.66
+  },
+  {
+   "scene": "carcel",
+   "text": "Y ocho años de cárcel. Si no paga, seis más.",
+   "start": 59.01,
+   "end": 61.599
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete: el próximo roba una corona… y el rey lo premia.",
+   "start": 61.849,
+   "end": 65.636
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si mañana tu sirope sabe a poco…",
+   "start": 65.836,
+   "end": 67.577
+  }
+ ]
+}

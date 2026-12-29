@@ -673,3 +673,64 @@ def adn(cr, x, y, h=600, w=90, t=0.0, c=(RED, TEAL)):
     N = 40; P = [[(x + w * math.sin(i / N * 9 + t * 3 + f), y - h / 2 + h * i / N) for i in range(N + 1)] for f in (0, math.pi)]
     for i in range(1, N, 3): line(cr, [P[0][i], P[1][i]], 18); line(cr, [P[0][i], P[1][i]], 8, BONE)
     for p, k in zip(P, c): line(cr, p, 34); line(cr, p, 20, k)
+
+# ---------- Short G11: barriles de sirope, invierno en Quebec ----------
+SIR = (176, 98, 40); AGUA_ = (112, 166, 190); METAL = (150, 176, 190); NIEVE = (228, 234, 232)
+def hoja(cr, x, y, s=1.0, c=RED, rot=0.0, w=7):
+    """Hoja de arce de ~200 px centrada en (x,y)."""
+    P = [(0, -100), (18, -62), (46, -76), (38, -22), (70, -50), (78, -28), (104, -34), (90, 0), (100, 12), (50, 46), (54, 66), (6, 58)]
+    with at(cr, x, y, s, rot): poly(cr, P + [(6, 100), (-6, 100)] + [(-a, b) for a, b in P[::-1]][:-1]); ink(cr, c, w)
+def bidon(cr, x, y, s=1.0, rot=0.0, nivel=None, c=SIR, oxido=False, abierto=False, t=0.0, metal=METAL, cara=None, look=(0, 0)):
+    """Barril metálico de sirope, 240×340; (x,y) = centro de la base. nivel 0–1 = se ve por dentro lo que lleva (color c). cara = susto | feliz | triste."""
+    with at(cr, x, y, s, rot):
+        cr.move_to(-120, -320); cr.line_to(-120, -14); cr.curve_to(-90, 14, 90, 14, 120, -14); cr.line_to(120, -320); cr.close_path(); ink(cr, metal, 10, True); cr.save(); cr.clip(); cr.rectangle(64, -340, 80, 380); col(cr, INK, .13); cr.fill(); cr.rectangle(-104, -340, 16, 380); col(cr, WHITE, .4); cr.fill()
+        if oxido: [(ell(cr, a, b, p, q), col(cr, (158, 84, 44)), cr.fill(), ell(cr, a, b, p * .6, q * .5), col(cr, (122, 60, 34)), cr.fill()) for a, b, p, q in ((-70, -40, 50, 34), (60, -80, 40, 30), (-96, -190, 26, 44), (90, -230, 34, 26), (10, -8, 60, 18), (30, -290, 40, 16))]; [line(cr, [(a, b), (a, b + 46)], 9, (158, 84, 44)) for a, b in ((-70, -20), (60, -66), (-20, -276))]
+        cr.restore(); cr.new_path()
+        for q in (-214, -108): cr.move_to(-122, q); cr.curve_to(-90, q + 24, 90, q + 24, 122, q); col(cr, INK); cr.set_line_width(17); cr.stroke(); cr.move_to(-120, q); cr.curve_to(-90, q + 24, 90, q + 24, 120, q); col(cr, light(metal, .3)); cr.set_line_width(6); cr.stroke()
+        if nivel is not None:
+            cr.save(); rr(cr, -84, -286, 168, 266, 22); ink(cr, (52, 56, 64), 9, True); cr.clip(); y0 = -20 - 262 * nivel
+            if nivel > .01: cr.move_to(-100, 0); [cr.line_to(-100 + 20 * i, y0 + 6 * math.sin(t * 6 + i)) for i in range(11)]; cr.line_to(100, 0); cr.close_path(); ink(cr, c, 6); cr.rectangle(-70, y0 + 24, 12, 400); col(cr, WHITE, .35); cr.fill()
+            cr.restore(); cr.new_path(); rr(cr, -84, -286, 168, 266, 22); ink(cr, None, 9)
+        elif cara:
+            for q in (-1, 1): ell(cr, q * 44, -196, 28, 33); ink(cr, WHITE, 7); ell(cr, q * 44 + look[0] * 13, -196 + look[1] * 14, 10, 12); col(cr, INK); cr.fill()
+            cr.new_path()
+            if cara == "susto": ell(cr, 0, -120, 17, 21); ink(cr, (120, 36, 36), 6)
+            elif cara == "feliz": cr.arc(0, -140, 34, .05, 3.09); cr.close_path(); ink(cr, (120, 36, 36), 7)
+            else: cr.arc(0, -96, 28, 3.6, 5.8); col(cr, INK); cr.set_line_width(9); cr.stroke()
+        else: hoja(cr, 0, -160, .62)
+        ell(cr, 0, -320, 120, 28); ink(cr, (44, 46, 54) if abierto else light(metal, .25), 10)
+        if not abierto: ell(cr, 54, -322, 20, 7); ink(cr, GREY, 5)
+def cubo(cr, x, y, s=1.0, rot=0.0, c=AGUA_):
+    """Cubo de metal lleno; (x,y) = centro de la base."""
+    with at(cr, x, y, s, rot): cr.new_path(); cr.arc(0, -120, 84, math.pi, 2 * math.pi); col(cr, INK); cr.set_line_width(11); cr.stroke(); poly(cr, [(-86, -126), (86, -126), (62, 0), (-62, 0)]); ink(cr, GREY, 10); line(cr, [(-72, -52), (72, -52)], 6, dark(GREY, .7)); ell(cr, 0, -126, 86, 22); ink(cr, c or (52, 56, 64), 9)
+def chorro(cr, x, y, h, w=46, t=0.0, c=AGUA_):
+    """Chorro vertical que cae de (x,y) a (x,y+h)."""
+    cr.move_to(x - w * .5, y); [cr.line_to(x - w * .5 + 5 * math.sin(t * 22 + i), y + h * i / 8) for i in range(9)]; [cr.line_to(x + w * .5 + 5 * math.sin(t * 22 + i + 2), y + h * i / 8) for i in range(8, -1, -1)]; cr.close_path(); ink(cr, c, 8); [line(cr, [(x - 6, y + (t * 600 + 130 * i) % max(h - 40, 1)), (x - 6, y + (t * 600 + 130 * i) % max(h - 40, 1) + 34)], 7, WHITE) for i in range(3)]
+def tortitas(cr, x, y, s=1.0, n=4, k=1.0, cs=SIR):
+    """Pila de tortitas en un plato; (x,y) = base. k = 0–1 lo que ha caído de sirope (cs)."""
+    with at(cr, x, y, s):
+        ell(cr, 0, -14, 290, 40); ink(cr, WHITE, 10); ell(cr, 0, -22, 210, 24); ink(cr, BONE, 5)
+        for i in range(n): b = -34 - 52 * i; rr(cr, -190 + 8 * (i % 2), b - 50, 380, 56, 28); ink(cr, (206, 146, 78), 9); line(cr, [(-160, b - 16), (160, b - 16)], 9, (236, 196, 128))
+        T = -34 - 52 * n + 4
+        if k > .02:
+            for q, h in ((-150, 90), (-70, 170), (30, 110), (120, 190)): rr(cr, q - 24, T - 6, 48, 30 + h * k, 24); ink(cr, cs, 8)
+            ell(cr, 0, T, 176, 30); ink(cr, cs, 8)
+        poly(cr, [(-44, T - 44), (30, T - 56), (52, T - 18), (-28, T - 2)]); ink(cr, (246, 218, 122), 8)
+def camion(cr, x, y, s=1.0, t=0.0, c=RED, carga=0, flip=False, anda=True):
+    """Camión de caja abierta por el lado con carga barriles; (x,y) = suelo bajo el centro. Mira a la derecha."""
+    with at(cr, x, y + (3 * math.sin(t * 34) if anda else 0), sx=-s if flip else s, sy=s):
+        ell(cr, 0, 4, 420, 18); col(cr, INK, .25); cr.fill(); rr(cr, -420, -350, 560, 290, 14); ink(cr, BONE, 11); cr.rectangle(-396, -326, 512, 236); ink(cr, (70, 66, 66), 8); [bidon(cr, -318 + 118 * i, -92, .46, .02 * math.sin(t * 20 + i)) for i in range(carga)]
+        cr.move_to(150, -60); cr.line_to(150, -300); cr.line_to(270, -300); cr.curve_to(300, -290, 320, -210, 330, -180); cr.line_to(400, -166); cr.line_to(410, -60); cr.close_path(); ink(cr, c, 11); poly(cr, [(190, -270), (262, -270), (298, -182), (190, -182)]); ink(cr, (168, 196, 200), 7); ell(cr, 398, -118, 13, 18); ink(cr, GOLD, 5)
+        for q in (-320, -200, 280): ell(cr, q, -44, 52, 52); ink(cr, INK, 7); ell(cr, q, -44, 23, 23); ink(cr, GREY, 5)
+def pino(cr, x, y, s=1.0, nieve=True, c=(74, 98, 82)):
+    with at(cr, x, y, s):
+        cr.rectangle(-18, -70, 36, 70); ink(cr, WOOD, 8)
+        for i in range(3): b, w = -56 - 110 * i, 150 - 36 * i; poly(cr, [(-w, b), (0, b - 190), (w, b)]); ink(cr, c, 9); (poly(cr, [(-w * .42, b - 110), (0, b - 190), (w * .42, b - 110), (w * .16, b - 90), (0, b - 114), (-w * .18, b - 88)]), ink(cr, WHITE, 6)) if nieve else None
+def invierno(cr, t=0.0, y=1090, cae=True, cielo=(146, 166, 178)):
+    """Bosque nevado; y = línea del suelo."""
+    bg(cr, cielo); [pino(cr, q, y + 16, e, True, k) for q, e, k in ((330, 1.15, (92, 114, 100)), (780, 1.2, (92, 114, 100)), (70, 1.7, (74, 98, 82)), (1020, 1.75, (74, 98, 82)))]; cr.rectangle(-W, y, 3 * W, H); ink(cr, NIEVE, 10)
+    if cae: [(ell(cr, (137 * i + 40 * math.sin(t * 1.5 + i)) % 1120 - 20, (211 * i + t * 210) % 1350 - 40, 7 + i % 5, 7 + i % 5), col(cr, WHITE), cr.fill()) for i in range(34)]
+def naveb(cr, y=1130, n=3, wall=(112, 120, 118), nivel=None, c=SIR, x0=-20, filas=4, skip=()):
+    """Nave industrial con barriles apilados al fondo."""
+    bg(cr, wall); [(cr.rectangle(q, -60, 26, y + 60), col(cr, dark(wall, .85)), cr.fill()) for q in range(20, 1080, 170)]; cr.rectangle(-W, y, 3 * W, H); ink(cr, (134, 126, 112), 10)
+    for j in range(filas): [bidon(cr, x0 + 160 * i, y - 8 - 214 * j, .62, nivel=nivel, c=c) for i in range(8) if (i, j) not in skip]
