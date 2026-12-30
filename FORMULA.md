@@ -3,6 +3,8 @@
 Este documento decide **el tema, el ángulo, el título, la imagen de entrada y la razón para suscribirse**. El guion sigue en RETENCION.md, el dibujo en ESTILO.md y el doblaje en DOBLAJE.md. Si algo choca, mandan ORIGINALIDAD.md y ESTILO.md.
 Datos del 22/12/2026. Son una muestra de vídeos y canales, no una ley: revísalo con los datos nuevos de cada canal.
 
+**Antes de proponer un largo o dibujar su miniatura, lee también REFERENCIA_MRBEAST.md** (vídeo que el dueño pidió recordar): cómo buscar vídeos que se salen de lo normal y aprender de ellos.
+
 ## La fórmula en una línea
 **Algo que el espectador ya ha vivido o conoce + le pasa a un personaje + una consecuencia que se ve en el primer fotograma + un giro que contradice lo que creía + una razón concreta para volver.**
 
