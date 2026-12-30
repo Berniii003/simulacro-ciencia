@@ -1251,3 +1251,40 @@ def tierra_corte(cr, y=420):
     poli(cr, [(1530, y - 10), (1640, y - 10), (1330, 700), (1220, 700)]); vol(cr, (70, 40, 60), 9); caja(cr, 420, 660, 940, 330, 26); vol(cr, (92, 56, 72), 12); [linea(cr, [(1600 - j * 42, y + 26 + j * 44), (1540 - j * 42, y + 26 + j * 44)], 12, (200, 130, 80)) for j in range(6)]
     for x in (450, 760, 1070, 1330): caja(cr, x, 672, 26, 316, 4); vol(cr, (190, 120, 70), 7)
     caja(cr, 430, 664, 920, 26, 4); vol(cr, (190, 120, 70), 7); caja(cr, 420, 966, 940, 40, 6); vol(cr, (160, 98, 62), 8)
+
+# ---------- SIMULACRO: el cinturón (Y16) ----------
+def vestidor(cr, y=None, pared=(120, 90, 235)):
+    """SIMULACRO: vestidor lila: papel de lunares, armario abierto con ropa colgada, espejo de pie, lámpara rosa y tarima con alfombra."""
+    y = y or H * .68; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .3), pared, cla(pared, .4))
+    for i in range(-1, int(W / 90) + 2):
+        for j in range(int(y / 90) + 1): elipse(cr, i * 90 + (j % 2) * 45, j * 90 + 20, 13, 13); plano(cr, BLANCO, 0, .2)
+    x0, x1, t = W * .47, W * 1.02, y - 900 * u                       # armario
+    caja(cr, x0, t, x1 - x0, 920 * u, 18); vol(cr, (255, 150, 70), 12); caja(cr, x0 + 34 * u, t + 40 * u, x1 - x0 - 68 * u, 830 * u, 10); vol(cr, (110, 40, 110), 9, brillo=False)
+    linea(cr, [(x0 + 36 * u, t + 110 * u), (x1 - 36 * u, t + 110 * u)], 24); linea(cr, [(x0 + 36 * u, t + 110 * u), (x1 - 36 * u, t + 110 * u)], 12, METAL)
+    for i, c in enumerate(((255, 90, 120), (60, 210, 200), (255, 214, 60), (90, 150, 255), (250, 250, 255))):
+        x = x0 + (96 + 100 * i) * u; linea(cr, [(x, t + 104 * u), (x, t + 150 * u)], 8); poli(cr, [(x - 22 * u, t + 150 * u), (x + 22 * u, t + 150 * u), (x + 74 * u, t + 220 * u), (x + 52 * u, t + 260 * u), (x + 46 * u, t + (440 + 50 * (i % 2)) * u), (x - 46 * u, t + (440 + 50 * (i % 2)) * u), (x - 52 * u, t + 260 * u), (x - 74 * u, t + 220 * u)]); vol(cr, c, 8)
+        [(elipse(cr, x, t + (250 + 56 * k) * u, 6 * u, 6 * u), plano(cr, INK)) for k in range(3)]
+    cr.rectangle(x0 + 34 * u, t + 620 * u, x1 - x0 - 68 * u, 26 * u); vol(cr, (255, 170, 90), 7)
+    for i, c in enumerate(((230, 60, 80), (50, 60, 150), (90, 200, 100))): caja(cr, x0 + (70 + 160 * i) * u, t + 740 * u, 130 * u, 110 * u, 10); vol(cr, c, 8); caja(cr, x0 + (62 + 160 * i) * u, t + 716 * u, 146 * u, 36 * u, 8); vol(cr, cla(c, .25), 7)
+    ex, ey = W * .17, y - 420 * u; linea(cr, [(ex - 110 * u, y + 20), (ex, ey), (ex + 110 * u, y + 20)], 26, MADERA); elipse(cr, ex, ey, 142 * u, 330 * u); vol(cr, (255, 200, 60), 11); elipse(cr, ex, ey, 112 * u, 298 * u); vol(cr, (176, 230, 255), 8, som=.15); [linea(cr, [(ex + (q - 50) * u, ey + 80 * u), (ex + (q + 50) * u, ey - 100 * u)], 18 * u, BLANCO, .6) for q in (-30, 24)]
+    cr.rectangle(-W, y - 34 * u, 3 * W, 36 * u); vol(cr, BLANCO, 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (232, 150, 96), 9, som=0, brillo=False)
+    for i in range(-9, 10): linea(cr, [(W / 2 + i * 130, y + 4), (W / 2 + i * 330, H * 1.2)], 6, osc((232, 150, 96), .4), .8)
+    elipse(cr, W * .46, y + 190 * u, 440 * u, 100 * u); vol(cr, (60, 200, 200), 9, d=.04); elipse(cr, W * .46, y + 190 * u, 370 * u, 76 * u); col(cr, BLANCO); cr.set_line_width(10); cr.stroke()
+def salita(cr, y=None, pared=(40, 170, 160)):
+    """SIMULACRO: la salita de la vecina: papel de flores, tele antigua, lámpara de pie, cuadros de gatos, tapete y alfombra."""
+    y = y or H * .68; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .35), pared, cla(pared, .3))
+    for i in range(-1, int(W / 130) + 2):
+        for j in range(int(y / 130) + 1):
+            x, yy = i * 130 + (j % 2) * 65, j * 130 + 30; [(elipse(cr, x + 15 * math.cos(TAU * k / 5), yy + 15 * math.sin(TAU * k / 5), 11, 11), plano(cr, (255, 230, 200), 0, .3)) for k in range(5)]
+    for x, yy, c in ((.17, 700, (255, 150, 70)), (.42, 780, (170, 130, 255))):
+        with en(cr, W * x, y - yy * u, u, .04 if x < .3 else -.05): elipse(cr, 0, 0, 116, 136); vol(cr, (255, 200, 60), 10); elipse(cr, 0, 0, 90, 110); vol(cr, (255, 240, 220), 7, som=.15); [(poli(cr, [(s * 56, -10), (s * 50, -70), (s * 12, -42)]), vol(cr, c, 6)) for s in (-1, 1)]; elipse(cr, 0, 14, 62, 56); vol(cr, c, 7); ojos(cr, 0, 4, 19, "picaro", (.4, 0)); boca(cr, 0, 42, 15, "sonrisa")
+    lx = W * .9; linea(cr, [(lx, y + 30), (lx, y - 560 * u)], 24); linea(cr, [(lx, y + 30), (lx, y - 560 * u)], 11, (255, 200, 60)); halo(cr, lx, y - 560 * u, 420 * u, (255, 236, 160), .8); poli(cr, [(lx - 80 * u, y - 700 * u), (lx + 80 * u, y - 700 * u), (lx + 140 * u, y - 520 * u), (lx - 140 * u, y - 520 * u)]); vol(cr, (255, 110, 130), 10)
+    caja(cr, W * .56, y - 180 * u, 270 * u, 190 * u, 12); vol(cr, (170, 90, 60), 10); caja(cr, W * .57, y - 410 * u, 250 * u, 230 * u, 30); vol(cr, (255, 130, 60), 11); caja(cr, W * .57 + 26 * u, y - 380 * u, 160 * u, 170 * u, 24); vol(cr, (150, 230, 255), 8); [(elipse(cr, W * .57 + 218 * u, y - (350 - 50 * k) * u, 13 * u, 13 * u), vol(cr, AMARILLO, 5)) for k in range(2)]; [linea(cr, [(W * .57 + 125 * u, y - 410 * u), (W * .57 + (125 + s * 80) * u, y - 510 * u)], 9) for s in (-1, 1)]
+    cr.rectangle(-W, y - 34 * u, 3 * W, 36 * u); vol(cr, (255, 240, 220), 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (176, 90, 70), 9, som=0, brillo=False); damas(cr, y, (240, 170, 130), (190, 96, 90))
+    elipse(cr, W * .45, y + 200 * u, 460 * u, 104 * u); vol(cr, (150, 70, 170), 9, d=.04); elipse(cr, W * .45, y + 200 * u, 390 * u, 78 * u); col(cr, (255, 200, 90)); cr.set_line_width(12); cr.stroke()
+def clase(cr, y=None, pared=(255, 170, 80)):
+    """SIMULACRO: aula: pared naranja, pizarra verde enorme en el centro (de y−900 a y−330), globo terráqueo, libros y suelo de tarima."""
+    y = y or H * .68; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .25), pared, cla(pared, .35)); [(cr.rectangle(i * 120, -H, 58, y + H), plano(cr, BLANCO, 0, .1)) for i in range(-1, 18)]
+    caja(cr, W * .5 - 490 * u, y - 900 * u, 980 * u, 600 * u, 16); vol(cr, (190, 110, 60), 13); caja(cr, W * .5 - 450 * u, y - 862 * u, 900 * u, 522 * u, 8); vol(cr, (30, 120, 100), 9, som=.2, brillo=False)
+    g = np.random.default_rng(91); [(elipse(cr, W * .5 + g.uniform(-380, 380) * u, y - g.uniform(400, 800) * u, 90 * u, 34 * u), plano(cr, BLANCO, 0, .05)) for _ in range(12)]; caja(cr, W * .5 - 200 * u, y - 306 * u, 400 * u, 26 * u, 6); vol(cr, (220, 140, 80), 7); [(caja(cr, W * .5 + (q - 30) * u, y - 324 * u, 54 * u, 18 * u, 6), vol(cr, c, 4)) for q, c in ((-120, BLANCO), (0, (255, 230, 110)), (110, (255, 140, 170)))]
+    cr.rectangle(-W, y - 30 * u, 3 * W, 32 * u); vol(cr, BLANCO, 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (150, 100, 190), 9, som=0, brillo=False); damas(cr, y, (200, 170, 240), (130, 90, 200))

@@ -2746,3 +2746,30 @@ NAUFRAGO = dict(   # CUERPO EN JAQUE · largo L3 · cinco amenazas en orden (SER
     tags=["Steven Callahan", "76 días a la deriva", "náufrago", "naufragio", "qué le pasa a tu cuerpo", "beber agua de mar", "por qué no se puede beber agua de mar", "supervivencia en el mar",
           "deshidratación", "destilador solar", "balsa salvavidas", "Alain Bombard", "Poon Lim", "La vida de Pi", "cuerpo humano", "divulgación científica", "cuerpo en jaque"],
 )
+
+# ---------- SHORT Y16 · apretarte el cinturón hasta ser un agujero negro ----------
+CINTURON = dict(   # SIMULACRO · Short Y16 · arranque: apuro cotidiano en marcha (Y13 objeto, Y14 accidente, Y15 pregunta) · estructura: cuenta atrás de tamaños (mota, átomo, protón) → mito desmontado (no te tragas a nadie) → duras menos que un parpadeo · desenlace: tirantes, y vuelta a empezar
+    name="Y16_cinturon", speed=1.0,
+    lines=[
+        ("pantalon", "Se te caen los pantalones, y te aprietas el cinturón un agujero más."),
+        ("ojo", "Cuidado: el último agujero es negro."),
+        ("mota", "Aprietas. Sin el hueco de tus átomos, cabes en una mota de polvo."),
+        ("suelo", "Pero pesas lo mismo, y atraviesas el suelo. Perdón, vecina."),
+        ("proton", "Aprietas más. Un átomo. Un protón."),
+        ("niasi", "Y ni así. Te falta encoger ocho mil millones de veces."),
+        ("alfiler", "Si el protón fuera la Tierra, tú serías la cabeza de un alfiler."),
+        ("clic", "¡Clic! Ya eres un agujero negro."),
+        ("nada", "¿Y te tragas a la vecina? Qué va: atraes lo mismo que antes."),
+        ("hawking", "Tu problema es otro. Según Hawking, los agujeros negros se evaporan."),
+        ("prisa", "Y cuanto más pequeños, más deprisa."),
+        ("dura", "Tú durarías, como mucho, treinta billonésimas de segundo."),
+        ("luz", "En ese rato, la luz no avanza ni un centímetro."),
+        ("boom", "Y toda tu masa sale convertida en energía."),
+        ("bombas", "Como treinta Bombas del Zar, la mayor jamás probada."),
+        ("visto", "En teoría, claro: nadie ha visto morir a uno."),
+        ("final", "Así que suelta el cinturón… y cómprate unos tirantes."),
+    ],
+    titles_yt="¿Y si te comprimieras hasta ser un AGUJERO NEGRO? 🕳️ #shorts",
+    text_tt="¿Y si te comprimieras hasta ser un agujero negro? 🕳️💥 Durarías menos de lo que tarda la luz en avanzar un centímetro. #ciencia #espacio #agujeronegro #hawking #parati",
+    tags=["agujero negro", "agujeros negros", "stephen hawking", "radiacion de hawking", "y si", "que pasaria si", "proton", "fisica", "espacio", "ciencia", "simulacro"],
+)
