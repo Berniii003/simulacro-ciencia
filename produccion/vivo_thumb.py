@@ -244,5 +244,5 @@ def simulacro_neutrones(cr):
     flecha(cr, 1810, 300, 1720, 560, .3, 62, ROJO); rotulo(cr, "SIM 10", 1740, 92, 74, "simulacro", .02)
     return "SIMULACRO_L3_neutrones_thumb"
 
-TODAS = [billete_cinco_dias, simulacro_neutrones, golpe_hatton, golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, cuerpo_naufrago, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+TODAS = [billete_cinco_dias, simulacro_neutrones, golpe_hatton, golpe_amberes, billete_medusa, simulacro_gusano, cuerpo_insomnio, golpe_bancorio]    # las de naufrago, espacio, extremos, cinco_fines y titanic están en vivo_thumb_c.py
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]

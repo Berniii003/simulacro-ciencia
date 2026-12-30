@@ -1,4 +1,4 @@
-"""Miniaturas «una sola escena» (30/12/2026): se entienden en un segundo sin leer el título. Se guardan con _thumbC para no pisar las que hay.
+"""Miniaturas «una sola escena» (30/12/2026): se entienden en un segundo sin leer el título. Aprobadas por el dueño el 30/12/2026; las de antes quedan en videos/*_thumb_anterior*.jpg.
 uso: python3 vivo_thumb_c.py [función…]"""
 import os, sys
 if __name__ == "__main__": os.environ["FORMAT"] = "16:9"
@@ -17,7 +17,7 @@ def naufrago_c(cr):
     m.tiburon(cr, 900, 850, 2.05, 0, 1, "picaro")
     m.burbujas(cr, 1700, 900, .3, 8, 1.7)
     rotulo(cr, "DÍA 43", 470, 230, 270, "cuerpo", -.04, maxw=820)
-    return "CUERPO_L3_naufrago_thumbC"
+    return "CUERPO_L3_naufrago_thumb"
 
 def espacio_c(cr):
     """Los dos gemelos: Mark, el que se quedó, y Scott tras 340 días, con las piernas hinchadas."""
@@ -30,7 +30,7 @@ def espacio_c(cr):
     m.cabezon(cr, X, Y, E_, 1.22, "panico", (-.2, .9), 0, mi=(-200, -190), md=(200, -190), pi=(-105, 0), pd=(105, 0))
     m.globos_piernas(cr, X, Y, E_, .85, 96); gotas(cr, X, 90, n=5, e=1.6)
     rotulo(cr, "EN LA TIERRA", 440, 985, 120, "cuerpo", -.03, maxw=640); rotulo(cr, "340 DÍAS", 1450, 985, 150, "cuerpo", .02, maxw=840)
-    return "CUERPO_L2_espacio_thumbC"
+    return "CUERPO_L2_espacio_thumb"
 
 def extremos_c(cr):
     """Jean Hilliard: congelada en la nieve, dura como una tabla… y los médicos que no se lo creen."""
@@ -41,7 +41,7 @@ def extremos_c(cr):
         persona(cr, 0, 0, 1, "susto", (.3, -.6), 0, peinado="largo", pelo=(150, 190, 235), ropa=(120, 150, 235), piel=(170, 215, 250), incl=1.57, cad=(200, -60), pi=(-60, -30), pd=(-60, 0), mi=(380, -40), md=(380, -10), sombra_=False)
     m.nevada(cr, .4, 60, 120)
     rotulo(cr, "¡ESTÁ VIVA!", 720, 250, 230, "cuerpo", -.04, maxw=1180); flecha(cr, 620, 390, 690, 600, .25, 64, AMARILLO)
-    return "CUERPO_L1_extremos_thumbC"
+    return "CUERPO_L1_extremos_thumb"
 
 def neutrones_c(cr):
     """Lo que pesas allí: el astronauta aplastado bajo una montaña de pirámides."""
@@ -65,7 +65,7 @@ def fines_c(cr):
     estrella_c(cr, 130, 190, 80, (255, 235, 150), 0, "enfado"); halo(cr, 130, 190, 330, (255, 240, 220), .9)
     tierra_c(cr, X, Y, 400, 0, "panico", (-.8, -.5), atm=1); halo(cr, X - 330, Y - 190, 330, (255, 255, 240), 1)
     rotulo(cr, "SIN AVISO", 560, 880, 230, "simulacro", -.04, maxw=980); rotulo(cr, "SIM 09", 1740, 92, 74, "simulacro", .02)
-    return "SIMULACRO_L2_cinco_fines_thumbC"
+    return "SIMULACRO_L2_cinco_fines_thumb"
 def titanic_c():
     """El Titanic hundiéndose de proa y tú, abajo, en la popa de tercera clase. Dibujo del propio vídeo (lg_titanic.py), sin personajes VIVO."""
     import lg_titanic as L
@@ -79,4 +79,4 @@ def titanic_c():
 TODAS_C = [naufrago_c, espacio_c, extremos_c, neutrones_c, fines_c]
 if __name__ == "__main__":
     [guarda(f) for f in TODAS_C if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]
-    if len(sys.argv) < 2 or "titanic_c" in sys.argv: idiomas(titanic_c, SAL + "BILLETE_L2_titanic_thumbC.jpg")
+    if len(sys.argv) < 2 or "titanic_c" in sys.argv: idiomas(titanic_c, SAL + "BILLETE_L2_titanic_thumb.jpg")
