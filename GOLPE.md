@@ -56,6 +56,13 @@ Ejemplo completo: `BANCORIO` en `guiones.py` + `gl_bancorio.py`. Cumple RETENCIO
    - Personajes con un color de ropa fijo para reconocerlos. Poco texto en pantalla (el vídeo se dobla a otros idiomas). Libre abajo (120 px, rótulo de capítulo) y arriba a la derecha (marca).
 4. `export FORMAT=16:9`; `python3 largo_golpe.py gl_<tema> cortes` (ninguno < 0,7 s ni > 10 s) → `… stills` (hojas en `/tmp/<NAME>_sheetNN.jpg`: míralas TODAS y corrige) → `… audio` (0 frases con la voz a menos de 8 dB del fondo) → `… video` (en segundo plano: tarda unos 10 min).
 5. Miniatura `videos/GOLPE_<NAME>_thumb.jpg` con la receta de ESTILO.md (ejemplo: `golpe_bancorio` en `vivo_thumb.py`): el momento más absurdo del robo. Traduce el rótulo en `rotulos.py`: sale también `…_thumb_en.jpg`, que va en el mismo commit.
+   **El canal no puede subir miniatura propia** (sin verificar por teléfono y sin fecha: no se le pide más al dueño). YouTube la saca del vídeo: mira un fotograma por segundo y premia los que tienen un sujeto claro, centrado, nítido y bien encuadrado, según lo que contó Google en 2015 (https://research.google/blog/improving-youtube-video-thumbnails-with-deep-neural-nets/). Por eso, cada largo lleva **de 4 a 6 «planos portada»** repartidos por todo el vídeo, no solo al principio:
+   - Dura cada uno al menos 3 s y la composición se queda quieta 2 s, sin fundidos ni sacudidas en ese rato.
+   - Un solo personaje u objeto grande y centrado, con cara visible y gesto claro, contraste fuerte y fondo limpio. Como mucho una cifra o 2 palabras enormes.
+   - Es una escena real de la historia y cuadra con la voz: nada de insertar la miniatura como cartel. No destripan el final.
+   - Mira cada uno a 320×180. Si no se entiende en un segundo, se redibuja.
+   - En el detail del item escribe «Miniatura automática: elegir la que se parezca a <plano> (min m:ss)».
+   No es seguro que YouTube coja uno de esos planos, solo más probable. La miniatura del paso 5 se sigue haciendo, por si el canal se verifica algún día.
 6. **Doblaje a inglés y latino (obligatorio):** sigue DOBLAJE.md con `gl_<tema>` (ejemplo: `doblajes/L1_bancorio.py`).
 7. Commit y push de vídeo, miniatura, `<NAME>_voz.json`, srt, capítulos y código. Item en la oficina con `formato:"largo"`, `thumbUrl` y `srtUrl`.
 

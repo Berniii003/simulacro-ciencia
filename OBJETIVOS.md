@@ -43,10 +43,13 @@ El orden real es el campo `prioridad` de las ideas aprobadas en la oficina. Una 
 
 ## Del Short al largo
 - Cada semana, al menos un Short del canal es del mismo tema que su largo y sale después de él.
-- Ese Short lleva el largo como «vídeo relacionado» si el canal tiene funciones avanzadas. Si no las tiene, no se fuerza: comentario o descripción no sustituyen ese enlace.
+- Ese Short lleva el largo como «vídeo relacionado» si el canal tiene funciones avanzadas. Hoy solo es seguro en SIMULACRO; con CUERPO, BILLETE y GOLPE no se cuenta. En esos tres, el Short nombra el largo con sus palabras de búsqueda («la historia entera de Koepcke está en el canal»), y el largo tiene que ganarse las visitas por título, tema y recomendaciones.
 - Pide suscribirse con una razón concreta (qué viene la semana siguiente), nunca con una frase genérica.
+
+## Miniatura de GOLPE
+El canal no puede subir miniatura propia y el plan no depende de ella: cada largo lleva planos portada dentro del vídeo (GOLPE.md, «Largos», paso 5) y se elige la mejor automática. No se le vuelve a pedir la verificación al dueño.
 
 ## Revisión de cada lunes
 - Comparar con las metas de paso. Un largo que pasa de 200 visitas marca el tema del siguiente.
-- Miniatura con más de 200 impresiones y menos del 3 % de clics: se propone otra.
+- Miniatura con más de 200 impresiones y menos del 3 % de clics: se propone otra (en GOLPE, otro título).
 - **11 de enero:** si los largos nuevos de un canal siguen por debajo de 100 impresiones, el problema no es la miniatura. Se le propone al dueño cambiar el formato de ese canal.
