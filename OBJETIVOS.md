@@ -35,6 +35,15 @@ Suscriptores = total del canal. Visitas en largos = las que ganan todos los larg
 
 El orden real es el campo `prioridad` de las ideas aprobadas en la oficina. Una idea sin aprobar no se produce. No hay cuota de «SERIE» ni de «5 ESCENARIOS»: el formato lo decide el tema, y por defecto es una sola historia o una sola pregunta.
 
+## El listón: ¿se lo contarías a un amigo? (lo pidió el dueño el 30/12/2026)
+«Historias y temas más entretenidos, no puede ser que tenga vídeos con 3 o 4 visitas.» Una idea de largo solo se propone o se produce si cumple las cuatro:
+1. **Cabe en una frase que se cuenta en un bar.** «Se cayó de un avión sin paracaídas y salió andando de la selva.» Si la frase necesita una explicación antes, es un Short.
+2. **Hay alguien en apuros y un giro.** Una persona (o tú) que se juega algo ya, y un momento en que todo cambia. Una lista de datos o de «5 cosas» no vale salvo que una de ellas sea esa historia, y entonces manda ella en el título y en la miniatura.
+3. **La miniatura se entiende sin leer el título.** Quien la ve a 320×180 durante un segundo sabe qué pasa y a quién. Si hace falta el vídeo para entenderla («¿QUEMA?» sobre una silla), se tira.
+4. **Es verdad.** Lo más fuerte que promete el título sale en el guion, con su fuente.
+
+La idea se escribe en la oficina con esa frase, el título y la escena de la miniatura. Si una idea aprobada no pasa el listón, no se produce: se avisa al dueño y se propone otra.
+
 ## Antes de producir un largo
 1. Escribe 5 títulos y el boceto de la miniatura, elige, y solo entonces el guion. Reglas de empaquetado: FORMULA.md, sección 7.
 2. El título lleva delante el nombre o la imagen que la gente reconoce. El primer plano enseña lo que promete.

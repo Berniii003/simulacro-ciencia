@@ -4,6 +4,7 @@ EN: siempre que lleve letras. Mismo significado, 1–3 palabras y mayúsculas; n
 LA: solo si en Latinoamérica se escribe distinto. Los decimales pasan de coma a punto solos en los dos idiomas."""
 import re
 EN = {
+    "DÍA 43": "DAY 43", "EN LA TIERRA": "ON EARTH", "340 DÍAS": "340 DAYS", "¡ESTÁ VIVA!": "SHE'S ALIVE!", "TU PESO": "YOUR WEIGHT", "SIN AVISO": "NO WARNING", "ESTÁS AQUÍ": "YOU ARE HERE",
     "-1 AÑO": "-1 YEAR", "SIN SUELO": "NO GROUND", "NO ES FUEGO": "NOT FIRE", "0,15 ms": "0.15 ms", "TON 618": "TON 618", "EL SOL": "THE SUN",
     "464 °C": "464 °C", "GRAVEDAD 14 %": "14% GRAVITY", "6 CAÍDAS": "6 FALLS", "11 DÍAS": "11 DAYS", "MEDIO VACÍO": "HALF EMPTY",
     "19 MILLONES": "19 MILLION", "19": "19", "MILLONES": "MILLION", "¿SOBREVIVIRÍAS?": "WOULD YOU SURVIVE?", "3ª": "3rd", "CLASE": "CLASS",
