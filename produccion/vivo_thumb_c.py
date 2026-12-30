@@ -56,6 +56,35 @@ def neutrones_c(cr):
     rotulo(cr, "TU PESO", 430, 250, 230, "simulacro", -.04, maxw=780); flecha(cr, 330, 400, 640, 620, -.25, 64, AMARILLO)
     rotulo(cr, "SIM 10", 1740, 92, 74, "simulacro", .02); return "SIMULACRO_L3_neutrones_thumbC"
 
+def neutrones_plano(cr):
+    """Tú en casa y tú allí: de pie a la izquierda, una capa finísima a la derecha."""
+    import lg_neutrones as n
+    capa(cr, comedor, 830); cr.save(); poli(cr, [(860, -20), (1940, -20), (1940, 1100), (740, 1100)]); cr.clip(); capa(cr, suelo_neutrones, 800); halo(cr, 1360, 760, 620, (150, 230, 255), .8); grietas(cr, 1350, 880, 560, 13, 6, 1); cr.restore()
+    linea(cr, [(860, -20), (740, 1100)], 34, BLANCO)
+    n.astro(cr, 400, 900, 1.12, "feliz", (.9, .2), 0, mi=(-150, -230), md=(150, -230), sombra_=False)
+    X, Y = 1350, 880
+    elipse(cr, X, Y, 500, 92); vol(cr, (245, 248, 255), 16, d=.1); elipse(cr, X, Y - 16, 330, 56); vol(cr, (255, 132, 20), 11); elipse(cr, X, Y - 30, 215, 42); vol(cr, (255, 200, 30), 11)
+    [(elipse(cr, X + q * 470, Y + 34, 86, 30), vol(cr, (255, 132, 20), 10)) for q in (-1, 1)]; ojos(cr, X, Y - 96, 74, "panico", (-.7, -.2), 0, (255, 200, 30))
+    rotulo(cr, "EN CASA", 370, 990, 125, "simulacro", -.03, maxw=620); rotulo(cr, "ALLÍ", 1270, 400, 260, "simulacro", .03, maxw=760); rotulo(cr, "SIM 10", 1740, 92, 74, "simulacro", .02)
+    return "SIMULACRO_L3_neutrones_opA"
+def neutrones_madrid(cr):
+    """Del tamaño de Madrid y con más masa que el Sol: la estrella encima de la ciudad."""
+    import lg_neutrones as n
+    capa(cr, n.madrid, 900); X, Y = 1130, 430; halo(cr, X, Y, 760, (150, 230, 255), .9)
+    n.estrella(cr, X, Y, 390, 0, "enfado", ang=-.9, mira=(-.5, .6)); 
+    n.astro(cr, 330, 1040, 1.0, "panico", (.8, -.6), 0, mi=(-215, -500), md=(215, -500), sombra_=False)
+    rotulo(cr, "PESA MÁS QUE EL SOL", 1200, 970, 120, "simulacro", -.02, maxw=1320); rotulo(cr, "SIM 10", 1740, 92, 74, "simulacro", .02)
+    return "SIMULACRO_L3_neutrones_opB"
+def neutrones_terron(cr):
+    """Un terrón de estrella hunde la balanza y levanta una montaña entera."""
+    import lg_neutrones as n
+    capa(cr, pueblo_blanco, 860); X = 900; a, b = (X - 520, 620), (X + 560, 330)
+    poli(cr, [(X - 110, 1040), (X + 20, 480), (X + 150, 1040)]); vol(cr, MORADO, 14); linea(cr, [a, b], 60); linea(cr, [a, b], 34, AMARILLO)
+    for x, y in (a, b): linea(cr, [(x, y), (x - 170, y + 220)], 11); linea(cr, [(x, y), (x + 170, y + 220)], 11); suave(cr, [(x - 250, y + 220), (x + 250, y + 220), (x + 160, y + 310), (x - 160, y + 310)]); vol(cr, METAL, 13)
+    n.terron_(cr, a[0], a[1] + 112, 1.12, 0, "chulo")
+    x, y = b[0], b[1] + 226; n.pico(cr, x, y, 470, (120, 180, 130)); ojos(cr, x, y - 170, 44, "susto", (-.8, .3), 0, (120, 180, 130)); boca(cr, x, y - 78, 36, "susto", 0)
+    rotulo(cr, "PESA MÁS", 470, 190, 200, "simulacro", -.04, maxw=860); flecha(cr, 210, 330, 300, 620, -.3, 62, AMARILLO); rotulo(cr, "SIM 10", 1740, 1000, 74, "simulacro", .02)
+    return "SIMULACRO_L3_neutrones_opC"
 def fines_c(cr):
     """La tercera forma: un estallido de rayos gamma le da de lleno a la Tierra. Llega a la velocidad de la luz: no avisa."""
     from lg_cinco_fines import tierra_c, estrella_c
@@ -76,7 +105,7 @@ def titanic_c():
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); np.ndarray((H, W, 4), np.uint8, s.get_data())[:] = np.dstack([fr, np.full((H, W), 255, np.uint8)]); s.mark_dirty(); cr = cairo.Context(s)
     rotulo(cr, "ESTÁS AQUÍ", 1330, 170, 190, "billete", -.03, maxw=1000); flecha(cr, 900, 270, 560, 440, .3, 74, AMARILLO)
     s.flush(); return cv2.resize(np.ndarray((H, W, 4), np.uint8, s.get_data())[..., :3].copy(), (1280, 720), interpolation=cv2.INTER_AREA)
-TODAS_C = [naufrago_c, espacio_c, extremos_c, neutrones_c, fines_c]
+TODAS_C = [naufrago_c, espacio_c, extremos_c, neutrones_c, neutrones_plano, neutrones_madrid, neutrones_terron, fines_c]
 if __name__ == "__main__":
     [guarda(f) for f in TODAS_C if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]
     if len(sys.argv) < 2 or "titanic_c" in sys.argv: idiomas(titanic_c, SAL + "BILLETE_L2_titanic_thumb.jpg")
