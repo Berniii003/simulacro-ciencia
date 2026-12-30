@@ -1,0 +1,119 @@
+{
+ "duration": 67.96746031746032,
+ "cues": [
+  {
+   "scene": "mazo0",
+   "text": "Este cura aplasta a mazazos la corona inglesa. Y el rey… ¡va a premiarlo!",
+   "start": 0.12,
+   "end": 4.875
+  },
+  {
+   "scene": "mapa",
+   "text": "Londres, mil seiscientos setenta y uno. El cura es falso. El mazo, no.",
+   "start": 5.175,
+   "end": 9.502
+  },
+  {
+   "scene": "plan",
+   "text": "¿Su plan? Hacerse amigo del guardián de las joyas. Tiene setenta y siete años.",
+   "start": 9.752,
+   "end": 14.216
+  },
+  {
+   "scene": "guantes",
+   "text": "Le lleva guantes. Y hasta le busca novio a su hija: un sobrino.",
+   "start": 14.416,
+   "end": 18.225
+  },
+  {
+   "scene": "sobrino",
+   "text": "Que es su hijo. Y viene a robar.",
+   "start": 18.475,
+   "end": 20.029
+  },
+  {
+   "scene": "dia",
+   "text": "Llega el día. Y el novio trae pistolas.",
+   "start": 20.329,
+   "end": 22.342
+  },
+  {
+   "scene": "ataque",
+   "text": "Se acabó la broma: apuñalan al anciano. Sobrevivió.",
+   "start": 22.592,
+   "end": 25.92
+  },
+  {
+   "scene": "reparto",
+   "text": "La corona, bajo la sotana. La bola de oro, ¡en los pantalones!",
+   "start": 26.27,
+   "end": 30.023
+  },
+  {
+   "scene": "cetro",
+   "text": "¿Y el cetro? No cabe. ¡Pues a serrarlo!",
+   "start": 30.273,
+   "end": 32.276
+  },
+  {
+   "scene": "hijo",
+   "text": "Justo entonces vuelve de Flandes el hijo del guardián.",
+   "start": 32.626,
+   "end": 35.575
+  },
+  {
+   "scene": "caza",
+   "text": "Los atrapan en la puerta. Y eso se paga con la muerte.",
+   "start": 35.825,
+   "end": 38.853
+  },
+  {
+   "scene": "giro",
+   "text": "Pero el ladrón solo quiere hablar con el rey. ¡Y el rey acepta!",
+   "start": 39.153,
+   "end": 42.398
+  },
+  {
+   "scene": "perdon",
+   "text": "Sale perdonado. Y con tierras: quinientas libras al año.",
+   "start": 42.698,
+   "end": 46.025
+  },
+  {
+   "scene": "porque",
+   "text": "¿Por qué? No se sabe. ¿Le hizo gracia? ¿Lo encargó él mismo? No hay pruebas.",
+   "start": 46.325,
+   "end": 50.558
+  },
+  {
+   "scene": "espia",
+   "text": "Nuestra apuesta: lo quería de espía. Conocía a sus enemigos.",
+   "start": 50.808,
+   "end": 54.716
+  },
+  {
+   "scene": "premio",
+   "text": "Al guardián le prometen doscientas. Tardan tanto que vende el cobro por cien.",
+   "start": 55.016,
+   "end": 59.27
+  },
+  {
+   "scene": "cuentas",
+   "text": "El ladrón gana eso en setenta y tres días.",
+   "start": 59.52,
+   "end": 61.574
+  },
+  {
+   "scene": "sigue",
+   "text": "Suscríbete: el próximo roba diamantes con bombones.",
+   "start": 61.874,
+   "end": 64.765
+  },
+  {
+   "scene": "bucle",
+   "text": "Y si alguien te trae guantes… cuidado. Porque…",
+   "start": 64.965,
+   "end": 67.868
+  }
+ ]
+}

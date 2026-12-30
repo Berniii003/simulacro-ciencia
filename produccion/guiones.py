@@ -2370,6 +2370,53 @@ Wikipedia: https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist
 #historia #robos #shorts""",
 )
 
+CORONA = dict(  # GOLPE MAESTRO · Short G12 (Torre de Londres, 1671). Arranque: personaje con dato imposible (un cura a mazazos y un rey que premia). Estructura: timo de la amistad paso a paso + misterio abierto con tres teorías. Desenlace: sin castigo; se comparan dos nóminas, la del ladrón y la de la víctima
+    name="G12_corona",
+    lines=[
+        ("mazo0", "Este cura aplasta a mazazos la corona inglesa. Y el rey… ¡va a premiarlo!", 0.3),
+        ("mapa", "Londres, mil seiscientos setenta y uno. El cura es falso. El mazo, no.", 0.25),
+        ("plan", "¿Su plan? Hacerse amigo del guardián de las joyas. Tiene setenta y siete años.", 0.2),
+        ("guantes", "Le lleva guantes. Y hasta le busca novio a su hija: un sobrino.", 0.25),
+        ("sobrino", "Que es su hijo. Y viene a robar.", 0.3),
+        ("dia", "Llega el día. Y el novio trae pistolas.", 0.25),
+        ("ataque", "Se acabó la broma: apuñalan al anciano. Sobrevivió.", 0.35),
+        ("reparto", "La corona, bajo la sotana. La bola de oro, ¡en los pantalones!", 0.25),
+        ("cetro", "¿Y el cetro? No cabe. ¡Pues a serrarlo!", 0.35),
+        ("hijo", "Justo entonces vuelve de Flandes el hijo del guardián.", 0.25),
+        ("caza", "Los atrapan en la puerta. Y eso se paga con la muerte.", 0.3),
+        ("giro", "Pero el ladrón solo quiere hablar con el rey. ¡Y el rey acepta!", 0.3),
+        ("perdon", "Sale perdonado. Y con tierras: quinientas libras al año.", 0.3),
+        ("porque", "¿Por qué? No se sabe. ¿Le hizo gracia? ¿Lo encargó él mismo? No hay pruebas.", 0.25),
+        ("espia", "Nuestra apuesta: lo quería de espía. Conocía a sus enemigos.", 0.3),
+        ("premio", "Al guardián le prometen doscientas. Tardan tanto que vende el cobro por cien.", 0.25),
+        ("cuentas", "El ladrón gana eso en setenta y tres días.", 0.3),
+        ("sigue", "Suscríbete: el próximo roba diamantes con bombones.", 0.2),
+        ("bucle", "Y si alguien te trae guantes… cuidado. Porque…", 0.1),
+    ],
+    titles_yt="¿Por qué el rey premió al ladrón de su corona? #shorts", text_tt="",
+    desc_yt="""Un falso cura aplasta la corona de Inglaterra a mazazos para esconderla bajo la sotana. Lo atrapan en la puerta… y el rey lo perdona y le da tierras. Torre de Londres, 9 de mayo de 1671.
+
+Documentado: Thomas Blood, disfrazado de clérigo, se ganó la confianza de Talbot Edwards, el guardián de las joyas, de 77 años. Le llevó guantes a su mujer y propuso casar a un «sobrino» (en realidad, su hijo) con la hija. El día del robo golpearon y apuñalaron a Edwards, que sobrevivió. Los atraparon junto a la Puerta de Hierro de la Torre. El 1 de agosto de 1671 el rey Carlos II le perdonó todos sus delitos desde 1660, y recibió tierras en Irlanda con una renta de unas 500 libras al año.
+Lo que no se sabe: por qué lo perdonó. Se ha dicho que al rey le hizo gracia, que el robo fue un encargo del duque de Buckingham o del propio rey, o que Blood le servía de espía. No hay pruebas de ninguna. Los Archivos Nacionales británicos dicen que no está claro.
+Nuestra apuesta: la del espía. Conocía a los disidentes que conspiraban contra el rey, y después trabajó como informador para Joseph Williamson, hombre del gobierno. Es una opinión, no un hecho.
+En qué no coinciden las fuentes: qué corona era (unas dicen la de San Eduardo y otras la de Estado) y si el cetro se serró o se limó: lo dejaron a medias. También la compensación del guardián: Old and New London cuenta que vendió por 100 libras un cobro de 200 que no llegaba; Wikipedia y History Hit hablan de unas 300 para toda la familia, nunca pagadas del todo.
+Nuestras cuentas: 500 libras al año son 1,37 al día. Las 100 del guardián, el ladrón las ganaba en 73 días. Los dibujos son caricaturas, no retratos.
+
+Fuentes:
+The National Archives, con documentos de 1671: https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/
+Boletines y perdón de 1671 (PDF): https://cdn.nationalarchives.gov.uk/documents/education/thomas-blood.pdf
+BBC History Magazine: https://www.pressreader.com/uk/bbc-history-magazine/20230216/283300346755485
+Old and New London (British History Online): https://www.british-history.ac.uk/old-new-london/vol2/pp77-95
+Memorials of the Tower of London: https://dl.tufts.edu/teiviewer/parent/ms35tk73c/chapter/c24
+World History Encyclopedia: https://www.worldhistory.org/article/1953/colonel-blood--the-theft-of-the-crown-jewels/
+History: https://www.history.com/articles/the-man-who-stole-the-crown-jewels
+History Hit: https://www.historyhit.com/facts-about-thomas-bloods-attempt-to-steal-crown-jewels/
+Wikipedia: https://en.wikipedia.org/wiki/Thomas_Blood
+
+#historia #robos #shorts""",
+)
+
+
 HATTON = dict(   # GOLPE MAESTRO · largo L3 (Hatton Garden, Londres, 2015) · arranque: alarma que funciona y nadie atiende (L1 asedio, L2 objeto) · estructura: día a día en un pastillero, con un fracaso en medio · desenlace: la conclusión une el éxito y la caída («nadie miró») · secundario: el agujero de la pared
     name="L3_hatton", speed=1.08,
     lines=[

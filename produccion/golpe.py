@@ -734,3 +734,58 @@ def naveb(cr, y=1130, n=3, wall=(112, 120, 118), nivel=None, c=SIR, x0=-20, fila
     """Nave industrial con barriles apilados al fondo."""
     bg(cr, wall); [(cr.rectangle(q, -60, 26, y + 60), col(cr, dark(wall, .85)), cr.fill()) for q in range(20, 1080, 170)]; cr.rectangle(-W, y, 3 * W, H); ink(cr, (134, 126, 112), 10)
     for j in range(filas): [bidon(cr, x0 + 160 * i, y - 8 - 214 * j, .62, nivel=nivel, c=c) for i in range(8) if (i, j) not in skip]
+
+# ---------- la corona inglesa (Short G12) ----------
+def corona_real(cr, x, y, s=1.0, rot=0.0, k=0.0):
+    """Corona inglesa con arcos, cruz y armiño; (x,y) = centro de la base. k = 0 entera … 1 aplastada a mazazos."""
+    with at(cr, x, y, rot=rot, sx=s * (1 + .28 * k), sy=s * (1 - .62 * k)):
+        cr.move_to(-128, -30); cr.curve_to(-190, -230, -60, -250, 0, -210); cr.curve_to(60, -250, 190, -230, 128, -30); cr.close_path(); ink(cr, (96, 50, 84), 10)
+        for sx in (-1, 1): cr.move_to(sx * 128, -40); cr.curve_to(sx * 196, -250, sx * 60, -270, 0, -214); col(cr, INK); cr.set_line_width(42); cr.stroke_preserve(); col(cr, GOLD); cr.set_line_width(24); cr.stroke(); [(ell(cr, sx * a, b, 9, 9), ink(cr, WHITE, 4)) for a, b in ((148, -110), (142, -170), (104, -216), (54, -224))]
+        ell(cr, 0, -236, 28, 28); ink(cr, GOLD, 8); poly(cr, [(-10, -262), (-10, -286), (-34, -286), (-34, -308), (-10, -308), (-10, -332), (10, -332), (10, -308), (34, -308), (34, -286), (10, -286), (10, -262)]); ink(cr, GOLD, 8)
+        for q in (-84, 0, 84): poly(cr, [(q - 26, -56), (q - 38, -116), (q, -98), (q + 38, -116), (q + 26, -56)]); ink(cr, light(GOLD, .15), 8)
+        rr(cr, -148, -82, 296, 52, 10); ink(cr, GOLD, 10); [joya(cr, q, -56, .32, 0, c) for q, c in ((-98, (120, 170, 110)), (-34, RED), (34, (140, 200, 210)), (98, RED))]
+        rr(cr, -158, -34, 316, 48, 22); ink(cr, WHITE, 10); [(ell(cr, q, -8 + 6 * (-1) ** i, 6, 9), col(cr, INK), cr.fill()) for i, q in enumerate(range(-126, 140, 42))]
+def orbe(cr, x, y, s=1.0, rot=0.0):
+    """Orbe de oro con cruz; (x,y) = centro de la bola."""
+    with at(cr, x, y, s, rot): poly(cr, [(-12, -96), (-12, -128), (-44, -128), (-44, -152), (-12, -152), (-12, -186), (12, -186), (12, -152), (44, -152), (44, -128), (12, -128), (12, -96)]); ink(cr, light(GOLD, .15), 8); ell(cr, 0, 0, 100, 100); ink(cr, GOLD, 11); cr.rectangle(-99, -14, 198, 30); ink(cr, light(GOLD, .3), 7); cr.rectangle(-14, -98, 28, 86); ink(cr, light(GOLD, .3), 7); [joya(cr, q, 2, .26, 0, c) for q, c in ((-56, RED), (0, (140, 200, 210)), (56, (120, 170, 110)))]
+def cetro(cr, x, y, s=1.0, rot=0.0, parte="todo"):
+    """Cetro de 760 px centrado en (x,y); parte = todo | arriba | abajo (serrado en dos)."""
+    with at(cr, x, y, s, rot):
+        if parte != "arriba": cr.rectangle(-15, 0, 30, 360); ink(cr, GOLD, 9); ell(cr, 0, 366, 30, 26); ink(cr, light(GOLD, .15), 8); cr.rectangle(-22, 190, 44, 26); ink(cr, RED, 7)
+        if parte != "abajo": cr.rectangle(-15, -260, 30, 260); ink(cr, GOLD, 9); cr.rectangle(-22, -140, 44, 26); ink(cr, RED, 7); joya(cr, 0, -300, 1.0); poly(cr, [(-10, -352), (-10, -376), (-32, -376), (-32, -396), (-10, -396), (-10, -420), (10, -420), (10, -396), (32, -396), (32, -376), (10, -376), (10, -352)]); ink(cr, GOLD, 7)
+def torre_londres(cr, x, y, s=1.0, c=(176, 168, 150)):
+    """Fortaleza blanca con cuatro torrecillas; (x,y) = centro de la base, ~760 de ancho y ~700 de alto."""
+    with at(cr, x, y, s):
+        alm = lambda x0, x1, yy, n: [(cr.rectangle(x0 + (x1 - x0) * (2 * i) / (2 * n - 1), yy - 30, (x1 - x0) / (2 * n - 1), 34), ink(cr, c, 7)) for i in range(n)]
+        alm(-300, 300, -470, 7); cr.rectangle(-300, -472, 600, 472); ink(cr, c, 11)
+        for q in (-320, 320): cr.rectangle(q - 62, -560, 124, 560); ink(cr, light(c, .14), 11); cr.move_to(q - 74, -560); cr.curve_to(q - 74, -640, q - 20, -640, q, -700); cr.curve_to(q + 20, -640, q + 74, -640, q + 74, -560); cr.close_path(); ink(cr, (86, 98, 112), 10); line(cr, [(q, -700), (q, -750)], 8); poly(cr, [(q, -750), (q + 54, -734), (q, -716)]); ink(cr, RED, 6); [(rr(cr, q - 15, yy, 30, 60, 15), ink(cr, (56, 60, 72), 6)) for yy in (-500, -330, -170)]
+        [(rr(cr, q - 20, yy, 40, 76, 20), ink(cr, (56, 60, 72), 7)) for q in (-170, 0, 170) for yy in (-400, -250)]; rr(cr, -66, -140, 132, 144, 60); ink(cr, (92, 60, 42), 10); line(cr, [(0, -136), (0, 0)], 6)
+        [line(cr, [(a, b), (a + 46, b)], 5, dark(c, .8)) for a, b in ((-230, -300), (70, -430), (-90, -180), (200, -120), (-240, -90), (90, -290))]
+def epoca(cr, x, y, s=1.0, flip=False, t=0.0, walk=None, rizos=5, muneco=None, **k):
+    """toon con melena rizada del siglo XVII (del color de pelo). muneco = función que dibuja el cuerpo (por defecto, toon)."""
+    bob = abs(math.sin(walk)) * 14 if walk is not None else 4 * math.sin(t * 5 + x); p = k.get("pelo", (58, 38, 26)); q = k.get("tilt", 0)
+    with at(cr, x, y - bob * s, s):
+        with at(cr, 0, -300, 1, -q if flip else q): ell(cr, 0, -150, 152, 128); ink(cr, p, 9); [(ell(cr, sx * (138 + 8 * (i % 2)), -156 + 50 * i, 46, 40), ink(cr, p, 8)) for i in range(rizos) for sx in (-1, 1)]
+    (muneco or toon)(cr, x, y, s, flip=flip, t=t, walk=walk, **k)
+def rey(cr, x, y, s=1.0, corona=0.0, t=0.0, tilt=0.0, **k):
+    """Rey con capa de armiño y melena negra. corona = lo aplastada que está la que lleva (None = sin corona)."""
+    def capa(c): poly(c, [(-70, -296), (70, -296), (112, -232), (40, -200), (0, -238), (-40, -200), (-112, -232)]); ink(c, WHITE, 8); [(ell(c, a, b, 6, 10), col(c, INK), c.fill()) for a, b in ((-72, -250), (-44, -270), (72, -250), (44, -270), (-60, -222), (60, -222))]
+    d = dict(ropa=(134, 46, 62), pant=(60, 44, 60), pelo=(44, 34, 36), bigote="fino", traje="liso", delante=capa); d.update(k); epoca(cr, x, y, s, t=t, tilt=tilt, **d)
+    if corona is not None:
+        b = 4 * math.sin(t * 5 + x); f = -1 if k.get("flip") else 1
+        with at(cr, x, y - b * s, s):
+            with at(cr, 0, -300, 1, f * tilt): corona_real(cr, 0, -196, .84, 0, corona)
+def guantes(cr, x, y, s=1.0, rot=0.0, c=(196, 150, 96)):
+    """Par de guantes de cuero atados con un lazo."""
+    for dx, r, f in ((-54, -.16, 1), (54, .16, -1)):
+        with at(cr, x + dx * s, y, rot=rot + r, sx=s * f, sy=s):
+            cr.move_to(-58, 130); cr.line_to(-44, 20); cr.curve_to(-60, -20, -56, -60, -52, -120); cr.curve_to(-48, -146, -26, -146, -26, -118); cr.line_to(-24, -60); cr.line_to(-18, -146); cr.curve_to(-14, -170, 8, -170, 10, -146); cr.line_to(10, -60); cr.line_to(20, -128); cr.curve_to(26, -150, 46, -146, 46, -122); cr.line_to(46, -30); cr.curve_to(70, -50, 92, -70, 104, -48); cr.curve_to(104, -20, 66, 20, 46, 36); cr.line_to(58, 130); cr.close_path(); ink(cr, c, 10); cr.rectangle(-64, 104, 128, 44); ink(cr, light(c, .35), 9)
+    with at(cr, x, y + 70 * s, s, rot): [(cr.move_to(0, 0), cr.curve_to(sx * 40, -60, sx * 100, -40, sx * 84, 6), cr.curve_to(sx * 100, 40, sx * 40, 44, 0, 0), ink(cr, RED, 8)) for sx in (-1, 1)]; ell(cr, 0, 0, 20, 20); ink(cr, RED, 8)
+def sierra(cr, x, y, s=1.0, rot=0.0):
+    """Sierra de mano; el mango queda a la derecha."""
+    with at(cr, x, y, s, rot): poly(cr, [(-300, -8), (150, -50), (150, 50), (-300, 28)] + []); ink(cr, (176, 184, 188), 9); poly(cr, [(p, 28 + (p + 300) * .049 + (0 if i % 2 else 24)) for i, p in enumerate(range(-300, 151, 25))], False); col(cr, INK); cr.set_line_width(7); cr.stroke(); rr(cr, 140, -76, 130, 150, 34); ink(cr, WOOD, 10); rr(cr, 178, -36, 54, 70, 22); ink(cr, (70, 60, 60), 7)
+def bombones(cr, x, y, s=1.0, rot=0.0, dentro=None):
+    """Caja de bombones abierta vista de frente, 520×360 centrada en (x,y). dentro = posición del que es un diamante."""
+    with at(cr, x, y, s, rot):
+        rr(cr, -260, -180, 520, 360, 24); ink(cr, (158, 60, 74), 12); rr(cr, -232, -152, 464, 304, 14); ink(cr, BONE, 8)
+        for i in range(6): a, b = -150 + 150 * (i % 3), -74 + 148 * (i // 3); ell(cr, a, b, 62, 62); ink(cr, GOLD, 7); joya(cr, a, b, .8) if dentro is not None and i in dentro else (ell(cr, a, b, 44, 42), ink(cr, (96, 58, 42), 7), line(cr, [(a - 22, b - 8), (a, b - 20), (a + 22, b - 8)], 6, (150, 100, 74)))
