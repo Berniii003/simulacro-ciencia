@@ -140,6 +140,17 @@ def cuerpo_espacio(cr):
     m.gemelo_(cr, 1620, 1010, 1.0, 0, "picaro", (-.9, .1), mi=(-215, -430), gi="señala", ai=TAU / 2)
     rotulo(cr, "¿QUEMA?", X + 60, 170, 210, "cuerpo", -.04, maxw=900)
     flecha(cr, 1420, 330, 1200, 590, .3, 60, AMARILLO); return "CUERPO_L2_espacio_thumb"
+def cuerpo_naufrago(cr):
+    """CUERPO L3_naufrago: un vaso de mar más grande que tú, lleno de granos de sal con mala idea; el dorado, detrás, ya sabe cómo acaba esto."""
+    import lg_naufrago as m
+    m.cielo(cr, "dia", 560); X = 960; rayos(cr, X, 560, AMARILLO, .34, 22, .1); m.ola(cr, 640, .4, "dia", 16); halo(cr, X, 600, 620, (150, 240, 255), .9)
+    m.vaso(cr, X, 1010, 2.75, .86, (30, 160, 190), None, .3)
+    [m.grano(cr, X + x, y, e, .2, q, g) for x, y, e, q, g in ((-105, 930, 1.0, "picaro", -.1), (0, 940, 1.0, "enfado", .06), (108, 930, 1.0, "picaro", .12), (-56, 838, .95, "enfado", .1), (58, 842, .95, "picaro", -.1))]
+    ojos(cr, X, 560, 76, "picaro", (-.7, -.1), 0, (30, 160, 190)); boca(cr, X, 690, 66, "picaro", 0)
+    m.dorado(cr, 1600, 800, 1.06, .2, "chulo", .1, -1, (.5, 0)); m.ola(cr, 1000, .8, "dia", 20, 3)
+    rey(cr, 370, 1110, 1.24, "panico", (.9, 0), 0, organo="panico", mi=(-215, -520), md=(215, -500), incl=-.1, **m.CAMI); gotas(cr, 370, 210, n=4, e=1.5); m.ola(cr, 1010, .2, "dia", 16, 1)
+    rotulo(cr, "NO BEBAS", X + 90, 130, 200, "cuerpo", -.04, maxw=1000)
+    flecha(cr, 1560, 330, 1215, 560, .3, 60, AMARILLO); return "CUERPO_L3_naufrago_thumb"
 def cubo_hielo_t(cr, x, y, e, g=0.0):
     with en(cr, x, y, e, g): caja(cr, -70, -70, 140, 140, 26); vol(cr, (190, 235, 255), 9); caja(cr, -50, -54, 40, 30, 12); plano(cr, BLANCO, 0, .7)
 def gota_t(cr, x, y, e, expr="picaro"):
@@ -233,5 +244,5 @@ def simulacro_neutrones(cr):
     flecha(cr, 1810, 300, 1720, 560, .3, 62, ROJO); rotulo(cr, "SIM 10", 1740, 92, 74, "simulacro", .02)
     return "SIMULACRO_L3_neutrones_thumb"
 
-TODAS = [billete_cinco_dias, simulacro_neutrones, golpe_hatton, golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
+TODAS = [billete_cinco_dias, simulacro_neutrones, golpe_hatton, golpe_amberes, billete_medusa, simulacro_cinco_fines, cuerpo_extremos, cuerpo_espacio, cuerpo_naufrago, simulacro_gusano, cuerpo_insomnio, billete_titanic, golpe_bancorio]
 if __name__ == "__main__": [guarda(f) for f in TODAS if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]

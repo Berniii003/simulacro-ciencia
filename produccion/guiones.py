@@ -2592,3 +2592,110 @@ CINCO_DIAS = dict(
     tags=["momentos de la historia", "gran incendio de londres", "incendio de roma", "nerón", "asedio de leningrado", "tenochtitlan", "viruela", "batalla del somme", "primera guerra mundial",
           "historia", "sobrevivirías", "historia en segunda persona", "curiosidades de la historia", "billete solo ida", "divulgación histórica"],
 )
+
+NAUFRAGO = dict(   # CUERPO EN JAQUE · largo L3 · cinco amenazas en orden (SERIE día a día en 5 capítulos) · arranque: cuenta que no cuadra (agua para 15 días, 76 en el mar) (L1 lista de lugares, L2 sensación) · estructura: caso real + un mismo pez que alimenta, hunde y salva · desenlace: vive; el peligro sigue en tierra
+  # Autoexamen: gancho 5 · bucle 5 (el pez + la quinta amenaza) · escalada 4 · nada nuevo > 60 s: no · pago 4 · honestidad 5 (Bombard contra Lindemann; 6 semanas de hospital contra una tarde)
+    name="L3_naufrago", canal="cuerpo",
+    speed=0.9,
+    lines=[
+        ("quince", "Tienes agua para quince días. Vas a pasar setenta y seis en el mar."),
+        ("quince", "Y estás rodeado de agua. Toda la que quieras. Pero si te bebes un vaso, acabarás con más sed que antes."),
+        ("cinco", "Cinco cosas van a intentar acabar contigo. Y llegan por orden."),
+        ("cinco", "El frío. La sed. El hambre. Tu propia cabeza. Y la última te espera en tierra firme."),
+        ("pez", "Ah, y quédate con la cara de este pez. Te va a dar de comer. Casi te va a hundir. Y al final te va a salvar la vida."),
+        ("pez", "No es un cuento. Se llama Steven Callahan, naufragó en mil novecientos ochenta y dos y vivió para contarlo. Hoy, su cuerpo es el tuyo."),
+        # 1 · frío
+        ("golpe", "Noche del cuatro de febrero. Cruzas el Atlántico tú solo, en un velero pequeño, una semana después de salir de Canarias."),
+        ("golpe", "Y algo golpea el casco. Él siempre sospechó de una ballena. Seguro, seguro, no lo sabe nadie."),
+        ("bucea", "En cuestión de segundos, el agua te llega a la cintura. Saltas a una balsa hinchable… en camiseta."),
+        ("bucea", "Y entonces haces una locura: vuelves al barco que se hunde."),
+        ("bucea", "Sacas un saco de dormir, un arpón corto y una bolsa de emergencia que habías preparado tú. Esa bolsa vale ahora más que el barco."),
+        ("cabo", "Antes del amanecer, una ola os separa. Tu barco se aleja. Y te quedas solo, a más de setecientos kilómetros de la costa."),
+        ("tiritar", "Primera amenaza: el frío. El agua te roba el calor cuatro o cinco veces más rápido que el aire."),
+        ("tiritar", "Así que tus músculos se ponen a temblar solos. Es tu calefacción de emergencia. Y gasta una comida que no tienes."),
+        ("tiritar", "Te metes en el saco, empapado. Pasas la noche. Y por la mañana llega algo peor: la sed."),
+        # 2 · sed
+        ("vaso", "Segunda amenaza. Haces cuentas, y te toca un vaso de agua al día. Uno."),
+        ("vaso", "Y el mar está ahí, a un palmo de tu mano. ¿Qué pasa si te mojas los labios… y tragas?"),
+        ("rinon", "Vamos dentro. Un litro de agua de mar lleva unos treinta y cinco gramos de sal. Y tus riñones tienen que echarla fuera."),
+        ("rinon", "Pero tienen un tope. El pis más salado que pueden fabricar lleva unos veinte."),
+        ("cuenta", "Hicimos la cuenta. Por cada vaso de mar que bebes, necesitas casi dos vasos de pis para sacar toda esa sal."),
+        ("cuenta", "¿Y de dónde sale el agua que falta? De ti. De tu sangre, de tus músculos, de tu cerebro."),
+        ("botes", "Hay un recuento de ciento sesenta y tres viajes en balsas salvavidas. De los que bebieron del mar, murieron unos treinta y nueve de cada cien. De los que no bebieron, tres."),
+        ("botes", "Ojo: puede que bebieran justo los que ya estaban peor. Pero la cuenta de la sal apunta hacia el mismo sitio."),
+        ("bombard", "Hubo un médico que no estaba de acuerdo. En mil novecientos cincuenta y dos, el francés Alain Bombard cruzó el Atlántico en una lancha de goma, dando pequeños tragos de mar."),
+        ("bombard", "Llegó vivo, y con veinticinco kilos menos. Otro médico navegante, Hannes Lindemann, no se lo creyó: decía que por el camino le habían dado agua dulce."),
+        ("bombard", "Entre los dos, nos quedamos con los riñones. Los riñones no discuten."),
+        ("globo", "Entonces, ¿tú qué bebes? En la balsa llevas una especie de globo de plástico: un destilador solar."),
+        ("globo", "El sol evapora el agua. La sal se queda abajo. Y las gotas limpias resbalan por dentro. Es una nube de bolsillo."),
+        ("dulce", "Al principio, el agua te sale salada. Pruebas. Lo arreglas. Vuelves a probar. Y un día… sale dulce."),
+        ("dulce", "Consigues alrededor de medio litro al día. No es suficiente para estar bien. Es suficiente para seguir vivo."),
+        ("dulce", "Y en cuanto la sed se calla un poco, oyes otra cosa. Es tu estómago."),
+        # 3 · hambre
+        ("hambre", "Tercera amenaza: el hambre. En trece días has comido poco más de un kilo de comida. En total."),
+        ("hambre", "Tu cuerpo quema la grasa que guardaba. Pero también se come a sí mismo: deshace tus músculos para sacar energía."),
+        ("sombra", "Y mientras tanto, debajo de la balsa pasa algo. Crecen percebes. Los percebes traen pececillos. Y los pececillos traen dorados: peces grandes, fuertes y muy rápidos."),
+        ("sombra", "Sin querer, te has convertido en una isla."),
+        ("pesca", "El día trece, por fin, clavas el arpón. Es un pez ballesta. Lo miras. Y te echas a llorar."),
+        ("trampa", "Pero comer tiene trampa. Para limpiar los restos de la proteína, tu cuerpo gasta agua. Mucho pescado y poca agua te secan más deprisa."),
+        ("trampa", "Así que no come tu hambre. Come tu sed. Es ella la que decide cuánto."),
+        ("antojo", "Y ahora viene lo raro. Por las noches sueñas con fruta y con pan. Y del pez ya no te apetecen los filetes."),
+        ("antojo", "Te apetecen los ojos. Y el hígado. Callahan contó que al final del viaje los esperaba con ganas."),
+        ("escorbuto", "Él lo achacaba a las vitaminas. Y tiene sentido: tu cuerpo no sabe fabricar vitamina C, y en las vísceras frescas hay un poco."),
+        ("escorbuto", "Los marineros antiguos, a base de galletas y carne salada, enfermaban de escorbuto. Tú, comiendo ojos de pez, no."),
+        ("escorbuto", "El estómago resuelto. Más o menos. Ahora falla lo que tienes por fuera."),
+        # 4 · cabeza
+        ("piel", "Día treinta. Tu piel lleva un mes mojada. Se ablanda, roza con la goma, y se abre en llagas que la sal no deja cerrar."),
+        ("piel", "Te duele sentarte. Y en una balsa de poco más de metro y medio, casi no puedes hacer otra cosa."),
+        ("barcos", "Pasan barcos. En todo el viaje verás nueve. Lanzas bengalas. Gritas. Uno pasa a kilómetro y medio."),
+        ("barcos", "Ninguno te ve."),
+        ("capitan", "Y ahí empieza la cuarta amenaza: tu cabeza. Dentro de ti aparecen dos personas."),
+        ("capitan", "Un capitán, que reparte el agua. Y un marinero, que suplica un trago más. Y discuten."),
+        ("capitan", "Callahan lo apuntó en su diario. A nosotros nos parece brillante: se partió en dos para no romperse."),
+        ("pinchazo", "Día cuarenta y tres. Clavas el arpón en un dorado. Se revuelve, el arpón se parte… y la punta raja la balsa."),
+        ("pinchazo", "Un agujero de diez centímetros. Por debajo del agua. Y ahí abajo también hay tiburones."),
+        ("parche", "Pones un parche. Se suelta. Pones otro. Se suelta. Son unos diez días dándole a la bomba para no hundirte."),
+        ("parche", "Cerca del día cincuenta, piensas en rendirte."),
+        ("tenedor", "Y entonces miras un tenedor. Un tenedor y un poco de hilo de pescar. Aprietas el parche con eso. Y aguanta."),
+        ("tenedor", "Fíjate: esta vez no te ha salvado un músculo. Te ha salvado un cerebro con el depósito casi vacío."),
+        ("cielo", "Esa noche hay calma, y miras hacia arriba. Callahan lo escribió así: una vista del cielo, desde un asiento en el infierno."),
+        # 5 · tierra
+        ("luces", "Día setenta y cinco. Es de noche, y ves un resplandor. Y luego, un faro. Es tierra. Es el Caribe."),
+        ("luces", "Has cruzado más de tres mil kilómetros de océano. Sin vela y sin motor."),
+        ("pajaros", "Pero quien te encuentra no te estaba buscando. Por la mañana, tres pescadores ven pájaros dando vueltas en el aire."),
+        ("pajaros", "Donde hay pájaros, hay peces. Se acercan a pescar los dorados que llevan semanas siguiéndote. Y en medio… estás tú."),
+        ("pajaros", "El pez que te dio de comer, el que te rajó la balsa, te acaba de traer un barco."),
+        ("tierra", "Has perdido unos veinte kilos. Casi un tercio de ti. Pero estás a salvo, ¿no?"),
+        ("tierra", "Pues queda la quinta amenaza. Y es justo lo que llevabas setenta y seis días deseando: beber y comer."),
+        ("piernas", "Cuando volvió a beber, su cuerpo se puso a guardar agua. Se le hincharon tanto las piernas que casi no podía andar."),
+        ("piernas", "Y la comida tampoco es inocente. Después de pasar tanta hambre, comer de golpe puede descolocar las sales de la sangre."),
+        ("semanas", "En internet leerás que pasó seis semanas en el hospital. El resumen de su libro dice otra cosa: una tarde."),
+        ("semanas", "Nos cuadra más el libro. Las seis semanas fueron para volver a andar bien. Y recuperar el cuerpo entero, unos seis meses."),
+        # pago
+        ("respuesta", "Entonces, ¿qué decide si vives en mitad del océano? No es la fuerza."),
+        ("respuesta", "Sin comer, un cuerpo sano puede aguantar semanas. Sin beber, unos pocos días. Todo lo demás viene después."),
+        ("respuesta", "Callahan no le ganó al mar. Le sacó medio litro de agua, un día. Y al siguiente, otra vez."),
+        ("poon", "Y hay quien aguantó más. Poon Lim, un marinero chino, pasó ciento treinta y tres días solo en una balsa, durante la Segunda Guerra Mundial. Al llegar a tierra, salió andando."),
+        ("cine", "Años después, un director de cine buscó a Callahan para que le explicara cómo se vive en una balsa. La película era La vida de Pi."),
+        ("cierre", "Ahora busca el vaso de agua que tengas más cerca. Para ti es un vaso. Para él, al principio, era el día entero."),
+        ("cierre", "En el próximo vídeo: un bostezo, el hipo, la piel de gallina. Cosas que tu cuerpo hace sin pedirte permiso. ¿Quién manda ahí dentro?"),
+    ],
+    titles_yt="Steven Callahan: 76 días náufrago con agua para 15",
+    desc_yt=("Steven Callahan naufragó en el Atlántico en febrero de 1982 y pasó 76 días solo en una balsa hinchable, desde el oeste de Canarias hasta la isla de Marie-Galante, en el Caribe. "
+             "Qué le hace a tu cuerpo un naufragio, amenaza a amenaza: el frío, la sed, el hambre, tu cabeza y la vuelta a tierra. Y por qué beber agua de mar da más sed.\n\n"
+             "Cálculo propio: el agua de mar lleva unos 35 g de sal por litro y la orina humana llega como mucho a unos 20 g por litro. Un vaso de 250 ml trae 8,75 g de sal; para sacarla hacen falta 8,75 ÷ 20 ≈ 0,44 litros de orina, casi dos vasos.\n"
+             "Fuentes que no coinciden: Alain Bombard defendió que se puede beber algo de agua de mar; Hannes Lindemann lo puso en duda. Y unas páginas hablan de seis semanas de hospital para Callahan, mientras que el resumen de su libro habla de una tarde y semanas de recuperación en la isla. También varía el número de barcos que vio (nueve o siete).\n\n"
+             "Fuentes:\n"
+             "· Yankee Magazine / New England: Lost at Sea (diario y relato de Steven Callahan)\n"
+             "· Steven Callahan: Adrift: Seventy-six Days Lost at Sea (1986), a través de los resúmenes de Wikipedia, y The Christian Science Monitor (1986)\n"
+             "· Entrevistas a Callahan: NPR (2013), Cracked, St. Thomas Source (2022), People (2024)\n"
+             "· Encyclopedia.com, Survival at sea: sal del agua de mar y de la orina, pérdida de calor, proteína y agua\n"
+             "· NOAA: Can humans drink seawater?\n"
+             "· Wikipedia, Seawater: recuento de 163 viajes en balsas salvavidas (39 % frente a 3 %)\n"
+             "· National Geographic (2014): el fisiólogo Claude Piantadosi sobre agua, ayuno, escorbuto y realimentación\n"
+             "· Wikipedia: Alain Bombard y Hannes Lindemann\n"
+             "· Guinness World Records: Poon Lim, 133 días\n\n"
+             "#cuerpohumano #supervivencia #naufragio #cuerpoenjaque"),
+    tags=["Steven Callahan", "76 días a la deriva", "náufrago", "naufragio", "qué le pasa a tu cuerpo", "beber agua de mar", "por qué no se puede beber agua de mar", "supervivencia en el mar",
+          "deshidratación", "destilador solar", "balsa salvavidas", "Alain Bombard", "Poon Lim", "La vida de Pi", "cuerpo humano", "divulgación científica", "cuerpo en jaque"],
+)

@@ -1,0 +1,455 @@
+{
+ "duration": 499.2707029478458,
+ "cues": [
+  {
+   "scene": "quince",
+   "text": "Tienes agua para quince días. Vas a pasar setenta y seis en el mar.",
+   "start": 0.187,
+   "end": 3.466
+  },
+  {
+   "scene": "quince",
+   "text": "Y estás rodeado de agua. Toda la que quieras. Pero si te bebes un vaso, acabarás con más sed que antes.",
+   "start": 3.72,
+   "end": 9.418
+  },
+  {
+   "scene": "cinco",
+   "text": "Cinco cosas van a intentar acabar contigo. Y llegan por orden.",
+   "start": 9.814,
+   "end": 13.218
+  },
+  {
+   "scene": "cinco",
+   "text": "El frío. La sed. El hambre. Tu propia cabeza. Y la última te espera en tierra firme.",
+   "start": 14.181,
+   "end": 20.117
+  },
+  {
+   "scene": "pez",
+   "text": "Ah, y quédate con la cara de este pez. Te va a dar de comer. Casi te va a hundir. Y al final te va a salvar la vida.",
+   "start": 20.464,
+   "end": 27.61
+  },
+  {
+   "scene": "pez",
+   "text": "No es un cuento. Se llama Steven Callahan, naufragó en mil novecientos ochenta y dos y vivió para contarlo. Hoy, su cuerpo es el tuyo.",
+   "start": 27.944,
+   "end": 35.175
+  },
+  {
+   "scene": "golpe",
+   "text": "Noche del cuatro de febrero. Cruzas el Atlántico tú solo, en un velero pequeño, una semana después de salir de Canarias.",
+   "start": 35.569,
+   "end": 42.984
+  },
+  {
+   "scene": "golpe",
+   "text": "Y algo golpea el casco. Él siempre sospechó de una ballena. Seguro, seguro, no lo sabe nadie.",
+   "start": 43.521,
+   "end": 49.46
+  },
+  {
+   "scene": "bucea",
+   "text": "En cuestión de segundos, el agua te llega a la cintura. Saltas a una balsa hinchable… en camiseta.",
+   "start": 49.837,
+   "end": 55.338
+  },
+  {
+   "scene": "bucea",
+   "text": "Y entonces haces una locura: vuelves al barco que se hunde.",
+   "start": 55.532,
+   "end": 58.432
+  },
+  {
+   "scene": "bucea",
+   "text": "Sacas un saco de dormir, un arpón corto y una bolsa de emergencia que habías preparado tú. Esa bolsa vale ahora más que el barco.",
+   "start": 58.825,
+   "end": 67.146
+  },
+  {
+   "scene": "cabo",
+   "text": "Antes del amanecer, una ola os separa. Tu barco se aleja. Y te quedas solo, a más de setecientos kilómetros de la costa.",
+   "start": 67.513,
+   "end": 74.607
+  },
+  {
+   "scene": "tiritar",
+   "text": "Primera amenaza: el frío. El agua te roba el calor cuatro o cinco veces más rápido que el aire.",
+   "start": 74.757,
+   "end": 79.54
+  },
+  {
+   "scene": "tiritar",
+   "text": "Así que tus músculos se ponen a temblar solos. Es tu calefacción de emergencia. Y gasta una comida que no tienes.",
+   "start": 79.902,
+   "end": 85.889
+  },
+  {
+   "scene": "tiritar",
+   "text": "Te metes en el saco, empapado. Pasas la noche. Y por la mañana llega algo peor: la sed.",
+   "start": 85.96,
+   "end": 91.764
+  },
+  {
+   "scene": "vaso",
+   "text": "Segunda amenaza. Haces cuentas, y te toca un vaso de agua al día. Uno.",
+   "start": 92.12,
+   "end": 97.909
+  },
+  {
+   "scene": "vaso",
+   "text": "Y el mar está ahí, a un palmo de tu mano. ¿Qué pasa si te mojas los labios… y tragas?",
+   "start": 98.296,
+   "end": 104.273
+  },
+  {
+   "scene": "rinon",
+   "text": "Vamos dentro. Un litro de agua de mar lleva unos treinta y cinco gramos de sal. Y tus riñones tienen que echarla fuera.",
+   "start": 104.66,
+   "end": 110.305
+  },
+  {
+   "scene": "rinon",
+   "text": "Pero tienen un tope. El pis más salado que pueden fabricar lleva unos veinte.",
+   "start": 110.366,
+   "end": 114.409
+  },
+  {
+   "scene": "cuenta",
+   "text": "Hicimos la cuenta. Por cada vaso de mar que bebes, necesitas casi dos vasos de pis para sacar toda esa sal.",
+   "start": 114.7,
+   "end": 121.876
+  },
+  {
+   "scene": "cuenta",
+   "text": "¿Y de dónde sale el agua que falta? De ti. De tu sangre, de tus músculos, de tu cerebro.",
+   "start": 121.922,
+   "end": 127.139
+  },
+  {
+   "scene": "botes",
+   "text": "Hay un recuento de ciento sesenta y tres viajes en balsas salvavidas. De los que bebieron del mar, murieron unos treinta y nueve de cada cien. De los que no bebieron, tres.",
+   "start": 127.46,
+   "end": 136.558
+  },
+  {
+   "scene": "botes",
+   "text": "Ojo: puede que bebieran justo los que ya estaban peor. Pero la cuenta de la sal apunta hacia el mismo sitio.",
+   "start": 136.952,
+   "end": 143.962
+  },
+  {
+   "scene": "bombard",
+   "text": "Hubo un médico que no estaba de acuerdo. En mil novecientos cincuenta y dos, el francés Alain Bombard cruzó el Atlántico en una lancha de goma, dando pequeños tragos de mar.",
+   "start": 144.324,
+   "end": 154.161
+  },
+  {
+   "scene": "bombard",
+   "text": "Llegó vivo, y con veinticinco kilos menos. Otro médico navegante, Hannes Lindemann, no se lo creyó: decía que por el camino le habían dado agua dulce.",
+   "start": 154.524,
+   "end": 163.446
+  },
+  {
+   "scene": "bombard",
+   "text": "Entre los dos, nos quedamos con los riñones. Los riñones no discuten.",
+   "start": 163.898,
+   "end": 167.983
+  },
+  {
+   "scene": "globo",
+   "text": "Entonces, ¿tú qué bebes? En la balsa llevas una especie de globo de plástico: un destilador solar.",
+   "start": 168.384,
+   "end": 174.9
+  },
+  {
+   "scene": "globo",
+   "text": "El sol evapora el agua. La sal se queda abajo. Y las gotas limpias resbalan por dentro. Es una nube de bolsillo.",
+   "start": 175.086,
+   "end": 181.537
+  },
+  {
+   "scene": "dulce",
+   "text": "Al principio, el agua te sale salada. Pruebas. Lo arreglas. Vuelves a probar. Y un día… sale dulce.",
+   "start": 181.901,
+   "end": 191.876
+  },
+  {
+   "scene": "dulce",
+   "text": "Consigues alrededor de medio litro al día. No es suficiente para estar bien. Es suficiente para seguir vivo.",
+   "start": 192.019,
+   "end": 198.825
+  },
+  {
+   "scene": "dulce",
+   "text": "Y en cuanto la sed se calla un poco, oyes otra cosa. Es tu estómago.",
+   "start": 199.142,
+   "end": 203.617
+  },
+  {
+   "scene": "hambre",
+   "text": "Tercera amenaza: el hambre. En trece días has comido poco más de un kilo de comida. En total.",
+   "start": 204.417,
+   "end": 210.6
+  },
+  {
+   "scene": "hambre",
+   "text": "Tu cuerpo quema la grasa que guardaba. Pero también se come a sí mismo: deshace tus músculos para sacar energía.",
+   "start": 210.941,
+   "end": 218.222
+  },
+  {
+   "scene": "sombra",
+   "text": "Y mientras tanto, debajo de la balsa pasa algo. Crecen percebes. Los percebes traen pececillos. Y los pececillos traen dorados: peces grandes, fuertes y muy rápidos.",
+   "start": 218.583,
+   "end": 231.261
+  },
+  {
+   "scene": "sombra",
+   "text": "Sin querer, te has convertido en una isla.",
+   "start": 231.541,
+   "end": 234.369
+  },
+  {
+   "scene": "pesca",
+   "text": "El día trece, por fin, clavas el arpón. Es un pez ballesta. Lo miras. Y te echas a llorar.",
+   "start": 234.703,
+   "end": 241.856
+  },
+  {
+   "scene": "trampa",
+   "text": "Pero comer tiene trampa. Para limpiar los restos de la proteína, tu cuerpo gasta agua. Mucho pescado y poca agua te secan más deprisa.",
+   "start": 241.898,
+   "end": 250.447
+  },
+  {
+   "scene": "trampa",
+   "text": "Así que no come tu hambre. Come tu sed. Es ella la que decide cuánto.",
+   "start": 250.838,
+   "end": 255.163
+  },
+  {
+   "scene": "antojo",
+   "text": "Y ahora viene lo raro. Por las noches sueñas con fruta y con pan. Y del pez ya no te apetecen los filetes.",
+   "start": 255.501,
+   "end": 261.909
+  },
+  {
+   "scene": "antojo",
+   "text": "Te apetecen los ojos. Y el hígado. Callahan contó que al final del viaje los esperaba con ganas.",
+   "start": 262.276,
+   "end": 268.043
+  },
+  {
+   "scene": "escorbuto",
+   "text": "Él lo achacaba a las vitaminas. Y tiene sentido: tu cuerpo no sabe fabricar vitamina C, y en las vísceras frescas hay un poco.",
+   "start": 268.277,
+   "end": 275.948
+  },
+  {
+   "scene": "escorbuto",
+   "text": "Los marineros antiguos, a base de galletas y carne salada, enfermaban de escorbuto. Tú, comiendo ojos de pez, no.",
+   "start": 276.313,
+   "end": 283.882
+  },
+  {
+   "scene": "escorbuto",
+   "text": "El estómago resuelto. Más o menos. Ahora falla lo que tienes por fuera.",
+   "start": 284.029,
+   "end": 288.04
+  },
+  {
+   "scene": "piel",
+   "text": "Día treinta. Tu piel lleva un mes mojada. Se ablanda, roza con la goma, y se abre en llagas que la sal no deja cerrar.",
+   "start": 288.4,
+   "end": 295.827
+  },
+  {
+   "scene": "piel",
+   "text": "Te duele sentarte. Y en una balsa de poco más de metro y medio, casi no puedes hacer otra cosa.",
+   "start": 296.086,
+   "end": 301.265
+  },
+  {
+   "scene": "barcos",
+   "text": "Pasan barcos. En todo el viaje verás nueve. Lanzas bengalas. Gritas. Uno pasa a kilómetro y medio.",
+   "start": 301.642,
+   "end": 308.174
+  },
+  {
+   "scene": "barcos",
+   "text": "Ninguno te ve.",
+   "start": 308.354,
+   "end": 309.043
+  },
+  {
+   "scene": "capitan",
+   "text": "Y ahí empieza la cuarta amenaza: tu cabeza. Dentro de ti aparecen dos personas.",
+   "start": 309.25,
+   "end": 313.929
+  },
+  {
+   "scene": "capitan",
+   "text": "Un capitán, que reparte el agua. Y un marinero, que suplica un trago más. Y discuten.",
+   "start": 314.24,
+   "end": 319.845
+  },
+  {
+   "scene": "capitan",
+   "text": "Callahan lo apuntó en su diario. A nosotros nos parece brillante: se partió en dos para no romperse.",
+   "start": 319.944,
+   "end": 325.479
+  },
+  {
+   "scene": "pinchazo",
+   "text": "Día cuarenta y tres. Clavas el arpón en un dorado. Se revuelve, el arpón se parte… y la punta raja la balsa.",
+   "start": 325.88,
+   "end": 332.975
+  },
+  {
+   "scene": "pinchazo",
+   "text": "Un agujero de diez centímetros. Por debajo del agua. Y ahí abajo también hay tiburones.",
+   "start": 333.198,
+   "end": 338.035
+  },
+  {
+   "scene": "parche",
+   "text": "Pones un parche. Se suelta. Pones otro. Se suelta. Son unos diez días dándole a la bomba para no hundirte.",
+   "start": 338.398,
+   "end": 345.866
+  },
+  {
+   "scene": "parche",
+   "text": "Cerca del día cincuenta, piensas en rendirte.",
+   "start": 346.381,
+   "end": 349.102
+  },
+  {
+   "scene": "tenedor",
+   "text": "Y entonces miras un tenedor. Un tenedor y un poco de hilo de pescar. Aprietas el parche con eso. Y aguanta.",
+   "start": 349.475,
+   "end": 356.038
+  },
+  {
+   "scene": "tenedor",
+   "text": "Fíjate: esta vez no te ha salvado un músculo. Te ha salvado un cerebro con el depósito casi vacío.",
+   "start": 356.491,
+   "end": 361.977
+  },
+  {
+   "scene": "cielo",
+   "text": "Esa noche hay calma, y miras hacia arriba. Callahan lo escribió así: una vista del cielo, desde un asiento en el infierno.",
+   "start": 362.361,
+   "end": 371.589
+  },
+  {
+   "scene": "luces",
+   "text": "Día setenta y cinco. Es de noche, y ves un resplandor. Y luego, un faro. Es tierra. Es el Caribe.",
+   "start": 372.357,
+   "end": 381.478
+  },
+  {
+   "scene": "luces",
+   "text": "Has cruzado más de tres mil kilómetros de océano. Sin vela y sin motor.",
+   "start": 381.81,
+   "end": 385.668
+  },
+  {
+   "scene": "pajaros",
+   "text": "Pero quien te encuentra no te estaba buscando. Por la mañana, tres pescadores ven pájaros dando vueltas en el aire.",
+   "start": 386.258,
+   "end": 392.77
+  },
+  {
+   "scene": "pajaros",
+   "text": "Donde hay pájaros, hay peces. Se acercan a pescar los dorados que llevan semanas siguiéndote. Y en medio… estás tú.",
+   "start": 393.13,
+   "end": 401.598
+  },
+  {
+   "scene": "pajaros",
+   "text": "El pez que te dio de comer, el que te rajó la balsa, te acaba de traer un barco.",
+   "start": 401.826,
+   "end": 406.248
+  },
+  {
+   "scene": "tierra",
+   "text": "Has perdido unos veinte kilos. Casi un tercio de ti. Pero estás a salvo, ¿no?",
+   "start": 406.63,
+   "end": 411.259
+  },
+  {
+   "scene": "tierra",
+   "text": "Pues queda la quinta amenaza. Y es justo lo que llevabas setenta y seis días deseando: beber y comer.",
+   "start": 411.381,
+   "end": 417.079
+  },
+  {
+   "scene": "piernas",
+   "text": "Cuando volvió a beber, su cuerpo se puso a guardar agua. Se le hincharon tanto las piernas que casi no podía andar.",
+   "start": 417.439,
+   "end": 423.317
+  },
+  {
+   "scene": "piernas",
+   "text": "Y la comida tampoco es inocente. Después de pasar tanta hambre, comer de golpe puede descolocar las sales de la sangre.",
+   "start": 423.71,
+   "end": 430.849
+  },
+  {
+   "scene": "semanas",
+   "text": "En internet leerás que pasó seis semanas en el hospital. El resumen de su libro dice otra cosa: una tarde.",
+   "start": 430.943,
+   "end": 438.244
+  },
+  {
+   "scene": "semanas",
+   "text": "Nos cuadra más el libro. Las seis semanas fueron para volver a andar bien. Y recuperar el cuerpo entero, unos seis meses.",
+   "start": 438.55,
+   "end": 445.025
+  },
+  {
+   "scene": "respuesta",
+   "text": "Entonces, ¿qué decide si vives en mitad del océano? No es la fuerza.",
+   "start": 445.164,
+   "end": 448.553
+  },
+  {
+   "scene": "respuesta",
+   "text": "Sin comer, un cuerpo sano puede aguantar semanas. Sin beber, unos pocos días. Todo lo demás viene después.",
+   "start": 448.91,
+   "end": 456.032
+  },
+  {
+   "scene": "respuesta",
+   "text": "Callahan no le ganó al mar. Le sacó medio litro de agua, un día. Y al siguiente, otra vez.",
+   "start": 456.108,
+   "end": 461.698
+  },
+  {
+   "scene": "poon",
+   "text": "Y hay quien aguantó más. Poon Lim, un marinero chino, pasó ciento treinta y tres días solo en una balsa, durante la Segunda Guerra Mundial. Al llegar a tierra, salió andando.",
+   "start": 462.062,
+   "end": 472.269
+  },
+  {
+   "scene": "cine",
+   "text": "Años después, un director de cine buscó a Callahan para que le explicara cómo se vive en una balsa. La película era La vida de Pi.",
+   "start": 472.583,
+   "end": 479.928
+  },
+  {
+   "scene": "cierre",
+   "text": "Ahora busca el vaso de agua que tengas más cerca. Para ti es un vaso. Para él, al principio, era el día entero.",
+   "start": 480.331,
+   "end": 487.67
+  },
+  {
+   "scene": "cierre",
+   "text": "En el próximo vídeo: un bostezo, el hipo, la piel de gallina. Cosas que tu cuerpo hace sin pedirte permiso. ¿Quién manda ahí dentro?",
+   "start": 487.976,
+   "end": 498.186
+  }
+ ]
+}
