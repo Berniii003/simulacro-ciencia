@@ -39,6 +39,6 @@ Desde el 30/12/2026 hay UN largo por semana y canal. Lee antes OBJETIVOS.md: man
 Igual que en AGENTS.md, pero el módulo `sh_<tema>.py` define además `PREFIX` ("CUERPO" o "BILLETE") y usa LABEL/ENDCARD/colores de `canales.py`. Salida: `videos/<PREFIX>_<NAME>.mp4`.
 
 ## Subida por canal (nunca sin el OK del dueño en la oficina)
-- simulacro: vidIQ (`vidiq_video_upload` con la URL + borrador `vidiq_social_post_draft_create`).
+- simulacro: vidIQ (`vidiq_video_upload` con la URL + borrador `vidiq_social_post_draft_create`). **En los largos, el borrador lleva SIEMPRE la miniatura:** súbela con `vidiq_upload_image` y pon su imageId en `thumbnailImageId`; si falta, YouTube elige un fotograma (le pasó a «5 formas», 25/12/2026). Después de publicar, comprueba que se ve la nuestra.
 - billete: los Shorts por Windsor `youtube_upload_video` (account "236567", privacy_status "private" + publish_at, made_for_kids false, category_id "27"; máximo 1 al día en el plan gratis) y los largos por YouTube Studio, como cuerpo.
 - cuerpo: YouTube Studio desde el navegador integrado de la app (necesita el PC del dueño encendido).
