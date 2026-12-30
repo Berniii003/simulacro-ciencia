@@ -2773,3 +2773,34 @@ CINTURON = dict(   # SIMULACRO · Short Y16 · arranque: apuro cotidiano en marc
     text_tt="¿Y si te comprimieras hasta ser un agujero negro? 🕳️💥 Durarías menos de lo que tarda la luz en avanzar un centímetro. #ciencia #espacio #agujeronegro #hawking #parati",
     tags=["agujero negro", "agujeros negros", "stephen hawking", "radiacion de hawking", "y si", "que pasaria si", "proton", "fisica", "espacio", "ciencia", "simulacro"],
 )
+
+
+# C11 CUERPO EN JAQUE (30/12/2026). Promesa: por qué tu pierna deja de ser tuya. Pago: no le faltaba sangre a la pierna, sino al nervio; y el hormigueo no es la avería, es la reparación.
+PIERNA = dict(   # arranque: escena en marcha (C9 y C10, la pregunta) · estructura: sospechoso falso → culpable → experimento de los años 40 → qué pasa si no te mueves · desenlace: es buena señal
+    # Autoexamen: gancho 5 · bucle 4 (¿de quién es la pierna? / qué es lo que duele) · escalada 4 · nada nuevo > 8 s: no · pago 5 · enlace con el principio 5
+    name="C11_pierna",
+    speed=1.0,
+    hook="¿QUÉ LE PASA A TU CUERPO SI SE TE DUERME UNA PIERNA?",
+    lines=[
+        ("vater", "Te levantas del váter… y tu pierna ya no es tuya."),
+        ("toca", "La tocas y parece de otro. Le pides que ande, y se dobla."),
+        ("sangre", "¿Se ha quedado sin sangre? No. A la pierna le sigue llegando."),
+        ("nervio", "El que se ha quedado sin ella es un nervio, gordo como tu dedo."),
+        ("borde", "Baja por detrás del muslo, y el borde del váter lo estaba aplastando."),
+        ("llama", "Sin riego, el nervio se calla. Tu cerebro llama… y nadie contesta."),
+        ("manguito", "En los años cuarenta, unos médicos lo provocaron con un manguito."),
+        ("quince", "A los quince minutos, la mano ni sentía ni obedecía."),
+        ("terciopelo", "Lo llamaron entumecimiento de terciopelo."),
+        ("soltar", "Y entonces, soltaban."),
+        ("alfileres", "Un minuto después, empezaban los pinchazos."),
+        ("despierta", "Es el nervio, que despierta y dispara sin orden."),
+        ("giro", "O sea: el hormigueo no es la avería. Es la reparación."),
+        ("minutos", "Lo normal es que se pase en unos minutos."),
+        ("silla", "Pero hay quien se duerme horas con el brazo colgando de una silla."),
+        ("sabado", "Se llama parálisis del sábado noche, y puede tardar semanas en irse."),
+        ("molesta", "Por eso tu cuerpo te incomoda tanto: para que te muevas antes."),
+        ("final", "Así que suelta el móvil, que ya van quince minutos. Y ahora, con cuidado…"),
+    ],
+    titles_yt="¿Qué le pasa a tu cuerpo si se te duerme una pierna? 🦵 #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si se te duerme una pierna? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+)

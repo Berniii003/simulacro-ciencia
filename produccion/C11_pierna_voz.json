@@ -1,0 +1,113 @@
+{
+ "duration": 62.04954648526077,
+ "cues": [
+  {
+   "scene": "vater",
+   "text": "Te levantas del váter… y tu pierna ya no es tuya.",
+   "start": 0.174,
+   "end": 3.677
+  },
+  {
+   "scene": "toca",
+   "text": "La tocas y parece de otro. Le pides que ande, y se dobla.",
+   "start": 4.082,
+   "end": 7.868
+  },
+  {
+   "scene": "sangre",
+   "text": "¿Se ha quedado sin sangre? No. A la pierna le sigue llegando.",
+   "start": 8.319,
+   "end": 12.239
+  },
+  {
+   "scene": "nervio",
+   "text": "El que se ha quedado sin ella es un nervio, gordo como tu dedo.",
+   "start": 12.588,
+   "end": 15.558
+  },
+  {
+   "scene": "borde",
+   "text": "Baja por detrás del muslo, y el borde del váter lo estaba aplastando.",
+   "start": 15.856,
+   "end": 19.283
+  },
+  {
+   "scene": "llama",
+   "text": "Sin riego, el nervio se calla. Tu cerebro llama… y nadie contesta.",
+   "start": 19.613,
+   "end": 23.305
+  },
+  {
+   "scene": "manguito",
+   "text": "En los años cuarenta, unos médicos lo provocaron con un manguito.",
+   "start": 23.68,
+   "end": 27.301
+  },
+  {
+   "scene": "quince",
+   "text": "A los quince minutos, la mano ni sentía ni obedecía.",
+   "start": 27.591,
+   "end": 30.358
+  },
+  {
+   "scene": "terciopelo",
+   "text": "Lo llamaron entumecimiento de terciopelo.",
+   "start": 30.802,
+   "end": 32.854
+  },
+  {
+   "scene": "soltar",
+   "text": "Y entonces, soltaban.",
+   "start": 33.256,
+   "end": 34.311
+  },
+  {
+   "scene": "alfileres",
+   "text": "Un minuto después, empezaban los pinchazos.",
+   "start": 34.785,
+   "end": 37.263
+  },
+  {
+   "scene": "despierta",
+   "text": "Es el nervio, que despierta y dispara sin orden.",
+   "start": 37.552,
+   "end": 40.453
+  },
+  {
+   "scene": "giro",
+   "text": "O sea: el hormigueo no es la avería. Es la reparación.",
+   "start": 40.635,
+   "end": 43.616
+  },
+  {
+   "scene": "minutos",
+   "text": "Lo normal es que se pase en unos minutos.",
+   "start": 43.643,
+   "end": 45.919
+  },
+  {
+   "scene": "silla",
+   "text": "Pero hay quien se duerme horas con el brazo colgando de una silla.",
+   "start": 45.947,
+   "end": 48.32
+  },
+  {
+   "scene": "sabado",
+   "text": "Se llama parálisis del sábado noche, y puede tardar semanas en irse.",
+   "start": 48.69,
+   "end": 52.698
+  },
+  {
+   "scene": "molesta",
+   "text": "Por eso tu cuerpo te incomoda tanto: para que te muevas antes.",
+   "start": 52.864,
+   "end": 56.404
+  },
+  {
+   "scene": "final",
+   "text": "Así que suelta el móvil, que ya van quince minutos. Y ahora, con cuidado…",
+   "start": 56.45,
+   "end": 61.314
+  }
+ ]
+}
