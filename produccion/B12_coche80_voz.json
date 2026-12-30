@@ -1,0 +1,95 @@
+{
+ "duration": 60.77764172335601,
+ "cues": [
+  {
+   "scene": "pregunta",
+   "text": "¿Sobrevivirías a un viaje en coche de mil novecientos ochenta y cinco?",
+   "start": 0.169,
+   "end": 3.456
+  },
+  {
+   "scene": "atras",
+   "text": "Es agosto. Vas detrás, entre tu abuela, tu hermana y una sandía.",
+   "start": 3.858,
+   "end": 8.009
+  },
+  {
+   "scene": "cinturon",
+   "text": "¿Y tu cinturón? Detrás no será obligatorio hasta mil novecientos noventa y dos.",
+   "start": 8.448,
+   "end": 12.692
+  },
+  {
+   "scene": "delante",
+   "text": "Delante sí lo es. Pero siete de cada diez conductores no se lo ponen.",
+   "start": 13.07,
+   "end": 17.14
+  },
+  {
+   "scene": "pinza",
+   "text": "Y hay quien le engancha una pinza de la ropa, para que no apriete.",
+   "start": 17.463,
+   "end": 20.551
+  },
+  {
+   "scene": "bebe",
+   "text": "¿Tu hermano pequeño? Delante, en brazos de tu madre.",
+   "start": 21.15,
+   "end": 24.157
+  },
+  {
+   "scene": "elefante",
+   "text": "Si chocáis a cincuenta por hora, tus setenta kilos empujan como tres mil.",
+   "start": 24.574,
+   "end": 28.127
+  },
+  {
+   "scene": "elefante",
+   "text": "Es como llevar un elefante detrás del conductor.",
+   "start": 28.537,
+   "end": 30.591
+  },
+  {
+   "scene": "sandia",
+   "text": "Por eso ir suelto detrás también puede matar al que va delante.",
+   "start": 31.093,
+   "end": 33.729
+  },
+  {
+   "scene": "cifra",
+   "text": "Ese año, el tráfico mata en España a más de seis mil personas. Diecisiete al día.",
+   "start": 34.103,
+   "end": 38.555
+  },
+  {
+   "scene": "hoy",
+   "text": "En dos mil veinticuatro fueron menos de mil ochocientas. Con casi el triple de vehículos.",
+   "start": 38.918,
+   "end": 43.166
+  },
+  {
+   "scene": "cuenta",
+   "text": "Hicimos la cuenta: por cada vehículo, entonces moría diez veces más gente.",
+   "start": 43.54,
+   "end": 47.533
+  },
+  {
+   "scene": "pueblo",
+   "text": "¿Y tú? Lo más seguro es que llegues al pueblo, con la sandía entera.",
+   "start": 47.758,
+   "end": 51.607
+  },
+  {
+   "scene": "normal",
+   "text": "Ese era el peligro: como casi siempre salía bien, parecía normal.",
+   "start": 52.098,
+   "end": 55.68
+  },
+  {
+   "scene": "bucle",
+   "text": "Pregunta en casa cuántos ibais detrás. Y quién llevaba cinturón.",
+   "start": 56.066,
+   "end": 59.818
+  }
+ ]
+}

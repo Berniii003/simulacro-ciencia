@@ -2804,3 +2804,51 @@ PIERNA = dict(   # arranque: escena en marcha (C9 y C10, la pregunta) · estruct
     titles_yt="¿Qué le pasa a tu cuerpo si se te duerme una pierna? 🦵 #shorts",
     text_tt="¿Qué le pasa a tu cuerpo si se te duerme una pierna? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
 )
+
+
+CRANEO = dict(   # BILLETE SOLO IDA · Short B11 · arranque: pregunta (B8 objeto, B9 personaje, B10 misterio) · estructura: la operación paso a paso → comparación con 1863 · desenlace: sobrevives
+    name="B11_craneo", canal="billete", speed=0.97,
+    lines=[
+        ("pregunta", "¿Sobrevivirías si un cirujano inca te abriera la cabeza?"),
+        ("piedra", "Sin guantes, sin quirófano y con una herramienta de piedra."),
+        ("honda", "Estás en Perú, hacia mil cuatrocientos cincuenta. Y una piedra de honda te ha hundido el cráneo."),
+        ("espiritus", "¿Te abren para sacar malos espíritus? Los huesos cuentan otra cosa."),
+        ("zurda", "Muchos agujeros están a la izquierda: justo donde pega un rival diestro."),
+        ("dolor", "¿Duele? La piel, muchísimo. El hueso, casi nada."),
+        ("coca", "Quizá te dan coca o cerveza de maíz. Nadie lo dejó escrito."),
+        ("raspar", "El cirujano no taladra. Raspa despacio, y para justo antes de la capa que protege el cerebro."),
+        ("ochenta", "¿Y sobrevives? De cada cien, unos ochenta."),
+        ("hueso", "Lo sabemos porque el hueso volvió a crecer alrededor del agujero."),
+        ("siete", "A una persona la operaron siete veces."),
+        ("guerra", "Cuatro siglos después, en la guerra civil de Estados Unidos, de esta operación moría la mitad."),
+        ("dedos", "Allí muchos cirujanos hurgaban en la herida con los dedos sucios."),
+        ("bala", "Pero ojo, la comparación tiene trampa: una bala destroza más que una pedrada."),
+        ("siglos", "Y los incas heredaron siglos de práctica. Al principio, en Perú morían seis de cada diez."),
+        ("bucle", "Así que, si alguien tiene que abrirte la cabeza… que sea un inca."),
+    ],
+    titles_yt="¿Sobrevivirías a una operación de cráneo con los incas? 🧠 #shorts",
+    text_tt="",
+)
+
+COCHE80 = dict(   # BILLETE SOLO IDA · Short B12 · arranque: pregunta · estructura: un viaje normal que se va torciendo → la cuenta de 1985 contra 2024 · desenlace: llegas al pueblo, y ese era el problema
+    name="B12_coche80", canal="billete", speed=0.97,
+    lines=[
+        ("pregunta", "¿Sobrevivirías a un viaje en coche de mil novecientos ochenta y cinco?"),
+        ("atras", "Es agosto. Vas detrás, entre tu abuela, tu hermana y una sandía."),
+        ("cinturon", "¿Y tu cinturón? Detrás no será obligatorio hasta mil novecientos noventa y dos."),
+        ("delante", "Delante sí lo es. Pero siete de cada diez conductores no se lo ponen."),
+        ("pinza", "Y hay quien le engancha una pinza de la ropa, para que no apriete."),
+        ("bebe", "¿Tu hermano pequeño? Delante, en brazos de tu madre."),
+        ("elefante", "Si chocáis a cincuenta por hora, tus setenta kilos empujan como tres mil."),
+        ("elefante", "Es como llevar un elefante detrás del conductor."),
+        ("sandia", "Por eso ir suelto detrás también puede matar al que va delante."),
+        ("cifra", "Ese año, el tráfico mata en España a más de seis mil personas. Diecisiete al día."),
+        ("hoy", "En dos mil veinticuatro fueron menos de mil ochocientas. Con casi el triple de vehículos."),
+        ("cuenta", "Hicimos la cuenta: por cada vehículo, entonces moría diez veces más gente."),
+        ("pueblo", "¿Y tú? Lo más seguro es que llegues al pueblo, con la sandía entera."),
+        ("normal", "Ese era el peligro: como casi siempre salía bien, parecía normal."),
+        ("bucle", "Pregunta en casa cuántos ibais detrás. Y quién llevaba cinturón."),
+    ],
+    titles_yt="¿Sobrevivirías a un viaje en coche en los 80? 🚗 #shorts",
+    text_tt="",
+)

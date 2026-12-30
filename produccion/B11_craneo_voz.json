@@ -1,0 +1,101 @@
+{
+ "duration": 66.08891156462585,
+ "cues": [
+  {
+   "scene": "pregunta",
+   "text": "¿Sobrevivirías si un cirujano inca te abriera la cabeza?",
+   "start": 0.17,
+   "end": 2.565
+  },
+  {
+   "scene": "piedra",
+   "text": "Sin guantes, sin quirófano y con una herramienta de piedra.",
+   "start": 3.018,
+   "end": 5.411
+  },
+  {
+   "scene": "honda",
+   "text": "Estás en Perú, hacia mil cuatrocientos cincuenta. Y una piedra de honda te ha hundido el cráneo.",
+   "start": 5.931,
+   "end": 10.254
+  },
+  {
+   "scene": "espiritus",
+   "text": "¿Te abren para sacar malos espíritus? Los huesos cuentan otra cosa.",
+   "start": 10.64,
+   "end": 13.953
+  },
+  {
+   "scene": "zurda",
+   "text": "Muchos agujeros están a la izquierda: justo donde pega un rival diestro.",
+   "start": 14.444,
+   "end": 18.17
+  },
+  {
+   "scene": "dolor",
+   "text": "¿Duele? La piel, muchísimo. El hueso, casi nada.",
+   "start": 18.66,
+   "end": 21.778
+  },
+  {
+   "scene": "coca",
+   "text": "Quizá te dan coca o cerveza de maíz. Nadie lo dejó escrito.",
+   "start": 22.198,
+   "end": 26.222
+  },
+  {
+   "scene": "raspar",
+   "text": "El cirujano no taladra. Raspa despacio, y para justo antes de la capa que protege el cerebro.",
+   "start": 26.681,
+   "end": 32.565
+  },
+  {
+   "scene": "ochenta",
+   "text": "¿Y sobrevives? De cada cien, unos ochenta.",
+   "start": 32.892,
+   "end": 36.043
+  },
+  {
+   "scene": "hueso",
+   "text": "Lo sabemos porque el hueso volvió a crecer alrededor del agujero.",
+   "start": 36.436,
+   "end": 39.301
+  },
+  {
+   "scene": "siete",
+   "text": "A una persona la operaron siete veces.",
+   "start": 39.671,
+   "end": 41.469
+  },
+  {
+   "scene": "guerra",
+   "text": "Cuatro siglos después, en la guerra civil de Estados Unidos, de esta operación moría la mitad.",
+   "start": 41.916,
+   "end": 46.307
+  },
+  {
+   "scene": "dedos",
+   "text": "Allí muchos cirujanos hurgaban en la herida con los dedos sucios.",
+   "start": 46.786,
+   "end": 49.733
+  },
+  {
+   "scene": "bala",
+   "text": "Pero ojo, la comparación tiene trampa: una bala destroza más que una pedrada.",
+   "start": 50.332,
+   "end": 54.59
+  },
+  {
+   "scene": "siglos",
+   "text": "Y los incas heredaron siglos de práctica. Al principio, en Perú morían seis de cada diez.",
+   "start": 55.006,
+   "end": 60.728
+  },
+  {
+   "scene": "bucle",
+   "text": "Así que, si alguien tiene que abrirte la cabeza… que sea un inca.",
+   "start": 61.375,
+   "end": 65.112
+  }
+ ]
+}

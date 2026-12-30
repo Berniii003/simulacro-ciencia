@@ -1288,3 +1288,65 @@ def clase(cr, y=None, pared=(255, 170, 80)):
     caja(cr, W * .5 - 490 * u, y - 900 * u, 980 * u, 600 * u, 16); vol(cr, (190, 110, 60), 13); caja(cr, W * .5 - 450 * u, y - 862 * u, 900 * u, 522 * u, 8); vol(cr, (30, 120, 100), 9, som=.2, brillo=False)
     g = np.random.default_rng(91); [(elipse(cr, W * .5 + g.uniform(-380, 380) * u, y - g.uniform(400, 800) * u, 90 * u, 34 * u), plano(cr, BLANCO, 0, .05)) for _ in range(12)]; caja(cr, W * .5 - 200 * u, y - 306 * u, 400 * u, 26 * u, 6); vol(cr, (220, 140, 80), 7); [(caja(cr, W * .5 + (q - 30) * u, y - 324 * u, 54 * u, 18 * u, 6), vol(cr, c, 4)) for q, c in ((-120, BLANCO), (0, (255, 230, 110)), (110, (255, 140, 170)))]
     cr.rectangle(-W, y - 30 * u, 3 * W, 32 * u); vol(cr, BLANCO, 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (150, 100, 190), 9, som=0, brillo=False); damas(cr, y, (200, 170, 240), (130, 90, 200))
+
+# ---------- BILLETE SOLO IDA: Perú inca (B11) y la España de 1985 (B12) ----------
+def andes(cr, y=None, momento="dia", semilla=91):
+    """Valle andino: picos nevados, terrazas de cultivo, casas incas de piedra con techo de paja y hierba. momento: dia, ocaso."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); o = momento == "ocaso"
+    grad(cr, 0, y, *(((90, 50, 170), (250, 110, 120), (255, 210, 120)) if o else ((20, 110, 230), (90, 190, 255), (220, 246, 255))))
+    sx = W * .8; halo(cr, sx, y * .24, 420 * u, (255, 246, 190), .95); elipse(cr, sx, y * .24, 84 * u, 84 * u); plano(cr, (255, 250, 214)); [nube(cr, W * a, y * b, e * u, (255, 200, 180) if o else BLANCO) for a, b, e in ((.14, .14, 1.2), (.56, .2, .9), (.95, .42, 1.1))]
+    for x, h, c in ((.1, 640, (120, 110, 190)), (.52, 780, (140, 126, 206)), (.94, 600, (112, 104, 184))):
+        a, b = W * x, y - h * u; poli(cr, [(a - 380 * u, y + 40), (a, b), (a + 390 * u, y + 40)]); vol(cr, mez(c, (240, 90, 110), .3) if o else c, 10, d=.05)
+        poli(cr, [(a - 105 * u, b + 215 * u), (a, b), (a + 108 * u, b + 215 * u), (a + 60 * u, b + 170 * u), (a + 14 * u, b + 236 * u), (a - 40 * u, b + 172 * u)]); vol(cr, (250, 252, 255), 8, d=.05)
+    for k in range(5):                                                   # terrazas
+        yy = y - (300 - 64 * k) * u; c = ((90, 180, 80), (150, 200, 70), (70, 160, 90), (190, 200, 80), (110, 190, 80))[k]
+        suave(cr, [(-W, 2 * H), (-.2 * W, yy + 30), (W * .25, yy - 24 * (k % 2) * u), (W * .6, yy + 26 * u), (W * 1.2, yy - 30 * u), (2 * W, 2 * H)]); vol(cr, c, 8, d=.03, som=.2)
+        for i in range(-1, int(W / (74 * u)) + 2): elipse(cr, i * 74 * u + 20 * k, yy + (30 + 6 * math.sin(i)) * u, 34 * u, 15 * u); vol(cr, (190, 176, 170), 4, som=.2)
+    for x, e in ((.13, 1.0), (.88, 1.15)):
+        with en(cr, W * x, y + 16 * u, e * u):
+            poli(cr, [(-150, 0), (-134, -220), (134, -220), (150, 0)]); vol(cr, (206, 190, 186), 10, d=.05); [(caja(cr, -132 + i * 68 + (j % 2) * 20, -52 - j * 52, 58, 42, 10), plano(cr, (186 + 12 * ((i + j) % 3), 170, 170), 4)) for i in range(4) for j in range(4) if -132 + i * 68 + (j % 2) * 20 < 80]
+            poli(cr, [(-44, 0), (-32, -140), (32, -140), (44, 0)]); vol(cr, (92, 50, 60), 8); poli(cr, [(-184, -204), (-70, -360), (70, -360), (184, -204)]); vol(cr, (236, 184, 70), 10); [linea(cr, [(q * .5, -346), (q * 1.05, -212)], 6, (190, 130, 50)) for q in range(-140, 160, 40)]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (128, 190, 76), 9, som=0, brillo=False)
+    for i in range(60): f = g.random(); x, yy = g.uniform(-.05, 1.05) * W, y + 30 + f * (H - y); [linea(cr, [(x + q, yy), (x + q * 1.8, yy - (22 + 24 * f) * u)], 6 * u, (84, 150, 60)) for q in (-11, 0, 11)]
+def sala_inca(cr, y=None, c=(206, 150, 120)):
+    """Dentro de una casa inca: muro de piedras encajadas, hornacinas en trapecio con vasijas y un disco de oro, tejidos y suelo de esteras."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(92); grad(cr, 0, y, osc(c, .35), c, cla(c, .2)); yy = -40; j = 0
+    while yy < y:
+        h = (92 + 30 * (j % 2)) * u; x = -100 - 60 * (j % 3)
+        while x < W + 80: w = (120 + 100 * g.random()) * u; caja(cr, x + 4, yy + 4, w - 8, h - 8, 20); vol(cr, mez(c, ((236, 190, 150), (180, 120, 120), (214, 160, 140))[int(g.random() * 3)], .5), 6, d=.07, som=.28); x += w
+        yy += h; j += 1
+    for i, x in enumerate((.16, .84)):
+        with en(cr, W * x, y - 480 * u, u): poli(cr, [(-112, 150), (-88, -150), (88, -150), (112, 150)]); vol(cr, (96, 44, 70), 12, brillo=False); suave(cr, [(-46, 146), (-74, 60), (-26, 6), (26, 6), (74, 60), (46, 146)]); vol(cr, ((230, 90, 50), (60, 160, 170))[i], 9); linea(cr, [(-56, 70), (-20, 90), (20, 60), (56, 84)], 10, AMARILLO); caja(cr, -28, -20, 56, 34, 10); vol(cr, ((230, 90, 50), (60, 160, 170))[i], 7)
+    with en(cr, W * .5, y - 690 * u, u): halo(cr, 0, 0, 260, (255, 230, 120), .7); [(poli(cr, [(math.cos(a - .1) * 96, math.sin(a - .1) * 96), (math.cos(a) * 158, math.sin(a) * 158), (math.cos(a + .1) * 96, math.sin(a + .1) * 96)]), vol(cr, (255, 190, 30), 6)) for a in [TAU * i / 14 for i in range(14)]]; elipse(cr, 0, 0, 104, 104); vol(cr, (255, 206, 40), 10); ojos(cr, 0, -14, 25, "feliz"); boca(cr, 0, 38, 32, "sonrisa")
+    cr.rectangle(-W, y - 26, 3 * W, 34); vol(cr, osc(c, .3), 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (226, 176, 104), 9, som=0, brillo=False)
+    for j in range(9): b = y + 30 + j * j * 9 * u + j * 26 * u; [linea(cr, [(i * 90 * u + (j % 2) * 45 * u, b), (i * 90 * u + (j % 2) * 45 * u + 56 * u, b)], 9 * u, (186, 130, 66)) for i in range(-2, int(W / (90 * u)) + 2)]
+def campamento1863(cr, y=None):
+    """Hospital de campaña de la guerra civil de EE. UU.: tiendas de lona, carro, faroles, cajas y barro, al atardecer."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(93); grad(cr, 0, y, (60, 50, 130), (200, 90, 110), (255, 186, 110)); [nube(cr, W * a, y * b, e * u, (190, 110, 140)) for a, b, e in ((.16, .16, 1.4), (.7, .1, 1.7), (.95, .34, 1.2))]
+    suave(cr, [(-W, 2 * H)] + [(-.2 * W + i * W * 1.4 / 7, y - 210 * u - 80 * g.random() * u) for i in range(8)] + [(2 * W, 2 * H)]); vol(cr, (110, 90, 130), 9, d=.03)
+    for i in range(13): pino(cr, (-30 + i * 96) * u, y - 60 * u + 20 * (i % 2), .7 * u, (56, 90, 110))
+    for x, e in ((.1, .95), (.94, 1.0), (.52, 1.3)):
+        with en(cr, W * x, y + 20 * u, e * u): poli(cr, [(-250, 0), (-210, -230), (0, -420), (210, -230), (250, 0)]); vol(cr, (250, 232, 200), 11, d=.05); poli(cr, [(-70, 0), (0, -330), (70, 0)]); vol(cr, (110, 60, 70), 9, brillo=False); [linea(cr, [(sg * 120, -310), (sg * 150, -10)], 6, (200, 170, 140)) for sg in (-1, 1)]; linea(cr, [(0, -420), (0, -500)], 12); caja(cr, 0, -500, 90, 56, 4); vol(cr, (255, 214, 60), 7)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (170, 110, 80), 9, som=0, brillo=False)
+    for i in range(26): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 30 + f * (H - y), (50 + 80 * f) * u, (12 + 16 * f) * u); plano(cr, (134, 82, 70), 0, .7)
+def campo85(cr, y=None, semilla=94):
+    """Castilla en agosto: sol, trigo amarillo, un toro negro en el cerro y postes de teléfono. La carretera se dibuja en la escena."""
+    y = y or H * .6; u = min(W, H) / 1080; g = np.random.default_rng(semilla); grad(cr, 0, y, (30, 140, 240), (110, 206, 250), (255, 240, 190)); halo(cr, W * .2, y * .22, 460 * u, (255, 246, 180), 1); elipse(cr, W * .2, y * .22, 92 * u, 92 * u); plano(cr, (255, 246, 190)); [nube(cr, W * a, y * b, e * u) for a, b, e in ((.62, .14, 1.0), (.95, .3, 1.2))]
+    for c, h, s in (((190, 160, 110), 300, 1), ((224, 186, 90), 170, 2)): suave(cr, [(-W, 2 * H)] + [(-.3 * W + i * W * 1.6 / 7, y - h * u - 90 * g.random() * u) for i in range(8)] + [(2 * W, 2 * H)]); vol(cr, c, 9, d=.03, som=.25)
+    for i in range(4): x = W * (.05 + .31 * i); linea(cr, [(x, y + 6), (x, y - 420 * u)], 20 * u); linea(cr, [(x, y + 6), (x, y - 420 * u)], 10 * u, (150, 96, 60)); linea(cr, [(x - 50 * u, y - 380 * u), (x + 50 * u, y - 380 * u)], 14 * u); [linea(cr, [(x + q * u, y - 384 * u), (x + W * .155 + q * u, y - 340 * u), (x + W * .31 + q * u, y - 384 * u)], 4 * u, INK, .8, True) for q in (-40, 40)]
+    for i in range(7): x = W * g.uniform(0, 1); elipse(cr, x, y - 30 * u, 60 * u, 46 * u); vol(cr, (80, 140, 70), 8)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (244, 200, 84), 9, som=0, brillo=False)
+    for i in range(80): f = g.random(); x, yy = g.uniform(-.05, 1.05) * W, y + 30 + f * (H - y); [linea(cr, [(x + q, yy), (x + q * 1.6, yy - (30 + 30 * f) * u)], 6 * u, (214, 154, 50)) for q in (-11, 0, 11)]
+def plaza_pueblo(cr, y=None, semilla=95):
+    """Plaza de un pueblo español en fiestas: iglesia con campana, casas encaladas, banderines y suelo empedrado."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); grad(cr, 0, y, (250, 130, 110), (255, 184, 110), (255, 232, 170)); [nube(cr, W * a, y * b, e * u, (255, 226, 200)) for a, b, e in ((.14, .12, 1.1), (.88, .2, 1.3))]
+    with en(cr, W * .5, y, u):
+        caja(cr, -120, -880, 240, 900, 6); vol(cr, (240, 206, 160), 11, d=.05); poli(cr, [(-150, -870), (0, -1060), (150, -870)]); vol(cr, (206, 90, 60), 10); cr.new_path(); cr.move_to(-54, -640); cr.line_to(-54, -740); cr.curve_to(-54, -810, 54, -810, 54, -740); cr.line_to(54, -640); cr.close_path(); vol(cr, (110, 60, 90), 9); suave(cr, [(-34, -650), (-26, -730), (26, -730), (34, -650)]); vol(cr, (255, 196, 50), 7); elipse(cr, 0, -540, 56, 56); vol(cr, BLANCO, 9); linea(cr, [(0, -540), (0, -580)], 8); linea(cr, [(0, -540), (26, -528)], 8)
+    for x, w, h, c in ((-.02, 300, 430, (255, 250, 240)), (.24, 250, 350, (255, 226, 190)), (.76, 260, 380, (250, 240, 250)), (1.0, 300, 450, (255, 236, 200))):
+        a = W * x; caja(cr, a - w * u / 2, y - h * u, w * u, h * u + 10, 4); vol(cr, c, 10, d=.04); poli(cr, [(a - w * u * .58, y - h * u + 10), (a - w * u * .42, y - h * u - 80 * u), (a + w * u * .42, y - h * u - 80 * u), (a + w * u * .58, y - h * u + 10)]); vol(cr, (216, 92, 60), 9)
+        for q in (-.24, .24): caja(cr, a + (q * w - 28) * u, y - (h - 60) * u, 56 * u, 84 * u, 6); vol(cr, (60, 130, 170), 7); [(elipse(cr, a + (q * w - 24 + 16 * k) * u, y - (h - 150) * u, 14 * u, 13 * u), vol(cr, ((240, 60, 90), (90, 180, 80))[k % 2], 4)) for k in range(4)]
+        caja(cr, a - 34 * u, y - 170 * u, 68 * u, 176 * u, 8); vol(cr, (150, 84, 56), 8)
+    for j in range(2):
+        for i in range(13): x = (i * 90 - 30) * u; yy = y - (760 - 170 * j - 80 * math.sin(math.pi * i / 12) * -1) * u; poli(cr, [(x, yy), (x + 62 * u, yy), (x + 31 * u, yy + 66 * u)]); vol(cr, (ROJO, AMARILLO, (60, 180, 200), (120, 200, 80))[(i + j) % 4], 6)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (226, 184, 146), 9, som=0, brillo=False)
+    for i in range(60): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 24 + f * (H - y), (26 + 40 * f) * u, (9 + 13 * f) * u); vol(cr, (206, 160, 130), 4, som=.2)
