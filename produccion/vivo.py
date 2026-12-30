@@ -183,6 +183,24 @@ def rayos(cr, x, y, c, a=.35, n=16, t=0.0, r0=0):
 # ---------- cuerpo común ----------
 def _codo(p, r, l, sg):
     dx, dy = r[0] - p[0], r[1] - p[1]; d = math.hypot(dx, dy) or 1; h = math.sqrt(max(l * l - d * d / 4, 0)); return ((p[0] + r[0]) / 2 - dy / d * h * sg, (p[1] + r[1]) / 2 + dx / d * h * sg)
+def _codo_brazo(p, m, sg, l=108, dobla=1.0):
+    """Codo de una persona de frente: siempre hacia fuera y hacia abajo, nunca hacia la cara. sg = -1 brazo izquierdo, 1 derecho.
+    Es continuo: al subir o bajar la mano el codo gira sin saltos y, a medio camino, el brazo queda estirado."""
+    dx, dy = m[0] - p[0], m[1] - p[1]; d = math.hypot(dx, dy)
+    if d < 1: return (p[0] + sg * l * .8, p[1] + l * .4)
+    h = max(math.sqrt(max(l * l - d * d / 4, 0)) * .86 * dobla, 9); nx, ny = -dy / d, dx / d; q = math.tanh(4 * (nx * sg * .91 + ny * .41))
+    return ((p[0] + m[0]) / 2 + nx * h * q, (p[1] + m[1]) / 2 + ny * h * q)
+def _manga(cr, p, w, c, borde=8):
+    """Brazo con hombro, codo y muñeca: dos tramos rectos y el codo redondeado (tubo() es para mangueras, cables y piernas)."""
+    a, j, b = p; u, v = mez(j, a, .55), mez(j, b, .55); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_line_join(cairo.LINE_JOIN_ROUND)
+    def tr(dx, dy, ww, cc, al=1.0):
+        q = [(x + dx, y + dy) for x, y in (a, u, j, v, b)]; k1, k2 = mez(q[1], q[2], .8), mez(q[3], q[2], .8)
+        cr.move_to(*q[0]); cr.line_to(*q[1]); cr.curve_to(*k1, *k2, *q[3]); cr.line_to(*q[4]); col(cr, cc, al); cr.set_line_width(ww); cr.stroke()
+    tr(0, 0, w + 2 * borde, INK); tr(0, 0, w, mez(c, osc(c, .75), .42)); tr(-w * .1, -w * .11, w * .74, c); tr(-w * .2, -w * .24, w * .2, cla(c, .5), .6)
+def _palma(an, sg, gesto):
+    """Hacia qué lado cae el pulgar: hacia el cuerpo con la mano baja o alta, arriba con el brazo en horizontal. La mano abierta gira la muñeca al pasar de un lado a otro."""
+    a = an if sg > 0 else math.pi - an; k = -math.sin(a - .52) * 4; q = 1 if k >= 0 else -1
+    return sg * q * (clamp(abs(k), .5, 1) if gesto == "abierta" else 1)
 def mano(cr, x, y, ang=0.0, gesto="abierta", c=BLANCO, e=1.0, ex=1):
     """Guante. ang = hacia dónde apuntan los dedos (0 = derecha). gesto: abierta, puño, señala, agarra."""
     with en(cr, x, y, e, ang):
@@ -200,29 +218,32 @@ def zapato(cr, x, y, ang=0.0, c=AZUL, sg=1, suela=BLANCO):
         cr.move_to(-34, 0); cr.curve_to(-44, -46, -30, -58, 6, -56); cr.curve_to(24, -40, 78, -44, 84, -4); cr.line_to(84, 2); cr.line_to(-36, 2); cr.close_path(); vol(cr, c, 8); caja(cr, -42, -8, 132, 20, 9); vol(cr, suela, 7)
         [linea(cr, [(14 + 13 * i, -46 + 6 * i), (26 + 13 * i, -34 + 5 * i)], 6, BLANCO) for i in range(3)]
 def cuerpo(cr, x, y, e=1.0, cabeza=None, torso=None, pi=(-62, 0), pd=(62, 0), mi=(-150, -250), md=(150, -250), cad=(0, -215), incl=0.0, cc=(0, 0), gc=0.0, flip=False,
-           pant=(40, 60, 130), manga=AZUL, zap=AZUL, gi="abierta", gd="abierta", ai=None, ad=None, guante=BLANCO, detras=None, delante=None, atras="", rod=(1, -1), codos=(1, -1), api=0.0, apd=0.0, sombra_=True, pies=1):
+           pant=(40, 60, 130), manga=AZUL, zap=AZUL, gi="abierta", gd="abierta", ai=None, ad=None, guante=BLANCO, detras=None, delante=None, atras="", rod=(1, -1), codos=None, api=0.0, apd=0.0, sombra_=True, pies=1, t=None):
     """Muñeco articulado de ~640 px de alto con los pies en (x, y). Todas las posiciones son relativas a los pies.
     pi/pd = pies · mi/md = manos · cad = cadera · incl = inclinación del torso (rad) · cc, gc = desplazamiento y giro de la cabeza · gi/gd = gesto de cada mano · ai/ad = ángulo de la mano
-    atras = "i", "d" o "id": brazos que pasan por detrás del cuerpo · rod/codos = hacia dónde doblan · detras/delante(cr) = dibuja entre capas · api/apd = giro de cada pie · pies = 1 los dos hacia la derecha, 0 abiertos"""
+    atras = "i", "d" o "id": brazos que pasan por detrás del cuerpo · rod = hacia dónde doblan las rodillas · codos = None: se doblan solos como en una persona (no lo pases salvo para una postura rara) · t = segundos: da vida a las manos abiertas · detras/delante(cr) = dibuja entre capas · api/apd = giro de cada pie · pies = 1 los dos hacia la derecha, 0 abiertos"""
     with en(cr, x, y, e, 0, -1 if flip else 1):
         L = 205; hx, hy = cad; sx, sy = hx + math.sin(incl) * L, hy - math.cos(incl) * L; ux, uy = math.cos(incl), math.sin(incl)
         if sombra_: sombra(cr, (pi[0] + pd[0]) / 2, 6, 120 + abs(pi[0] - pd[0]) * .55)
-        hi, hd = (sx - ux * 58, sy - uy * 58 + 24), (sx + ux * 58, sy + uy * 58 + 24)
-        def brazo(p, m, g, a, sg):
-            j = _codo(p, m, 108, sg); tubo(cr, [p, j, m], 46, manga); an = a if a is not None else math.atan2(m[1] - j[1], m[0] - j[0])
-            with en(cr, m[0], m[1], 1, an): caja(cr, -20, -27, 24, 54, 10); vol(cr, cla(manga, .2), 7)
-            mano(cr, m[0] + 14 * math.cos(an), m[1] + 14 * math.sin(an), an, g, guante, 1, 1 if math.cos(an) >= 0 else -1)
+        hi, hd = (sx - ux * 62, sy - uy * 62 + 26), (sx + ux * 62, sy + uy * 62 + 26)
+        def brazo(p, m, g, a, lado, fijo):
+            f = 1.3 if lado > 0 else 0; vivo_ = t is not None and g == "abierta"                 # las dos manos nunca van a la vez; las que agarran no se mueven del objeto
+            if vivo_: m = (m[0] + 4 * math.sin(t * 1.9 + f), m[1] + 5 * math.sin(t * 2.6 + f * 2))
+            j = _codo(p, m, 108, fijo) if fijo else _codo_brazo(p, m, lado, dobla=.4 if g == "señala" else 1.0); _manga(cr, [p, j, m], 43, manga); q = p if g == "señala" else j; an = a if a is not None else math.atan2(m[1] - q[1], m[0] - q[0]) + (.09 * math.sin(t * 2.6 + f * 2 - .9) if vivo_ else 0)
+            with en(cr, m[0], m[1], 1, an): caja(cr, -20, -26, 24, 52, 10); vol(cr, cla(manga, .2), 7)
+            mano(cr, m[0] + 14 * math.cos(an), m[1] + 14 * math.sin(an), an, g, guante, 1, _palma(an, lado, g))
+        ci, cd = codos or (None, None)
         if detras: detras(cr)
-        if "i" in atras: brazo(hi, mi, gi, ai, codos[0])
-        if "d" in atras: brazo(hd, md, gd, ad, codos[1])
+        if "i" in atras: brazo(hi, mi, gi, ai, -1, ci)
+        if "d" in atras: brazo(hd, md, gd, ad, 1, cd)
         for sg, p, a, r in ((1, pd, apd, rod[1]), (-1, pi, api, rod[0])):
             q = (hx + sg * 30 * ux, hy + sg * 30 * uy); t_ = (p[0], p[1] - 44); tubo(cr, [q, _codo(q, t_, 91, r), t_], 54, pant); zapato(cr, p[0], p[1] - 8, a, zap, 1 if pies or sg > 0 else -1)
         with en(cr, hx, hy, 1, incl):
             (torso or _torso)(cr, manga)
         if delante: delante(cr)
         with en(cr, sx + cc[0] + math.sin(incl) * 20, sy + cc[1] - 4, 1, incl * .4 + gc): cabeza(cr) if cabeza else None
-        if "i" not in atras: brazo(hi, mi, gi, ai, codos[0])
-        if "d" not in atras: brazo(hd, md, gd, ad, codos[1])
+        if "i" not in atras: brazo(hi, mi, gi, ai, -1, ci)
+        if "d" not in atras: brazo(hd, md, gd, ad, 1, cd)
 def _tronco(cr, a=74, b=62, y0=22, y1=-212):
     cr.move_to(-b, y0); cr.curve_to(-b - 16, -70, -a - 8, y1 + 70, -a, y1 + 30); cr.curve_to(-a + 8, y1, -40, y1 - 4, 0, y1 - 4); cr.curve_to(40, y1 - 4, a - 8, y1, a, y1 + 30); cr.curve_to(a + 8, y1 + 70, b + 16, -70, b, y0); cr.curve_to(b * .5, y0 + 14, -b * .5, y0 + 14, -b, y0); cr.close_path()
 def _torso(cr, c): _tronco(cr); vol(cr, c)
@@ -230,8 +251,32 @@ def _torso(cr, c): _tronco(cr); vol(cr, c)
 def paso(f, z=88, alto=46, brazos=True):
     """Ciclo de andar. f = fase (rad): p. ej. paso(t * 9). Devuelve pi, pd, cad, mi, md para cuerpo()."""
     s, c = math.sin(f), math.cos(f); d = dict(pi=(z * s, -max(0, c) * alto), pd=(-z * s, -max(0, -c) * alto), cad=(0, -212 - 10 * abs(c)), api=.35 * max(0, c), apd=.35 * max(0, -c))
-    if brazos: d.update(mi=(-70 - 120 * s, -240 - 30 * abs(s)), md=(70 + 120 * s, -240 - 30 * abs(s)))
+    if brazos: d.update(mi=(-104 - 36 * s, -206 - 74 * max(0, -s) - 16 * max(0, s)), md=(104 + 36 * s, -206 - 74 * max(0, s) - 16 * max(0, -s)))   # cada brazo va con la pierna contraria; el de delante dobla el codo y sube
     return d
+_REPOSO = (-116, -196), (116, -196)
+_GESTOS = {   # (segundo, mano izquierda, mano derecha): None = en reposo
+    "explica": (3.4, [(0, None, None), (.35, (-96, -250), (190, -384)), (1.2, (-104, -244), (200, -374)), (1.6, (-184, -380), (184, -380)), (2.5, (-194, -370), (194, -370)), (3.0, None, None)]),
+    "saluda": (3.2, [(0, None, None), (.4, None, (196, -520)), (.68, None, (244, -500)), (.96, None, (190, -522)), (1.24, None, (244, -500)), (1.52, None, (196, -520)), (2.1, None, None)]),
+    "piensa": (4.4, [(0, None, None), (.55, (-10, -262), (18, -368)), (3.4, (-6, -266), (14, -374)), (3.9, None, None)]),
+    "encoge": (3.0, [(0, None, None), (.4, (-182, -396), (182, -396)), (1.4, (-188, -386), (188, -386)), (1.9, None, None)]),
+    "celebra": (1.5, [(0, (-176, -400), (176, -400)), (.34, (-226, -552), (226, -552)), (.8, (-234, -538), (234, -538)), (1.15, (-176, -400), (176, -400))]),
+    "asusta": (0, [(0, None, None), (.1, (-128, -186), (128, -186)), (.32, (-168, -470), (168, -470))])}
+def _arco(a, b, k, sg):
+    """Lleva la mano de a a b girando alrededor del hombro, no en línea recta."""
+    h = (sg * 62, -394); pa, pb = [(math.hypot(p[0] - h[0], p[1] - h[1]), math.atan2((p[0] - h[0]) * sg, p[1] - h[1])) for p in (a, b)]; r, g = lerp(pa[0], pb[0], k), lerp(pa[1], pb[1], k); return (h[0] + sg * r * math.sin(g), h[1] + r * math.cos(g))
+def gesto(nombre, t, desde=0.0):
+    """Gesto humano con los dos brazos: arranca despacio, llega, se queda un momento y vuelve. La segunda mano sale un poco más tarde que la primera.
+    explica, saluda, piensa, encoge, celebra (se repiten) · asusta (una vez; se queda con las manos arriba). desde = segundo en que empieza. Uso: rey(cr, x, y, 1.2, "feliz", (0, 0), t, **gesto("explica", lt))"""
+    dur, cl = _GESTOS[nombre]; out = []
+    for i, ret in ((0, .07), (1, 0.0)):
+        u = max(0, t - desde - ret); u = u % dur if dur else u; sg = -1 if i == 0 else 1; P = lambda c: c[1 + i] or _REPOSO[i]; v = P(cl[-1])
+        for a, b in zip(cl, cl[1:]):
+            if a[0] <= u < b[0]: v = _arco(P(a), P(b), ease((u - a[0]) / (b[0] - a[0])), sg); break
+        else:
+            if dur and u >= cl[-1][0]: v = _arco(P(cl[-1]), P(cl[0]), ease((u - cl[-1][0]) / (dur - cl[-1][0])), sg)
+            elif not dur and u >= cl[-1][0]: v = (v[0], v[1] + 5 * math.sin(u * 17 + i))
+        out.append(v)
+    return dict(mi=out[0], md=out[1])
 class camara:
     """with camara(cr, z, x, y, giro, dx, dy): acerca (z ≥ 1) hacia (x, y). Con giro usa z ≥ 1.06 para que no asome el borde."""
     def __init__(s, cr, z=1.0, x=None, y=None, giro=0.0, dx=0.0, dy=0.0): s.a = (cr, z, W / 2 if x is None else x, H / 2 if y is None else y, giro, dx, dy)
@@ -293,7 +338,7 @@ def dumi(cr, x, y, e=1.0, expr="normal", mira=(0, 0), t=0.0, traje="mono", casco
     def tor(cr, _):
         _tronco(cr); vol(cr, c); cr.save(); _tronco(cr); cr.clip(); poli(cr, [(-110, -62), (110, -62), (110, -38), (-110, -38)]); plano(cr, NARANJA if traje == "astro" else AMARILLO, 6); cr.restore(); _diana(cr, 0, -124, 30)
         if traje == "astro": [linea(cr, [(sg * 40, -200), (sg * 46, -160)], 14, NARANJA) for sg in (-1, 1)]
-    cuerpo(cr, x, y, e, cab, tor, **_p(k, manga=c, pant=(50, 60, 130) if traje == "mono" else (216, 224, 242), zap=(40, 190, 220) if traje == "mono" else NARANJA, guante=(255, 196, 20) if traje == "mono" else (255, 150, 40)))
+    cuerpo(cr, x, y, e, cab, tor, t=t, **_p(k, manga=c, pant=(50, 60, 130) if traje == "mono" else (216, 224, 242), zap=(40, 190, 220) if traje == "mono" else NARANJA, guante=(255, 196, 20) if traje == "mono" else (255, 150, 40)))
 def corazon(cr, x, y, e=1.0, expr="feliz", t=0.0, mira=(0, 0), c=(236, 30, 60)):
     b = 1 + .07 * abs(math.sin(t * 5.2))
     with en(cr, x, y, e * b): cr.move_to(0, 62); cr.curve_to(-96, 0, -78, -70, -34, -66); cr.curve_to(-12, -64, 0, -46, 0, -38); cr.curve_to(0, -46, 12, -64, 34, -66); cr.curve_to(78, -70, 96, 0, 0, 62); cr.close_path(); vol(cr, c, 8); ojos(cr, 0, -14, 16, expr, mira, t, c); boca(cr, 0, 18, 16, expr, t)
@@ -313,7 +358,7 @@ def rey(cr, x, y, e=1.0, expr="normal", mira=(0, 0), t=0.0, ventana=True, organo
         if ventana:
             elipse(cr, 0, -84, 62, 66); vol(cr, (255, 200, 20), 8); elipse(cr, 0, -84, 49, 53); vol(cr, (120, 16, 48), 6, brillo=False); cr.save(); elipse(cr, 0, -84, 47, 51); cr.clip()
             linea(cr, [(-50, -48), (-26, -58), (-8, -40), (14, -56), (30, -42), (52, -54)], 17, ROSA, curva=True); corazon(cr, 0, -92, .54, organo, t); cr.restore(); cr.new_path(); cr.arc(0, -84, 42, TAU * .54, TAU * .68); col(cr, BLANCO, .85); cr.set_line_width(7); cr.stroke()
-    cuerpo(cr, x, y, e, cab, tor, **_p(k, manga=(250, 250, 255), pant=(30, 176, 186), zap=(236, 44, 60), guante=P))
+    cuerpo(cr, x, y, e, cab, tor, t=t, **_p(k, manga=(250, 250, 255), pant=(30, 176, 186), zap=(236, 44, 60), guante=P))
 def tique(cr, x, y, e=1.0, expr="normal", mira=(0, 0), t=0.0, mochila=True, **k):
     """BILLETE SOLO IDA. El viajero con cabeza de billete de cartón (muescas, taladro y sello), gabardina verde, bufanda roja y mochila."""
     P = (255, 226, 160); G = (30, 130, 96)
@@ -332,7 +377,7 @@ def tique(cr, x, y, e=1.0, expr="normal", mira=(0, 0), t=0.0, mochila=True, **k)
     def tor(cr, _):
         if mochila: caja(cr, -116, -196, 90, 170, 30); vol(cr, (196, 108, 40), 9); caja(cr, -122, -104, 60, 60, 14); vol(cr, (220, 134, 56), 7); caja(cr, -120, -226, 84, 36, 18); vol(cr, (60, 120, 190), 8)
         cr.move_to(-66, -180); cr.curve_to(-60, -214, 60, -214, 70, -180); cr.curve_to(84, -80, 84, 0, 100, 66); cr.line_to(12, 54); cr.line_to(0, 20); cr.line_to(-12, 54); cr.line_to(-96, 66); cr.curve_to(-82, 0, -80, -80, -66, -180); cr.close_path(); vol(cr, G); linea(cr, [(0, -196), (0, 20)], 6); caja(cr, -84, -66, 170, 24, 8); vol(cr, (110, 64, 34), 6); caja(cr, -16, -72, 34, 36, 6); vol(cr, AMARILLO, 5); [(elipse(cr, 22, q, 8, 8), vol(cr, AMARILLO, 4)) for q in (-150, -110, -20)]
-    cuerpo(cr, x, y, e, cab, tor, **_p(k, manga=G, pant=(92, 70, 120), zap=(130, 70, 36), guante=P))
+    cuerpo(cr, x, y, e, cab, tor, t=t, **_p(k, manga=G, pant=(92, 70, 120), zap=(130, 70, 36), guante=P))
 def maestro(cr, x, y, e=1.0, expr="picaro", mira=(0, 0), t=0.0, **k):
     """GOLPE MAESTRO. El ladrón de guante blanco: bombín con cinta dorada, antifaz, bigote de puntas, traje morado y corbata dorada."""
     P = (255, 190, 142); T = (92, 44, 160)
@@ -349,7 +394,7 @@ def maestro(cr, x, y, e=1.0, expr="picaro", mira=(0, 0), t=0.0, **k):
             cr.move_to(-140, -74); cr.curve_to(-120, -46, 120, -46, 140, -74); cr.curve_to(150, -40, 90, -28, 0, -28); cr.curve_to(-90, -28, -150, -40, -140, -74); cr.close_path(); vol(cr, (52, 40, 78), 9)
     def tor(cr, _):
         _tronco(cr, 78, 66); vol(cr, T); poli(cr, [(-34, -212), (34, -212), (4, -92)]); vol(cr, BLANCO, 7, som=.2); poli(cr, [(-13, -204), (13, -204), (18, -120), (2, -94), (-14, -120)]); vol(cr, AMARILLO, 6); poli(cr, [(-36, -214), (-62, -170), (-30, -150), (2, -90)]); vol(cr, cla(T, .18), 7); poli(cr, [(36, -214), (62, -170), (34, -150), (4, -90)]); vol(cr, cla(T, .1), 7); [(elipse(cr, 6, q, 8, 8), vol(cr, AMARILLO, 4)) for q in (-62, -28)]
-    cuerpo(cr, x, y, e, cab, tor, **_p(k, manga=T, pant=(66, 34, 120), zap=(40, 26, 50), guante=BLANCO))
+    cuerpo(cr, x, y, e, cab, tor, t=t, **_p(k, manga=T, pant=(66, 34, 120), zap=(40, 26, 50), guante=BLANCO))
 
 def persona(cr, x, y, e=1.0, expr="normal", mira=(0, 0), t=0.0, piel=PIEL, pelo=(96, 48, 30), peinado="corto", ropa=(40, 150, 220), falda=None, gorro=None, cg=(36, 60, 150), bigote=False, barba=False, gafas=False, ancho=1.0, torso=None, **k):
     """Secundario de cualquier canal. peinado: corto, largo, moño, calvo, rizos · gorro: policia, chistera, casco, marinero, pirata, gorra, boina, None · ancho = corpulencia · falda = color. NO sustituye al protagonista del canal."""
@@ -378,7 +423,7 @@ def persona(cr, x, y, e=1.0, expr="normal", mira=(0, 0), t=0.0, piel=PIEL, pelo=
         if falda: suave(cr, [(-50, -60), (-90, 60), (-120, 150), (0, 162), (120, 150), (90, 60), (50, -60)]); vol(cr, falda, 9)
         cr.save(); cr.scale(ancho, 1); _tronco(cr); vol(cr, ropa); cr.restore()
         if gorro == "policia": caja(cr, -76 * ancho, -40, 152 * ancho, 28, 6); vol(cr, (28, 26, 50), 6); caja(cr, -18, -44, 36, 36, 5); vol(cr, AMARILLO, 5); [(elipse(cr, 0, q, 7, 7), vol(cr, AMARILLO, 4)) for q in (-180, -140, -100, -64)]; elipse(cr, 40, -150, 18, 20); vol(cr, AMARILLO, 5)
-    cuerpo(cr, x, y, e, cab, torso or tor, **_p(dict(manga=ropa, guante=piel, pant=osc(ropa, .4), zap=(70, 40, 40)), **k))
+    cuerpo(cr, x, y, e, cab, torso or tor, t=t, **_p(dict(manga=ropa, guante=piel, pant=osc(ropa, .4), zap=(70, 40, 40)), **k))
 
 # ---------- acabado ----------
 def lienzo(w=None, h=None):

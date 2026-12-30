@@ -65,7 +65,7 @@ def cue_nauseas(cr, t, d):
     z = lerp(1.0, 1.75, ease((t - d * .35) / (d * .5))); s = math.sin(t * 3.4)
     with camara(cr, max(z, 1.06), 540, 1010, .03 * s):
         capa(cr, dormitorio, 1230, False, (30, 170, 150)); q = 1 + .03 * math.sin(t * 9)
-        rey(cr, 540, 1400, 1.36 * q, "asco" if t > .5 else "agotado", (.4 * s, .2), t, organo="panico", mi=(-128, -230), md=(128, -230), incl=.09 * s, gc=.16 * s, ai=.2, ad=TAU / 2 - .2, codos=(1, -1))
+        rey(cr, 540, 1400, 1.36 * q, "asco" if t > .5 else "agotado", (.4 * s, .2), t, organo="panico", mi=(-128, -230), md=(128, -230), incl=.09 * s, gc=.16 * s, ai=.2, ad=TAU / 2 - .2)
         for i in range(5): f = (t * .7 + i / 5) % 1; a = t * 3 + i * TAU / 5; x, y = 540 + math.cos(a) * 190 + 60 * s, 560 + math.sin(a) * 46; corazon(cr, x, y, .34, "agotado") if i % 2 else (elipse(cr, x, y, 22, 22), vol(cr, (150, 230, 90), 7))
 def conejo(cr, x, y, e, t, c=(180, 110, 255), k=1.0):
     with en(cr, x, y + (1 - rebote(k)) * 700, e):
@@ -78,7 +78,7 @@ def cue_alucina(cr, t, d):
         conejo(cr, 210, 1180, .95, t, k=(t - .5) / .35); conejo(cr, 890, 1140, 1.05, t + 1, (70, 210, 190), (t - 1.0) / .35); 
         if t > 1.5:
             with en(cr, 760, lerp(-420, -20, rebote((t - 1.5) / .35)), .62, math.pi - .1): conejo(cr, 0, 0, 1, t + 2, (255, 130, 60))
-        p = t > .7; f = 6 * math.sin(t * 40) if p else 0; rey(cr, 540 + f, 1400, 1.18, "panico" if p else "agotado", (math.sin(t * 5), 0), t, organo="panico", mi=(-150, -470) if p else (-130, -200), md=(150, -470) if p else (130, -200), codos=(-1, 1) if p else (1, -1))
+        p = t > .7; f = 6 * math.sin(t * 40) if p else 0; rey(cr, 540 + f, 1400, 1.18, "panico" if p else "agotado", (math.sin(t * 5), 0), t, organo="panico", mi=(-150, -470) if p else (-130, -200), md=(150, -470) if p else (130, -200))
         gotas(cr, 540, 640, t, 3, 1.3) if p else None
 
 # ---------- BILLETE SOLO IDA ----------

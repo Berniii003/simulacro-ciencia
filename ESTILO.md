@@ -23,9 +23,14 @@ Copiamos el lenguaje, nunca los personajes ni las escenas de otros canales (nada
 - Tragedias reales: el protagonista se asusta o ayuda, no se ríe. Sin burla de víctimas.
 
 ## Herramientas (`produccion/`)
-- `vivo.py`: `vol` (pinta con volumen el trazado actual), `tubo`, `caja`, `elipse`, `poli`, `suave`, `cuerpo`, `persona`, los 4 protagonistas, `paso` (andar), `mano`, `rotulo`, `flecha`, `texto`, `gotas`, `polvo`, `tiembla`, `grietas`, `rayos`, `halo`, `sombra`, `camara`, `capa`, `esc`.
+- `vivo.py`: `vol` (pinta con volumen el trazado actual), `tubo`, `caja`, `elipse`, `poli`, `suave`, `cuerpo`, `persona`, los 4 protagonistas, `paso` (andar), `gesto` (brazos), `mano`, `rotulo`, `flecha`, `texto`, `gotas`, `polvo`, `tiembla`, `grietas`, `rayos`, `halo`, `sombra`, `camara`, `capa`, `esc`.
 - `vivo_fondos.py`: `espacio`, `suelo_lunar`, `planeta`, `dormitorio`, `dentro_cuerpo`, `cielo_mar`, `cubierta`, `barril`, `museo`, `damas`, `tunel`, `nube`. Añade aquí cada escenario nuevo que hagas.
 - `vivo_demo.py`: 9 escenas verticales, 2 o 3 por canal. **Míralas antes de dibujar**: son el nivel mínimo. `vivo_thumb.py`: 4 miniaturas de ejemplo.
+- **Brazos (lo pidió el dueño el 30/12/2026: movimiento humano, como en los primeros Shorts de GOLPE).** Los codos se doblan solos hacia fuera y hacia abajo: **no pases `codos`** y no copies los `codos=` de módulos antiguos. Para hablar, saludar, dudar o asustarse usa `gesto`: `rey(cr, x, y, 1.2, "feliz", (0, 0), t, **gesto("explica", lt))`. Hay `explica`, `saluda`, `piensa`, `encoge`, `celebra` (se repiten) y `asusta` (una vez); `desde=` retrasa el inicio. Si pones `mi`/`md` a mano:
+  - Una mano hace el gesto y la otra descansa junto a la cadera, en (∓116, −196). Las dos a la vez solo en susto, celebración o encogerse de hombros.
+  - Llega a la postura con `ease` en 0,25–0,5 s y quédate en ella. Nada de agitar las manos todo el plano con `math.sin(t * 9)` o más; el temblor de pánico, de 5–8 px como mucho.
+  - La mano, a menos de 215 px del hombro (hombros en (∓62, −394)); más lejos el brazo se estira como una goma.
+  - Señalar: `gd="señala"`, brazo casi recto hacia el objeto. Agarrar: `gd="agarra"`, y la mano no se separa del objeto.
 - `expr`: normal, feliz, susto, panico, agotado, picaro, chulo, enfado, duda, asco. `mira=(x, y)` de −1 a 1.
 
 ## Cómo se hace un módulo
