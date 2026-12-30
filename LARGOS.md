@@ -7,15 +7,15 @@
 **Antes de elegir idea y escribir el título lee FORMULA.md y cúmplelo: decide el tema, el ángulo, el orden de las ideas, el título, la imagen de entrada y la razón para suscribirse.**
 
 Canales (marca en `produccion/canales.py`):
-- **simulacro** → SIMULACRO (@simulacro.ciencia): espacio y física, «¿Qué pasaría si…?». Largos martes y viernes 21:00.
-- **cuerpo** → CUERPO EN JAQUE (@cuerpoenjaque): cuerpo humano, «¿Qué le pasa a tu cuerpo si…?». Largos lunes y jueves 21:00. Nunca consejos médicos; la descripción lleva el aviso «Divulgación con fuentes; no es consejo médico».
-- **billete** → BILLETE SOLO IDA (@billetesoloida): historia, «¿Sobrevivirías en…?». Largos miércoles y sábado 21:00.
+- **simulacro** → SIMULACRO (@simulacro.ciencia): espacio y física, «¿Qué pasaría si…?». Largo: viernes 21:00.
+- **cuerpo** → CUERPO EN JAQUE (@cuerpoenjaque): cuerpo humano, «¿Qué le pasa a tu cuerpo si…?». Largo: lunes 21:00. Nunca consejos médicos; la descripción lleva el aviso «Divulgación con fuentes; no es consejo médico».
+- **billete** → BILLETE SOLO IDA (@billetesoloida): historia, «¿Sobrevivirías en…?». Largo: sábado 21:00.
 
 GOLPE MAESTRO tiene su propio motor y 1 largo a la semana (domingo 21:00): sigue GOLPE.md, sección «Largos», no este documento.
 
-Cada semana y canal hay dos largos:
-- **SERIE** (el primero de la semana): un solo viaje en 2ª persona, 8–10 min, ~30 bloques, gancho en los 10 primeros segundos, dos giros, cierre que presenta el siguiente episodio.
-- **5 ESCENARIOS** (el segundo): «5 escenarios que…» / «¿Y si…? 5 veces»: intro de 20 s + 5 capítulos de ~100 s, cada uno con su pregunta, su imagen brutal y su giro + cierre de 20 s. 9–10 min.
+Desde el 30/12/2026 hay UN largo por semana y canal. Lee antes OBJETIVOS.md: manda en ritmo, tema y formato. Los formatos posibles son dos y lo decide el tema, sin cuota:
+- **HISTORIA** (por defecto; antes «SERIE»): un solo viaje en 2ª persona, 8–10 min, ~30 bloques, gancho en los 10 primeros segundos, dos giros, cierre que presenta el siguiente episodio.
+- **5 ESCENARIOS** (solo si el tema lo pide): «5 escenarios que…» / «¿Y si…? 5 veces»: intro de 20 s + 5 capítulos de ~100 s, cada uno con su pregunta, su imagen brutal y su giro + cierre de 20 s. 9–10 min.
 
 ## Cómo hacer un largo
 0. Lee RETENCION.md (sección 6: estructura de un largo) y pasa su autoexamen antes de grabar la voz.

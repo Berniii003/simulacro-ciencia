@@ -1,0 +1,52 @@
+# OBJETIVOS: del 30/12/2026 al 30/01/2027
+
+Los fija el dueño. Este documento manda sobre LARGOS.md, GOLPE.md y FORMULA.md en ritmo, tema y formato de los largos.
+
+| Canal | Suscriptores el 30/12 | Meta 30/01 | Visitas en largos, meta (suma del mes) |
+|---|---|---|---|
+| SIMULACRO | 76 | 150 | 1.000 |
+| CUERPO EN JAQUE | 16 | 70 | 500 |
+| BILLETE SOLO IDA | 13 | 70 | 500 |
+| GOLPE MAESTRO | 8 | 70 | 500 |
+
+Suscriptores = total del canal. Visitas en largos = las que ganan todos los largos del canal desde el 30/12.
+
+**Metas de paso (suscriptores / visitas en largos):**
+
+| Canal | 4 ene | 11 ene | 18 ene | 25 ene | 30 ene |
+|---|---|---|---|---|---|
+| SIMULACRO | 86 / 50 | 102 / 200 | 119 / 450 | 137 / 750 | 150 / 1.000 |
+| CUERPO | 22 / 20 | 34 / 80 | 47 / 200 | 60 / 370 | 70 / 500 |
+| BILLETE | 19 / 20 | 32 / 80 | 45 / 200 | 59 / 370 | 70 / 500 |
+| GOLPE | 14 / 20 | 28 / 80 | 43 / 200 | 58 / 370 | 70 / 500 |
+
+## Lo que sabemos (30/12)
+- Los suscriptores salen de los Shorts: uno por cada 350–850 visitas según el canal. Un Short al día se mantiene.
+- Los largos casi no se enseñan: el de CUERPO tuvo 9 impresiones de miniatura en 5 días. Hacer más largos no lo arregla; elegir mejor el tema y el envoltorio, sí puede.
+- Con menos de 300 suscriptores han funcionado en 3 meses (solo vemos los que salieron bien, no es garantía): los planetas en el sitio de la Luna (24.900 visitas), Voyager 1 (18.400), Tom Simpson pedaleando mientras se moría (17.100).
+
+## Ritmo: UN largo por semana y canal
+| Canal | Día (21:00 Madrid) | Orden previsto |
+|---|---|---|
+| CUERPO | lunes | 4 Scott Kelly · 11 Juliane Koepcke · 18 Tom Simpson · 25 Harrison Okene |
+| SIMULACRO | viernes | 1 estrella de neutrones · 8 planetas en el sitio de la Luna · 15 Voyager 1 · 22 agujero negro de átomo a canica · 29 la Tierra a cámara rápida |
+| BILLETE | sábado | 2 Shackleton · 9 Halifax · 16 Hindenburg · 23 y 30 según resultados |
+| GOLPE | domingo | 3 Hatton Garden · 10 Fortaleza · 17 Alves dos Reis · 24 Spaggiari |
+
+El orden real es el campo `prioridad` de las ideas aprobadas en la oficina. Una idea sin aprobar no se produce. No hay cuota de «SERIE» ni de «5 ESCENARIOS»: el formato lo decide el tema, y por defecto es una sola historia o una sola pregunta.
+
+## Antes de producir un largo
+1. Escribe 5 títulos y el boceto de la miniatura, elige, y solo entonces el guion. Reglas de empaquetado: FORMULA.md, sección 7.
+2. El título lleva delante el nombre o la imagen que la gente reconoce. El primer plano enseña lo que promete.
+3. Todo dato va verificado. En CUERPO, nada de consejos médicos; en casos con víctimas reales, respeto y sin dramatismo inventado.
+4. Deja escrito en la oficina qué Short del mismo tema puede enlazarlo.
+
+## Del Short al largo
+- Cada semana, al menos un Short del canal es del mismo tema que su largo y sale después de él.
+- Ese Short lleva el largo como «vídeo relacionado» si el canal tiene funciones avanzadas. Si no las tiene, no se fuerza: comentario o descripción no sustituyen ese enlace.
+- Pide suscribirse con una razón concreta (qué viene la semana siguiente), nunca con una frase genérica.
+
+## Revisión de cada lunes
+- Comparar con las metas de paso. Un largo que pasa de 200 visitas marca el tema del siguiente.
+- Miniatura con más de 200 impresiones y menos del 3 % de clics: se propone otra.
+- **11 de enero:** si los largos nuevos de un canal siguen por debajo de 100 impresiones, el problema no es la miniatura. Se le propone al dueño cambiar el formato de ese canal.
