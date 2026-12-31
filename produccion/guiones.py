@@ -2889,6 +2889,7 @@ PEDO = dict(   # CUERPO EN JAQUE · Short C12 · arranque: pregunta (C11 fue esc
     ],
     titles_yt="¿Qué te pasa si te aguantas un pedo? Lo probaron con 10 personas 💨 #shorts",
     text_tt="¿Qué le pasa a tu cuerpo si te aguantas un pedo? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+)
 
 # ---------- SHORT Y17 · un agujero negro desbocado pillado por un radar de tráfico ----------
 RADAR = dict(   # SIMULACRO · Short Y17 · arranque: suceso policial en marcha (Y14 accidente, Y15 pregunta, Y16 apuro doméstico) · estructura: atestado (velocidad, conductor, cuánto tarda, de dónde sale, adónde va) y caso real · desenlace: el de verdad viene en diagonal y nunca llega
