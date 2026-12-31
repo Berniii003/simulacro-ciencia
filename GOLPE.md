@@ -73,3 +73,6 @@ Perfil y banner: `marca/` (se regeneran con `produccion/marca_golpe.py`).
 
 ## G3 y G4 en estética clásica (23/12)
 Por la norma de Miquel sobre la estética de los Shorts, `g_fortaleza_clasico.py` y `g_abuelos_clasico.py` redibujan los dos episodios con el mismo guion, cortes y audio. Salen en `videos/GOLPE_G3_fortaleza_clasico.mp4` y `videos/GOLPE_G4_abuelos_clasico.mp4`; las versiones VIVO se conservan sin `_clasico`. Miquel dijo que sí el 23/12 y están programadas en YouTube: Fortaleza `yohI_G14mhs` (24 dic 17:00) y jubilados `W4nPBS30IpA` (25 dic 17:00). Los VIVO (`WnOMDkLp_XE` y `ARAhjD3yTL8`) quedan en privado, sin borrar. En `short_golpe.py`, `SALIDA` cambia el nombre del vídeo y `AUDIO` copia la mezcla de otro ya montado. Usar estos dos módulos como modelo de robos modernos.
+
+## Cambiar solo el final de un Short ya montado (31/12)
+Si cambia el orden de publicación y un Short anuncia como próximo un caso que ya salió: añade `CLAVE_V2 = _final(CLAVE, "frase nueva")` al final de `guiones.py`, crea `g_<tema>_v2.py` (ejemplo: `g_limon_v2.py`) y usa `final_nuevo.py`, que explica sus pasos arriba. El vídeo anterior al final se copia sin recomprimir y el original no se toca. G6, G7 y G9 tienen su `_v2`; no sustituyen a los aprobados hasta que Miquel lo diga.

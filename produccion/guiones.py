@@ -2852,3 +2852,12 @@ COCHE80 = dict(   # BILLETE SOLO IDA · Short B12 · arranque: pregunta · estru
     titles_yt="¿Sobrevivirías a un viaje en coche en los 80? 🚗 #shorts",
     text_tt="",
 )
+
+
+# ---------- GOLPE MAESTRO · finales nuevos (31/12/2026) ----------
+# Mismo vídeo aprobado; solo cambia la frase «sigue», que anunciaba como próximo el robo de Amberes (ya publicado). Los originales se conservan.
+def _final(g, frase):
+    return {**g, "name": g["name"] + "_v2", "lines": [(l[0], frase, *l[2:]) if l[0] == "sigue" else l for l in g["lines"]]}
+GARDNER_V2 = _final(GARDNER, "Suscríbete: el próximo golpe acaba en poema.")
+POEMA_V2 = _final(POEMA, "Suscríbete: el próximo ladrón se escapa en flotador.")
+LIMON_V2 = _final(LIMON, "Suscríbete: pronto, uno que roba diamantes con bombones.")
