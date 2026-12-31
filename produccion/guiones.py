@@ -2889,4 +2889,52 @@ PEDO = dict(   # CUERPO EN JAQUE · Short C12 · arranque: pregunta (C11 fue esc
     ],
     titles_yt="¿Qué te pasa si te aguantas un pedo? Lo probaron con 10 personas 💨 #shorts",
     text_tt="¿Qué le pasa a tu cuerpo si te aguantas un pedo? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+
+# ---------- SHORT Y17 · un agujero negro desbocado pillado por un radar de tráfico ----------
+RADAR = dict(   # SIMULACRO · Short Y17 · arranque: suceso policial en marcha (Y14 accidente, Y15 pregunta, Y16 apuro doméstico) · estructura: atestado (velocidad, conductor, cuánto tarda, de dónde sale, adónde va) y caso real · desenlace: el de verdad viene en diagonal y nunca llega
+    # Promesa: ¿qué pasa si viene hacia aquí? Pago: existe uno de verdad, viene un poco hacia aquí… y no llegará nunca.
+    # Autoexamen: gancho 5 · bucle 5 (¿llega?) · escalada 4 · nada nuevo > 8 s: no · pago 5 · enlace con el principio 5
+    # Distinto de Y6 (agujero de 7 soles que no se ve venir): aquí es de diez millones de soles y SÍ se ve venir.
+    # Cálculos propios (RBH-1: 954 km/s, 10^7 soles o más; arXiv 2512.04166): 3,43 millones de km/h; 505 km en 0,53 s; 384.400 km en 6,7 min.
+    # Anillo de Einstein del tamaño de la Luna (0,52°) a 0,30 años luz; desde ahí, cayendo de frente, unos 50 años.
+    # Simulación de 3 cuerpos (Sol, Tierra y agujero de frente): la Tierra se suelta del Sol entre 10 y 24 días antes del final. Marea: se rompe a unos 95 millones de km.
+    name="Y17_radar", speed=1.0,
+    lines=[
+        ("radar", "Salta el radar de tu calle: más de tres millones de kilómetros por hora."),
+        ("conductor", "Es un agujero negro de diez millones de soles. Y viene hacia ti."),
+        ("barcelona", "A ese ritmo, Madrid y Barcelona están a medio segundo."),
+        ("luna", "Y de la Luna a tu casa, menos de siete minutos."),
+        ("anillo", "Lo verías venir: dobla la luz de las estrellas y forma un anillo."),
+        ("crece", "Cuando sea como la Luna llena, te quedan unos cincuenta años."),
+        ("tiron", "¿Y el tirón? Ni lo notas: caéis todos a la vez, hasta el Sol."),
+        ("arranca", "Pero, unas dos semanas antes del final, le roba la Tierra al Sol."),
+        ("bocado", "Luego la hace pedazos… y se la zampa."),
+        ("real", "¿Exagero? El James Webb confirmó uno así en dos mil veinticinco."),
+        ("patada", "Quizá chocaron dos agujeros negros, y el golpe lo echó de su galaxia."),
+        ("estela", "Deja una estela de estrellas nuevas, el doble de larga que la Vía Láctea."),
+        ("diagonal", "Y sí, viene un poco hacia aquí, en diagonal."),
+        ("nunca", "Pero nunca llegará: el universo se estira más deprisa que él."),
+        ("sueltos", "¿Hay más sueltos? Nadie sabe cuántos."),
+        ("final", "Así que rompe la multa. Un momento… ¿otra vez el radar?"),
+    ],
+    titles_yt="¿Y si un AGUJERO NEGRO desbocado viniera hacia la Tierra? 🚨 #shorts",
+    desc_yt="""Un radar pilla en tu calle a un agujero negro de diez millones de soles. Y viene hacia ti. Lo mejor: hay uno de verdad.
+Más simulaciones en el canal.
+
+Nuestras cuentas, con la velocidad medida de RBH-1 (unos 954 km/s) y una masa de 10 millones de soles:
+· 954 km/s son unos 3,4 millones de km/h: Madrid-Barcelona (505 km) en medio segundo y de la Luna a la Tierra en 6,7 minutos.
+· Doblaría la luz de las estrellas en un anillo (anillo de Einstein). Se vería tan ancho como la Luna llena desde unos 0,3 años luz; cayendo de frente desde ahí, tardaría unos 50 años.
+· Hemos simulado el Sol, la Tierra y el agujero acercándose de frente: la Tierra se suelta del Sol entre 10 y 24 días antes del final. Sus mareas la romperían a unos 95 millones de km.
+¿Viene de verdad hacia aquí? Se mueve en diagonal, unos 30 grados hacia nosotros, pero está a miles de millones de años luz y la expansión del universo lo aleja más deprisa de lo que él avanza.
+Lo que no se sabe: el agujero negro no se ha visto directamente, solo la onda de choque que empuja. Otros equipos propusieron que la estela era una galaxia vista de canto; los datos del James Webb no encajan bien con eso. Y nadie sabe cuántos más hay sueltos.
+
+Fuentes:
+van Dokkum y otros (James Webb, RBH-1): https://arxiv.org/abs/2512.04166
+NASA (el hallazgo del Hubble): https://svs.gsfc.nasa.gov/14331/
+Space.com: https://www.space.com/astronomy/black-holes/james-webb-space-telescope-confirms-1st-runaway-supermassive-black-hole-rocketing-through-cosmic-owl-galaxies-at-2-2-million-mph-it-boggles-the-mind
+Universe Today (el golpe que lo echó): https://www.universetoday.com/articles/physicists-determine-cause-of-runaway-supermassive-black-hole
+
+#shorts #agujeronegro #espacio #jameswebb #ciencia""",
+    text_tt="¿Y si un agujero negro desbocado viniera hacia la Tierra? 🚨🕳️ Hay uno de verdad… y viene un poco hacia aquí. #ciencia #espacio #agujeronegro #jameswebb #parati",
+    tags=["agujero negro", "agujero negro fugitivo", "agujero negro supermasivo", "james webb", "rbh-1", "y si", "que pasaria si", "tierra", "espacio", "astronomia", "ciencia", "simulacro"],
 )

@@ -1,0 +1,101 @@
+{
+ "duration": 63.56934240362812,
+ "cues": [
+  {
+   "scene": "radar",
+   "text": "Salta el radar de tu calle: más de tres millones de kilómetros por hora.",
+   "start": 0.212,
+   "end": 3.829
+  },
+  {
+   "scene": "conductor",
+   "text": "Es un agujero negro de diez millones de soles. Y viene hacia ti.",
+   "start": 4.232,
+   "end": 7.779
+  },
+  {
+   "scene": "barcelona",
+   "text": "A ese ritmo, Madrid y Barcelona están a medio segundo.",
+   "start": 8.12,
+   "end": 11.04
+  },
+  {
+   "scene": "luna",
+   "text": "Y de la Luna a tu casa, menos de siete minutos.",
+   "start": 11.558,
+   "end": 14.234
+  },
+  {
+   "scene": "anillo",
+   "text": "Lo verías venir: dobla la luz de las estrellas y forma un anillo.",
+   "start": 15.044,
+   "end": 19.03
+  },
+  {
+   "scene": "crece",
+   "text": "Cuando sea como la Luna llena, te quedan unos cincuenta años.",
+   "start": 19.845,
+   "end": 23.114
+  },
+  {
+   "scene": "tiron",
+   "text": "¿Y el tirón? Ni lo notas: caéis todos a la vez, hasta el Sol.",
+   "start": 23.804,
+   "end": 28.033
+  },
+  {
+   "scene": "arranca",
+   "text": "Pero, unas dos semanas antes del final, le roba la Tierra al Sol.",
+   "start": 28.678,
+   "end": 32.622
+  },
+  {
+   "scene": "bocado",
+   "text": "Luego la hace pedazos… y se la zampa.",
+   "start": 33.237,
+   "end": 35.42
+  },
+  {
+   "scene": "real",
+   "text": "¿Exagero? El James Webb confirmó uno así en dos mil veinticinco.",
+   "start": 35.973,
+   "end": 40.083
+  },
+  {
+   "scene": "patada",
+   "text": "Quizá chocaron dos agujeros negros, y el golpe lo echó de su galaxia.",
+   "start": 40.524,
+   "end": 44.654
+  },
+  {
+   "scene": "estela",
+   "text": "Deja una estela de estrellas nuevas, el doble de larga que la Vía Láctea.",
+   "start": 45.038,
+   "end": 49.263
+  },
+  {
+   "scene": "diagonal",
+   "text": "Y sí, viene un poco hacia aquí, en diagonal.",
+   "start": 49.716,
+   "end": 52.622
+  },
+  {
+   "scene": "nunca",
+   "text": "Pero nunca llegará: el universo se estira más deprisa que él.",
+   "start": 53.015,
+   "end": 56.11
+  },
+  {
+   "scene": "sueltos",
+   "text": "¿Hay más sueltos? Nadie sabe cuántos.",
+   "start": 56.388,
+   "end": 58.648
+  },
+  {
+   "scene": "final",
+   "text": "Así que rompe la multa. Un momento… ¿otra vez el radar?",
+   "start": 58.945,
+   "end": 62.541
+  }
+ ]
+}

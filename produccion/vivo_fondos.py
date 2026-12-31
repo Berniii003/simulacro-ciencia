@@ -1377,3 +1377,40 @@ def sala_gas(cr, y=None, pared=(140, 96, 226)):
     for i, c in enumerate(((120, 220, 90), (255, 200, 40), (90, 200, 255), (255, 110, 150))): x = W * .04 + (56 + 102 * i) * u; caja(cr, x - 38 * u, y - 680 * u, 76 * u, 120 * u, 14); vol(cr, cla(c, .5), 7); caja(cr, x - 38 * u, y - 630 * u, 76 * u, 70 * u, 12); plano(cr, c, 0, .85); caja(cr, x - 42 * u, y - 700 * u, 84 * u, 28 * u, 8); vol(cr, (90, 70, 130), 6)
     for i, c in enumerate(((240, 70, 80), (60, 190, 180), (255, 180, 40))): x = W * (.06 + .1 * i); caja(cr, x - 44 * u, y - 280 * u, 88 * u, 300 * u, 40); vol(cr, c, 9); caja(cr, x - 14 * u, y - 326 * u, 28 * u, 50 * u, 6); vol(cr, METAL, 6); caja(cr, x - 44 * u, y - 150 * u, 88 * u, 40 * u, 2); plano(cr, BLANCO, 5)
     cr.rectangle(-W, y - 26 * u, 3 * W, 28 * u); vol(cr, BLANCO, 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, BLANCO, 9, som=0, brillo=False); damas(cr, y, (250, 244, 255), (255, 176, 120))
+
+# ---------- SIMULACRO: Short Y17 (el radar) ----------
+def calle_sim(cr, y=None, momento="dia", semilla=101):
+    """SIMULACRO: tu calle: casas adosadas de colores a los dos lados, en fuga, árboles, farolas y la calzada que viene hacia ti. momento: dia, noche."""
+    y = y or 1010; n = momento == "noche"; grad(cr, 0, y, *(((26, 14, 96), (92, 40, 170), (240, 100, 160)) if n else ((40, 130, 250), (120, 210, 255), (255, 236, 200))))
+    g = np.random.default_rng(semilla)
+    if n: [(elipse(cr, g.random() * W, g.random() * y * .8, 3, 3), plano(cr, BLANCO)) for _ in range(90)]
+    else: [nube(cr, W * a, y * b, e) for a, b, e in ((.25, .3, 1.0), (.72, .22, 1.2), (.5, .5, .7))]
+    suave(cr, [(-W, y + 60), (-100, y - 60), (250, y - 120), (560, y - 70), (860, y - 130), (1200, y - 50), (2 * W, y + 60)]); vol(cr, (90, 80, 190) if n else (90, 200, 130), 9)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (110, 90, 170) if n else (150, 214, 110), 9, som=0, brillo=False)
+    C = ((255, 120, 90), (255, 200, 70), (90, 200, 220), (240, 130, 200), (140, 120, 240))
+    for sg in (-1, 1):
+        for i in range(4):                                         # de lejos a cerca
+            f = (.24, .42, .7, 1.12)[i]; x = W / 2 + sg * (110 + 560 * f); b = y + 300 * f; w, h = 300 * f, 620 * f; c = C[(i + (2 if sg > 0 else 0)) % 5]; c = osc(c, .3) if n else c
+            caja(cr, x - w / 2, b - h, w, h, 8); vol(cr, c, 10); poli(cr, [(x - w * .6, b - h + 6), (x, b - h - w * .5), (x + w * .6, b - h + 6)]); vol(cr, osc((220, 60, 80), .25 if n else 0), 10)
+            [(caja(cr, x + q * w - w * .13, b - h * r, w * .26, h * .2, 6), vol(cr, (255, 226, 120) if n else (190, 236, 255), 7)) for q in (-.24, .24) for r in (.86, .56)]
+            caja(cr, x - w * .14, b - h * .28, w * .28, h * .28, 6); vol(cr, (110, 60, 50), 7)
+    poli(cr, [(W / 2 - 60, y), (W / 2 + 60, y), (W * 1.35, 2 * H), (-W * .35, 2 * H)]); vol(cr, (84, 76, 130) if n else (120, 116, 160), 12, som=0, brillo=False)
+    for sg in (-1, 1): linea(cr, [(W / 2 + sg * 60, y), (W / 2 + sg * W * .85, 2 * H)], 26, BLANCO)
+    for i in range(6): a, b = (i / 6) ** 1.8, ((i + .5) / 6) ** 1.8; p = lambda u, s: (W / 2 + s * (5 + 34 * u), y + u * H * .8); poli(cr, [p(a, -1), p(a, 1), p(b, 1), p(b, -1)]); plano(cr, (255, 226, 100))
+def azotea(cr, y=1290):
+    """SIMULACRO: tu azotea de noche: la ciudad violeta detrás, murete, antena, macetas y baldosas."""
+    noche_ciudad(cr, 1180); caja(cr, -200, y - 170, 1500, 190, 10); vol(cr, (240, 120, 120), 11); caja(cr, -200, y - 200, 1500, 44, 10); vol(cr, (255, 200, 170), 9)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (190, 110, 170), 10, som=0, brillo=False); [linea(cr, [(540 + i * 150, y + 4), (540 + i * 380, H * 1.15)], 6, (120, 60, 130)) for i in range(-8, 9)]; [linea(cr, [(-300, y + q), (1400, y + q)], 6, (120, 60, 130)) for q in (70, 170, 310, 500)]
+    for x, c in ((90, (255, 90, 120)), (985, AMARILLO)):
+        [(elipse(cr, x + 40 * math.cos(a), y - 270 + 40 * math.sin(a), 30, 30), vol(cr, (50, 180, 90), 6)) for a in (.3, 1.7, 3.0, 4.3, 5.4)]; [(elipse(cr, x + q, y - 290 + abs(q), 15, 15), vol(cr, c, 5)) for q in (-34, 4, 36)]; poli(cr, [(x - 52, y - 240), (x + 52, y - 240), (x + 38, y - 150), (x - 38, y - 150)]); vol(cr, (220, 100, 50), 8)
+def dos_ciudades(cr, y=1230):
+    """SIMULACRO: Madrid (puerta de tres arcos) a la izquierda y Barcelona (torres de panal y grúa) a la derecha, con campos en medio."""
+    grad(cr, 0, y, (30, 110, 240), (110, 200, 255), (255, 226, 170)); [nube(cr, a, b, e) for a, b, e in ((220, 520, 1.0), (840, 600, .8), (560, 440, .6))]
+    for q, c, a in ((-190, (120, 150, 230), 90), (-90, (90, 190, 130), 60)): suave(cr, [(-W, 2 * H)] + [(-200 + 190 * i, y + q - a * (i % 2)) for i in range(9)] + [(2 * W, 2 * H)]); vol(cr, c, 9, d=.03)
+    cr.rectangle(-W, y - 30, 3 * W, 2 * H); vol(cr, (250, 200, 90), 9, som=0, brillo=False); [linea(cr, [(540 + i * 90, y - 24), (540 + i * 330, H * 1.1)], 9, (220, 150, 50)) for i in range(-9, 10)]
+    X = 190; caja(cr, X - 190, y - 250, 380, 260, 8); vol(cr, (236, 214, 200), 11); caja(cr, X - 80, y - 340, 160, 110, 8); vol(cr, (236, 214, 200), 9); caja(cr, X - 206, y - 270, 412, 34, 6); vol(cr, BLANCO, 8)
+    for q, w, h in ((-126, 64, 150), (0, 84, 190), (126, 64, 150)): cr.new_path(); cr.move_to(X + q - w / 2, y + 8); cr.line_to(X + q - w / 2, y - h + w / 2); cr.arc(X + q, y - h + w / 2, w / 2, TAU / 2, TAU); cr.line_to(X + q + w / 2, y + 8); cr.close_path(); vol(cr, (110, 80, 150), 8, som=0)
+    X = 880
+    for q, h in ((-120, 380), (120, 400), (-44, 520), (44, 500)):
+        cr.move_to(X + q - 44, y + 8); cr.curve_to(X + q - 46, y - h * .6, X + q - 22, y - h * .9, X + q, y - h); cr.curve_to(X + q + 22, y - h * .9, X + q + 46, y - h * .6, X + q + 44, y + 8); cr.close_path(); vol(cr, (236, 170, 110), 9)
+        [(caja(cr, X + q - 14, y - h * r, 28, 34, 10), plano(cr, (130, 70, 70), 4)) for r in (.72, .56, .4, .24)]; elipse(cr, X + q, y - h - 12, 16, 16); vol(cr, (255, 90, 90), 5)
