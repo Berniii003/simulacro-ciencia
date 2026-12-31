@@ -1414,3 +1414,59 @@ def dos_ciudades(cr, y=1230):
     for q, h in ((-120, 380), (120, 400), (-44, 520), (44, 500)):
         cr.move_to(X + q - 44, y + 8); cr.curve_to(X + q - 46, y - h * .6, X + q - 22, y - h * .9, X + q, y - h); cr.curve_to(X + q + 22, y - h * .9, X + q + 46, y - h * .6, X + q + 44, y + 8); cr.close_path(); vol(cr, (236, 170, 110), 9)
         [(caja(cr, X + q - 14, y - h * r, 28, 34, 10), plano(cr, (130, 70, 70), 4)) for r in (.72, .56, .4, .24)]; elipse(cr, X + q, y - h - 12, 16, 16); vol(cr, (255, 90, 90), 5)
+
+# ---------- BILLETE SOLO IDA: Short B13 (casa vikinga) ----------
+def casa_vikinga(cr, y=None, noche=True):
+    """Dentro de una casa larga: tejado a dos aguas con vigas y agujero para el humo, postes tallados, escudos, bancos con pieles y suelo de tierra. El fuego se dibuja en la escena."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(131); c = (150, 86, 60); grad(cr, 0, y, (70, 34, 60), (150, 74, 60), (230, 130, 70))
+    for i in range(int(W / (86 * u)) + 3): x = (i - 1) * 86 * u; caja(cr, x, y - 640 * u, 82 * u, 660 * u, 6); vol(cr, mez(c, ((190, 110, 70), (120, 66, 56), (170, 100, 60))[int(g.random() * 3)], .6), 6, d=.06, som=.3); linea(cr, [(x + 30 * u, y - 600 * u), (x + (36 + 10 * g.random()) * u, y - 330 * u), (x + 30 * u, y - 40 * u)], 5 * u, osc(c, .4), .6, True)
+    for sg in (-1, 1):                                                    # tejado de paja por dentro
+        poli(cr, [(W / 2, y - 1330 * u), (W / 2 + sg * W * .75, y - 540 * u), (W / 2 + sg * W * .75, -400), (W / 2, -400)]); vol(cr, (204, 146, 66), 11, d=.03)
+        for k in range(1, 7): f = k / 7; linea(cr, [(W / 2 + sg * W * .75 * f, y - (1330 - 790 * f) * u), (W / 2 + sg * W * .75 * f, -400)], 7 * u, (160, 100, 44), .7)
+        linea(cr, [(W / 2, y - 1322 * u), (W / 2 + sg * W * .75, y - 532 * u)], 48 * u); linea(cr, [(W / 2, y - 1322 * u), (W / 2 + sg * W * .75, y - 532 * u)], 28 * u, (120, 66, 44))
+    cr.save(); cr.translate(W / 2, y - 1090 * u); caja(cr, -120 * u, -150 * u, 240 * u, 190 * u, 16); vol(cr, (110, 60, 44), 12); caja(cr, -96 * u, -128 * u, 192 * u, 146 * u, 8); plano(cr, (34, 30, 120) if noche else (130, 206, 250), 8); [(elipse(cr, a * u, b * u, 5 * u, 5 * u), plano(cr, BLANCO)) for a, b in ((-60, -90), (-10, -40), (50, -100), (66, -30))] if noche else None; cr.restore()
+    cr.rectangle(-W, y - 700 * u, 3 * W, 46 * u); vol(cr, (120, 66, 44), 10, som=.2)
+    for i, x in enumerate((.12, .88)):
+        with en(cr, W * x, y - 440 * u, u): cc = ((230, 60, 60), (50, 150, 200))[i]; elipse(cr, 0, 0, 104, 104); vol(cr, cc, 11); cr.save(); elipse(cr, 0, 0, 98, 98); cr.clip(); [(cr.move_to(0, 0), cr.arc(0, 0, 100, a, a + TAU / 8), cr.close_path(), plano(cr, (255, 226, 150), 5)) for a in [TAU * k / 4 for k in range(4)]]; cr.restore(); elipse(cr, 0, 0, 30, 30); vol(cr, METAL, 8)
+    for x in (.27, .73):                                                  # postes tallados
+        caja(cr, W * x - 34 * u, y - 720 * u, 68 * u, 740 * u, 10); vol(cr, (176, 100, 56), 10); [linea(cr, [(W * x - 20 * u, y - (640 - 100 * k) * u), (W * x + 20 * u, y - (600 - 100 * k) * u), (W * x - 20 * u, y - (560 - 100 * k) * u)], 8 * u, (110, 56, 40), .9, True) for k in range(6)]
+    for sg in (0, 1):                                                     # bancos con pieles
+        x = -60 * u if not sg else W - 280 * u; caja(cr, x, y - 130 * u, 340 * u, 150 * u, 8); vol(cr, (140, 78, 50), 10); suave(cr, [(x - 10 * u, y - 170 * u), (x + 120 * u, y - 190 * u), (x + 350 * u, y - 168 * u), (x + 340 * u, y - 70 * u), (x + 270 * u, y - 96 * u), (x + 200 * u, y - 60 * u), (x + 120 * u, y - 98 * u), (x + 40 * u, y - 62 * u)]); vol(cr, ((236, 220, 200), (150, 110, 96))[sg], 9)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (166, 104, 76), 9, som=0, brillo=False)
+    for i in range(34): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 26 + f * (H - y), (30 + 60 * f) * u, (8 + 12 * f) * u); plano(cr, (136, 80, 66), 0, .6)
+def casa_larga(cr, x, y, e=1.0, nieve_=True, cara=None, t=0.0):
+    """Casa larga vikinga por fuera: tejado de paja curvo como un barco, puerta en el centro. cara = la casa es un personaje."""
+    with en(cr, x, y, e):
+        sombra(cr, 0, 8, 520); caja(cr, -430, -190, 860, 200, 10); vol(cr, (170, 98, 60), 11); [linea(cr, [(q, -180), (q, 0)], 7, (110, 60, 46)) for q in range(-380, 400, 70)]
+        cr.move_to(-500, -160); cr.curve_to(-440, -330, -360, -400, -300, -410); cr.curve_to(-100, -470, 100, -470, 300, -410); cr.curve_to(360, -400, 440, -330, 500, -160); cr.curve_to(200, -200, -200, -200, -500, -160); cr.close_path(); vol(cr, (226, 170, 80), 13, d=.05)
+        for q in range(-400, 440, 80): linea(cr, [(q * .74, -418 + abs(q) * .06), (q * 1.06, -196)], 7, (184, 124, 50), .8)
+        if nieve_: suave(cr, [(-400, -330), (-300, -430), (-90, -476), (90, -476), (300, -430), (400, -330), (300, -350), (210, -310), (110, -366), (0, -320), (-110, -370), (-220, -312), (-310, -352)]); vol(cr, (246, 250, 255), 10)
+        caja(cr, -66, -176, 132, 186, 14); vol(cr, (90, 44, 50) if not cara else BOCA, 11)
+        for sg in (-1, 1): linea(cr, [(sg * 300, -404), (sg * 360, -500), (sg * 330, -548)], 26, curva=True); linea(cr, [(sg * 300, -404), (sg * 360, -500), (sg * 330, -548)], 13, (190, 112, 60), curva=True)
+        if cara: ojos(cr, 0, -270, 62, cara, (0, .5), t, (226, 170, 80), 1.5); [(poli(cr, [(q, -172), (q + 34, -172), (q + 17, -134)]), vol(cr, BLANCO, 6)) for q in (-56, -17, 22)]
+def fiordo(cr, y=None, momento="noche", semilla=132, montes=True):
+    """Orilla de un fiordo: montañas con nieve, agua, abetos y suelo nevado. momento: noche (aurora) o dia. montes=False: costa llana (Dinamarca)."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); n = momento == "noche"; q = lambda c: mez(c, (50, 40, 150), .45) if n else c
+    grad(cr, 0, y, *(((16, 14, 84), (50, 50, 170), (120, 120, 230)) if n else ((40, 140, 240), (130, 210, 255), (240, 250, 255))))
+    if n:
+        for k in range(3): suave(cr, [(-W * .1, y * (.22 + .1 * k)), (W * .3, y * (.06 + .1 * k)), (W * .7, y * (.26 + .08 * k)), (W * 1.1, y * (.1 + .1 * k)), (W * 1.1, y * (.18 + .1 * k)), (W * .7, y * (.36 + .08 * k)), (W * .3, y * (.14 + .1 * k)), (-W * .1, y * (.32 + .1 * k))]); plano(cr, ((80, 255, 190), (60, 220, 255), (190, 120, 255))[k], 0, .26)
+        for i in range(90): r = 1.5 + 3 * g.random() ** 3; elipse(cr, g.random() * W, g.random() * y * .7, r, r); plano(cr, BLANCO, 0, .8)
+    else: halo(cr, W * .8, y * .2, 380 * u, (255, 246, 190), 1); elipse(cr, W * .8, y * .2, 78 * u, 78 * u); plano(cr, (255, 246, 200)); [nube(cr, W * a, y * b, e * u) for a, b, e in ((.2, .16, 1.2), (.6, .3, .9))]
+    for x, h, c in ((.02, 560, (96, 120, 200)), (.42, 430, (120, 140, 214)), (.95, 640, (86, 106, 190))) if montes else ():
+        a, b = W * x, y - 90 * u - h * u; poli(cr, [(a - 370 * u, y), (a, b), (a + 370 * u, y)]); vol(cr, q(c), 10, d=.05); poli(cr, [(a - 128 * u, b + 226 * u), (a, b), (a + 128 * u, b + 226 * u), (a + 56 * u, b + 170 * u), (a, b + 240 * u), (a - 56 * u, b + 176 * u)]); vol(cr, q((250, 252, 255)), 8)
+    cr.rectangle(-W, y - 120 * u, 3 * W, 200 * u); vol(cr, q((40, 130, 210)), 9, som=0); [linea(cr, [(g.random() * W, y - (100 - 9 * i) * u), (g.random() * W, y - (100 - 9 * i) * u)], 5 * u, BLANCO, .25) for i in range(8)]
+    for i in range(9): pino(cr, (20 + i * 138) * u + 20 * (i % 2), y + 6, (.62 + .2 * (i % 3) / 2) * u, q((40, 130, 110)))
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, q((240, 246, 255)) if n else (240, 246, 255), 9, som=0, brillo=False)
+    for i in range(18): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 30 + f * (H - y), (60 + 120 * f) * u, (12 + 20 * f) * u); plano(cr, q((200, 216, 250)), 0, .6)
+def humito(cr, x, y, e=1.0, expr="picaro", t=0.0, mira=(0, 0), c=(150, 134, 176)):
+    """Nube de humo con cara: el malo de la casa."""
+    with en(cr, x, y, e):
+        P = ((-150, 20, 78), (-84, -50, 92), (10, -84, 108), (104, -44, 92), (160, 24, 74), (80, 56, 84), (-10, 62, 92), (-90, 54, 80)); b = lambda i: 7 * math.sin(t * 3 + i * 1.9)
+        [(elipse(cr, a, q + b(i), r + 10, r * .94 + 10), plano(cr, INK)) for i, (a, q, r) in enumerate(P)]; [(elipse(cr, a, q + b(i), r, r * .94), plano(cr, osc(c, .25))) for i, (a, q, r) in enumerate(P)]; [(elipse(cr, a - 8, q - 12 + b(i), r * .88, r * .8), plano(cr, c)) for i, (a, q, r) in enumerate(P)]; [(elipse(cr, a - 24, q - 36 + b(i), r * .34, r * .24), plano(cr, cla(c, .5))) for i, (a, q, r) in enumerate(P[1:4])]
+        if expr: ojos(cr, 0, -26, 36, expr, mira, t, c); boca(cr, 0, 48, 38, expr, t)
+def hogar(cr, x, y, e=1.0, t=0.0, cara=None, llama=1.0, mira=(0, 0)):
+    """Fuego en el suelo rodeado de piedras, con troncos."""
+    with en(cr, x, y, e):
+        halo(cr, 0, -90, 420, (255, 170, 60), .5 * llama); elipse(cr, 0, 6, 220, 46); vol(cr, (70, 40, 60), 9); [(tubo(cr, [(-130 * sg, 6), (110 * sg, -34)], 40, (130, 74, 44)), elipse(cr, 110 * sg, -34, 17, 20), vol(cr, (236, 180, 110), 6)) for sg in (-1, 1)]
+        if llama > .03: fuego(cr, 0, -6, 270 * (.5 + .5 * llama), 330 * llama, t, 0, cara, mira)
+        [(elipse(cr, 216 * math.cos(a), 20 + 44 * math.sin(a), 44, 30), vol(cr, (166, 156, 180), 8)) for a in [TAU * i / 14 for i in range(0, 8)]]

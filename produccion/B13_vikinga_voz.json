@@ -1,0 +1,101 @@
+{
+ "duration": 64.0555328798186,
+ "cues": [
+  {
+   "scene": "fuego",
+   "text": "Hay un fuego encendido en tu salón. Y tu casa no tiene chimenea.",
+   "start": 0.181,
+   "end": 3.646
+  },
+  {
+   "scene": "casa",
+   "text": "Es una casa vikinga, hacia el año ochocientos setenta.",
+   "start": 4.115,
+   "end": 7.316
+  },
+  {
+   "scene": "ventanas",
+   "text": "Tampoco hay ventanas. Solo un agujero en el techo.",
+   "start": 7.766,
+   "end": 10.345
+  },
+  {
+   "scene": "vaca",
+   "text": "Y si vives en una granja, la vaca duerme en la otra punta.",
+   "start": 10.62,
+   "end": 13.749
+  },
+  {
+   "scene": "prueba",
+   "text": "¿Se puede vivir ahí en invierno? En Dinamarca lo probaron: copiaron dos casas y metieron gente trece semanas.",
+   "start": 14.171,
+   "end": 20.811
+  },
+  {
+   "scene": "lena",
+   "text": "Quemaban cincuenta kilos de leña al día.",
+   "start": 21.287,
+   "end": 22.942
+  },
+  {
+   "scene": "grados",
+   "text": "Y dentro había unos dieciséis grados. El frío se aguanta.",
+   "start": 23.183,
+   "end": 26.088
+  },
+  {
+   "scene": "sensor",
+   "text": "Pero llevaban sensores encima. Y el peligro era otro: el humo.",
+   "start": 26.499,
+   "end": 29.916
+  },
+  {
+   "scene": "limite",
+   "text": "Respiraban unas veintisiete veces lo que hoy se recomienda como máximo.",
+   "start": 30.52,
+   "end": 33.758
+  },
+  {
+   "scene": "cigarros",
+   "text": "Lo pasamos a cigarros, a lo bruto: diecinueve al día. Casi un paquete.",
+   "start": 34.269,
+   "end": 38.144
+  },
+  {
+   "scene": "bebe",
+   "text": "Y en esa casa fuman todos. También el bebé.",
+   "start": 38.534,
+   "end": 41.215
+  },
+  {
+   "scene": "agachado",
+   "text": "¿El truco? Vivir agachado. El humo se queda arriba.",
+   "start": 41.801,
+   "end": 44.72
+  },
+  {
+   "scene": "viento",
+   "text": "¿Y abrir más el agujero? Si el viento sopla mal, el humo vuelve a entrar.",
+   "start": 44.92,
+   "end": 48.589
+  },
+  {
+   "scene": "novatos",
+   "text": "Ojo: aquellos voluntarios eran novatos con el fuego. Un vikingo quizá lo hacía mejor.",
+   "start": 49.033,
+   "end": 54.003
+  },
+  {
+   "scene": "salida",
+   "text": "Así que el invierno, seguramente, lo pasas. Lo que te va enfermando es tu propia casa.",
+   "start": 54.62,
+   "end": 58.894
+  },
+  {
+   "scene": "bucle",
+   "text": "Pues apaga el fuego, ¿no? Asómate fuera… y vuelve a encenderlo.",
+   "start": 59.309,
+   "end": 63.091
+  }
+ ]
+}

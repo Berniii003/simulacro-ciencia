@@ -2854,6 +2854,31 @@ COCHE80 = dict(   # BILLETE SOLO IDA · Short B12 · arranque: pregunta · estru
 )
 
 
+VIKINGA = dict(   # BILLETE SOLO IDA · Short B13 · arranque: escena en marcha (B11 y B12, pregunta) · estructura: experimento real con gente viviendo dentro → la cuenta en cigarros → por qué no se puede arreglar · desenlace: pasas el invierno, pero la casa te va pasando factura
+    name="B13_vikinga", canal="billete", speed=0.97,
+    lines=[
+        ("fuego", "Hay un fuego encendido en tu salón. Y tu casa no tiene chimenea."),
+        ("casa", "Es una casa vikinga, hacia el año ochocientos setenta."),
+        ("ventanas", "Tampoco hay ventanas. Solo un agujero en el techo."),
+        ("vaca", "Y si vives en una granja, la vaca duerme en la otra punta."),
+        ("prueba", "¿Se puede vivir ahí en invierno? En Dinamarca lo probaron: copiaron dos casas y metieron gente trece semanas."),
+        ("lena", "Quemaban cincuenta kilos de leña al día."),
+        ("grados", "Y dentro había unos dieciséis grados. El frío se aguanta."),
+        ("sensor", "Pero llevaban sensores encima. Y el peligro era otro: el humo."),
+        ("limite", "Respiraban unas veintisiete veces lo que hoy se recomienda como máximo."),
+        ("cigarros", "Lo pasamos a cigarros, a lo bruto: diecinueve al día. Casi un paquete."),
+        ("bebe", "Y en esa casa fuman todos. También el bebé."),
+        ("agachado", "¿El truco? Vivir agachado. El humo se queda arriba."),
+        ("viento", "¿Y abrir más el agujero? Si el viento sopla mal, el humo vuelve a entrar."),
+        ("novatos", "Ojo: aquellos voluntarios eran novatos con el fuego. Un vikingo quizá lo hacía mejor."),
+        ("salida", "Así que el invierno, seguramente, lo pasas. Lo que te va enfermando es tu propia casa."),
+        ("bucle", "Pues apaga el fuego, ¿no? Asómate fuera… y vuelve a encenderlo."),
+    ],
+    titles_yt="¿Sobrevivirías al invierno en una casa vikinga? 🔥 #shorts",
+    text_tt="",
+)
+
+
 # ---------- GOLPE MAESTRO · finales nuevos (31/12/2026) ----------
 # Mismo vídeo aprobado; solo cambia la frase «sigue», que anunciaba como próximo el robo de Amberes (ya publicado). Los originales se conservan.
 def _final(g, frase):
