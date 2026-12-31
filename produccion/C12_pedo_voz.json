@@ -1,0 +1,101 @@
+{
+ "duration": 61.95333333333333,
+ "cues": [
+  {
+   "scene": "mesa",
+   "text": "Si te aguantas un pedo, ¿qué le pasa a tu cuerpo?",
+   "start": 0.17,
+   "end": 2.625
+  },
+  {
+   "scene": "apretar",
+   "text": "Comida con tus suegros, silencio total… y tú, apretando.",
+   "start": 3.042,
+   "end": 6.739
+  },
+  {
+   "scene": "roma",
+   "text": "En la antigua Roma, un hombre se puso en peligro por hacer eso mismo en la mesa.",
+   "start": 7.149,
+   "end": 10.991
+  },
+  {
+   "scene": "claudio",
+   "text": "Cuentan que el emperador Claudio hasta pensó en permitirlos por ley.",
+   "start": 11.31,
+   "end": 14.914
+  },
+  {
+   "scene": "ciencia",
+   "text": "¿Tan grave es? Unos científicos lo probaron.",
+   "start": 15.462,
+   "end": 18.093
+  },
+  {
+   "scene": "diez",
+   "text": "Les metieron gas en el intestino a diez voluntarios. Y prohibido soltarlo.",
+   "start": 18.224,
+   "end": 22.43
+  },
+  {
+   "scene": "lata",
+   "text": "A las dos horas guardaban, de media, más de una lata de refresco.",
+   "start": 22.79,
+   "end": 26.122
+  },
+  {
+   "scene": "barriga",
+   "text": "La barriga, seis milímetros más ancha. Y ellos, incómodos.",
+   "start": 26.547,
+   "end": 30.702
+  },
+  {
+   "scene": "freno",
+   "text": "Pero a seis personas les frenaron el intestino con un fármaco.",
+   "start": 30.867,
+   "end": 34.183
+  },
+  {
+   "scene": "nada",
+   "text": "También se les quedó el gas dentro. Y casi ni lo notaron.",
+   "start": 34.582,
+   "end": 37.412
+  },
+  {
+   "scene": "puerta",
+   "text": "O sea: lo que más molesta no es el gas. Es empujar contra una puerta cerrada.",
+   "start": 37.625,
+   "end": 41.607
+  },
+  {
+   "scene": "boca",
+   "text": "¿Y es verdad que sale por la boca? Un poco, sí.",
+   "start": 42.065,
+   "end": 44.562
+  },
+  {
+   "scene": "sangre",
+   "text": "Parte pasa a la sangre y la echas al respirar, aprietes o no.",
+   "start": 44.915,
+   "end": 48.526
+  },
+  {
+   "scene": "olor",
+   "text": "Tranquilo: el hidrógeno y el metano no huelen.",
+   "start": 48.988,
+   "end": 51.829
+  },
+  {
+   "scene": "dormido",
+   "text": "¿Y el resto? Sale luego. Hasta dormido sigues soltando gas.",
+   "start": 52.338,
+   "end": 56.102
+  },
+  {
+   "scene": "final",
+   "text": "Así que vas al baño, vuelves como nuevo… y tu suegra te sirve más alubias.",
+   "start": 56.467,
+   "end": 60.95
+  }
+ ]
+}

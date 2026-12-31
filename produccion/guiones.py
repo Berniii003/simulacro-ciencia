@@ -2861,3 +2861,32 @@ def _final(g, frase):
 GARDNER_V2 = _final(GARDNER, "Suscríbete: el próximo golpe acaba en poema.")
 POEMA_V2 = _final(POEMA, "Suscríbete: el próximo ladrón se escapa en flotador.")
 LIMON_V2 = _final(LIMON, "Suscríbete: pronto, uno que roba diamantes con bombones.")
+
+PEDO = dict(   # CUERPO EN JAQUE · Short C12 · arranque: pregunta (C11 fue escena en marcha) · estructura: rumor romano → experimento de verdad → giro (no es el gas, es la puerta) · desenlace: sales aliviado y te sirven más alubias
+    # Promesa: qué pasa si te lo aguantas. Pago: lo que molesta no es el gas, es empujar contra una puerta cerrada (dos grupos con el gas atrapado y solo uno a disgusto).
+    # Ángulo: «sale por la boca» ya lo cuentan más de 20 Shorts del último mes; aquí mandan Claudio y el experimento de 2001 en que se lo aguantaron de verdad.
+    # Autoexamen: gancho 4 · bucle 4 (¿es peligroso?) · escalada 4 · nada nuevo > 8 s: no · pago 5 · enlace con el principio 5
+    name="C12_pedo",
+    speed=1.0,
+    hook="¿QUÉ LE PASA A TU CUERPO SI TE AGUANTAS UN PEDO?",
+    lines=[
+        ("mesa", "Si te aguantas un pedo, ¿qué le pasa a tu cuerpo?"),
+        ("apretar", "Comida con tus suegros, silencio total… y tú, apretando."),
+        ("roma", "En la antigua Roma, un hombre se puso en peligro por hacer eso mismo en la mesa."),
+        ("claudio", "Cuentan que el emperador Claudio hasta pensó en permitirlos por ley."),
+        ("ciencia", "¿Tan grave es? Unos científicos lo probaron."),
+        ("diez", "Les metieron gas en el intestino a diez voluntarios. Y prohibido soltarlo."),
+        ("lata", "A las dos horas guardaban, de media, más de una lata de refresco."),
+        ("barriga", "La barriga, seis milímetros más ancha. Y ellos, incómodos."),
+        ("freno", "Pero a seis personas les frenaron el intestino con un fármaco."),
+        ("nada", "También se les quedó el gas dentro. Y casi ni lo notaron."),
+        ("puerta", "O sea: lo que más molesta no es el gas. Es empujar contra una puerta cerrada."),
+        ("boca", "¿Y es verdad que sale por la boca? Un poco, sí."),
+        ("sangre", "Parte pasa a la sangre y la echas al respirar, aprietes o no."),
+        ("olor", "Tranquilo: el hidrógeno y el metano no huelen."),
+        ("dormido", "¿Y el resto? Sale luego. Hasta dormido sigues soltando gas."),
+        ("final", "Así que vas al baño, vuelves como nuevo… y tu suegra te sirve más alubias."),
+    ],
+    titles_yt="¿Qué te pasa si te aguantas un pedo? Lo probaron con 10 personas 💨 #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si te aguantas un pedo? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
+)

@@ -1350,3 +1350,30 @@ def plaza_pueblo(cr, y=None, semilla=95):
         for i in range(13): x = (i * 90 - 30) * u; yy = y - (760 - 170 * j - 80 * math.sin(math.pi * i / 12) * -1) * u; poli(cr, [(x, yy), (x + 62 * u, yy), (x + 31 * u, yy + 66 * u)]); vol(cr, (ROJO, AMARILLO, (60, 180, 200), (120, 200, 80))[(i + j) % 4], 6)
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (226, 184, 146), 9, som=0, brillo=False)
     for i in range(60): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 24 + f * (H - y), (26 + 40 * f) * u, (9 + 13 * f) * u); vol(cr, (206, 160, 130), 4, som=.2)
+
+# ---------- CUERPO EN JAQUE: Short C12 (aguantarse un pedo) ----------
+def triclinio(cr, y=None, semilla=97):
+    """Comedor romano: muro rojo pompeyano con frescos, columnas de mármol, guirnaldas, ventana al ocaso y suelo de mosaico."""
+    y = y or H * .64; u = min(W, H) / 1080; grad(cr, 0, y, (120, 16, 40), (206, 44, 50), (236, 96, 70))
+    for i in range(3):
+        x = W * (.2 + .3 * i); caja(cr, x - 130 * u, y - 800 * u, 260 * u, 420 * u, 8); vol(cr, (250, 190, 60), 10); caja(cr, x - 106 * u, y - 776 * u, 212 * u, 372 * u, 6)
+        if i == 1:
+            cr.save(); cr.clip_preserve(); vol(cr, (255, 170, 110), 0); halo(cr, x, y - 520 * u, 170 * u, (255, 240, 170), .9); elipse(cr, x, y - 520 * u, 52 * u, 52 * u); plano(cr, (255, 246, 200)); suave(cr, [(x - 200 * u, y - 380 * u), (x - 110 * u, y - 500 * u), (x, y - 440 * u), (x + 90 * u, y - 520 * u), (x + 200 * u, y - 380 * u)]); vol(cr, (130, 70, 160), 7); cr.restore(); cr.new_path()
+        else: vol(cr, (60, 150, 160), 7); elipse(cr, x, y - 560 * u, 62 * u, 50 * u); vol(cr, (214, 120, 60), 7); caja(cr, x - 26 * u, y - 650 * u, 52 * u, 60 * u, 8); vol(cr, (214, 120, 60), 7); elipse(cr, x, y - 660 * u, 40 * u, 14 * u); vol(cr, (240, 150, 80), 6); [(elipse(cr, x + q * u, y - 700 * u - abs(q) * -.5 * u, 22 * u, 22 * u), vol(cr, (150, 60, 170), 5)) for q in (-34, 0, 34)]
+    cr.rectangle(-W, y - 330 * u, 3 * W, 40 * u); vol(cr, (250, 190, 60), 8, som=0); [(caja(cr, i * 72 * u, y - 324 * u, 36 * u, 28 * u, 3), plano(cr, (150, 30, 50))) for i in range(-2, int(W / (72 * u)) + 3)]
+    for x in (W * .045, W * .955):
+        caja(cr, x - 62 * u, y - 900 * u, 124 * u, 900 * u, 8); vol(cr, (250, 240, 226), 11); [linea(cr, [(x + q * u, y - 850 * u), (x + q * u, y - 40 * u)], 7 * u, (214, 196, 200), .9) for q in (-32, 0, 32)]; caja(cr, x - 92 * u, y - 940 * u, 184 * u, 60 * u, 12); vol(cr, (250, 240, 226), 10); caja(cr, x - 86 * u, y - 40 * u, 172 * u, 56 * u, 8); vol(cr, (250, 240, 226), 10)
+    for i in range(3):
+        a, b = W * (.08 + .28 * i), W * (.36 + .28 * i)
+        for k in range(11): f = k / 10; elipse(cr, lerp(a, b, f), y - 920 * u + 300 * u * f * (1 - f), 26 * u, 22 * u); vol(cr, (VERDE, (60, 150, 60), (230, 60, 110))[k % 3], 5)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (240, 210, 170), 9, som=0, brillo=False); damas(cr, y, (250, 226, 186), (196, 110, 90))
+def sala_gas(cr, y=None, pared=(140, 96, 226)):
+    """Sala de un estudio clínico: pared lila a rayas, póster del intestino, bombonas de colores, estante con tarros y suelo de damero."""
+    y = y or H * .64; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .35), pared, cla(pared, .3)); [(caja(cr, i * 120 * u, -H, 60 * u, y + H, 0), plano(cr, BLANCO, 0, .07)) for i in range(-1, int(W / (120 * u)) + 2)]
+    with en(cr, W * .74, y - 620 * u, u, .02):
+        caja(cr, -170, -220, 340, 430, 14); vol(cr, (255, 246, 226), 10); caja(cr, -190, -240, 380, 34, 12); vol(cr, MADERA, 8); P = [(-90, -130), (100, -130), (110, -70), (-90, -60), (-100, 0), (100, 10), (96, 74), (-70, 80), (-40, 150), (30, 160)]
+        linea(cr, P, 62, INK, 1, True); linea(cr, P, 44, (255, 128, 150), 1, True); linea(cr, [(a - 6, b - 8) for a, b in P], 9, (255, 214, 214), .8, True)
+    caja(cr, W * .04, y - 560 * u, 420 * u, 28 * u, 8); vol(cr, MADERA, 8)
+    for i, c in enumerate(((120, 220, 90), (255, 200, 40), (90, 200, 255), (255, 110, 150))): x = W * .04 + (56 + 102 * i) * u; caja(cr, x - 38 * u, y - 680 * u, 76 * u, 120 * u, 14); vol(cr, cla(c, .5), 7); caja(cr, x - 38 * u, y - 630 * u, 76 * u, 70 * u, 12); plano(cr, c, 0, .85); caja(cr, x - 42 * u, y - 700 * u, 84 * u, 28 * u, 8); vol(cr, (90, 70, 130), 6)
+    for i, c in enumerate(((240, 70, 80), (60, 190, 180), (255, 180, 40))): x = W * (.06 + .1 * i); caja(cr, x - 44 * u, y - 280 * u, 88 * u, 300 * u, 40); vol(cr, c, 9); caja(cr, x - 14 * u, y - 326 * u, 28 * u, 50 * u, 6); vol(cr, METAL, 6); caja(cr, x - 44 * u, y - 150 * u, 88 * u, 40 * u, 2); plano(cr, BLANCO, 5)
+    cr.rectangle(-W, y - 26 * u, 3 * W, 28 * u); vol(cr, BLANCO, 8, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, BLANCO, 9, som=0, brillo=False); damas(cr, y, (250, 244, 255), (255, 176, 120))
