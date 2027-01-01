@@ -1,0 +1,119 @@
+{
+ "duration": 63.886145124716556,
+ "cues": [
+  {
+   "scene": "tecla",
+   "text": "¿Y si tu piano tuviera la tecla más grave del universo?",
+   "start": 0.175,
+   "end": 2.831
+  },
+  {
+   "scene": "nada",
+   "text": "La pulsas… y nada.",
+   "start": 3.258,
+   "end": 4.677
+  },
+  {
+   "scene": "afinadora",
+   "text": "La afinadora dice que está perfecta.",
+   "start": 5.198,
+   "end": 7.041
+  },
+  {
+   "scene": "octavas",
+   "text": "Es un si bemol, cincuenta y siete octavas por debajo del centro.",
+   "start": 7.498,
+   "end": 11.043
+  },
+  {
+   "scene": "pared",
+   "text": "Necesitas casi nueve metros más de teclas.",
+   "start": 11.643,
+   "end": 13.894
+  },
+  {
+   "scene": "pared",
+   "text": "El piano cruza el salón del vecino… y sale a la calle.",
+   "start": 14.518,
+   "end": 17.66
+  },
+  {
+   "scene": "cuerda",
+   "text": "¿Y la cuerda? Pasaría de largo la estrella más cercana al Sol.",
+   "start": 18.245,
+   "end": 21.735
+  },
+  {
+   "scene": "perseo",
+   "text": "Pues esa nota existe: la toca un agujero negro.",
+   "start": 22.293,
+   "end": 25.212
+  },
+  {
+   "scene": "silencio",
+   "text": "¿No había silencio en el espacio? Donde está vacío, sí.",
+   "start": 25.607,
+   "end": 29.13
+  },
+  {
+   "scene": "gas",
+   "text": "Allí hay gas, a decenas de millones de grados.",
+   "start": 29.567,
+   "end": 32.012
+  },
+  {
+   "scene": "burbujas",
+   "text": "El agujero infla burbujas enormes, y el gas tiembla.",
+   "start": 32.626,
+   "end": 35.674
+  },
+  {
+   "scene": "vibra",
+   "text": "Cada vibración dura unos diez millones de años.",
+   "start": 36.398,
+   "end": 38.802
+  },
+  {
+   "scene": "mono",
+   "text": "La que acaba hoy empezó cuando no existía ni un humano.",
+   "start": 39.228,
+   "end": 42.122
+  },
+  {
+   "scene": "nasa",
+   "text": "Para que la oyeras, la NASA la subió cincuenta y siete octavas.",
+   "start": 42.558,
+   "end": 46.479
+  },
+  {
+   "scene": "calor",
+   "text": "¿Es lo que calienta ese gas? Aún se discute.",
+   "start": 47.028,
+   "end": 49.571
+  },
+  {
+   "scene": "cuenta",
+   "text": "Puede que lleve sonando dos mil quinientos millones de años.",
+   "start": 50.011,
+   "end": 53.076
+  },
+  {
+   "scene": "cuenta",
+   "text": "¿Cuántas vibraciones son? Unas doscientas cincuenta.",
+   "start": 53.593,
+   "end": 56.548
+  },
+  {
+   "scene": "segundo",
+   "text": "El do de tu piano las hace en un segundo.",
+   "start": 56.958,
+   "end": 58.804
+  },
+  {
+   "scene": "final",
+   "text": "Así que tu piano va bien. Es que la nota… acaba de empezar.",
+   "start": 59.174,
+   "end": 62.882
+  }
+ ]
+}

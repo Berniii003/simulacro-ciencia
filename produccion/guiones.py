@@ -3081,3 +3081,50 @@ Dibujos, guion y música hechos para este vídeo.
 #shackleton #endurance #antartida #historia #billetesoloida""",
     tags=["shackleton", "ernest shackleton", "endurance", "expedicion endurance", "antartida", "isla elefante", "james caird", "georgia del sur", "mar de ross", "mackintosh", "frank wild", "yelcho", "expedicion shackleton", "supervivencia", "historias reales", "historia", "naufragio", "billete solo ida"],
 )
+
+# ---- SIMULACRO Y18: la tecla más grave del universo (01/01/2027) ----
+PIANO = dict(
+    name="Y18_piano", speed=1.0,
+    lines=[
+        ("tecla", "¿Y si tu piano tuviera la tecla más grave del universo?"),
+        ("nada", "La pulsas… y nada."),
+        ("afinadora", "La afinadora dice que está perfecta."),
+        ("octavas", "Es un si bemol, cincuenta y siete octavas por debajo del centro."),
+        ("pared", "Necesitas casi nueve metros más de teclas."),
+        ("pared", "El piano cruza el salón del vecino… y sale a la calle."),
+        ("cuerda", "¿Y la cuerda? Pasaría de largo la estrella más cercana al Sol."),
+        ("perseo", "Pues esa nota existe: la toca un agujero negro."),
+        ("silencio", "¿No había silencio en el espacio? Donde está vacío, sí."),
+        ("gas", "Allí hay gas, a decenas de millones de grados."),
+        ("burbujas", "El agujero infla burbujas enormes, y el gas tiembla."),
+        ("vibra", "Cada vibración dura unos diez millones de años."),
+        ("mono", "La que acaba hoy empezó cuando no existía ni un humano."),
+        ("nasa", "Para que la oyeras, la NASA la subió cincuenta y siete octavas."),
+        ("calor", "¿Es lo que calienta ese gas? Aún se discute."),
+        ("cuenta", "Puede que lleve sonando dos mil quinientos millones de años."),
+        ("cuenta", "¿Cuántas vibraciones son? Unas doscientas cincuenta."),
+        ("segundo", "El do de tu piano las hace en un segundo."),
+        ("final", "Así que tu piano va bien. Es que la nota… acaba de empezar."),
+    ],
+    titles_yt="¿Y si tu piano tocara la nota de un AGUJERO NEGRO? 🎹 #shorts",
+    desc_yt="""Pulsas la tecla más grave del universo y no suena nada. Tranquilo: el piano funciona. Es que esa nota la toca un agujero negro, y cada vibración dura unos diez millones de años.
+Más simulaciones en el canal.
+
+Nuestras cuentas:
+· El teclado: una octava mide unos 16,5 cm. Cincuenta y siete octavas desde el do central son unos 9,4 metros; quitando lo que ya tiene el piano por la izquierda, faltan casi 9.
+· La cuerda: cada octava más grave necesita el doble de cuerda, si no cambias ni el grosor ni la tensión. Con 57 octavas salen entre 5 y 9 años luz, según la nota de la que partas. Próxima Centauri está a 4,2.
+· El concierto: 2.500 millones de años entre 9,6 millones por vibración son unas 260. El do central de un piano vibra 262 veces por segundo.
+Mito: «en el espacio no hay sonido». En el vacío no, pero los cúmulos de galaxias están llenos de gas muy caliente, y por ahí sí viajan ondas de presión.
+Lo que no se sabe: si esas ondas bastan para mantener caliente el gas del cúmulo. Los 2.500 millones de años salen de suponer que sí, con un tono más o menos constante. Otros equipos creen que lo calienta la mezcla del gas.
+
+Fuentes:
+Chandra / NASA (2003): https://chandra.harvard.edu/press/03_releases/press_090903.html
+Chandra Chronicles, el periodo de la onda: https://chandra.harvard.edu/chronicle/0303/perseus/index.html
+NASA (2022), el sonido subido 57 y 58 octavas: https://www.nasa.gov/missions/chandra/new-nasa-black-hole-sonifications-with-a-remix/
+Fabian y otros (2017), ¿llevan las ondas de sonido la energía?: https://arxiv.org/abs/1608.07088
+Hitomi, calentamiento por mezcla: https://arxiv.org/abs/1608.07818
+
+#shorts #agujeronegro #espacio #piano #ciencia""",
+    text_tt="¿Y si tu piano pudiera tocar la nota de un agujero negro? 🎹🕳️ Una sola vibración dura diez millones de años. #ciencia #espacio #agujeronegro #piano #parati",
+    tags=["agujero negro", "sonido de un agujero negro", "nota mas grave del universo", "cumulo de perseo", "piano", "nasa", "chandra", "y si", "que pasaria si", "espacio", "astronomia", "ciencia", "simulacro"],
+)

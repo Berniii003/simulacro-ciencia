@@ -1552,3 +1552,49 @@ def bajo_botes(cr, y=None):
         cr.move_to(x0, y * .52); cr.curve_to(x0 + 60, -60, x0 + 1040, -60, x0 + 1100, y * .52); cr.curve_to(x0 + 900, y * .4, x0 + 200, y * .4, x0, y * .52); cr.close_path(); vol(cr, c, 13, d=.05)
         for j in range(7): a = x0 + 130 + j * 140; linea(cr, [(a, y * .455 - 16 * math.sin(j / 6 * TAU / 2)), (lerp(a, x0 + 550, .25), 60)], 20, osc(c, .35), .9)
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (124, 112, 150), 9, som=0, brillo=False); [(elipse(cr, g.uniform(0, W), y + 20 + g.random() * (H - y), 34, 16), plano(cr, (156, 144, 184), 4)) for _ in range(40)]
+
+# ---------- SIMULACRO: Short Y18 (la tecla más grave) ----------
+def sala_piano(cr, y=1250, pared=(24, 120, 190)):
+    """SIMULACRO: tu salón con piano: pared azul con cenefa, estantería de vinilos, lámpara colgante, póster de una clave de sol y suelo de espiga. El centro queda libre para el piano."""
+    grad(cr, 0, y, osc(pared, .35), pared, cla(pared, .35)); [(poli(cr, [(i * 120, 0), (i * 120 + 60, 0), (i * 120 + 60, y), (i * 120, y)]), plano(cr, BLANCO, 0, .06)) for i in range(-2, 12)]
+    for k, yy in enumerate((560, 760)):
+        caja(cr, -60, yy, 400, 24, 6); vol(cr, (255, 190, 90), 8); g = np.random.default_rng(180 + k)
+        for i in range(11): h = 110 + 34 * g.random(); caja(cr, -40 + i * 33, yy - h, 29, h, 4); vol(cr, ((255, 90, 120), (255, 210, 60), (110, 230, 190), (180, 120, 255), (255, 140, 60))[int(g.integers(5))], 6)
+    with en(cr, 860, 690, 1, .04):
+        caja(cr, -130, -180, 260, 360, 10); vol(cr, (255, 246, 226), 11); caja(cr, -104, -154, 208, 308, 6); vol(cr, (255, 110, 110), 7); [linea(cr, [(-92, q), (92, q)], 5, (255, 226, 200)) for q in range(-60, 80, 32)]
+        linea(cr, [(10, 110), (-30, 96), (-10, 70), (14, 90), (-4, -110), (36, -120), (40, -70), (-50, 0), (-40, 50), (20, 50), (40, 10), (0, -8), (-16, 20)], 17, INK, curva=True)
+    linea(cr, [(540, -300), (540, 430)], 12); poli(cr, [(470, 430), (610, 430), (680, 540), (400, 540)]); vol(cr, (255, 200, 40), 11); halo(cr, 540, 560, 420, (255, 240, 170), .6)
+    cr.rectangle(-W, y - 40, 3 * W, 44); vol(cr, (255, 246, 226), 9, som=0); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (214, 130, 80), 9, som=0, brillo=False)
+    for j in range(7):
+        a, b = y + 10 + 120 * j * (1 + j * .12), y + 10 + 120 * (j + 1) * (1 + (j + 1) * .12)
+        for i in range(-7, 15): linea(cr, [(540 + (i - 4) * 150 * (1 + j * .16), a), (540 + (i - 4 + (.5 if j % 2 else -.5)) * 150 * (1 + (j + 1) * .16), b)], 6, (150, 80, 60), .7)
+        linea(cr, [(-400, b), (1500, b)], 5, (150, 80, 60), .6)
+    elipse(cr, 540, y + 210, 520, 110); vol(cr, (130, 70, 200), 10, d=.04); elipse(cr, 540, y + 210, 440, 82); col(cr, (255, 210, 90)); cr.set_line_width(12); cr.stroke()
+def salon_vecino(cr, y=1250, pared=(255, 120, 130)):
+    """SIMULACRO: el salón del vecino, con un boquete a cada lado de la pared, cuadro del mar, planta y suelo de losetas."""
+    grad(cr, 0, y, osc(pared, .3), pared, cla(pared, .3)); [(elipse(cr, i * 110 + (j % 2) * 55, j * 110, 16, 16), plano(cr, BLANCO, 0, .16)) for i in range(-1, 11) for j in range(12)]
+    caja(cr, 330, 480, 420, 260, 10); vol(cr, (255, 210, 80), 11); caja(cr, 362, 512, 356, 196, 6); vol(cr, (110, 210, 255), 7); cr.save(); caja(cr, 362, 512, 356, 196, 6); cr.clip(); elipse(cr, 640, 570, 34, 34); plano(cr, AMARILLO); cr.rectangle(360, 630, 400, 100); plano(cr, (30, 110, 200), 5); poli(cr, [(480, 626), (540, 626), (510, 540)]); plano(cr, BLANCO, 5); poli(cr, [(460, 634), (560, 634), (540, 662), (480, 662)]); plano(cr, ROJO, 5); cr.restore()
+    for s, X in ((1, -20), (-1, 1100)):
+        g = np.random.default_rng(18 + s); p = [(X + s * (150 + 60 * g.random()) * math.cos(a), 900 + 290 * math.sin(a)) for a in np.linspace(-TAU / 4, TAU / 4, 11)]
+        poli(cr, [(X - s * 200, 610)] + p + [(X - s * 200, 1190)]); vol(cr, (70, 36, 90), 13, som=.1); [caja(cr, X + s * (60 + 46 * i) - 26, y - 30 - 22 * (i % 2), 56, 36, 6) or vol(cr, (255, 150, 120), 7) for i in range(4)]
+    cr.rectangle(-W, y - 30, 3 * W, 34); vol(cr, BLANCO, 8, som=0); damas(cr, y, (255, 236, 200), (120, 200, 190))
+def cumulo(cr, semilla=18):
+    """SIMULACRO: un cúmulo de galaxias: gas naranja y rosa que brilla y docenas de galaxias pequeñas."""
+    espacio(cr, (60, 14, 100), (200, 50, 130), (255, 150, 80), semilla); g = np.random.default_rng(semilla); [halo(cr, 540 + g.normal(0, 260), 820 + g.normal(0, 330), g.uniform(240, 460), ((255, 150, 60), (255, 90, 140), (255, 210, 110))[i % 3], .32) for i in range(16)]
+    for i in range(20):
+        x, y, r, c = g.random() * W, g.random() * H, g.uniform(20, 52), ((255, 236, 190), (190, 220, 255), (255, 190, 220))[i % 3]
+        with en(cr, x, y, 1, g.random() * 3): halo(cr, 0, 0, r * 2, c, .6); elipse(cr, 0, 0, r * 1.5, r * .5); vol(cr, c, 6); elipse(cr, 0, 0, r * .5, r * .34); vol(cr, (255, 250, 220), 4)
+def teatro(cr, y=1120):
+    """SIMULACRO: teatro: telón rojo, cenefa dorada, focos, escenario de madera y filas de butacas vistas desde atrás."""
+    grad(cr, 0, H, (70, 20, 90), (120, 30, 110), (50, 14, 80)); caja(cr, 60, 330, 960, 800, 20); vol(cr, (60, 30, 130), 12); [halo(cr, x, 620, 420, (255, 220, 130), .5) for x in (300, 780)]
+    for s in (-1, 1):
+        for i in range(4): x = 540 + s * (500 - 74 * i); cr.move_to(x - 44, 300); cr.line_to(x + 44, 300); cr.curve_to(x + 52, 700, x + 40, 900, x + 30 + s * 20, y + 6); cr.line_to(x - 30 + s * 20, y + 6); cr.curve_to(x - 40, 900, x - 52, 700, x - 44, 300); cr.close_path(); vol(cr, (226, 36, 70), 10)
+    for i in range(7): x = 30 + i * 170; cr.move_to(x - 90, 250); cr.line_to(x + 90, 250); cr.curve_to(x + 80, 460, x - 80, 460, x - 90, 250); cr.close_path(); vol(cr, (240, 50, 80), 10)
+    caja(cr, -100, 214, 1300, 56, 10); vol(cr, (255, 200, 50), 10); cr.rectangle(-W, y, 3 * W, 110); vol(cr, (220, 130, 70), 10, som=.2); [(elipse(cr, 60 + 160 * i, y + 90, 30, 30), vol(cr, (255, 230, 130), 7)) for i in range(7)]
+    cr.rectangle(-W, y + 110, 3 * W, H); vol(cr, (80, 30, 110), 9, som=0, brillo=False)
+def plato_tele(cr, y=1250):
+    """SIMULACRO: plató de debate: paneles de luz turquesa y morados, focos y suelo brillante."""
+    grad(cr, 0, y, (30, 20, 110), (90, 40, 190), (40, 190, 210))
+    for i in range(6): caja(cr, 20 + i * 178, 430 + 50 * (i % 2), 150, y - 430, 20); vol(cr, ((60, 200, 220), (150, 80, 240), (255, 110, 170))[i % 3], 10, d=.06); [(elipse(cr, 95 + i * 178, 520 + 90 * k + 50 * (i % 2), 20, 20), plano(cr, (255, 250, 210), 5)) for k in range(7)]
+    for x in (200, 540, 880): linea(cr, [(x, -100), (x, 210)], 14); poli(cr, [(x - 46, 200), (x + 46, 200), (x + 66, 290), (x - 66, 290)]); vol(cr, (60, 54, 90), 9); poli(cr, [(x - 60, 292), (x + 60, 292), (x + 260, y), (x - 260, y)]); plano(cr, (255, 250, 200), 0, .13)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (110, 60, 200), 10, som=0, brillo=False); [(elipse(cr, 540, y + 230 + 30 * k, 620 - 150 * k, 130 - 34 * k), vol(cr, ((70, 210, 230), (255, 120, 180), (255, 220, 90))[k], 8, d=.03, som=.1)) for k in range(3)]
