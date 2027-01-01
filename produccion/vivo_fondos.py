@@ -1631,3 +1631,66 @@ def teatro_ig(cr, y=None):
     for i in range(-1, 6): elipse(cr, 110 + i * 216, 60, 130, 130); vol(cr, (230, 40, 60), 9)
     [(halo(cr, 54 + 108 * i, 236 + 16 * math.sin(i * 1.6), 60, AMARILLO, .7), elipse(cr, 54 + 108 * i, 236 + 16 * math.sin(i * 1.6), 17, 20), vol(cr, (255, 236, 140), 5)) for i in range(-1, int(W / 108) + 2)]
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (196, 110, 60), 10, som=0, brillo=False); [linea(cr, [(W / 2 + i * 130, y), (W / 2 + i * 340, H * 1.2)], 6, osc((196, 110, 60), .4), .8) for i in range(-9, 10)]
+
+# ---------- EL VALLE DE LOS REYES (BILLETE B14) ----------
+def _farallon(cr, y, u, g, c=(246, 176, 96), alto=520):
+    """Pared de caliza en escalones con vetas: el fondo de todo el Valle de los Reyes."""
+    for k in range(3):
+        h = (alto - 150 * k) * u; cc = mez(c, (255, 220, 150), .22 * k); x = -W * .25; p = [(-W * .25, 2 * H)]
+        while x < W * 1.25: a = (90 + 130 * g.random()) * u; b = y - h * (.78 + .3 * g.random()); p += [(x, b), (x + a * .8, b - 14 * u)]; x += a
+        poli(cr, p + [(W * 1.25, 2 * H)]); vol(cr, cc, 10, d=.03, som=.28)
+        for i in range(12): xx = g.uniform(-.1, 1.1) * W; yy = y - h * g.uniform(.1, .62); linea(cr, [(xx, yy), (xx + 8 * u, yy + 60 * u), (xx - 4 * u, yy + 120 * u)], 7 * u, osc(cc, .3), .5)
+def puerta_tumba(cr, x, y, e=1.0):
+    """Entrada de una tumba real: marco de caliza tallada, disco solar y escalones que bajan a lo oscuro."""
+    with en(cr, x, y, e):
+        poli(cr, [(-210, 10), (-190, -430), (190, -430), (210, 10)]); vol(cr, (250, 226, 176), 12); poli(cr, [(-130, 10), (-122, -320), (122, -320), (130, 10)]); vol(cr, (70, 34, 70), 10, brillo=False); [caja(cr, -124 + 12 * i, -18 - 34 * i, 248 - 24 * i, 30, 5) or vol(cr, mez((226, 170, 110), (70, 34, 70), .2 * i), 6) for i in range(4)]
+        elipse(cr, 0, -374, 32, 32); vol(cr, (240, 80, 50), 7); [(suave(cr, [(sg * 34, -388), (sg * 110, -404), (sg * 176, -384), (sg * 110, -364), (sg * 36, -356)]), vol(cr, (40, 130, 210), 6)) for sg in (-1, 1)]
+        for sg in (-1, 1):
+            for i in range(5): a = sg * 166; b = -290 + i * 56; (elipse(cr, a, b, 13, 13) if i % 2 else caja(cr, a - 15, b - 10, 30, 20, 5)); vol(cr, ((40, 130, 210), (230, 80, 50), (50, 160, 100))[i % 3], 4)
+def valle_reyes(cr, y=None, momento="dia", puerta=.72, semilla=141):
+    """Valle de los Reyes: el pico en forma de pirámide, farallones dorados, la puerta de una tumba y suelo de cascotes. momento: dia, ocaso. puerta = x de la tumba (0–1; None, sin ella)."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); o = momento == "ocaso"
+    grad(cr, 0, y, *(((90, 50, 170), (255, 110, 120), (255, 200, 110)) if o else ((30, 130, 235), (110, 200, 255), (255, 236, 190)))); sx = W * (.2 if o else .16); halo(cr, sx, y * .3, 420 * u, (255, 240, 170), 1); elipse(cr, sx, y * .3, 92 * u, 92 * u); plano(cr, (255, 246, 190))
+    c = (236, 130, 96) if o else (240, 164, 92); a = W * .6; poli(cr, [(a - 620 * u, y), (a - 150 * u, y - 660 * u), (a, y - 850 * u), (a + 170 * u, y - 650 * u), (a + 640 * u, y)]); vol(cr, mez(c, (190, 130, 190), .25), 11, d=.05); [linea(cr, [(a + q * u, y - 640 * u), (a + q * 1.7 * u, y - 460 * u), (a + q * 2.0 * u, y - 380 * u)], 8 * u, osc(c, .3), .5) for q in (-120, -30, 90)]
+    _farallon(cr, y, u, g, c)
+    if puerta is not None: puerta_tumba(cr, W * puerta, y + 8, 1.05 * u)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (255, 190, 130) if o else (255, 214, 140), 9, som=0, brillo=False)
+    for i in range(34): f = g.random(); xx = g.uniform(-.1, 1.1) * W; r = (10 + 26 * f) * u; suave(cr, [(xx - r * 1.4, 0 + y + 30 + f * (H - y)), (xx - r, y + 30 + f * (H - y) - r), (xx + r, y + 30 + f * (H - y) - r * .9), (xx + r * 1.4, y + 30 + f * (H - y)), (xx, y + 30 + f * (H - y) + r * .4)]); vol(cr, (250, 228, 184), 6 * u, som=.3)
+def tumba_dentro(cr, y=None, semilla=142, media=False):
+    """Dentro de una tumba real: techo azul de estrellas, paredes pintadas con figuras y franjas, lámparas de aceite. media = media pared aún en blanco, con la cuadrícula roja."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); cr.rectangle(-W, -H, 3 * W, 3 * H); vol(cr, (255, 222, 156), 0, som=0, brillo=False)
+    cr.rectangle(-W, -H, 3 * W, H + 330 * u); plano(cr, (28, 50, 150)); 
+    for j in range(5):
+        for i in range(12): x = (i * 104 - 60 + 52 * (j % 2)) * u; yy = (-20 + j * 74) * u; poli(cr, [(x + (22 if q % 2 == 0 else 9) * u * math.cos(TAU * q / 10 - TAU / 4), yy + (22 if q % 2 == 0 else 9) * u * math.sin(TAU * q / 10 - TAU / 4)) for q in range(10)]); plano(cr, (255, 210, 70))
+    for k, cc in enumerate(((230, 80, 50), (255, 250, 230), (40, 150, 170), (255, 190, 50))): cr.rectangle(-W, (330 + 24 * k) * u, 3 * W, 24 * u); plano(cr, cc, 5 * u)
+    for i in range(5):                                                             # figuras pintadas de perfil, de colores
+        x = (70 + 236 * i) * u; b = y - 30 * u; s = (b - 470 * u) / 640
+        if media and i > 2: [linea(cr, [(x - 110 * u + q * 44 * u, 440 * u), (x - 110 * u + q * 44 * u, b)], 4 * u, (230, 80, 60), .5) for q in range(6)]; [linea(cr, [(x - 120 * u, 460 * u + q * 60 * u), (x + 120 * u, 460 * u + q * 60 * u)], 4 * u, (230, 80, 60), .5) for q in range(int((b - 460 * u) / (60 * u)) + 1)]; continue
+        with en(cr, x, b, s, 0, 1 if i % 2 else -1):
+            P = ((196, 100, 60), (60, 160, 110), (214, 130, 70), (60, 110, 200), (196, 100, 60))[i]; [linea(cr, p, 30, P) for p in ([(-20, -190), (-46, -6), (0, -6)], [(20, -190), (50, -6), (96, -6)])]; poli(cr, [(-52, -330), (52, -330), (76, -150), (-70, -150)]); plano(cr, BLANCO, 7); poli(cr, [(-80, -500), (80, -500), (48, -320), (-48, -320)]); plano(cr, P, 7); linea(cr, [(76, -484), (116, -380), (150, -450)], 24, P); linea(cr, [(-76, -484), (-96, -330)], 24, P); linea(cr, [(150, -600), (150, -20)], 10, (120, 70, 40)); elipse(cr, 6, -566, 46, 52); plano(cr, P, 7); suave(cr, [(-50, -500), (-58, -630), (20, -640), (40, -600), (-10, -580), (-14, -500)]); plano(cr, (30, 40, 90), 6); elipse(cr, 22, -572, 11, 7); plano(cr, BLANCO, 4)
+            if i % 2: elipse(cr, 0, -680, 36, 36); plano(cr, (240, 90, 50), 7)
+        [((elipse(cr, x + 118 * u, (500 + q * 70) * u, 15 * u, 15 * u) if (q + i) % 3 else caja(cr, x + 100 * u, (488 + q * 70) * u, 36 * u, 24 * u, 5)), plano(cr, ((40, 130, 210), (230, 80, 50), (50, 160, 100), INK)[(q * 3 + i) % 4], 4 * u)) for q in range(int((b - 560 * u) / (70 * u)))]
+    cr.rectangle(-W, y - 34 * u, 3 * W, 40 * u); vol(cr, (150, 60, 60), 8 * u); cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (232, 170, 104), 9, som=0, brillo=False); [linea(cr, [(g.uniform(-.1, 1) * W, q), (g.uniform(0, 1.1) * W, q)], 6 * u, (200, 130, 80), .5) for q in np.linspace(y + 50, H, 8)]
+def poblado_deir(cr, y=None, momento="dia", semilla=143):
+    """Deir el-Medina: casas blancas pegadas, azoteas con toldo, puertas rojas, tinajas y los farallones detrás. momento: dia, ocaso."""
+    y = y or H * .64; u = min(W, H) / 1080; g = np.random.default_rng(semilla); o = momento == "ocaso"
+    grad(cr, 0, y, *(((80, 50, 170), (255, 120, 130), (255, 210, 130)) if o else ((40, 150, 240), (130, 214, 255), (255, 240, 200)))); halo(cr, W * .8, y * .24, 380 * u, (255, 244, 180), 1); elipse(cr, W * .8, y * .24, 84 * u, 84 * u); plano(cr, (255, 246, 200)); _farallon(cr, y - 300 * u, u, g, (240, 140, 100) if o else (244, 170, 100), 420)
+    for i in range(5):
+        w = 250 * u; x = -40 * u + i * 244 * u; h = (420 + 110 * g.random()) * u; cc = ((255, 246, 226), (255, 226, 180), (250, 236, 214))[i % 3]; cc = mez(cc, (255, 150, 140), .25) if o else cc; caja(cr, x, y - h, w, h + 20, 8); vol(cr, cc, 11, d=.06); caja(cr, x - 8 * u, y - h - 20 * u, w + 16 * u, 36 * u, 6); vol(cr, cla(cc, .3), 9)
+        caja(cr, x + 84 * u, y - 236 * u, 92 * u, 244 * u, 6); vol(cr, ((210, 60, 50), (40, 120, 180), (210, 60, 50))[i % 3], 9); caja(cr, x + 40 * u, y - h + 50 * u, 56 * u, 44 * u, 5); plano(cr, (80, 50, 90), 7 * u)
+        if i % 2: [linea(cr, [(x + q * u, y - h - 10 * u), (x + q * u, y - h - 130 * u)], 12 * u, MADERA) for q in (30, 220)]; suave(cr, [(x, y - h - 130 * u), (x + w / 2, y - h - 170 * u), (x + w, y - h - 130 * u), (x + w / 2, y - h - 110 * u)]); vol(cr, (240, 90, 70), 8)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (250, 196, 140) if o else (255, 216, 150), 9, som=0, brillo=False); [tinaja(cr, xx * u, y + 60 * u, .6 * u) for xx in (30, 960, 1050)]
+def tinaja(cr, x, y, e=1.0, c=(214, 110, 60)):
+    """Tinaja de barro con cenefa azul; (x, y) = base."""
+    with en(cr, x, y, e): sombra(cr, 0, 2, 130); suave(cr, [(-60, 0), (-130, -130), (-96, -250), (-50, -280), (50, -280), (96, -250), (130, -130), (60, 0)]); vol(cr, c, 11); caja(cr, -66, -312, 132, 42, 14); vol(cr, cla(c, .2), 9); linea(cr, [(-104, -170), (0, -150), (104, -170)], 20, (40, 120, 190), curva=True)
+def casa_obrero(cr, y=None):
+    """Dentro de una casa de Deir el-Medina: pared blanca con zócalo rojo, hornacina, estera, tinajas, techo de troncos y ventanuco con los farallones."""
+    y = y or H * .64; u = min(W, H) / 1080; cr.rectangle(-W, -H, 3 * W, 3 * H); vol(cr, (255, 226, 176), 0, som=0, brillo=False); cr.rectangle(-W, -H, 3 * W, H + 250 * u); plano(cr, (150, 84, 50)); [(elipse(cr, (i * 130 - 40) * u, 250 * u, 48 * u, 46 * u), vol(cr, (190, 116, 62), 9 * u), elipse(cr, (i * 130 - 40) * u, 250 * u, 22 * u, 21 * u), plano(cr, (230, 170, 100), 4 * u)) for i in range(10)]
+    caja(cr, 640 * u, 480 * u, 300 * u, 260 * u, 12); cr.save(); cr.clip_preserve(); plano(cr, (90, 190, 255)); poli(cr, [(600 * u, 760 * u), (700 * u, 620 * u), (800 * u, 560 * u), (980 * u, 700 * u), (980 * u, 760 * u)]); plano(cr, (244, 170, 100), 7 * u); cr.restore(); caja(cr, 640 * u, 480 * u, 300 * u, 260 * u, 12); plano_borde(cr, 30 * u); caja(cr, 640 * u, 480 * u, 300 * u, 260 * u, 12); col(cr, (200, 120, 70)); cr.set_line_width(16 * u); cr.stroke()
+    caja(cr, 110 * u, 520 * u, 200 * u, 250 * u, 90 * u); vol(cr, (226, 150, 100), 10 * u, som=.5, brillo=False); tinaja(cr, 210 * u, 760 * u, .5 * u, (60, 150, 190)); cr.rectangle(-W, y - 250 * u, 3 * W, 260 * u); vol(cr, (216, 84, 60), 9, som=0, brillo=False); [(poli(cr, [((i * 90 - 90) * u, y - 250 * u), ((i * 90 - 45) * u, y - 200 * u), ((i * 90) * u, y - 250 * u)]), plano(cr, ((255, 200, 70), (40, 130, 190))[i % 2], 5 * u)) for i in range(16)]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (240, 180, 116), 9, som=0, brillo=False); [(caja(cr, -60 * u, y + (70 + 120 * i) * u, 1200 * u, 66 * u, 20), vol(cr, ((250, 214, 130), (70, 160, 170), (250, 214, 130), (220, 90, 60))[i % 4], 7 * u, som=.15)) for i in range(5)]; [tinaja(cr, a * u, y + 10 * u, b * u) for a, b in ((40, .9), (1030, 1.0))]
+def ladera(cr, semilla=144):
+    """La cuesta de vuelta: ladera dorada con escalones tallados que sube de abajo a la izquierda a arriba a la derecha y el valle muy abajo."""
+    u = min(W, H) / 1080; g = np.random.default_rng(semilla); grad(cr, 0, H, (90, 60, 190), (255, 120, 120), (255, 210, 120)); halo(cr, W * .22, H * .2, 420 * u, (255, 240, 170), 1); elipse(cr, W * .22, H * .2, 100 * u, 100 * u); plano(cr, (255, 246, 190)); _farallon(cr, H * .62, u, g, (230, 120, 120), 420)
+    poli(cr, [(-400, H * 1.3), (-400, 1760 * u)] + [q for i in range(-3, 14) for q in ((i * 110 * u, (1560 - 86 * i) * u), (i * 110 * u + 110 * u, (1560 - 86 * i) * u))] + [(W * 1.5, H * 1.3)]); vol(cr, (250, 180, 104), 12, d=.03)
+    for i in range(40): x = g.uniform(0, 1.1) * W; yy = (1690 - .78 * x / u + 900 * g.random()) * u; suave(cr, [(x - 40 * u, yy), (x - 20 * u, yy - 34 * u), (x + 26 * u, yy - 30 * u), (x + 44 * u, yy), (x, yy + 14 * u)]); vol(cr, (255, 222, 160), 6 * u, som=.3)

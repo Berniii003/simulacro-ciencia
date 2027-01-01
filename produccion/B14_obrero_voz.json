@@ -1,0 +1,107 @@
+{
+ "duration": 67.1169387755102,
+ "cues": [
+  {
+   "scene": "escorpion",
+   "text": "Te ha picado un escorpión. Y tu jefe te espera en la tumba del faraón.",
+   "start": 0.173,
+   "end": 3.791
+  },
+  {
+   "scene": "valle",
+   "text": "Eres obrero en el Valle de los Reyes, hace más de tres mil años.",
+   "start": 4.258,
+   "end": 7.411
+  },
+  {
+   "scene": "baja",
+   "text": "¿Te quedas sin sueldo? No. Aquí ya existe la baja pagada.",
+   "start": 7.773,
+   "end": 11.07
+  },
+  {
+   "scene": "piedra",
+   "text": "Un escriba apunta en una piedra quién falta, y por qué.",
+   "start": 11.469,
+   "end": 14.992
+  },
+  {
+   "scene": "seba",
+   "text": "Al del escorpión lo conocemos: se llamaba Seba.",
+   "start": 15.644,
+   "end": 18.53
+  },
+  {
+   "scene": "cerveza",
+   "text": "Otros faltan por los ojos, por un entierro… o por hacer cerveza.",
+   "start": 19.094,
+   "end": 23.057
+  },
+  {
+   "scene": "jonsu",
+   "text": "Y uno, por estar bebiendo con Jonsu.",
+   "start": 23.359,
+   "end": 25.826
+  },
+  {
+   "scene": "jefe",
+   "text": "¿La segunda excusa más repetida? «Estaba con mi jefe».",
+   "start": 26.194,
+   "end": 28.808
+  },
+  {
+   "scene": "recados",
+   "text": "Tu propio jefe te saca de la obra… para que le lleves piedras.",
+   "start": 29.268,
+   "end": 31.954
+  },
+  {
+   "scene": "dias",
+   "text": "De doscientos ochenta días, solo unos setenta parecen de trabajo completo.",
+   "start": 32.261,
+   "end": 35.854
+  },
+  {
+   "scene": "giro",
+   "text": "Suena a chollo. Hasta que miras sus rodillas.",
+   "start": 36.256,
+   "end": 38.711
+  },
+  {
+   "scene": "cuesta",
+   "text": "Cada tarde subes noventa y tres metros de cuesta: un edificio de veintiocho pisos.",
+   "start": 39.118,
+   "end": 43.75
+  },
+  {
+   "scene": "everest",
+   "text": "Hicimos la cuenta: en treinta años, son cincuenta veces el Everest.",
+   "start": 44.124,
+   "end": 48.31
+  },
+  {
+   "scene": "huesos",
+   "text": "Y quedó en los huesos: rodillas y tobillos más gastados que los de sus mujeres.",
+   "start": 48.753,
+   "end": 53.344
+  },
+  {
+   "scene": "infeccion",
+   "text": "Un hombre siguió trabajando con una infección en el hueso.",
+   "start": 53.759,
+   "end": 56.669
+  },
+  {
+   "scene": "baja2",
+   "text": "La baja existía. Y aun así, no paró. Nadie sabe por qué.",
+   "start": 57.044,
+   "end": 61.041
+  },
+  {
+   "scene": "bucle",
+   "text": "Así que, si te pica un escorpión… haz como Seba: quédate en casa.",
+   "start": 61.438,
+   "end": 66.133
+  }
+ ]
+}

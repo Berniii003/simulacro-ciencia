@@ -3160,3 +3160,27 @@ CRUJIR = dict(   # CUERPO EN JAQUE · Short C13 · arranque: pregunta con la man
     titles_yt="¿Qué te pasa si te crujes los dedos 50 años? Lo hizo por su madre 🤚 #shorts",
     text_tt="¿Qué le pasa a tu cuerpo si te crujes los dedos cada día? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
 )
+
+OBRERO = dict(   # BILLETE SOLO IDA · Short B14 · arranque: escena en marcha, con el problema ya encima · estructura: documento real (una lista de faltas) → excusa a excusa → el giro está en los huesos · desenlace: sobrevives; lo que te gasta es la cuesta
+    name="B14_obrero", canal="billete", speed=0.97,
+    lines=[
+        ("escorpion", "Te ha picado un escorpión. Y tu jefe te espera en la tumba del faraón."),
+        ("valle", "Eres obrero en el Valle de los Reyes, hace más de tres mil años."),
+        ("baja", "¿Te quedas sin sueldo? No. Aquí ya existe la baja pagada."),
+        ("piedra", "Un escriba apunta en una piedra quién falta, y por qué."),
+        ("seba", "Al del escorpión lo conocemos: se llamaba Seba."),
+        ("cerveza", "Otros faltan por los ojos, por un entierro… o por hacer cerveza."),
+        ("jonsu", "Y uno, por estar bebiendo con Jonsu."),
+        ("jefe", "¿La segunda excusa más repetida? «Estaba con mi jefe»."),
+        ("recados", "Tu propio jefe te saca de la obra… para que le lleves piedras."),
+        ("dias", "De doscientos ochenta días, solo unos setenta parecen de trabajo completo."),
+        ("giro", "Suena a chollo. Hasta que miras sus rodillas."),
+        ("cuesta", "Cada tarde subes noventa y tres metros de cuesta: un edificio de veintiocho pisos."),
+        ("everest", "Hicimos la cuenta: en treinta años, son cincuenta veces el Everest."),
+        ("huesos", "Y quedó en los huesos: rodillas y tobillos más gastados que los de sus mujeres."),
+        ("infeccion", "Un hombre siguió trabajando con una infección en el hueso."),
+        ("baja2", "La baja existía. Y aun así, no paró. Nadie sabe por qué."),
+        ("bucle", "Así que, si te pica un escorpión… haz como Seba: quédate en casa."),
+    ],
+    titles_yt="¿Sobrevivirías como obrero en el Valle de los Reyes? 🦂 #shorts", text_tt="",
+)
