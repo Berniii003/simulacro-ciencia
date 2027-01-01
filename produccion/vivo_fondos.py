@@ -1598,6 +1598,8 @@ def plato_tele(cr, y=1250):
     for i in range(6): caja(cr, 20 + i * 178, 430 + 50 * (i % 2), 150, y - 430, 20); vol(cr, ((60, 200, 220), (150, 80, 240), (255, 110, 170))[i % 3], 10, d=.06); [(elipse(cr, 95 + i * 178, 520 + 90 * k + 50 * (i % 2), 20, 20), plano(cr, (255, 250, 210), 5)) for k in range(7)]
     for x in (200, 540, 880): linea(cr, [(x, -100), (x, 210)], 14); poli(cr, [(x - 46, 200), (x + 46, 200), (x + 66, 290), (x - 66, 290)]); vol(cr, (60, 54, 90), 9); poli(cr, [(x - 60, 292), (x + 60, 292), (x + 260, y), (x - 260, y)]); plano(cr, (255, 250, 200), 0, .13)
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (110, 60, 200), 10, som=0, brillo=False); [(elipse(cr, 540, y + 230 + 30 * k, 620 - 150 * k, 130 - 34 * k), vol(cr, ((70, 210, 230), (255, 120, 180), (255, 220, 90))[k], 8, d=.03, som=.1)) for k in range(3)]
+
+
 def salita(cr, y=None, pared=(70, 190, 150)):
     """CUERPO: salón de casa de día: papel a rayas, ventana con sol, sofá mostaza, lámpara de pie, fotos de familia y alfombra."""
     y = y or H * .64; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .25), pared, cla(pared, .35)); [(cr.rectangle(i * 130 * u, -H, 54 * u, y + H), plano(cr, BLANCO, 0, .1)) for i in range(-2, int(W / (130 * u)) + 3)]

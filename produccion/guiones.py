@@ -3127,6 +3127,9 @@ Hitomi, calentamiento por mezcla: https://arxiv.org/abs/1608.07818
 #shorts #agujeronegro #espacio #piano #ciencia""",
     text_tt="¿Y si tu piano pudiera tocar la nota de un agujero negro? 🎹🕳️ Una sola vibración dura diez millones de años. #ciencia #espacio #agujeronegro #piano #parati",
     tags=["agujero negro", "sonido de un agujero negro", "nota mas grave del universo", "cumulo de perseo", "piano", "nasa", "chandra", "y si", "que pasaria si", "espacio", "astronomia", "ciencia", "simulacro"],
+)
+
+
 CRUJIR = dict(   # CUERPO EN JAQUE · Short C13 · arranque: pregunta con la mano crujiendo · estructura: caso real de una persona (una discusión familiar de 50 años) · desenlace: gana la discusión y pide dejar el brócoli
     # Promesa: ¿da artritis? Pago: un hombre se pasó 50 años comprobándolo, y lo primero que hizo al recoger el premio fue decírselo a su madre.
     # Ángulo: «es una burbuja + un médico lo probó» lo cuentan más de 15 Shorts desde octubre; aquí manda la familia de Donald Unger (madre, tías y suegra) y lo que no está claro.
