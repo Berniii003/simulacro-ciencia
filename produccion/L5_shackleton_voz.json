@@ -1,0 +1,533 @@
+{
+ "duration": 509.5174149659864,
+ "cues": [
+  {
+   "scene": "hielo",
+   "text": "El hielo está masticando tu barco.",
+   "start": 0.172,
+   "end": 2.011
+  },
+  {
+   "scene": "hielo",
+   "text": "Lo oyes desde la litera. La madera gime, y el casco se dobla como un arco.",
+   "start": 2.445,
+   "end": 6.872
+  },
+  {
+   "scene": "hielo",
+   "text": "Estás en la Antártida, en mil novecientos quince, y no hay nadie en el mundo que sepa dónde buscarte.",
+   "start": 7.239,
+   "end": 12.445
+  },
+  {
+   "scene": "promesa",
+   "text": "Te adelanto el final. De este barco salen vivos los veintiocho. Todos.",
+   "start": 12.828,
+   "end": 17.182
+  },
+  {
+   "scene": "promesa",
+   "text": "Y aun así, la expedición acaba con tres muertos. Casi nunca salen en la historia.",
+   "start": 17.548,
+   "end": 21.862
+  },
+  {
+   "scene": "promesa",
+   "text": "Para encontrarlos hay que mirar los dos lados del mapa a la vez.",
+   "start": 22.195,
+   "end": 25.138
+  },
+  {
+   "scene": "plan",
+   "text": "Mil novecientos catorce. Ernest Shackleton quiere cruzar la Antártida andando, de costa a costa. No lo ha hecho nadie.",
+   "start": 25.516,
+   "end": 32.278
+  },
+  {
+   "scene": "plan",
+   "text": "Son unos dos mil novecientos kilómetros. Si cargas con la comida para todo el camino, el trineo ni se mueve.",
+   "start": 32.726,
+   "end": 38.197
+  },
+  {
+   "scene": "plan",
+   "text": "Así que manda dos barcos. El tuyo, el Endurance, lo deja en una costa. El otro va a la costa contraria, a esconderle comida por el camino.",
+   "start": 38.594,
+   "end": 46.377
+  },
+  {
+   "scene": "plan",
+   "text": "Tú vas con la mitad famosa. A la otra volvemos luego.",
+   "start": 46.66,
+   "end": 49.362
+  },
+  {
+   "scene": "anuncio",
+   "text": "Quizá te suene el anuncio: se buscan hombres para un viaje peligroso, con sueldo bajo y vuelta dudosa.",
+   "start": 49.738,
+   "end": 55.416
+  },
+  {
+   "scene": "anuncio",
+   "text": "Es buenísimo. Y casi seguro que es mentira: lo han buscado durante años en los periódicos, y no aparece.",
+   "start": 55.817,
+   "end": 61.722
+  },
+  {
+   "scene": "anuncio",
+   "text": "Lo que sí hubo fueron más de cinco mil personas pidiendo plaza.",
+   "start": 62.097,
+   "end": 65.217
+  },
+  {
+   "scene": "polizon",
+   "text": "A Perce Blackborow, de dieciocho años, le dicen que no. Así que se esconde en una taquilla, debajo de la ropa.",
+   "start": 65.533,
+   "end": 71.541
+  },
+  {
+   "scene": "polizon",
+   "text": "Lo descubren al tercer día. Shackleton le avisa: si hay hambre, al primero que nos comemos es al polizón.",
+   "start": 71.932,
+   "end": 77.686
+  },
+  {
+   "scene": "polizon",
+   "text": "Y el chaval le contesta que del jefe sacarían mucha más carne. Le dan trabajo de camarero.",
+   "start": 78.084,
+   "end": 82.239
+  },
+  {
+   "scene": "almendra",
+   "text": "Cinco de diciembre. Dejáis atrás Georgia del Sur. Es la última tierra que vas a pisar en mucho tiempo. Luego te digo cuánto.",
+   "start": 82.633,
+   "end": 89.897
+  },
+  {
+   "scene": "almendra",
+   "text": "Dieciocho de enero. El mar se cierra alrededor. Uno de a bordo lo explica de maravilla: estáis como una almendra dentro de una tableta de chocolate.",
+   "start": 90.298,
+   "end": 99.315
+  },
+  {
+   "scene": "invierno",
+   "text": "Pasan los meses. Se va el sol. Jugáis al fútbol encima del mar.",
+   "start": 99.881,
+   "end": 103.77
+  },
+  {
+   "scene": "invierno",
+   "text": "Al capitán, Shackleton le dice la verdad en privado: el barco no va a aguantar. Lo que el hielo agarra, el hielo se lo queda.",
+   "start": 104.142,
+   "end": 111.009
+  },
+  {
+   "scene": "carta",
+   "text": "Y aquí viene algo que se ha sabido hace muy poco. Siempre se ha contado que el Endurance era el barco polar más fuerte de su época.",
+   "start": 111.431,
+   "end": 118.729
+  },
+  {
+   "scene": "carta",
+   "text": "Un estudio de dos mil veinticinco dice que no. Le faltaban las vigas en diagonal que llevaban otros barcos del hielo.",
+   "start": 119.1,
+   "end": 124.757
+  },
+  {
+   "scene": "carta",
+   "text": "Y Shackleton lo sabía. Antes de zarpar hacia allí le escribió a su mujer que este no era tan fuerte como el anterior.",
+   "start": 125.148,
+   "end": 131.281
+  },
+  {
+   "scene": "cruje",
+   "text": "Veintisiete de octubre. El hielo levanta la popa, arranca el timón y se lleva un trozo de quilla. Entra el agua.",
+   "start": 131.776,
+   "end": 137.963
+  },
+  {
+   "scene": "cruje",
+   "text": "Todos fuera. Al hielo. Y con lo puesto, casi: en la nieve se quedan los libros, la ropa y los recuerdos.",
+   "start": 138.386,
+   "end": 145.689
+  },
+  {
+   "scene": "gata",
+   "text": "Después llega lo más triste. Sacrifican a los perros más débiles. Y también al gato del carpintero, que se llama Señora Chippy.",
+   "start": 146.055,
+   "end": 151.94
+  },
+  {
+   "scene": "gata",
+   "text": "El carpintero, McNish, no se lo perdona nunca. Guárdate su nombre, porque te va a salvar la vida.",
+   "start": 152.389,
+   "end": 157.079
+  },
+  {
+   "scene": "hundido",
+   "text": "Veintiuno de noviembre. El hielo afloja un momento, y el barco desaparece.",
+   "start": 157.478,
+   "end": 161.988
+  },
+  {
+   "scene": "hundido",
+   "text": "Estás de pie sobre un trozo de mar congelado. Debajo de tus botas hay tres kilómetros de agua.",
+   "start": 162.481,
+   "end": 167.372
+  },
+  {
+   "scene": "otros",
+   "text": "Ahora cruza el mapa. En la otra punta del continente hay diez hombres que no saben nada de esto.",
+   "start": 167.759,
+   "end": 172.314
+  },
+  {
+   "scene": "otros",
+   "text": "Una noche de mayo, un temporal les arrancó el barco del amarre y se lo llevó. Con casi toda la ropa y la comida dentro.",
+   "start": 172.744,
+   "end": 178.586
+  },
+  {
+   "scene": "sastre",
+   "text": "Se cosen pantalones con la lona de una tienda vieja. Fuman serrín con té y café. Y comen foca.",
+   "start": 178.994,
+   "end": 185.054
+  },
+  {
+   "scene": "sastre",
+   "text": "Podrían quedarse quietos y esperar. Pero creen que, si no dejan esa comida, Shackleton se muere por el camino.",
+   "start": 185.494,
+   "end": 192.045
+  },
+  {
+   "scene": "trineo",
+   "text": "Así que tiran. Unos mil setecientos kilos de provisiones, viaje tras viaje, con la ropa rota y cuatro perros.",
+   "start": 192.436,
+   "end": 199.844
+  },
+  {
+   "scene": "deposito",
+   "text": "Veintiséis de enero de mil novecientos dieciséis. Montan el último depósito, al pie de las montañas. Lo han conseguido.",
+   "start": 200.27,
+   "end": 207.783
+  },
+  {
+   "scene": "deposito",
+   "text": "Pues mira la fecha y haz la cuenta. El barco de Shackleton llevaba sesenta y seis días en el fondo del mar.",
+   "start": 208.176,
+   "end": 213.527
+  },
+  {
+   "scene": "deposito",
+   "text": "Nadie iba a venir a por esa comida. Y no había ninguna manera de avisarles.",
+   "start": 214.17,
+   "end": 217.755
+  },
+  {
+   "scene": "bloque",
+   "text": "Vuelve a tu lado. Lleváis cinco meses acampados en el hielo, y el bloque es cada vez más pequeño.",
+   "start": 218.139,
+   "end": 223.376
+  },
+  {
+   "scene": "bloque",
+   "text": "Nueve de abril. Se parte por la mitad, y echáis al agua los tres botes.",
+   "start": 223.736,
+   "end": 227.513
+  },
+  {
+   "scene": "grieta",
+   "text": "Esa noche dormís sobre otro trozo. Y se abre justo debajo de una tienda.",
+   "start": 227.896,
+   "end": 231.743
+  },
+  {
+   "scene": "grieta",
+   "text": "Un hombre cae al agua metido en su saco de dormir. Shackleton mete el brazo y lo saca de un tirón.",
+   "start": 232.252,
+   "end": 237.085
+  },
+  {
+   "scene": "botes",
+   "text": "Seis días en los botes, empapados. El capitán lleva ochenta horas sin dormir.",
+   "start": 237.475,
+   "end": 241.795
+  },
+  {
+   "scene": "botes",
+   "text": "El segundo de Shackleton, Frank Wild, escribió que al menos la mitad había perdido la cabeza.",
+   "start": 242.312,
+   "end": 246.81
+  },
+  {
+   "scene": "piedras",
+   "text": "Y entonces pisas piedra. Isla Elefante. Hay quien coge guijarros y los deja caer entre los dedos, como si fueran monedas de oro.",
+   "start": 247.248,
+   "end": 255.313
+  },
+  {
+   "scene": "piedras",
+   "text": "Cuatrocientos noventa y siete días sin tocar tierra. Esa era la cifra que te debía.",
+   "start": 255.845,
+   "end": 260.598
+  },
+  {
+   "scene": "piedras",
+   "text": "Solo hay un problema. Por esta isla no pasa nadie.",
+   "start": 260.967,
+   "end": 263.72
+  },
+  {
+   "scene": "carpintero",
+   "text": "La salida es volver a Georgia del Sur. Mil trescientos kilómetros de mar salvaje, en un bote más corto que dos coches.",
+   "start": 264.127,
+   "end": 270.482
+  },
+  {
+   "scene": "carpintero",
+   "text": "¿Y quién lo prepara? McNish, el del gato. Le sube los bordes, le pone una cubierta de lona y tapa las rendijas con pintura al óleo y sangre de foca.",
+   "start": 270.866,
+   "end": 278.292
+  },
+  {
+   "scene": "seis",
+   "text": "Van seis, y tú eres uno de ellos. En la isla se quedan veintidós.",
+   "start": 278.432,
+   "end": 282.067
+  },
+  {
+   "scene": "seis",
+   "text": "Las olas se congelan encima del bote. Hay que picar el hielo a gatas, porque el peso os vuelca. Y de beber, un vaso de agua al día.",
+   "start": 282.431,
+   "end": 290.278
+  },
+  {
+   "scene": "ola",
+   "text": "Una noche, Shackleton ve una raya clara en el cielo. Por fin se está despejando.",
+   "start": 290.722,
+   "end": 295.472
+  },
+  {
+   "scene": "ola",
+   "text": "Pero eso no es el cielo. Es la espuma de una ola gigantesca.",
+   "start": 295.855,
+   "end": 299.34
+  },
+  {
+   "scene": "ola",
+   "text": "¡Agarraos! El bote sale disparado como un corcho. Achicáis agua como locos. Y sigue a flote.",
+   "start": 299.877,
+   "end": 306.01
+  },
+  {
+   "scene": "llegada",
+   "text": "Diez de mayo. Tocáis tierra. Los balleneros que pueden ayudaros están al otro lado de las montañas.",
+   "start": 306.422,
+   "end": 312.786
+  },
+  {
+   "scene": "ocho",
+   "text": "Pero para el reloj, y dale dos días hacia atrás. Ocho de mayo. Mira el otro lado del mapa.",
+   "start": 312.97,
+   "end": 318.676
+  },
+  {
+   "scene": "capellan",
+   "text": "Los hombres de los depósitos han pasado ciento noventa y ocho días en el hielo. El capellán, Spencer-Smith, no ha vuelto.",
+   "start": 319.083,
+   "end": 325.675
+  },
+  {
+   "scene": "capellan",
+   "text": "Murió de escorbuto y agotamiento, después de semanas tumbado en un trineo del que tiraban sus compañeros. No lo dejaron atrás.",
+   "start": 326.066,
+   "end": 332.787
+  },
+  {
+   "scene": "huellas",
+   "text": "Los demás están a salvo en una cabaña, con carne de foca. Pero el jefe, Mackintosh, y su compañero Hayward quieren llegar ya a la base.",
+   "start": 333.184,
+   "end": 340.3
+  },
+  {
+   "scene": "huellas",
+   "text": "Hay que cruzar mar recién helado. Todos les piden que no vayan. Salen a la una de la tarde, y luego llega la ventisca.",
+   "start": 340.676,
+   "end": 347.464
+  },
+  {
+   "scene": "huellas",
+   "text": "Cuando por fin salen a buscarlos, siguen sus huellas unos tres kilómetros. Las huellas se acaban de golpe. Delante solo hay agua.",
+   "start": 347.835,
+   "end": 354.936
+  },
+  {
+   "scene": "tres",
+   "text": "Ahí tienes a los tres. Dos de ellos desaparecieron cuando a ti te faltaban dos días para salvarte.",
+   "start": 355.312,
+   "end": 360.13
+  },
+  {
+   "scene": "montes",
+   "text": "Tú sigues. Las montañas de esta isla no las ha cruzado nadie. Van tres hombres, con una cuerda y tornillos clavados en las botas.",
+   "start": 360.517,
+   "end": 368.125
+  },
+  {
+   "scene": "montes",
+   "text": "Se les echa la noche encima en lo más alto. Si paran, se congelan. Así que se sientan en fila y se tiran cuesta abajo, a oscuras.",
+   "start": 368.531,
+   "end": 376.452
+  },
+  {
+   "scene": "sueno",
+   "text": "Hacen una pausa, y dos se duermen en el acto. A los cinco minutos, Shackleton los despierta y les jura que han dormido media hora.",
+   "start": 376.866,
+   "end": 382.669
+  },
+  {
+   "scene": "sirena",
+   "text": "Siete de la mañana. A lo lejos suena una sirena. Es la fábrica de los balleneros, llamando a trabajar.",
+   "start": 383.056,
+   "end": 388.546
+  },
+  {
+   "scene": "sirena",
+   "text": "Los primeros en verlos son dos niños. Echan a correr del susto.",
+   "start": 389.052,
+   "end": 392.347
+  },
+  {
+   "scene": "puerta",
+   "text": "Treinta y seis horas de caminata, y una puerta. Shackleton pregunta cuándo acabó la guerra.",
+   "start": 392.72,
+   "end": 397.635
+  },
+  {
+   "scene": "puerta",
+   "text": "«No ha acabado», le contestan. «Están muriendo millones».",
+   "start": 398.03,
+   "end": 401.194
+  },
+  {
+   "scene": "cabana",
+   "text": "En la isla, mientras tanto, veintidós hombres viven debajo de dos botes puestos del revés. No puedes ponerte de pie.",
+   "start": 401.579,
+   "end": 408.05
+  },
+  {
+   "scene": "cabana",
+   "text": "Allí dentro operan a Blackborow, el polizón. Pierde los dedos de un pie, y sale adelante.",
+   "start": 408.585,
+   "end": 413.765
+  },
+  {
+   "scene": "cabana",
+   "text": "Y cada mañana, Wild repite lo mismo: recoged vuestras cosas, chicos, que igual hoy viene el jefe.",
+   "start": 414.172,
+   "end": 419.94
+  },
+  {
+   "scene": "intentos",
+   "text": "El jefe lo intenta con un barco, y el hielo no le deja pasar. Con otro, y tampoco. Con otro más, y tampoco.",
+   "start": 420.492,
+   "end": 427.532
+  },
+  {
+   "scene": "yelcho",
+   "text": "Treinta de agosto. Están comiendo espinazo de foca hervido cuando alguien grita: ¡barco!",
+   "start": 427.933,
+   "end": 432.985
+  },
+  {
+   "scene": "yelcho",
+   "text": "Es el Yelcho, un barquito de la marina de Chile. Shackleton pregunta desde el agua si están todos bien. Y Wild responde: todos a salvo.",
+   "start": 433.332,
+   "end": 441.634
+  },
+  {
+   "scene": "yelcho",
+   "text": "Veintiocho de veintiocho.",
+   "start": 442.007,
+   "end": 443.212
+  },
+  {
+   "scene": "aurora",
+   "text": "¿Y los del otro lado? Diez de enero de mil novecientos diecisiete. Siguen esperando que Shackleton aparezca andando por el interior.",
+   "start": 443.297,
+   "end": 449.597
+  },
+  {
+   "scene": "aurora",
+   "text": "Lo ven llegar en barco. De diez hombres, quedan siete.",
+   "start": 449.777,
+   "end": 452.192
+  },
+  {
+   "scene": "balanza",
+   "text": "Así que haz la cuenta entera. En el lado del desastre, el del barco hundido, cero muertos de veintiocho.",
+   "start": 452.584,
+   "end": 458.606
+  },
+  {
+   "scene": "balanza",
+   "text": "En el lado que cumplió su misión, tres de diez. Y la comida por la que murieron no se la comió nadie.",
+   "start": 459.201,
+   "end": 464.473
+  },
+  {
+   "scene": "juicio",
+   "text": "A menudo se dice que Shackleton no perdió ni a un hombre. Yo no lo contaría así.",
+   "start": 464.921,
+   "end": 468.94
+  },
+  {
+   "scene": "juicio",
+   "text": "Con los suyos hizo algo casi imposible. Pero el barco flojo lo eligió él, y el plan por el que murieron los otros tres también era suyo.",
+   "start": 469.375,
+   "end": 476.349
+  },
+  {
+   "scene": "juicio",
+   "text": "Él mismo escribió que dieron la vida por su país, igual que los soldados de Francia.",
+   "start": 476.721,
+   "end": 480.517
+  },
+  {
+   "scene": "medalla",
+   "text": "¿Y el carpintero? Sin ese bote quizá no habría vuelto nadie. Shackleton pidió que no le dieran la medalla.",
+   "start": 481.033,
+   "end": 486.353
+  },
+  {
+   "scene": "medalla",
+   "text": "McNish murió pobre, en Nueva Zelanda. Hoy, encima de su tumba, hay un gato de bronce.",
+   "start": 486.74,
+   "end": 491.684
+  },
+  {
+   "scene": "respuesta",
+   "text": "¿Habrías sobrevivido? En el barco que se hundió, sí. Volvieron todos.",
+   "start": 492.132,
+   "end": 496.311
+  },
+  {
+   "scene": "respuesta",
+   "text": "Lo malo es que, si te dan a elegir en el puerto, cualquiera pide el otro.",
+   "start": 496.973,
+   "end": 500.145
+  },
+  {
+   "scene": "final",
+   "text": "El sábado que viene hay un barco ardiendo en un puerto, y media ciudad se asoma a la ventana.",
+   "start": 500.526,
+   "end": 504.758
+  },
+  {
+   "scene": "final",
+   "text": "Es lo peor que podían hacer. Suscríbete, y te cuento por qué.",
+   "start": 505.203,
+   "end": 508.553
+  }
+ ]
+}

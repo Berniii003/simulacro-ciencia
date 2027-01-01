@@ -1470,3 +1470,85 @@ def hogar(cr, x, y, e=1.0, t=0.0, cara=None, llama=1.0, mira=(0, 0)):
         halo(cr, 0, -90, 420, (255, 170, 60), .5 * llama); elipse(cr, 0, 6, 220, 46); vol(cr, (70, 40, 60), 9); [(tubo(cr, [(-130 * sg, 6), (110 * sg, -34)], 40, (130, 74, 44)), elipse(cr, 110 * sg, -34, 17, 20), vol(cr, (236, 180, 110), 6)) for sg in (-1, 1)]
         if llama > .03: fuego(cr, 0, -6, 270 * (.5 + .5 * llama), 330 * llama, t, 0, cara, mira)
         [(elipse(cr, 216 * math.cos(a), 20 + 44 * math.sin(a), 44, 30), vol(cr, (166, 156, 180), 8)) for a in [TAU * i / 14 for i in range(0, 8)]]
+
+# ---------- LA ANTÁRTIDA (BILLETE L5) ----------
+CIELOS_HIELO = dict(dia=((40, 130, 240), (130, 210, 255), (255, 232, 214)), ocaso=((84, 60, 180), (255, 120, 140), (255, 210, 130)), noche=((10, 12, 70), (40, 50, 160), (120, 110, 220)), gris=((90, 110, 190), (150, 170, 226), (220, 220, 246)))
+def _tinte(c, m): return mez(c, *{"dia": ((255, 255, 255), 0), "ocaso": ((255, 120, 150), .2), "noche": ((50, 50, 170), .42), "gris": ((130, 130, 210), .2)}[m])
+def _cielo_hielo(cr, y, m, g):
+    grad(cr, 0, y, *CIELOS_HIELO[m])
+    if m == "noche":
+        for k in range(3): suave(cr, [(-W * .1, y * (.2 + .13 * k)), (W * .3, y * (.05 + .12 * k)), (W * .7, y * (.3 + .1 * k)), (W * 1.1, y * (.1 + .12 * k)), (W * 1.1, y * (.2 + .12 * k)), (W * .7, y * (.42 + .1 * k)), (W * .3, y * (.15 + .12 * k)), (-W * .1, y * (.32 + .12 * k))]); plano(cr, ((80, 255, 190), (60, 220, 255), (190, 120, 255))[k], 0, .26)
+        for _ in range(130): r = 1.5 + 3 * g.random() ** 3; elipse(cr, g.random() * W, g.random() * y * .85, r, r); plano(cr, (255, 250, 230), 0, .85)
+    elif m != "gris": halo(cr, W * .2, y * .62, 420, (255, 246, 200), 1); elipse(cr, W * .2, y * .62, 66, 66); plano(cr, (255, 250, 222))
+    if m != "noche":
+        for q, r, e in ((.1, .22, 1.2), (.46, .12, .9), (.83, .3, 1.5)): nube(cr, W * q, y * r, e, _tinte((252, 252, 255), m))
+def banquisa(cr, y=None, momento="dia", semilla=121):
+    """Mar helado hasta el horizonte: crestas de presión, bloques levantados y placas."""
+    y = y or H * .6; g = np.random.default_rng(semilla); _cielo_hielo(cr, y, momento, g)
+    for k, c in enumerate(((150, 176, 240), (190, 214, 252))):
+        P = [(-W, 2 * H)]; x = -.2 * W
+        while x < W * 1.25: P += [(x, y - 10 + 30 * k - 26 * g.random()), (x + 40, y - 40 + 34 * k - 70 * g.random()), (x + 90, y - 6 + 30 * k)]; x += 120 + 90 * g.random()
+        poli(cr, P + [(2 * W, 2 * H)]); vol(cr, _tinte(c, momento), 8, d=.02, som=.2)
+    poli(cr, [(-W, y + 44), (2 * W, y + 36), (2 * W, 2 * H), (-W, 2 * H)]); vol(cr, _tinte((206, 226, 250), momento), 8, som=0, brillo=False)
+    for i in range(15): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 70 + f * (H - y), 70 + 150 * f, 10 + 18 * f); plano(cr, _tinte((240, 248, 255), momento), 0, .7)
+    for i in range(6): f = g.random(); a, b = g.uniform(-.1, .9) * W, y + 80 + f * (H - y); linea(cr, [(a, b), (a + 120, b + 20), (a + 230, b - 8), (a + 380, b + 16)], 6, _tinte((110, 170, 226), momento), .7)
+    for i in range(7): f = g.random(); a, b = (g.uniform(-.05, .2) if i % 2 else g.uniform(.82, 1.05)) * W, y + 60 + f * 160; h = 60 + 90 * f; poli(cr, [(a - h * .7, b), (a - h * .2, b - h), (a + h * .5, b - h * .8), (a + h * .8, b)]); vol(cr, _tinte((186, 224, 255), momento), 8, d=.16)
+def barrera(cr, y=None, momento="dia", semilla=122):
+    """Lado del mar de Ross: el volcán Erebus humeando, montañas y la llanura de nieve."""
+    y = y or H * .6; g = np.random.default_rng(semilla); _cielo_hielo(cr, y, momento, g)
+    for x, h, w in ((.95, 300, 520), (.12, 210, 420)): poli(cr, [(W * x - w, y + 30), (W * x - w * .2, y - h), (W * x + w * .1, y - h * .8), (W * x + w, y + 30)]); vol(cr, _tinte((150, 160, 226), momento), 9, d=.05)
+    X = W * .62; poli(cr, [(X - 620, y + 30), (X - 90, y - 350), (X + 80, y - 356), (X + 660, y + 30)]); vol(cr, _tinte((206, 220, 252), momento), 10, d=.05); poli(cr, [(X - 90, y - 350), (X + 80, y - 356), (X + 130, y - 320), (X + 40, y - 290), (X - 30, y - 316), (X - 140, y - 306)]); vol(cr, _tinte((120, 100, 160), momento), 7)
+    for i in range(6): elipse(cr, X + 10 + i * 46, y - 390 - i * 30, 36 + 12 * i, 28 + 8 * i); plano(cr, _tinte((250, 236, 240), momento), 0, .85 - .1 * i)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, _tinte((210, 226, 250), momento), 9, som=0, brillo=False)
+    for i in range(20): f = g.random(); a, b = g.uniform(-.1, 1) * W, y + 24 + f * (H - y); suave(cr, [(a, b), (a + 90 + 120 * f, b - 10 - 12 * f), (a + 230 + 200 * f, b), (a + 110 + 100 * f, b + 8 + 8 * f)]); plano(cr, _tinte((240, 247, 255), momento), 0, .7)
+def isla_elefante(cr, y=None, momento="gris", semilla=123):
+    """Isla Elefante: acantilados negros con glaciares, mar picado y playa de guijarros."""
+    y = y or H * .68; g = np.random.default_rng(semilla); _cielo_hielo(cr, y - 160, momento, g)
+    for x, h, w, c in ((.05, 560, 420, (110, 104, 160)), (.36, 440, 380, (130, 124, 180)), (.7, 620, 460, (96, 92, 150)), (1.02, 420, 380, (124, 116, 172))):
+        a, b = W * x, y - h; poli(cr, [(a - w, y), (a - w * .5, b + h * .4), (a - w * .1, b), (a + w * .16, b + h * .14), (a + w * .5, b + h * .5), (a + w, y)]); vol(cr, _tinte(c, momento), 10, d=.05)
+        poli(cr, [(a - w * .26, b + h * .18), (a - w * .1, b), (a + w * .16, b + h * .14), (a + w * .3, b + h * .32), (a + w * .06, b + h * .26), (a - w * .06, b + h * .44)]); vol(cr, _tinte((246, 250, 255), momento), 8)
+    for a in (.21, .54, .88): suave(cr, [(W * a - 90, y - 230), (W * a + 80, y - 250), (W * a + 150, y + 6), (W * a - 150, y + 6)]); vol(cr, _tinte((176, 226, 255), momento), 9); [linea(cr, [(W * a - 70 + j * 50, y - 190), (W * a - 90 + j * 66, y - 30)], 6, (110, 180, 236), .7) for j in range(4)]
+    cr.rectangle(-W, y - 34, 3 * W, 2 * H); vol(cr, _tinte((150, 140, 176), momento), 9, som=0, brillo=False)
+    for i in range(130): f = g.random(); r = 7 + 26 * f; elipse(cr, g.uniform(-.1, 1.1) * W, y - 14 + f * (H * 1.08 - y), r * 1.3, r * .7); c = ((190, 180, 206), (120, 112, 156), (220, 206, 214))[i % 3]; plano(cr, _tinte(c, momento), 4 if f > .3 else 2)
+def montes_georgia(cr, y=None, momento="dia", semilla=124):
+    """Interior de Georgia del Sur: agujas de roca y glaciares; el suelo es una ladera de nieve."""
+    y = y or H * .66; g = np.random.default_rng(semilla); _cielo_hielo(cr, y, momento, g)
+    for k in range(2):
+        for i in range(6):
+            a = W * (-.05 + .21 * i + .1 * k); h = (520 - 190 * k) * g.uniform(.7, 1.1); w = 230 - 30 * k; b = y - h; poli(cr, [(a - w, y + 40), (a - w * .4, b + h * .45), (a, b), (a + w * .35, b + h * .4), (a + w, y + 40)]); vol(cr, _tinte(((120, 126, 200), (150, 150, 216))[k], momento), 9, d=.05)
+            poli(cr, [(a - w * .32, b + h * .36), (a, b), (a + w * .27, b + h * .31), (a + w * .1, b + h * .26), (a, b + h * .42), (a - w * .14, b + h * .27)]); vol(cr, _tinte((250, 252, 255), momento), 7)
+    suave(cr, [(-W, 2 * H), (-.2 * W, y - 10), (W * .3, y + 26), (W * .7, y - 8), (1.2 * W, y + 20), (2 * W, 2 * H)]); vol(cr, _tinte((210, 226, 250), momento), 9, som=0, brillo=False)
+    for i in range(14): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 50 + f * (H - y), 80 + 140 * f, 10 + 18 * f); plano(cr, _tinte((240, 247, 255), momento), 0, .6)
+def factoria(cr, y=None, semilla=125):
+    """Stromness: naves de chapa roja, chimenea, muelle y barcos balleneros al pie de los montes."""
+    y = y or H * .7; montes_georgia(cr, y - 130, "dia", 126); cr.rectangle(-W, y - 150, 3 * W, 170); vol(cr, (40, 130, 200), 8, som=0, brillo=False)
+    for x, w, h, c in ((60, 330, 230, (220, 80, 60)), (430, 260, 180, (250, 190, 80)), (720, 380, 270, (200, 66, 60)), (1300, 300, 200, (240, 236, 224)), (1630, 340, 250, (214, 90, 70))):
+        caja(cr, x, y - h, w, h + 10, 4); vol(cr, c, 9, d=.04); poli(cr, [(x - 18, y - h + 6), (x + w / 2, y - h - 90), (x + w + 18, y - h + 6)]); vol(cr, (250, 252, 255), 8); [(caja(cr, x + 34 + j * 88, y - h * .66, 48, 56, 5), vol(cr, (255, 226, 130), 6)) for j in range(int((w - 40) / 88))]; [linea(cr, [(x + j * 40, y - h + 14), (x + j * 40, y - h * .72)], 4, osc(c, .4), .6) for j in range(1, int(w / 40))]
+    caja(cr, 1130, y - 480, 76, 490, 8); vol(cr, (190, 80, 70), 9); caja(cr, 1118, y - 500, 100, 36, 8); vol(cr, (90, 60, 90), 8)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (226, 214, 220), 9, som=0, brillo=False); g = np.random.default_rng(semilla)
+    for i in range(16): f = g.random(); elipse(cr, g.uniform(-.05, 1.05) * W, y + 30 + f * (H - y), 70 + 120 * f, 9 + 16 * f); plano(cr, BLANCO, 0, .7)
+def camarote(cr, y=None, pared=(176, 104, 60)):
+    """Camarote de madera de un barco: cuadernas, literas, lámpara y ojo de buey."""
+    y = y or H * .8; grad(cr, 0, y, osc(pared, .45), pared); [linea(cr, [(-W, j * 78), (2 * W, j * 78)], 5, osc(pared, .5), .7) for j in range(14)]
+    for x in (-.02, .33, .67, 1.02): cr.move_to(W * x - 46, -200); cr.curve_to(W * x - 20, y * .4, W * x - 20, y * .7, W * x - 46, y); cr.line_to(W * x + 46, y); cr.curve_to(W * x + 20, y * .7, W * x + 20, y * .4, W * x + 46, -200); cr.close_path(); vol(cr, osc(pared, .22), 10)
+    for x in (.5,): elipse(cr, W * x, y * .36, 130, 130); vol(cr, (230, 180, 70), 12); elipse(cr, W * x, y * .36, 96, 96); vol(cr, (190, 230, 255), 9); poli(cr, [(W * x - 86, y * .36 + 40), (W * x - 30, y * .36 - 20), (W * x + 24, y * .36 + 26), (W * x + 84, y * .36 - 6), (W * x + 60, y * .36 + 74), (W * x - 60, y * .36 + 74)]); vol(cr, (244, 250, 255), 6); [(elipse(cr, W * x + 113 * math.cos(a), y * .36 + 113 * math.sin(a), 8, 8), plano(cr, INK)) for a in [TAU * j / 8 for j in range(8)]]
+    for yy in (y * .52, y * .9): caja(cr, W * .72, yy, W * .4, 40, 8); vol(cr, osc(pared, .1), 9); caja(cr, W * .73, yy - 46, W * .4, 54, 22); vol(cr, (70, 110, 180) if yy < y * .6 else (200, 80, 80), 8); caja(cr, W * .74, yy - 80, 150, 50, 22); vol(cr, BLANCO, 7)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, osc(pared, .12), 9, som=0, brillo=False); [linea(cr, [(-300 + j * 210, y), (-600 + j * 270, H * 1.2)], 6, osc(pared, .5), .8) for j in range(14)]
+def cabana_polar(cr, y=None, pared=(150, 96, 74)):
+    """Cabaña de la expedición de Scott: tablones, estantes con latas, estufa de grasa y ropa tendida."""
+    y = y or H * .78; grad(cr, 0, y, osc(pared, .4), pared, cla(pared, .12)); [linea(cr, [(j * 120, -100), (j * 120, y)], 5, osc(pared, .5), .7) for j in range(-1, 18)]
+    caja(cr, 180, 170, 330, 250, 8); vol(cr, (240, 220, 190), 11); caja(cr, 204, 194, 282, 202, 4); vol(cr, (110, 170, 240), 8); poli(cr, [(204, 396), (204, 320), (300, 280), (400, 330), (486, 300), (486, 396)]); vol(cr, BLANCO, 6); linea(cr, [(345, 194), (345, 396)], 14)
+    for yy in (260, 430):
+        caja(cr, 1240, yy, 560, 26, 5); vol(cr, (196, 130, 80), 8)
+        for j in range(7): c = ((230, 70, 70), (250, 200, 70), (70, 170, 190), (240, 236, 224))[(j + yy) % 4]; caja(cr, 1262 + j * 76, yy - 84 + 14 * (j % 2), 54, 84 - 14 * (j % 2), 8); vol(cr, c, 7); caja(cr, 1262 + j * 76, yy - 54, 54, 22, 2); plano(cr, BLANCO, 0, .85)
+    linea(cr, [(560, 150), (860, 200), (1180, 150)], 7, (240, 220, 170), curva=True); [(poli(cr, [(q, 180), (q + 74, 184), (q + 66, 300), (q + 42, 300), (q + 38, 230), (q + 32, 300), (q + 4, 300)]), vol(cr, c, 7)) for q, c in ((640, (90, 120, 170)), (800, (200, 90, 70)), (980, (90, 150, 110)))]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, osc(pared, .15), 9, som=0, brillo=False); [linea(cr, [(-300 + j * 210, y), (-600 + j * 270, H * 1.2)], 6, osc(pared, .5), .8) for j in range(14)]
+def bajo_botes(cr, y=None):
+    """La «casa» de Isla Elefante por dentro: dos botes boca abajo de techo, muro de piedras y lona."""
+    y = y or H * .78; cr.rectangle(-W, -H, 3 * W, 3 * H); plano(cr, (66, 50, 96)); g = np.random.default_rng(5)
+    for j in range(5):
+        for i in range(16): q = g.uniform(56, 80); elipse(cr, -30 + i * 130 + 60 * (j % 2), y - 20 - j * 92, q, 50); vol(cr, mez((140, 128, 170), (110, 100, 146), float(g.random())), 8)
+    for x0, c in ((-160, (150, 90, 60)), (940, (170, 104, 66))):
+        cr.move_to(x0, y * .52); cr.curve_to(x0 + 60, -60, x0 + 1040, -60, x0 + 1100, y * .52); cr.curve_to(x0 + 900, y * .4, x0 + 200, y * .4, x0, y * .52); cr.close_path(); vol(cr, c, 13, d=.05)
+        for j in range(7): a = x0 + 130 + j * 140; linea(cr, [(a, y * .455 - 16 * math.sin(j / 6 * TAU / 2)), (lerp(a, x0 + 550, .25), 60)], 20, osc(c, .35), .9)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (124, 112, 150), 9, som=0, brillo=False); [(elipse(cr, g.uniform(0, W), y + 20 + g.random() * (H - y), 34, 16), plano(cr, (156, 144, 184), 4)) for _ in range(40)]

@@ -2964,3 +2964,120 @@ Universe Today (el golpe que lo echó): https://www.universetoday.com/articles/p
     text_tt="¿Y si un agujero negro desbocado viniera hacia la Tierra? 🚨🕳️ Hay uno de verdad… y viene un poco hacia aquí. #ciencia #espacio #agujeronegro #jameswebb #parati",
     tags=["agujero negro", "agujero negro fugitivo", "agujero negro supermasivo", "james webb", "rbh-1", "y si", "que pasaria si", "tierra", "espacio", "astronomia", "ciencia", "simulacro"],
 )
+
+SHACKLETON = dict(   # BILLETE SOLO IDA · largo L5 (Endurance, 1914-1917) · arranque: escena en marcha (L3 objeto, L4 panel) · estructura: dos historias a la vez, una a cada lado del mapa, con el mismo calendario · desenlace: el barco hundido salva a 28 de 28; el lado «seguro» pierde a 3 de 10
+    name="L5_shackleton", canal="billete",
+    lines=[
+        ("hielo", "El hielo está masticando tu barco."),
+        ("hielo", "Lo oyes desde la litera. La madera gime, y el casco se dobla como un arco."),
+        ("hielo", "Estás en la Antártida, en mil novecientos quince, y no hay nadie en el mundo que sepa dónde buscarte."),
+        ("promesa", "Te adelanto el final. De este barco salen vivos los veintiocho. Todos."),
+        ("promesa", "Y aun así, la expedición acaba con tres muertos. Casi nunca salen en la historia."),
+        ("promesa", "Para encontrarlos hay que mirar los dos lados del mapa a la vez."),
+        ("plan", "Mil novecientos catorce. Ernest Shackleton quiere cruzar la Antártida andando, de costa a costa. No lo ha hecho nadie."),
+        ("plan", "Son unos dos mil novecientos kilómetros. Si cargas con la comida para todo el camino, el trineo ni se mueve."),
+        ("plan", "Así que manda dos barcos. El tuyo, el Endurance, lo deja en una costa. El otro va a la costa contraria, a esconderle comida por el camino."),
+        ("plan", "Tú vas con la mitad famosa. A la otra volvemos luego."),
+        ("anuncio", "Quizá te suene el anuncio: se buscan hombres para un viaje peligroso, con sueldo bajo y vuelta dudosa."),
+        ("anuncio", "Es buenísimo. Y casi seguro que es mentira: lo han buscado durante años en los periódicos, y no aparece."),
+        ("anuncio", "Lo que sí hubo fueron más de cinco mil personas pidiendo plaza."),
+        ("polizon", "A Perce Blackborow, de dieciocho años, le dicen que no. Así que se esconde en una taquilla, debajo de la ropa."),
+        ("polizon", "Lo descubren al tercer día. Shackleton le avisa: si hay hambre, al primero que nos comemos es al polizón."),
+        ("polizon", "Y el chaval le contesta que del jefe sacarían mucha más carne. Le dan trabajo de camarero."),
+        ("almendra", "Cinco de diciembre. Dejáis atrás Georgia del Sur. Es la última tierra que vas a pisar en mucho tiempo. Luego te digo cuánto."),
+        ("almendra", "Dieciocho de enero. El mar se cierra alrededor. Uno de a bordo lo explica de maravilla: estáis como una almendra dentro de una tableta de chocolate."),
+        ("invierno", "Pasan los meses. Se va el sol. Jugáis al fútbol encima del mar."),
+        ("invierno", "Al capitán, Shackleton le dice la verdad en privado: el barco no va a aguantar. Lo que el hielo agarra, el hielo se lo queda."),
+        ("carta", "Y aquí viene algo que se ha sabido hace muy poco. Siempre se ha contado que el Endurance era el barco polar más fuerte de su época."),
+        ("carta", "Un estudio de dos mil veinticinco dice que no. Le faltaban las vigas en diagonal que llevaban otros barcos del hielo."),
+        ("carta", "Y Shackleton lo sabía. Antes de zarpar hacia allí le escribió a su mujer que este no era tan fuerte como el anterior."),
+        ("cruje", "Veintisiete de octubre. El hielo levanta la popa, arranca el timón y se lleva un trozo de quilla. Entra el agua."),
+        ("cruje", "Todos fuera. Al hielo. Y con lo puesto, casi: en la nieve se quedan los libros, la ropa y los recuerdos."),
+        ("gata", "Después llega lo más triste. Sacrifican a los perros más débiles. Y también al gato del carpintero, que se llama Señora Chippy."),
+        ("gata", "El carpintero, McNish, no se lo perdona nunca. Guárdate su nombre, porque te va a salvar la vida."),
+        ("hundido", "Veintiuno de noviembre. El hielo afloja un momento, y el barco desaparece."),
+        ("hundido", "Estás de pie sobre un trozo de mar congelado. Debajo de tus botas hay tres kilómetros de agua."),
+        ("otros", "Ahora cruza el mapa. En la otra punta del continente hay diez hombres que no saben nada de esto."),
+        ("otros", "Una noche de mayo, un temporal les arrancó el barco del amarre y se lo llevó. Con casi toda la ropa y la comida dentro."),
+        ("sastre", "Se cosen pantalones con la lona de una tienda vieja. Fuman serrín con té y café. Y comen foca."),
+        ("sastre", "Podrían quedarse quietos y esperar. Pero creen que, si no dejan esa comida, Shackleton se muere por el camino."),
+        ("trineo", "Así que tiran. Unos mil setecientos kilos de provisiones, viaje tras viaje, con la ropa rota y cuatro perros."),
+        ("deposito", "Veintiséis de enero de mil novecientos dieciséis. Montan el último depósito, al pie de las montañas. Lo han conseguido."),
+        ("deposito", "Pues mira la fecha y haz la cuenta. El barco de Shackleton llevaba sesenta y seis días en el fondo del mar."),
+        ("deposito", "Nadie iba a venir a por esa comida. Y no había ninguna manera de avisarles."),
+        ("bloque", "Vuelve a tu lado. Lleváis cinco meses acampados en el hielo, y el bloque es cada vez más pequeño."),
+        ("bloque", "Nueve de abril. Se parte por la mitad, y echáis al agua los tres botes."),
+        ("grieta", "Esa noche dormís sobre otro trozo. Y se abre justo debajo de una tienda."),
+        ("grieta", "Un hombre cae al agua metido en su saco de dormir. Shackleton mete el brazo y lo saca de un tirón."),
+        ("botes", "Seis días en los botes, empapados. El capitán lleva ochenta horas sin dormir."),
+        ("botes", "El segundo de Shackleton, Frank Wild, escribió que al menos la mitad había perdido la cabeza."),
+        ("piedras", "Y entonces pisas piedra. Isla Elefante. Hay quien coge guijarros y los deja caer entre los dedos, como si fueran monedas de oro."),
+        ("piedras", "Cuatrocientos noventa y siete días sin tocar tierra. Esa era la cifra que te debía."),
+        ("piedras", "Solo hay un problema. Por esta isla no pasa nadie."),
+        ("carpintero", "La salida es volver a Georgia del Sur. Mil trescientos kilómetros de mar salvaje, en un bote más corto que dos coches."),
+        ("carpintero", "¿Y quién lo prepara? McNish, el del gato. Le sube los bordes, le pone una cubierta de lona y tapa las rendijas con pintura al óleo y sangre de foca."),
+        ("seis", "Van seis, y tú eres uno de ellos. En la isla se quedan veintidós."),
+        ("seis", "Las olas se congelan encima del bote. Hay que picar el hielo a gatas, porque el peso os vuelca. Y de beber, un vaso de agua al día."),
+        ("ola", "Una noche, Shackleton ve una raya clara en el cielo. Por fin se está despejando."),
+        ("ola", "Pero eso no es el cielo. Es la espuma de una ola gigantesca."),
+        ("ola", "¡Agarraos! El bote sale disparado como un corcho. Achicáis agua como locos. Y sigue a flote."),
+        ("llegada", "Diez de mayo. Tocáis tierra. Los balleneros que pueden ayudaros están al otro lado de las montañas."),
+        ("ocho", "Pero para el reloj, y dale dos días hacia atrás. Ocho de mayo. Mira el otro lado del mapa."),
+        ("capellan", "Los hombres de los depósitos han pasado ciento noventa y ocho días en el hielo. El capellán, Spencer-Smith, no ha vuelto."),
+        ("capellan", "Murió de escorbuto y agotamiento, después de semanas tumbado en un trineo del que tiraban sus compañeros. No lo dejaron atrás."),
+        ("huellas", "Los demás están a salvo en una cabaña, con carne de foca. Pero el jefe, Mackintosh, y su compañero Hayward quieren llegar ya a la base."),
+        ("huellas", "Hay que cruzar mar recién helado. Todos les piden que no vayan. Salen a la una de la tarde, y luego llega la ventisca."),
+        ("huellas", "Cuando por fin salen a buscarlos, siguen sus huellas unos tres kilómetros. Las huellas se acaban de golpe. Delante solo hay agua."),
+        ("tres", "Ahí tienes a los tres. Dos de ellos desaparecieron cuando a ti te faltaban dos días para salvarte."),
+        ("montes", "Tú sigues. Las montañas de esta isla no las ha cruzado nadie. Van tres hombres, con una cuerda y tornillos clavados en las botas."),
+        ("montes", "Se les echa la noche encima en lo más alto. Si paran, se congelan. Así que se sientan en fila y se tiran cuesta abajo, a oscuras."),
+        ("sueno", "Hacen una pausa, y dos se duermen en el acto. A los cinco minutos, Shackleton los despierta y les jura que han dormido media hora."),
+        ("sirena", "Siete de la mañana. A lo lejos suena una sirena. Es la fábrica de los balleneros, llamando a trabajar."),
+        ("sirena", "Los primeros en verlos son dos niños. Echan a correr del susto."),
+        ("puerta", "Treinta y seis horas de caminata, y una puerta. Shackleton pregunta cuándo acabó la guerra."),
+        ("puerta", "«No ha acabado», le contestan. «Están muriendo millones»."),
+        ("cabana", "En la isla, mientras tanto, veintidós hombres viven debajo de dos botes puestos del revés. No puedes ponerte de pie."),
+        ("cabana", "Allí dentro operan a Blackborow, el polizón. Pierde los dedos de un pie, y sale adelante."),
+        ("cabana", "Y cada mañana, Wild repite lo mismo: recoged vuestras cosas, chicos, que igual hoy viene el jefe."),
+        ("intentos", "El jefe lo intenta con un barco, y el hielo no le deja pasar. Con otro, y tampoco. Con otro más, y tampoco."),
+        ("yelcho", "Treinta de agosto. Están comiendo espinazo de foca hervido cuando alguien grita: ¡barco!"),
+        ("yelcho", "Es el Yelcho, un barquito de la marina de Chile. Shackleton pregunta desde el agua si están todos bien. Y Wild responde: todos a salvo."),
+        ("yelcho", "Veintiocho de veintiocho."),
+        ("aurora", "¿Y los del otro lado? Diez de enero de mil novecientos diecisiete. Siguen esperando que Shackleton aparezca andando por el interior."),
+        ("aurora", "Lo ven llegar en barco. De diez hombres, quedan siete."),
+        ("balanza", "Así que haz la cuenta entera. En el lado del desastre, el del barco hundido, cero muertos de veintiocho."),
+        ("balanza", "En el lado que cumplió su misión, tres de diez. Y la comida por la que murieron no se la comió nadie."),
+        ("juicio", "A menudo se dice que Shackleton no perdió ni a un hombre. Yo no lo contaría así."),
+        ("juicio", "Con los suyos hizo algo casi imposible. Pero el barco flojo lo eligió él, y el plan por el que murieron los otros tres también era suyo."),
+        ("juicio", "Él mismo escribió que dieron la vida por su país, igual que los soldados de Francia."),
+        ("medalla", "¿Y el carpintero? Sin ese bote quizá no habría vuelto nadie. Shackleton pidió que no le dieran la medalla."),
+        ("medalla", "McNish murió pobre, en Nueva Zelanda. Hoy, encima de su tumba, hay un gato de bronce."),
+        ("respuesta", "¿Habrías sobrevivido? En el barco que se hundió, sí. Volvieron todos."),
+        ("respuesta", "Lo malo es que, si te dan a elegir en el puerto, cualquiera pide el otro."),
+        ("final", "El sábado que viene hay un barco ardiendo en un puerto, y media ciudad se asoma a la ventana."),
+        ("final", "Es lo peor que podían hacer. Suscríbete, y te cuento por qué."),
+    ],
+    titles_yt="Shackleton y el Endurance: se hundió el barco y volvieron los 28",
+    desc_yt="""Shackleton y el Endurance, Antártida, 1914-1917. El hielo aplasta tu barco, pasas 497 días sin tocar tierra y cruzas 1.300 km de mar en un bote de menos de siete metros. Los 28 vuelven vivos. Pero la expedición tenía otra mitad, al otro lado del continente, y allí murieron tres hombres dejando comida para alguien que nunca iba a llegar.
+
+Cómo hemos hecho las cuentas:
+· 66 días: del hundimiento del Endurance (21 de noviembre de 1915) al último depósito de comida, en Mount Hope (26 de enero de 1916).
+· 2 días: Mackintosh y Hayward desaparecieron el 8 de mayo de 1916; el bote James Caird llegó a Georgia del Sur el 10 de mayo.
+· Muertos: 0 de 28 en el grupo del Endurance; 3 de los 10 que quedaron en tierra en el mar de Ross.
+· 497 días: del 5 de diciembre de 1914 al 15 de abril de 1916.
+Lo que no está claro: el famoso anuncio «Se buscan hombres para viaje peligroso» no ha aparecido en ningún periódico de la época. Y nadie sabe si a Mackintosh y Hayward se les rompió el hielo o se los llevó mar adentro.
+
+Fuentes:
+· Ernest Shackleton, «South» (1919), capítulos VIII a XV — Standard Ebooks y Project Gutenberg (n.º 5199)
+· J. Tuhkuri, «Why did Endurance sink?», Polar Record (2025), y nota de la Universidad Aalto
+· History.com: «The Stunning Survival Story of Ernest Shackleton and His Endurance Crew»
+· Australian National Maritime Museum: el rescate del grupo del mar de Ross
+· History Hit: «The Tragic Story of Shackleton's Stranded Ross Sea Party»
+· Smithsonian Magazine: el anuncio de Shackleton, probablemente un mito
+· Imperial Trans-Antarctic Expedition, Ross Sea party, James Caird, Aeneas Mackintosh, Perce Blackborow y Harry McNish (Wikipedia, con su bibliografía)
+
+Dibujos, guion y música hechos para este vídeo.
+
+#shackleton #endurance #antartida #historia #billetesoloida""",
+    tags=["shackleton", "ernest shackleton", "endurance", "expedicion endurance", "antartida", "isla elefante", "james caird", "georgia del sur", "mar de ross", "mackintosh", "frank wild", "yelcho", "expedicion shackleton", "supervivencia", "historias reales", "historia", "naufragio", "billete solo ida"],
+)

@@ -105,7 +105,18 @@ def titanic_c():
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); np.ndarray((H, W, 4), np.uint8, s.get_data())[:] = np.dstack([fr, np.full((H, W), 255, np.uint8)]); s.mark_dirty(); cr = cairo.Context(s)
     rotulo(cr, "ESTÁS AQUÍ", 1330, 170, 190, "billete", -.03, maxw=1000); flecha(cr, 900, 270, 560, 440, .3, 74, AMARILLO)
     s.flush(); return cv2.resize(np.ndarray((H, W, 4), np.uint8, s.get_data())[..., :3].copy(), (1280, 720), interpolation=cv2.INTER_AREA)
-TODAS_C = [naufrago_c, espacio_c, extremos_c, neutrones_c, neutrones_plano, neutrones_madrid, neutrones_terron, fines_c]
+def shackleton_c(cr):
+    """L5: el hielo mastica el Endurance con dientes enormes y tú sales corriendo."""
+    import lg_shackleton as m
+    capa(cr, banquisa, 560, "ocaso"); X, Y = 800, 660; halo(cr, X, 420, 760, (255, 236, 170), .8)
+    for x, h, w, r in ((250, 700, 170, .2), (560, 790, 170, .08), (900, 720, 170, 0), (1230, 640, 160, -.12)): m.diente(cr, x, 1100, h, w, r, (150, 200, 246))
+    with en(cr, X, Y, 1.32, .2, -1): m.barco(cr, 0, 0, 1, 0, 1, False, band=False)
+    with en(cr, X, Y, 1.32, .2): ojos(cr, -300, -46, 92, "panico", (.6, .5), 0, m.NEGRO, ceja=BLANCO); boca(cr, -310, 78, 66, "panico", 0)
+    for x, h, w, r in ((90, 420, 140, .16), (300, 300, 125, .05), (510, 270, 125, .02), (720, 300, 130, 0), (940, 370, 130, -.03), (1160, 440, 130, -.08), (1370, 380, 130, -.16)): m.diente(cr, x, 1080, h, w, r, (206, 238, 255))
+    tique(cr, 1660, 1060, 1.08, "panico", (-.9, -.2), 0, mi=(-200, -500), md=(190, -500), sombra_=False); gotas(cr, 1650, 380, n=4, e=1.6)
+    rotulo(cr, "497 DÍAS", 1400, 170, 220, "billete", .03, maxw=900)
+    return "BILLETE_L5_shackleton_thumb"
+TODAS_C = [shackleton_c, naufrago_c, espacio_c, extremos_c, neutrones_c, neutrones_plano, neutrones_madrid, neutrones_terron, fines_c]
 if __name__ == "__main__":
     [guarda(f) for f in TODAS_C if len(sys.argv) < 2 or f.__name__ in sys.argv[1:]]
     if len(sys.argv) < 2 or "titanic_c" in sys.argv: idiomas(titanic_c, SAL + "BILLETE_L2_titanic_thumb.jpg")

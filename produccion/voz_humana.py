@@ -20,6 +20,8 @@ def tts():
         torch.set_num_threads(os.cpu_count())
         torch.jit.script = lambda f=None, *a, **k: f          # voxcpm lo usa y las versiones nuevas de torch ya no lo traen
         from voxcpm import VoxCPM
+        if "avx512_bf16" not in open("/proc/cpuinfo").read():  # sin bfloat16 en la CPU torch lo emula y va lentísimo: en float32 es el mismo modelo
+            import voxcpm.model.voxcpm2 as v2; v2.pick_runtime_dtype = lambda d, c: "float32"
         _tts = VoxCPM.from_pretrained(MOD + "/m", load_denoiser=False, optimize=False, device="cpu", local_files_only=True)
     return _tts
 
