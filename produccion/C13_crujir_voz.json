@@ -1,0 +1,107 @@
+{
+ "duration": 65.34691609977324,
+ "cues": [
+  {
+   "scene": "crac",
+   "text": "¿Qué le pasa a tu cuerpo si te crujes los dedos cada día?",
+   "start": 0.17,
+   "end": 2.78
+  },
+  {
+   "scene": "madre",
+   "text": "Tu madre lo tiene claro: artritis.",
+   "start": 3.305,
+   "end": 5.577
+  },
+  {
+   "scene": "suegra",
+   "text": "Lo mismo le decían a Donald Unger su madre, sus tías y hasta su suegra.",
+   "start": 6.121,
+   "end": 9.35
+  },
+  {
+   "scene": "manos",
+   "text": "Así que hizo un experimento: crujirse solo la mano izquierda.",
+   "start": 9.787,
+   "end": 12.883
+  },
+  {
+   "scene": "anos",
+   "text": "Dos veces al día. Durante cincuenta años.",
+   "start": 13.228,
+   "end": 16.65
+  },
+  {
+   "scene": "cuenta",
+   "text": "Más de treinta y seis mil crujidos. Todos seguidos, caben en una tarde.",
+   "start": 17.205,
+   "end": 21.778
+  },
+  {
+   "scene": "hueco",
+   "text": "¿Y qué suena ahí dentro? Los huesos no chocan: se separan.",
+   "start": 22.431,
+   "end": 26.732
+  },
+  {
+   "scene": "burbuja",
+   "text": "En el líquido que hay en medio se abre de golpe una burbuja de gas.",
+   "start": 27.098,
+   "end": 30.232
+  },
+  {
+   "scene": "espera",
+   "text": "Después, ese nudillo pasa unos veinte minutos sin poder repetir.",
+   "start": 30.461,
+   "end": 34.06
+  },
+  {
+   "scene": "pelea",
+   "text": "Y aún se discute si suena cuando la burbuja nace o cuando se encoge.",
+   "start": 34.123,
+   "end": 37.485
+  },
+  {
+   "scene": "resultado",
+   "text": "¿Y las manos de Donald? Ni rastro de artritis. En ninguna.",
+   "start": 37.777,
+   "end": 41.02
+  },
+  {
+   "scene": "uno",
+   "text": "Vale, es un solo hombre. Pero en doscientas quince personas tampoco se vio relación.",
+   "start": 41.13,
+   "end": 45.7
+  },
+  {
+   "scene": "hinchadas",
+   "text": "Un estudio de mil novecientos noventa sí vio manos más hinchadas y con menos fuerza.",
+   "start": 45.985,
+   "end": 50.09
+  },
+  {
+   "scene": "hinchadas",
+   "text": "Dos más recientes no lo han confirmado.",
+   "start": 50.455,
+   "end": 51.989
+  },
+  {
+   "scene": "premio",
+   "text": "En dos mil nueve le dieron un premio de ciencia y humor. Y allí soltó:",
+   "start": 52.677,
+   "end": 55.745
+  },
+  {
+   "scene": "brocoli",
+   "text": "Mamá, te equivocabas. ¿Puedo dejar ya el brócoli?",
+   "start": 56.097,
+   "end": 58.77
+  },
+  {
+   "scene": "final",
+   "text": "Así que ya sabes quién tenía razón. Pero baja la voz, que tu madre te está oyendo…",
+   "start": 59.266,
+   "end": 64.545
+  }
+ ]
+}

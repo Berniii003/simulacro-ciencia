@@ -1598,3 +1598,34 @@ def plato_tele(cr, y=1250):
     for i in range(6): caja(cr, 20 + i * 178, 430 + 50 * (i % 2), 150, y - 430, 20); vol(cr, ((60, 200, 220), (150, 80, 240), (255, 110, 170))[i % 3], 10, d=.06); [(elipse(cr, 95 + i * 178, 520 + 90 * k + 50 * (i % 2), 20, 20), plano(cr, (255, 250, 210), 5)) for k in range(7)]
     for x in (200, 540, 880): linea(cr, [(x, -100), (x, 210)], 14); poli(cr, [(x - 46, 200), (x + 46, 200), (x + 66, 290), (x - 66, 290)]); vol(cr, (60, 54, 90), 9); poli(cr, [(x - 60, 292), (x + 60, 292), (x + 260, y), (x - 260, y)]); plano(cr, (255, 250, 200), 0, .13)
     cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (110, 60, 200), 10, som=0, brillo=False); [(elipse(cr, 540, y + 230 + 30 * k, 620 - 150 * k, 130 - 34 * k), vol(cr, ((70, 210, 230), (255, 120, 180), (255, 220, 90))[k], 8, d=.03, som=.1)) for k in range(3)]
+def salita(cr, y=None, pared=(70, 190, 150)):
+    """CUERPO: salón de casa de día: papel a rayas, ventana con sol, sofá mostaza, lámpara de pie, fotos de familia y alfombra."""
+    y = y or H * .64; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .25), pared, cla(pared, .35)); [(cr.rectangle(i * 130 * u, -H, 54 * u, y + H), plano(cr, BLANCO, 0, .1)) for i in range(-2, int(W / (130 * u)) + 3)]
+    vx, vy = W * .24, y - 800 * u; caja(cr, vx - 180 * u, vy, 360 * u, 330 * u, 14); vol(cr, BLANCO, 10); caja(cr, vx - 150 * u, vy + 28 * u, 300 * u, 274 * u, 8); plano(cr, CIELO, 7); cr.save(); caja(cr, vx - 150 * u, vy + 28 * u, 300 * u, 274 * u, 8); cr.clip(); halo(cr, vx + 70 * u, vy + 100 * u, 170 * u, AMARILLO, .7); elipse(cr, vx + 70 * u, vy + 100 * u, 44 * u, 44 * u); vol(cr, AMARILLO, 6); nube(cr, vx - 70 * u, vy + 150 * u, .55 * u); elipse(cr, vx, vy + 360 * u, 220 * u, 110 * u); vol(cr, VERDE, 6); cr.restore(); cr.new_path(); linea(cr, [(vx, vy + 30 * u), (vx, vy + 300 * u)], 14, BLANCO)
+    for i, (q, r, c) in enumerate(((.56, 700, ROSA), (.72, 760, (120, 120, 240)), (.88, 690, NARANJA))):
+        with en(cr, W * q, y - r * u, u, (-.05, .03, .06)[i]): caja(cr, -72, -88, 144, 176, 10); vol(cr, AMARILLO, 8); caja(cr, -54, -70, 108, 140, 6); vol(cr, c, 5); elipse(cr, 0, 6, 36, 38); vol(cr, (255, 128, 108), 6); ojos(cr, 0, 0, 12, "feliz"); boca(cr, 0, 22, 12, "feliz")
+    with en(cr, W * .9, y, u): linea(cr, [(0, 0), (0, -430)], 24); linea(cr, [(0, 0), (0, -430)], 11, METAL); poli(cr, [(-60, -560), (60, -560), (104, -410), (-104, -410)]); vol(cr, (255, 110, 120), 9); halo(cr, 0, -400, 190, (255, 240, 170), .5)
+    with en(cr, W * .42, y + 24 * u, u): caja(cr, -380, -330, 760, 300, 70); vol(cr, (240, 160, 30), 11); [(caja(cr, q, -190, 330, 130, 36), vol(cr, (255, 184, 50), 9)) for q in (-335, 5)]; [(caja(cr, q, -240, 110, 240, 46), vol(cr, (250, 170, 36), 10)) for q in (-430, 320)]
+    cr.rectangle(-W, y + 20 * u, 3 * W, 2 * H); vol(cr, (150, 96, 190), 9, som=0, brillo=False); [linea(cr, [(W / 2 + i * 150, y + 24), (W / 2 + i * 360, H * 1.2)], 6, osc((150, 96, 190), .4), .7) for i in range(-9, 10)]
+    elipse(cr, W * .5, y + (H - y) * .6, W * .44, (H - y) * .36); vol(cr, (255, 110, 100), 9, d=.03); elipse(cr, W * .5, y + (H - y) * .6, W * .37, (H - y) * .27); col(cr, BLANCO); cr.set_line_width(10); cr.stroke()
+def despacho50(cr, y=None, pared=(60, 120, 200)):
+    """CUERPO: consulta de médico de los años 50: librería, diploma, esqueleto con sombrero, radio y suelo de damas."""
+    y = y or H * .64; u = min(W, H) / 1080; grad(cr, 0, y, osc(pared, .3), pared, cla(pared, .3)); cr.rectangle(-W, y - 250 * u, 3 * W, 260 * u); vol(cr, (190, 110, 70), 9, som=0); [linea(cr, [(i * 120 * u, y - 240 * u), (i * 120 * u, y)], 7, osc((190, 110, 70), .4)) for i in range(-3, 14)]
+    with en(cr, W * .17, y, u):                                                # librería
+        caja(cr, -210, -860, 400, 870, 14); vol(cr, (150, 76, 46), 11); g = np.random.default_rng(6)
+        for k in range(4):
+            caja(cr, -186, -836 + 208 * k, 352, 186, 6); plano(cr, (84, 40, 40), 6); x = -180
+            while x < 130: w, h = g.integers(28, 46), g.integers(110, 168); caja(cr, x, -652 + 208 * k - h, w, h, 5); vol(cr, ((240, 80, 80), (250, 190, 50), (80, 190, 160), (110, 120, 230), (255, 240, 220))[g.integers(5)], 5); x += w + 3
+    with en(cr, W * .56, y - 640 * u, u, -.02): caja(cr, -150, -110, 300, 220, 10); vol(cr, AMARILLO, 10); caja(cr, -124, -84, 248, 168, 6); vol(cr, (255, 248, 226), 6); [linea(cr, [(-80 + 10 * i, -40 + 34 * i), (80 - 10 * i, -40 + 34 * i)], 8, (150, 130, 150)) for i in range(3)]; elipse(cr, 80, 56, 24, 24); vol(cr, ROJO, 6)
+    with en(cr, W * .9, y + 10, 1.0 * u):                                      # esqueleto de pie
+        B = (255, 246, 226); linea(cr, [(0, 0), (0, -560)], 26); linea(cr, [(0, 0), (0, -560)], 12, METAL); [(linea(cr, [(-q, -400 + 42 * i), (0, -420 + 42 * i), (q, -400 + 42 * i)], 24, INK, 1, True), linea(cr, [(-q, -400 + 42 * i), (0, -420 + 42 * i), (q, -400 + 42 * i)], 12, B, 1, True)) for i, q in enumerate((70, 76, 66))]
+        elipse(cr, 0, -540, 74, 80); vol(cr, B, 9); caja(cr, -38, -490, 76, 44, 12); vol(cr, B, 7); [(elipse(cr, q, -548, 20, 24), plano(cr, INK)) for q in (-28, 28)]; caja(cr, -96, -612, 192, 24, 10); vol(cr, (110, 60, 50), 8); caja(cr, -60, -682, 120, 78, 20); vol(cr, (110, 60, 50), 8)
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (240, 224, 200), 9, som=0, brillo=False); damas(cr, y, (255, 240, 214), (220, 120, 90))
+def teatro_ig(cr, y=None):
+    """CUERPO: teatro universitario de madera: telón rojo recogido, guirnalda de bombillas, palcos y escenario."""
+    y = y or H * .64; grad(cr, 0, y, (90, 20, 60), (200, 60, 80), (255, 150, 90)); rayos(cr, W / 2, y - 300, (255, 230, 150), .2, 18)
+    for sg in (-1, 1):
+        for i in range(4): x = W / 2 + sg * (W * .5 - i * 66); cr.move_to(x + sg * 60, -300); cr.line_to(x - sg * 40, -300); cr.curve_to(x - sg * 60, y * .5, x + sg * (30 + i * 26), y * .7, x + sg * (10 + i * 40), y + 30); cr.line_to(x + sg * 130, y + 30); cr.close_path(); vol(cr, mez((210, 30, 50), (250, 70, 70), (i % 2) * .7), 8, som=.5)
+    for i in range(-1, 6): elipse(cr, 110 + i * 216, 60, 130, 130); vol(cr, (230, 40, 60), 9)
+    [(halo(cr, 54 + 108 * i, 236 + 16 * math.sin(i * 1.6), 60, AMARILLO, .7), elipse(cr, 54 + 108 * i, 236 + 16 * math.sin(i * 1.6), 17, 20), vol(cr, (255, 236, 140), 5)) for i in range(-1, int(W / 108) + 2)]
+    cr.rectangle(-W, y, 3 * W, 2 * H); vol(cr, (196, 110, 60), 10, som=0, brillo=False); [linea(cr, [(W / 2 + i * 130, y), (W / 2 + i * 340, H * 1.2)], 6, osc((196, 110, 60), .4), .8) for i in range(-9, 10)]

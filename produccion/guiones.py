@@ -3127,4 +3127,33 @@ Hitomi, calentamiento por mezcla: https://arxiv.org/abs/1608.07818
 #shorts #agujeronegro #espacio #piano #ciencia""",
     text_tt="¿Y si tu piano pudiera tocar la nota de un agujero negro? 🎹🕳️ Una sola vibración dura diez millones de años. #ciencia #espacio #agujeronegro #piano #parati",
     tags=["agujero negro", "sonido de un agujero negro", "nota mas grave del universo", "cumulo de perseo", "piano", "nasa", "chandra", "y si", "que pasaria si", "espacio", "astronomia", "ciencia", "simulacro"],
+CRUJIR = dict(   # CUERPO EN JAQUE · Short C13 · arranque: pregunta con la mano crujiendo · estructura: caso real de una persona (una discusión familiar de 50 años) · desenlace: gana la discusión y pide dejar el brócoli
+    # Promesa: ¿da artritis? Pago: un hombre se pasó 50 años comprobándolo, y lo primero que hizo al recoger el premio fue decírselo a su madre.
+    # Ángulo: «es una burbuja + un médico lo probó» lo cuentan más de 15 Shorts desde octubre; aquí manda la familia de Donald Unger (madre, tías y suegra) y lo que no está claro.
+    # Autoexamen: gancho 4 · bucle 5 (¿quién gana, él o su madre?) · escalada 4 · nada nuevo > 8 s: no · pago 5 · enlace con el principio 5
+    # Cuentas: 2 al día × 365 × 50 = 36.500; a menos de 0,31 s cada uno (Kawchuk 2015), todos seguidos ≈ 3 h 9 min como mucho.
+    name="C13_crujir",
+    speed=1.0,
+    hook="¿QUÉ LE PASA A TU CUERPO SI TE CRUJES LOS DEDOS CADA DÍA?",
+    lines=[
+        ("crac", "¿Qué le pasa a tu cuerpo si te crujes los dedos cada día?"),
+        ("madre", "Tu madre lo tiene claro: artritis."),
+        ("suegra", "Lo mismo le decían a Donald Unger su madre, sus tías y hasta su suegra."),
+        ("manos", "Así que hizo un experimento: crujirse solo la mano izquierda."),
+        ("anos", "Dos veces al día. Durante cincuenta años."),
+        ("cuenta", "Más de treinta y seis mil crujidos. Todos seguidos, caben en una tarde."),
+        ("hueco", "¿Y qué suena ahí dentro? Los huesos no chocan: se separan."),
+        ("burbuja", "En el líquido que hay en medio se abre de golpe una burbuja de gas."),
+        ("espera", "Después, ese nudillo pasa unos veinte minutos sin poder repetir."),
+        ("pelea", "Y aún se discute si suena cuando la burbuja nace o cuando se encoge."),
+        ("resultado", "¿Y las manos de Donald? Ni rastro de artritis. En ninguna."),
+        ("uno", "Vale, es un solo hombre. Pero en doscientas quince personas tampoco se vio relación."),
+        ("hinchadas", "Un estudio de mil novecientos noventa sí vio manos más hinchadas y con menos fuerza."),
+        ("hinchadas", "Dos más recientes no lo han confirmado."),
+        ("premio", "En dos mil nueve le dieron un premio de ciencia y humor. Y allí soltó:"),
+        ("brocoli", "Mamá, te equivocabas. ¿Puedo dejar ya el brócoli?"),
+        ("final", "Así que ya sabes quién tenía razón. Pero baja la voz, que tu madre te está oyendo…"),
+    ],
+    titles_yt="¿Qué te pasa si te crujes los dedos 50 años? Lo hizo por su madre 🤚 #shorts",
+    text_tt="¿Qué le pasa a tu cuerpo si te crujes los dedos cada día? Divulgación con fuentes; no es consejo médico. #cuerpohumano #shorts",
 )
